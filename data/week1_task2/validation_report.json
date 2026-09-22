@@ -1,0 +1,67 @@
+{
+  "rows": 20000,
+  "seed": 20260922,
+  "columns": [
+    "product_id",
+    "title",
+    "category",
+    "brand",
+    "price",
+    "description",
+    "attributes",
+    "sales",
+    "ctr",
+    "cvr",
+    "rating",
+    "impressions",
+    "clicks",
+    "currency",
+    "is_synthetic"
+  ],
+  "brands": [
+    "美素佳儿",
+    "飞鹤",
+    "爱他美",
+    "诺优能",
+    "伊利",
+    "贝亲",
+    "飞利浦新安怡",
+    "布朗博士",
+    "NUK",
+    "babycare",
+    "帮宝适",
+    "花王",
+    "大王",
+    "尤妮佳",
+    "好奇",
+    "全棉时代",
+    "爱仕达",
+    "九阳",
+    "苏泊尔",
+    "膳魔师"
+  ],
+  "category_counts": {
+    "奶粉": 4000,
+    "奶瓶": 2600,
+    "奶瓶清洗剂": 2200,
+    "纸尿裤": 3000,
+    "拉拉裤": 1800,
+    "婴儿湿巾": 1400,
+    "奶瓶刷": 1200,
+    "儿童餐具": 1400,
+    "辅食奶锅": 1200,
+    "儿童水杯": 1200
+  },
+  "checks": {
+    "unique_ids": true,
+    "unique_titles": true,
+    "required_fields": true,
+    "json_attributes": true,
+    "metric_ranges": true,
+    "metric_consistency": true
+  },
+  "price_range": [
+    10.12,
+    1511.64
+  ]
+}
