@@ -117,3 +117,15 @@ Task 1 完成标准：成功安装依赖，通过 `uvicorn main:app` 启动，�
 详细结构、训练/评测、LLM 环境变量、请求示例和局限见 [基础召回说明](docs/retrieval.md)。
 
 重新生成数据和训练：`python -m tools.prepare_retrieval`。仅重跑评测：`python -m evaluation.evaluate_retrieval`。
+
+## DeepSeek 本地接入
+
+第一次配置（隐藏输入新密钥，保存在 Git 忽略的 .env.local）：
+
+```powershell
+.\.venv\Scripts\python.exe -m tools.configure_deepseek
+```
+
+离线验收：`python -m tools.check_retrieval`。配置后真实调用验收：`python -m tools.check_retrieval --live`（产生 API 用量）。本地状态接口：`GET /recall/status`。
+
+详见 [模块 2 配置与验收](docs/module2_setup.md)。DeepSeek 默认 deepseek-flash 非思考模式；普通 hybrid 默认不发起 LLM 调用，需 include_llm=true。

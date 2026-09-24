@@ -241,7 +241,7 @@ class LLMTests(unittest.TestCase):
         client = LLMRecall(endpoint="https://example.invalid/chat/completions", model="test")
         with patch("urllib.request.OpenerDirector.open", side_effect=TimeoutError("secret")):
             with self.assertRaises(LLMResponseError) as caught:
-                client.recall("奶瓶", [], 1)
+                client._post({"model": "test"})
         self.assertNotIn("secret", str(caught.exception))
 
 class RecallApiTests(unittest.TestCase):

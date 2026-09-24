@@ -2,7 +2,6 @@
 import csv
 import json
 from functools import lru_cache
-from pathlib import Path
 from typing import Literal
 
 import numpy as np
@@ -11,7 +10,7 @@ from pydantic import BaseModel, Field, model_validator
 from agent.query_understanding import understand_query
 from retrieval.catalog import DATA, ROOT, eligible, fingerprint, load_products, subset_indices
 from retrieval.features import Features
-from retrieval.llm import LLMRecall, LLMResponseError, LLMUnavailable, sample_candidates
+from retrieval.llm import BATCH_SIZE, LLMRecall, LLMResponseError, LLMUnavailable, sample_candidates
 from retrieval.strategy import Strategy
 from retrieval.two_tower import TwoTower
 
@@ -92,6 +91,7 @@ class RecallEngine:
         if request.method == "llm" or request.include_llm:
             sample = sample_candidates(ranked, request.sample_size, request.seed)
             base["sampled_count"] = len(sample)
+            base["llm_batches_planned"] = (len(sample) + BATCH_SIZE - 1) // BATCH_SIZE
             try:
                 items = self.llm.recall(request.query, [self.products[i] for i in sample], request.top_k)
                 routes["llm"] = [(self.by_id[item["product_id"]], item["score"]) for item in items]
