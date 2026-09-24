@@ -4,7 +4,7 @@
 
 ## 当前进度
 
-Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。商品数据、BM25、向量搜索、混合检索及 `/search` 接口将在后续任务实现。
+Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。Week 1 / Task 2 已准备 20,000 条模拟商品数据；已实现需求理解与 Query 改写接口 `POST /query/understand`。BM25、向量搜索、混合检索及 `/search` 接口将在后续任务实现。
 
 ## 环境要求
 
@@ -86,10 +86,18 @@ search-n-rec-agent/
 └── README.md
 ```
 
-上述功能目录目前只包含占位文件，并未实现对应业务能力。原始培养计划 Word 文档保留在仓库根目录。
+agent/ 和 backend/ 已实现需求理解及 API 路由，tests/ 包含对应自动化测试；其余业务目录按后续任务逐步实现。原始培养计划 Word 文档保留在仓库根目录。
 
 ## Git 与依赖约定
 
 `.venv`、Python 缓存、日志及 `.env` 等本地敏感配置不提交。每台机器根据 `requirements.txt` 重建环境，不要上传虚拟环境或 API 密钥。当前基础应用无需 API 密钥、数据库或外部模型。
 
 Task 1 完成标准：成功安装依赖，通过 `uvicorn main:app` 启动，根路径、健康检查及 API 文档均可访问。
+
+## 需求理解与 Query 改写
+
+使用 `POST /query/understand`，请求体为 `{"query": "贝亲奶瓶，预算100到200元，不要玻璃"}`。当前为无需 API Key 的规则解析版本，支持结构化条件与澄清引导。
+
+实施细节、接口示例和边界见 [需求理解说明](docs/query_understanding.md)。
+
+运行测试：`.\.venv\Scripts\python.exe -m unittest discover -s tests -v`。
