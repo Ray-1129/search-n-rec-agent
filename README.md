@@ -4,7 +4,7 @@
 
 ## 当前进度
 
-Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。Week 1 / Task 2 已准备 20,000 条模拟商品数据；已实现需求理解与 Query 改写接口 `POST /query/understand`。BM25、向量搜索、混合检索及 `/search` 接口将在后续任务实现。
+Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。Week 1 / Task 2 已准备 20,000 条模拟商品数据；已实现需求理解与 Query 改写接口 `POST /query/understand`。基础召回模块已实现训练双塔、BM25 策略召回、可配置的采样 LLM 召回和 `POST /recall`；LLM 真实调用需自行配置服务。
 
 ## 环境要求
 
@@ -86,7 +86,7 @@ search-n-rec-agent/
 └── README.md
 ```
 
-agent/ 和 backend/ 已实现需求理解及 API 路由，tests/ 包含对应自动化测试；其余业务目录按后续任务逐步实现。原始培养计划 Word 文档保留在仓库根目录。
+agent/、backend/、retrieval/ 已实现需求理解和基础召回；tools/ 提供数据生成与训练，evaluation/ 提供留出评测，tests/ 包含自动化测试。原始培养计划 Word 文档保留在仓库根目录。
 
 ## Git 与依赖约定
 
@@ -101,3 +101,19 @@ Task 1 完成标准：成功安装依赖，通过 `uvicorn main:app` 启动，�
 实施细节、接口示例和边界见 [需求理解说明](docs/query_understanding.md)。
 
 运行测试：`.\.venv\Scripts\python.exe -m unittest discover -s tests -v`。
+
+## 基础召回
+
+已提供 1000 条模拟用户、24000 条模拟交互与训练后的双塔权重。安装依赖后可以直接使用，无需首次启动时训练。
+
+`POST /recall` 示例：
+
+```json
+{"user_id":"U0001","method":"two_tower","product_limit":2000,"top_k":500}
+```
+
+默认候选库为全部 20000 商品；可选择 2000 条固定样本。支持 two_tower、strategy、llm、hybrid，默认 hybrid 不调用 LLM。条件不足或过滤结果不足时不会补齐无关商品。
+
+详细结构、训练/评测、LLM 环境变量、请求示例和局限见 [基础召回说明](docs/retrieval.md)。
+
+重新生成数据和训练：`python -m tools.prepare_retrieval`。仅重跑评测：`python -m evaluation.evaluate_retrieval`。

@@ -1,14 +1,16 @@
 from fastapi import FastAPI
 from backend.query import router as query_router
+from backend.recall import router as recall_router
 
 app = FastAPI(
     title="Search & Recommendation Optimization Agent",
-    description="电商搜索推荐项目：需求理解与 Query 改写。",
+    description="电商搜索推荐项目：需求理解、Query 改写与基础召回。",
     version="0.1.0",
 )
 
 
 app.include_router(query_router)
+app.include_router(recall_router)
 
 
 @app.get("/")

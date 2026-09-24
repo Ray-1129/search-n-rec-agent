@@ -3,3 +3,5 @@
 *.md text eol=lf
 *.txt text eol=lf
 *.docx binary
+
+*.npz binary
