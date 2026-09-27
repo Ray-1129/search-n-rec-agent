@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from backend.query import router as query_router
 from backend.recall import router as recall_router
+from backend.vector import router as vector_router
 
 app = FastAPI(
     title="Search & Recommendation Optimization Agent",
@@ -11,6 +12,7 @@ app = FastAPI(
 
 app.include_router(query_router)
 app.include_router(recall_router)
+app.include_router(vector_router)
 
 
 @app.get("/")

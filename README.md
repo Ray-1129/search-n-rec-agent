@@ -4,7 +4,7 @@
 
 ## 当前进度
 
-Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。Week 1 / Task 2 已准备 20,000 条模拟商品数据；已实现需求理解与 Query 改写接口 `POST /query/understand`。基础召回模块已实现训练双塔、BM25 策略召回、可配置的采样 LLM 召回和 `POST /recall`；LLM 真实调用需自行配置服务。
+Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。Week 1 / Task 2 已准备 20,000 条模拟商品数据；已实现需求理解与 Query 改写接口 `POST /query/understand`。基础召回模块已实现训练双塔、BM25 策略召回、可配置的采样 LLM 召回和 `POST /recall`；LLM 真实调用需自行配置服务。Week 1 / Task 4 已补齐中文文本 Embedding Search：BGE 模型、FAISS 全量索引及独立 POST /search/vector 接口。
 
 ## 环境要求
 
@@ -129,3 +129,19 @@ Task 1 完成标准：成功安装依赖，通过 `uvicorn main:app` 启动，�
 离线验收：`python -m tools.check_retrieval`。配置后真实调用验收：`python -m tools.check_retrieval --live`（产生 API 用量）。本地状态接口：`GET /recall/status`。
 
 详见 [模块 2 配置与验收](docs/module2_setup.md)。DeepSeek 默认 deepseek-flash 非思考模式；普通 hybrid 默认不发起 LLM 调用，需 include_llm=true。
+
+## 文本 Embedding Search（Week 1 / Task 4）
+
+新增独立的文本语义召回，使用商品标题、品类、品牌、属性和描述生成向量；与现有基于结构化特征的双塔召回区分。
+
+安装可选依赖并构建本地索引：
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-embedding.txt
+$env:OMP_NUM_THREADS = "4"
+.\.venv\Scripts\python.exe -m tools.prepare_embeddings
+```
+
+使用 `POST /search/vector`，请求示例：`{"query": "宝宝喝奶用的瓶子", "top_k": 10}`。也可直接调用 `retrieval.vector_search.vector_search(query, top_k)`。
+
+本接口只做语义相似度检索；预算和否定属性等硬约束仍通过现有 /recall 执行。模型缓存和索引不提交 Git，其他机器需构建一次；在线查询只读本地模型。详见 [文本向量检索说明](docs/embedding_search.md)。

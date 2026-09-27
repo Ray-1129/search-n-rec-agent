@@ -1,0 +1,284 @@
+{
+  "passed": true,
+  "scope": "Four real-model smoke cases, not a relevance benchmark.",
+  "model": "BAAI/bge-small-zh-v1.5",
+  "model_revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "catalog_sha256": "a8251a17e5c4718ab964bd81af7d9ff5743081d72367c23b062d006fdef82847",
+  "product_count": 20000,
+  "dimension": 512,
+  "model_load_seconds": 4.07,
+  "cases": [
+    {
+      "query": "宝宝喝奶用的瓶子",
+      "expected_top_category": "奶瓶",
+      "passed": true,
+      "latency_ms": 28.75,
+      "results": [
+        {
+          "product_id": "SIM0006176",
+          "title": "贝亲 PPSU 160ml 浅绿 奶瓶 2包装 学习款0006176 [模拟]",
+          "category": "奶瓶",
+          "score": 0.63113
+        },
+        {
+          "product_id": "SIM0006222",
+          "title": "贝亲 PPSU 160ml 浅绿 奶瓶 1包装 学习款0006222 [模拟]",
+          "category": "奶瓶",
+          "score": 0.629263
+        },
+        {
+          "product_id": "SIM0004861",
+          "title": "贝亲 PPSU 260ml 浅绿 奶瓶 1包装 学习款0004861 [模拟]",
+          "category": "奶瓶",
+          "score": 0.626775
+        },
+        {
+          "product_id": "SIM0004744",
+          "title": "贝亲 PPSU 160ml 浅绿 奶瓶 2包装 学习款0004744 [模拟]",
+          "category": "奶瓶",
+          "score": 0.626695
+        },
+        {
+          "product_id": "SIM0005358",
+          "title": "贝亲 PPSU 160ml 透明 奶瓶 1包装 学习款0005358 [模拟]",
+          "category": "奶瓶",
+          "score": 0.626331
+        },
+        {
+          "product_id": "SIM0006192",
+          "title": "贝亲 PPSU 240ml 浅绿 奶瓶 1包装 学习款0006192 [模拟]",
+          "category": "奶瓶",
+          "score": 0.625754
+        },
+        {
+          "product_id": "SIM0005991",
+          "title": "贝亲 PPSU 240ml 浅绿 奶瓶 2包装 学习款0005991 [模拟]",
+          "category": "奶瓶",
+          "score": 0.62557
+        },
+        {
+          "product_id": "SIM0005847",
+          "title": "贝亲 PPSU 240ml 浅绿 奶瓶 1包装 学习款0005847 [模拟]",
+          "category": "奶瓶",
+          "score": 0.625206
+        },
+        {
+          "product_id": "SIM0004871",
+          "title": "贝亲 PPSU 160ml 浅绿 奶瓶 2包装 学习款0004871 [模拟]",
+          "category": "奶瓶",
+          "score": 0.625056
+        },
+        {
+          "product_id": "SIM0005453",
+          "title": "贝亲 PPSU 180ml 浅绿 奶瓶 1包装 学习款0005453 [模拟]",
+          "category": "奶瓶",
+          "score": 0.624808
+        }
+      ]
+    },
+    {
+      "query": "清洗奶瓶用的清洁液",
+      "expected_top_category": "奶瓶清洗剂",
+      "passed": true,
+      "latency_ms": 15.79,
+      "results": [
+        {
+          "product_id": "SIM0006752",
+          "title": "贝亲 600ml 瓶装 奶瓶清洗剂 2包装 学习款0006752 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.666629
+        },
+        {
+          "product_id": "SIM0006959",
+          "title": "贝亲 600ml 瓶装 奶瓶清洗剂 2包装 学习款0006959 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.665404
+        },
+        {
+          "product_id": "SIM0006751",
+          "title": "贝亲 600ml 瓶装 奶瓶清洗剂 1包装 学习款0006751 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.664068
+        },
+        {
+          "product_id": "SIM0007945",
+          "title": "贝亲 600ml 瓶装 奶瓶清洗剂 2包装 学习款0007945 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.663989
+        },
+        {
+          "product_id": "SIM0007159",
+          "title": "贝亲 600ml 瓶装 奶瓶清洗剂 2包装 学习款0007159 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.663551
+        },
+        {
+          "product_id": "SIM0008793",
+          "title": "贝亲 600ml 瓶装 奶瓶清洗剂 2包装 学习款0008793 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.663142
+        },
+        {
+          "product_id": "SIM0007867",
+          "title": "NUK 600ml 瓶装 奶瓶清洗剂 2包装 学习款0007867 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.663069
+        },
+        {
+          "product_id": "SIM0007092",
+          "title": "贝亲 600ml 瓶装 奶瓶清洗剂 2包装 学习款0007092 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.662937
+        },
+        {
+          "product_id": "SIM0007181",
+          "title": "贝亲 600ml 瓶装 奶瓶清洗剂 2包装 学习款0007181 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.66251
+        },
+        {
+          "product_id": "SIM0008048",
+          "title": "NUK 600ml 瓶装 奶瓶清洗剂 2包装 学习款0008048 [模拟]",
+          "category": "奶瓶清洗剂",
+          "score": 0.662298
+        }
+      ]
+    },
+    {
+      "query": "给宝宝煮辅食的小锅",
+      "expected_top_category": "辅食奶锅",
+      "passed": true,
+      "latency_ms": 16.02,
+      "results": [
+        {
+          "product_id": "SIM0017965",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017965 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.610699
+        },
+        {
+          "product_id": "SIM0017626",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017626 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.610566
+        },
+        {
+          "product_id": "SIM0017770",
+          "title": "苏泊尔 304不锈钢 16cm 辅食奶锅 1包装 学习款0017770 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.610328
+        },
+        {
+          "product_id": "SIM0017676",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017676 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.610236
+        },
+        {
+          "product_id": "SIM0017971",
+          "title": "苏泊尔 316L不锈钢 16cm 辅食奶锅 1包装 学习款0017971 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.610043
+        },
+        {
+          "product_id": "SIM0017765",
+          "title": "苏泊尔 316L不锈钢 14cm 辅食奶锅 1包装 学习款0017765 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.610011
+        },
+        {
+          "product_id": "SIM0018166",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018166 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.609994
+        },
+        {
+          "product_id": "SIM0018663",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018663 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.609973
+        },
+        {
+          "product_id": "SIM0017679",
+          "title": "苏泊尔 316L不锈钢 14cm 辅食奶锅 1包装 学习款0017679 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.609875
+        },
+        {
+          "product_id": "SIM0017891",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017891 [模拟]",
+          "category": "辅食奶锅",
+          "score": 0.609773
+        }
+      ]
+    },
+    {
+      "query": "婴儿用的纸尿裤",
+      "expected_top_category": "纸尿裤",
+      "passed": true,
+      "latency_ms": 15.85,
+      "results": [
+        {
+          "product_id": "SIM0010164",
+          "title": "帮宝适 L 48片/包 纸尿裤 2包装 学习款0010164 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.623866
+        },
+        {
+          "product_id": "SIM0009070",
+          "title": "帮宝适 L 48片/包 纸尿裤 2包装 学习款0009070 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.623684
+        },
+        {
+          "product_id": "SIM0010622",
+          "title": "帮宝适 L 48片/包 纸尿裤 2包装 学习款0010622 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.62171
+        },
+        {
+          "product_id": "SIM0009005",
+          "title": "帮宝适 L 48片/包 纸尿裤 1包装 学习款0009005 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.621077
+        },
+        {
+          "product_id": "SIM0010776",
+          "title": "帮宝适 L 48片/包 纸尿裤 2包装 学习款0010776 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.620611
+        },
+        {
+          "product_id": "SIM0009751",
+          "title": "帮宝适 L 48片/包 纸尿裤 3包装 学习款0009751 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.620105
+        },
+        {
+          "product_id": "SIM0009079",
+          "title": "帮宝适 L 48片/包 纸尿裤 2包装 学习款0009079 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.619359
+        },
+        {
+          "product_id": "SIM0009792",
+          "title": "帮宝适 L 48片/包 纸尿裤 3包装 学习款0009792 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.619099
+        },
+        {
+          "product_id": "SIM0010665",
+          "title": "帮宝适 L 48片/包 纸尿裤 1包装 学习款0010665 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.618811
+        },
+        {
+          "product_id": "SIM0010265",
+          "title": "帮宝适 L 48片/包 纸尿裤 3包装 学习款0010265 [模拟]",
+          "category": "纸尿裤",
+          "score": 0.618803
+        }
+      ]
+    }
+  ]
+}
