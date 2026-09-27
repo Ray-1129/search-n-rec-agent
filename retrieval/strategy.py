@@ -25,7 +25,10 @@ class Strategy:
 
     def scores(self, parsed):
         # Excluded terms must never become positive evidence.
-        terms = set(tokenize(" ".join(parsed.keywords)))
+        return self.score_text(" ".join(parsed.keywords))
+
+    def score_text(self, query):
+        terms = sorted(set(tokenize(query)))
         scores = defaultdict(float)
         for term in terms:
             entries = self.postings.get(term, [])

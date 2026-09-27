@@ -51,7 +51,7 @@ results = vector_search("宝宝喝奶用的瓶子", top_k=10)
 
 输出包括 query、requested_k、returned_count、score_type=cosine、model、results 和 warnings。每条结果为商品字段及 score。top_k 必须为 1–1000 的整数，空白查询、过长查询和非法参数返回 422；候选少于 top_k 时只返回实际数量。
 
-本接口是 Week 1 的纯语义召回，不经过现有规则意图解析器，也不强制预算或否定属性条件。这样可以检索规则解析器不认识的语义表达，但无关查询仍可能返回最近邻商品，分数不代表全部条件满足。需要现有硬过滤时继续使用 /recall；BM25 + 文本向量融合及统一 /search 留给后续任务。
+本接口是 Week 1 的纯语义召回，不经过现有规则意图解析器，也不强制预算或否定属性条件。这样可以检索规则解析器不认识的语义表达，但无关查询仍可能返回最近邻商品，分数不代表全部条件满足。需要现有硬过滤时继续使用 /recall；BM25 + 文本向量融合及统一 /search 已实现，详见 [基础文本搜索](search.md)。
 
 ## 验证
 
@@ -72,4 +72,4 @@ check_embeddings 使用本地真实 BGE 模型和全量商品库，对四条固�
 - 设置 HF_HUB_OFFLINE=1 后，四条真实模型查询验收通过；完整 Top 10 结果见 [验收报告](../data/embedding/acceptance.json)。
 - 真实 ASGI 请求 POST /search/vector 返回 HTTP 200 和 10 条结果，“给宝宝煮辅食的小锅”的首条品类为“辅食奶锅”。
 - 本机本次模型与索引加载约 4.07 秒，四次检索分别约 28.75、15.79、16.02、15.85 毫秒（4 个 OpenMP 线程）。这些是单次本地观察，不是吞吐量或线上延迟承诺。
-- 后续任务可将本路与 BM25 融合，完成培养计划中的文本 Hybrid Search；现有 /recall 的 hybrid 仍为原双塔、BM25 和可选 LLM 组合。
+- 本路已接入 BM25+BGE 文本 Hybrid Search（POST /search）；现有 /recall 的 hybrid 仍为原双塔、BM25 和可选 LLM 组合。

@@ -4,7 +4,7 @@
 
 ## 当前进度
 
-Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。Week 1 / Task 2 已准备 20,000 条模拟商品数据；已实现需求理解与 Query 改写接口 `POST /query/understand`。基础召回模块已实现训练双塔、BM25 策略召回、可配置的采样 LLM 召回和 `POST /recall`；LLM 真实调用需自行配置服务。Week 1 / Task 4 已补齐中文文本 Embedding Search：BGE 模型、FAISS 全量索引及独立 POST /search/vector 接口。
+Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。Week 1 / Task 2 已准备 20,000 条模拟商品数据；已实现需求理解与 Query 改写接口 `POST /query/understand`。基础召回模块已实现训练双塔、BM25 策略召回、可配置的采样 LLM 召回和 `POST /recall`；LLM 真实调用需自行配置服务。Week 1 / Task 4 已补齐中文文本 Embedding Search：BGE 模型、FAISS 全量索引及独立 POST /search/vector 接口。Task 3 独立 BM25 入口、Task 5 BM25+BGE 融合与 Task 6 POST /search 均已实现；Week 1 完整三查询对比 Demo 和原理问答仍待验收。
 
 ## 环境要求
 
@@ -145,3 +145,19 @@ $env:OMP_NUM_THREADS = "4"
 使用 `POST /search/vector`，请求示例：`{"query": "宝宝喝奶用的瓶子", "top_k": 10}`。也可直接调用 `retrieval.vector_search.vector_search(query, top_k)`。
 
 本接口只做语义相似度检索；预算和否定属性等硬约束仍通过现有 /recall 执行。模型缓存和索引不提交 Git，其他机器需构建一次；在线查询只读本地模型。详见 [文本向量检索说明](docs/embedding_search.md)。
+
+## 统一文本搜索（Week 1 / Task 3、5、6）
+
+`POST /search` 默认使用 BM25+BGE 融合：
+
+```json
+{"query":"适合宝宝做辅食的奶锅","top_k":10}
+```
+
+可添加 `"method":"bm25"` 或 `"method":"vector"` 切换单路；默认 `"hybrid"` 采用 RRF 合并去重，不调用 LLM。Python 入口为 `retrieval.keyword_search.search_by_keyword` 和 `retrieval.hybrid_search.hybrid_search`。
+
+本接口不执行预算或否定属性硬过滤，与现有 /recall 的画像召回流程独立。缺失 BGE 模型时 hybrid/vector 返回 503，bm25 可独立使用。
+
+真实本地模型接口检查：`python -m tools.check_search --output data/search/acceptance.json`。
+
+实现细节和使用方式见 [基础文本搜索说明](docs/search.md)。
