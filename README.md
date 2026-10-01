@@ -4,7 +4,29 @@
 
 ## 当前进度
 
-Week 1 / Task 1：基础工程。已提供 Python 虚拟环境配置说明、固定版本依赖、FastAPI 启动入口、基础目录和健康检查。Week 1 / Task 2 已准备 20,000 条模拟商品数据；已实现需求理解与 Query 改写接口 `POST /query/understand`。基础召回模块已实现训练双塔、BM25 策略召回、可配置的采样 LLM 召回和 `POST /recall`；LLM 真实调用需自行配置服务。Week 1 / Task 4 已补齐中文文本 Embedding Search：BGE 模型、FAISS 全量索引及独立 POST /search/vector 接口。Task 3 独立 BM25 入口、Task 5 BM25+BGE 融合与 Task 6 POST /search 均已实现；Week 1 完整三查询对比 Demo 和原理问答仍待验收。
+更新日期：2026-10-01。以下区分功能实现、实际验证与待验收内容；不代表已通过老师的最终验收。
+
+| 阶段 / 任务 | 已实现内容 | 验证状态 |
+| --- | --- | --- |
+| Week 1 / Task 1–2 | FastAPI 基础工程、20,000 条模拟商品数据 | 已完成本地基础验证 |
+| Week 1 / Task 3–6 | BM25、BGE + FAISS 向量检索、Hybrid 融合、统一 `/search` | 已完成本地检索验证；提供 `/compare` 三列对比页面和保存的演示结果 |
+| Week 2 / Task 1：Query Understanding | `/query/analyze`：LLM JSON 输出、JSON Schema 提示约束与 Pydantic 严格校验；保留规则备用模式 | 代码和离线测试通过；真实 LLM 解析待配置与验收 |
+| Week 2 / Task 2：Query Rewrite | `/query/rewrite`、`/search/multi`：受控同义查询扩展、多查询召回、去重与 RRF 融合 | 真实本地 BGE / FAISS / 商品库验证通过 |
+| Week 2 / Task 3：Attribute Filter | `/search/filtered`：品类、预算、品牌、材质、涂层及排除条件过滤 | 真实商品查询与条件检查通过 |
+| Week 2 / Task 4：Rerank | `/search/rerank`：本地 BGE Reranker，最多 50 条候选重排为 Top 10，同时返回前后结果 | 真实模型及 API 验证通过；相关性提升尚未通过人工标注指标证明 |
+| Week 2 / Task 5：Product RAG | `/product/ask`：商品知识检索、来源与原文引用校验、证据不足处理 | 真实 CSV 检索和离线测试通过；真实 LLM 回答待验收 |
+
+最近一次自动化回归：**128 项测试通过**。已保存离线查询、属性过滤、真实模型重排及 Product RAG 检索记录，见 `data/search/`。
+
+**Week 2 待完成验收：**
+
+- 配置本地 DeepSeek 服务与新密钥，验证真实需求理解和 Product RAG 有据回答／拒答；不要将密钥上传 GitHub。
+- 完整流程已接通，但仍需集中展示 Query → Intent → Rewrite → Recall → Filter → Rerank → Results 的各阶段输出。当前重排响应未完整暴露改写列表及过滤前后数量。
+- 使用重排前后结果完成现场对比讲解；若要宣称效果提升，需补充人工相关性标注和 NDCG / MRR 等评测。
+
+此前扩展的双塔召回、1,000 条模拟用户、BM25 策略召回及采样 LLM 召回由 `/recall` 提供；原规则接口 `/query/understand` 和 Week 1 搜索接口保持兼容。
+
+实施与验收文档：[需求理解和改写](docs/week2_query.md)、[属性过滤](docs/week2_filter.md)、[重排对比](docs/week2_rerank.md)、[Product RAG](docs/week2_product_rag.md)。
 
 ## 环境要求
 
