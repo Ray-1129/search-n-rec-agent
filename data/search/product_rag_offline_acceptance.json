@@ -1,0 +1,129 @@
+{
+  "live_requested": false,
+  "llm_verified": false,
+  "cases": [
+    {
+      "product_id": "SIM0017601",
+      "question": "材质是什么",
+      "sources": [
+        {
+          "source_id": "SIM0017601:attributes.material",
+          "product_id": "SIM0017601",
+          "field": "attributes.material",
+          "text": "attributes.material: \"304不锈钢\"",
+          "search_text": "材质 不锈钢 玻璃 塑料 attributes.material: \"304不锈钢\"",
+          "source_path": "data/week1_task2/products.csv",
+          "content_sha256": "b6927d23064581a5412659018deff1b618f70c75ccbbc9d89292f1fc8547a589",
+          "synthetic": true,
+          "retrieval_score": 2.0746688591061693
+        }
+      ],
+      "synthetic": true,
+      "warnings": [
+        "来源是模拟商品数据，不代表真实品牌产品承诺。"
+      ],
+      "status": "evidence_only",
+      "answer": "以下为检索到的原始资料，尚未进行 LLM 判断，不能据此推断资料未记载的功能。",
+      "claims": [],
+      "generator": "extractive"
+    },
+    {
+      "product_id": "SIM0017601",
+      "question": "有没有涂层",
+      "sources": [
+        {
+          "source_id": "SIM0017601:attributes.coating",
+          "product_id": "SIM0017601",
+          "field": "attributes.coating",
+          "text": "attributes.coating: false",
+          "search_text": "涂层 无涂层 有涂层 attributes.coating: false",
+          "source_path": "data/week1_task2/products.csv",
+          "content_sha256": "9bfd5515b93a49356afa70dc5298e7ab7bfaf8158e4d38a1fb3df796a057a58f",
+          "synthetic": true,
+          "retrieval_score": 5.34300308997558
+        }
+      ],
+      "synthetic": true,
+      "warnings": [
+        "来源是模拟商品数据，不代表真实品牌产品承诺。"
+      ],
+      "status": "evidence_only",
+      "answer": "以下为检索到的原始资料，尚未进行 LLM 判断，不能据此推断资料未记载的功能。",
+      "claims": [],
+      "generator": "extractive"
+    },
+    {
+      "product_id": "SIM0004001",
+      "question": "容量多少毫升",
+      "sources": [
+        {
+          "source_id": "SIM0004001:attributes.capacity_ml",
+          "product_id": "SIM0004001",
+          "field": "attributes.capacity_ml",
+          "text": "attributes.capacity_ml: 180",
+          "search_text": "容量 毫升 attributes.capacity_ml: 180",
+          "source_path": "data/week1_task2/products.csv",
+          "content_sha256": "5c46d7f64cb5caa0eef40a31ccee7c70013d909cb76a085866dda730d587e318",
+          "synthetic": true,
+          "retrieval_score": 4.606526849100509
+        }
+      ],
+      "synthetic": true,
+      "warnings": [
+        "来源是模拟商品数据，不代表真实品牌产品承诺。"
+      ],
+      "status": "evidence_only",
+      "answer": "以下为检索到的原始资料，尚未进行 LLM 判断，不能据此推断资料未记载的功能。",
+      "claims": [],
+      "generator": "extractive"
+    },
+    {
+      "product_id": "SIM0017601",
+      "question": "这个不锈钢锅能用电磁炉吗",
+      "sources": [
+        {
+          "source_id": "SIM0017601:attributes.material",
+          "product_id": "SIM0017601",
+          "field": "attributes.material",
+          "text": "attributes.material: \"304不锈钢\"",
+          "search_text": "材质 不锈钢 玻璃 塑料 attributes.material: \"304不锈钢\"",
+          "source_path": "data/week1_task2/products.csv",
+          "content_sha256": "b6927d23064581a5412659018deff1b618f70c75ccbbc9d89292f1fc8547a589",
+          "synthetic": true,
+          "retrieval_score": 2.8659524682067214
+        },
+        {
+          "source_id": "SIM0017601:title",
+          "product_id": "SIM0017601",
+          "field": "title",
+          "text": "title: \"爱仕达 304不锈钢 18cm 辅食奶锅 1包装 学习款0017601 [模拟]\"",
+          "search_text": "商品名称 title: \"爱仕达 304不锈钢 18cm 辅食奶锅 1包装 学习款0017601 [模拟]\"",
+          "source_path": "data/week1_task2/products.csv",
+          "content_sha256": "91c6754183f63532f96e9d77b884730185d763db4ec28dce73a5195b58511150",
+          "synthetic": true,
+          "retrieval_score": 1.8387748136724542
+        },
+        {
+          "source_id": "SIM0017601:description",
+          "product_id": "SIM0017601",
+          "field": "description",
+          "text": "description: \"学习用模拟辅食奶锅，品牌名为爱仕达。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。\"",
+          "search_text": "商品说明 description: \"学习用模拟辅食奶锅，品牌名为爱仕达。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。\"",
+          "source_path": "data/week1_task2/products.csv",
+          "content_sha256": "ed7a2ffd009ecbfcd3bb9edb964b136ce0d11082254e72e72e0a496c42133ff3",
+          "synthetic": true,
+          "retrieval_score": 0.8586014625825922
+        }
+      ],
+      "synthetic": true,
+      "warnings": [
+        "来源是模拟商品数据，不代表真实品牌产品承诺。"
+      ],
+      "status": "evidence_only",
+      "answer": "以下为检索到的原始资料，尚未进行 LLM 判断，不能据此推断资料未记载的功能。",
+      "claims": [],
+      "generator": "extractive"
+    }
+  ],
+  "status": "passed"
+}

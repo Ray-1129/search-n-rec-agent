@@ -1,8 +1,12 @@
 from fastapi import FastAPI
+from backend.product_rag import router as product_rag_router
+from backend.rerank import router as rerank_router
+from backend.query_enhancement import router as enhancement_router
 from backend.query import router as query_router
 from backend.recall import router as recall_router
 from backend.vector import router as vector_router
 from backend.search import router as search_router
+from backend.compare import router as compare_router
 
 app = FastAPI(
     title="Search & Recommendation Optimization Agent",
@@ -12,9 +16,13 @@ app = FastAPI(
 
 
 app.include_router(query_router)
+app.include_router(product_rag_router)
+app.include_router(rerank_router)
+app.include_router(enhancement_router)
 app.include_router(recall_router)
 app.include_router(vector_router)
 app.include_router(search_router)
+app.include_router(compare_router)
 
 
 @app.get("/")

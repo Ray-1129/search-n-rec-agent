@@ -161,3 +161,23 @@ $env:OMP_NUM_THREADS = "4"
 真实本地模型接口检查：`python -m tools.check_search --output data/search/acceptance.json`。
 
 实现细节和使用方式见 [基础文本搜索说明](docs/search.md)。
+
+## 三列检索对比页面
+
+启动后打开 http://127.0.0.1:8000/compare ，输入查询，分三列比较 BM25、Vector、Hybrid。支持下载本次 CSV 对比表及 JSON 原始结果，保留 /docs 现场调用能力。详见 [演示步骤](docs/search_demo.md)。
+
+## Week 2 / Task 1–2
+
+已实现 LLM JSON 需求理解与严格结构校验、同义查询扩展及 Multi Query Recall。新增 `POST /query/analyze`、`POST /query/rewrite`、`POST /search/multi`，不影响原 Week 1 接口。代码与离线测试通过，真实 LLM 验收需先配置本地服务与密钥。说明和演示步骤见 [Week 2 需求理解与改写](docs/week2_query.md)。
+
+## Week 2 / Task 3
+
+已实现属性硬过滤与 `POST /search/filtered`，在多查询候选融合后执行过滤，再截取 Top K。真实本地检索验收与 112 项测试通过；LLM 真实验收仍需配置。见 [属性过滤说明](docs/week2_filter.md)。
+
+## Week 2 / Task 4
+
+新增 `POST /search/rerank`：Hybrid Top 50 经本地 BGE 交叉编码器重排得到 Top 10，同次请求返回重排前后对比。支持接入属性过滤。安装与验收见 [重排说明](docs/week2_rerank.md)。
+
+## Week 2 / Task 5
+
+新增 `POST /product/ask`：按商品 ID 检索知识片段，LLM 生成带来源引用的回答。无依据时拒答，支持无密钥的 extractive 资料展示。128 项测试通过，真实 LLM 尚待配置验收。见 [Product RAG 和讨论提纲](docs/week2_product_rag.md)。

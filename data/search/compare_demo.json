@@ -1,0 +1,3326 @@
+[
+  {
+    "query": "宝宝辅食奶锅",
+    "method": "bm25",
+    "elapsed_ms": 514,
+    "response": {
+      "query": "宝宝辅食奶锅",
+      "method": "bm25",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "bm25",
+      "results": [
+        {
+          "product_id": "SIM0017606",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017606 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 83.09,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017606",
+            "synthetic": true
+          },
+          "sales": 1800,
+          "ctr": "0.060698",
+          "cvr": "0.044386",
+          "rating": 3.6,
+          "impressions": "668108",
+          "clicks": "40553",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 1
+          }
+        },
+        {
+          "product_id": "SIM0017608",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017608 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 98.08,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017608",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.069159",
+          "cvr": "0.054054",
+          "rating": 4.1,
+          "impressions": "535",
+          "clicks": "37",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 2
+          }
+        },
+        {
+          "product_id": "SIM0017611",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017611 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 137.59,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017611",
+            "synthetic": true
+          },
+          "sales": 535,
+          "ctr": "0.070359",
+          "cvr": "0.058921",
+          "rating": 4.4,
+          "impressions": "129052",
+          "clicks": "9080",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 3
+          }
+        },
+        {
+          "product_id": "SIM0017623",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017623 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 89.43,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017623",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.023634",
+          "cvr": "0.032787",
+          "rating": 3.5,
+          "impressions": "2581",
+          "clicks": "61",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 4
+          }
+        },
+        {
+          "product_id": "SIM0017649",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017649 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 100.39,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017649",
+            "synthetic": true
+          },
+          "sales": 1686,
+          "ctr": "0.057989",
+          "cvr": "0.035288",
+          "rating": 3.8,
+          "impressions": "823908",
+          "clicks": "47778",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 5
+          }
+        },
+        {
+          "product_id": "SIM0017650",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017650 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 161.54,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017650",
+            "synthetic": true
+          },
+          "sales": 6,
+          "ctr": "0.016229",
+          "cvr": "0.018405",
+          "rating": 3.4,
+          "impressions": "20087",
+          "clicks": "326",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 6
+          }
+        },
+        {
+          "product_id": "SIM0017670",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017670 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 147.32,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017670",
+            "synthetic": true
+          },
+          "sales": 212,
+          "ctr": "0.085093",
+          "cvr": "0.056867",
+          "rating": 4.2,
+          "impressions": "43811",
+          "clicks": "3728",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 7
+          }
+        },
+        {
+          "product_id": "SIM0017671",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017671 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 196.96,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017671",
+            "synthetic": true
+          },
+          "sales": 6176,
+          "ctr": "0.072308",
+          "cvr": "0.055655",
+          "rating": 4.1,
+          "impressions": "1534679",
+          "clicks": "110970",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 8
+          }
+        },
+        {
+          "product_id": "SIM0017675",
+          "title": "九阳 铝合金 16cm 辅食奶锅 1包装 学习款0017675 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 128.42,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017675",
+            "synthetic": true
+          },
+          "sales": 970,
+          "ctr": "0.129545",
+          "cvr": "0.076234",
+          "rating": 4.7,
+          "impressions": "98221",
+          "clicks": "12724",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 9
+          }
+        },
+        {
+          "product_id": "SIM0017680",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017680 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 83.57,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017680",
+            "synthetic": true
+          },
+          "sales": 321,
+          "ctr": "0.097767",
+          "cvr": "0.070287",
+          "rating": 4.6,
+          "impressions": "46713",
+          "clicks": "4567",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 14.10152,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 10
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ]
+    }
+  },
+  {
+    "query": "宝宝辅食奶锅",
+    "method": "vector",
+    "elapsed_ms": 4419,
+    "response": {
+      "query": "宝宝辅食奶锅",
+      "method": "vector",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "cosine",
+      "results": [
+        {
+          "product_id": "SIM0017781",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017781 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 100.74,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017781",
+            "synthetic": true
+          },
+          "sales": 147,
+          "ctr": "0.058113",
+          "cvr": "0.059442",
+          "rating": 3.9,
+          "impressions": "42555",
+          "clicks": "2473",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.646251,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.646251
+          },
+          "route_ranks": {
+            "vector": 1
+          }
+        },
+        {
+          "product_id": "SIM0018181",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018181 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 117.51,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018181",
+            "synthetic": true
+          },
+          "sales": 326,
+          "ctr": "0.057447",
+          "cvr": "0.054433",
+          "rating": 4.0,
+          "impressions": "104253",
+          "clicks": "5989",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.646172,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.646172
+          },
+          "route_ranks": {
+            "vector": 2
+          }
+        },
+        {
+          "product_id": "SIM0018256",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018256 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 203.2,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018256",
+            "synthetic": true
+          },
+          "sales": 20,
+          "ctr": "0.034295",
+          "cvr": "0.03643",
+          "rating": 3.6,
+          "impressions": "16008",
+          "clicks": "549",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.645535,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.645535
+          },
+          "route_ranks": {
+            "vector": 3
+          }
+        },
+        {
+          "product_id": "SIM0017676",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017676 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 202.51,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017676",
+            "synthetic": true
+          },
+          "sales": 6,
+          "ctr": "0.07767",
+          "cvr": "0.057692",
+          "rating": 4.4,
+          "impressions": "1339",
+          "clicks": "104",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.645506,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.645506
+          },
+          "route_ranks": {
+            "vector": 4
+          }
+        },
+        {
+          "product_id": "SIM0018166",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018166 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 120.51,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018166",
+            "synthetic": true
+          },
+          "sales": 197,
+          "ctr": "0.064055",
+          "cvr": "0.055198",
+          "rating": 3.9,
+          "impressions": "55718",
+          "clicks": "3569",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.64531,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.64531
+          },
+          "route_ranks": {
+            "vector": 5
+          }
+        },
+        {
+          "product_id": "SIM0018253",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018253 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 190.22,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0018253",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.069098",
+          "cvr": "0.055556",
+          "rating": 4.1,
+          "impressions": "521",
+          "clicks": "36",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.645132,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.645132
+          },
+          "route_ranks": {
+            "vector": 6
+          }
+        },
+        {
+          "product_id": "SIM0017626",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017626 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 215.71,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017626",
+            "synthetic": true
+          },
+          "sales": 414,
+          "ctr": "0.025395",
+          "cvr": "0.016602",
+          "rating": 3.5,
+          "impressions": "981952",
+          "clicks": "24937",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.644957,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.644957
+          },
+          "route_ranks": {
+            "vector": 7
+          }
+        },
+        {
+          "product_id": "SIM0018681",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018681 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 116.59,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0018681",
+            "synthetic": true
+          },
+          "sales": 20,
+          "ctr": "0.074565",
+          "cvr": "0.044444",
+          "rating": 4.0,
+          "impressions": "6035",
+          "clicks": "450",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.644789,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.644789
+          },
+          "route_ranks": {
+            "vector": 8
+          }
+        },
+        {
+          "product_id": "SIM0018152",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018152 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 56.14,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0018152",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.045175",
+          "cvr": "0.045455",
+          "rating": 3.6,
+          "impressions": "974",
+          "clicks": "44",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.644547,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.644547
+          },
+          "route_ranks": {
+            "vector": 9
+          }
+        },
+        {
+          "product_id": "SIM0017770",
+          "title": "苏泊尔 304不锈钢 16cm 辅食奶锅 1包装 学习款0017770 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 63.74,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017770",
+            "synthetic": true
+          },
+          "sales": 4740,
+          "ctr": "0.08858",
+          "cvr": "0.063699",
+          "rating": 4.5,
+          "impressions": "840064",
+          "clicks": "74413",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.644527,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.644527
+          },
+          "route_ranks": {
+            "vector": 10
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ],
+      "model": "BAAI/bge-small-zh-v1.5"
+    }
+  },
+  {
+    "query": "宝宝辅食奶锅",
+    "method": "hybrid",
+    "elapsed_ms": 225,
+    "response": {
+      "query": "宝宝辅食奶锅",
+      "method": "hybrid",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "rrf",
+      "results": [
+        {
+          "product_id": "SIM0017606",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017606 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 83.09,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017606",
+            "synthetic": true
+          },
+          "sales": 1800,
+          "ctr": "0.060698",
+          "cvr": "0.044386",
+          "rating": 3.6,
+          "impressions": "668108",
+          "clicks": "40553",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01639344,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 1
+          }
+        },
+        {
+          "product_id": "SIM0017781",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017781 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 100.74,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017781",
+            "synthetic": true
+          },
+          "sales": 147,
+          "ctr": "0.058113",
+          "cvr": "0.059442",
+          "rating": 3.9,
+          "impressions": "42555",
+          "clicks": "2473",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01639344,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.646251
+          },
+          "route_ranks": {
+            "vector": 1
+          }
+        },
+        {
+          "product_id": "SIM0017608",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017608 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 98.08,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017608",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.069159",
+          "cvr": "0.054054",
+          "rating": 4.1,
+          "impressions": "535",
+          "clicks": "37",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01612903,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 2
+          }
+        },
+        {
+          "product_id": "SIM0018181",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018181 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 117.51,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018181",
+            "synthetic": true
+          },
+          "sales": 326,
+          "ctr": "0.057447",
+          "cvr": "0.054433",
+          "rating": 4.0,
+          "impressions": "104253",
+          "clicks": "5989",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01612903,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.646172
+          },
+          "route_ranks": {
+            "vector": 2
+          }
+        },
+        {
+          "product_id": "SIM0017611",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017611 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 137.59,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017611",
+            "synthetic": true
+          },
+          "sales": 535,
+          "ctr": "0.070359",
+          "cvr": "0.058921",
+          "rating": 4.4,
+          "impressions": "129052",
+          "clicks": "9080",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01587302,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 3
+          }
+        },
+        {
+          "product_id": "SIM0018256",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018256 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 203.2,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018256",
+            "synthetic": true
+          },
+          "sales": 20,
+          "ctr": "0.034295",
+          "cvr": "0.03643",
+          "rating": 3.6,
+          "impressions": "16008",
+          "clicks": "549",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01587302,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.645535
+          },
+          "route_ranks": {
+            "vector": 3
+          }
+        },
+        {
+          "product_id": "SIM0017623",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017623 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 89.43,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017623",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.023634",
+          "cvr": "0.032787",
+          "rating": 3.5,
+          "impressions": "2581",
+          "clicks": "61",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.015625,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 4
+          }
+        },
+        {
+          "product_id": "SIM0017676",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0017676 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 202.51,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017676",
+            "synthetic": true
+          },
+          "sales": 6,
+          "ctr": "0.07767",
+          "cvr": "0.057692",
+          "rating": 4.4,
+          "impressions": "1339",
+          "clicks": "104",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.015625,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.645506
+          },
+          "route_ranks": {
+            "vector": 4
+          }
+        },
+        {
+          "product_id": "SIM0017649",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017649 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 100.39,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017649",
+            "synthetic": true
+          },
+          "sales": 1686,
+          "ctr": "0.057989",
+          "cvr": "0.035288",
+          "rating": 3.8,
+          "impressions": "823908",
+          "clicks": "47778",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01538462,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 14.10152
+          },
+          "route_ranks": {
+            "bm25": 5
+          }
+        },
+        {
+          "product_id": "SIM0018166",
+          "title": "苏泊尔 304不锈钢 14cm 辅食奶锅 1包装 学习款0018166 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 120.51,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018166",
+            "synthetic": true
+          },
+          "sales": 197,
+          "ctr": "0.064055",
+          "cvr": "0.055198",
+          "rating": 3.9,
+          "impressions": "55718",
+          "clicks": "3569",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01538462,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.64531
+          },
+          "route_ranks": {
+            "vector": 5
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ],
+      "model": "BAAI/bge-small-zh-v1.5",
+      "fusion": {
+        "method": "rrf",
+        "constant": 60,
+        "candidate_k_per_route": 50
+      }
+    }
+  },
+  {
+    "query": "100元左右的小奶锅",
+    "method": "bm25",
+    "elapsed_ms": 3,
+    "response": {
+      "query": "100元左右的小奶锅",
+      "method": "bm25",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "bm25",
+      "results": [
+        {
+          "product_id": "SIM0017606",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017606 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 83.09,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017606",
+            "synthetic": true
+          },
+          "sales": 1800,
+          "ctr": "0.060698",
+          "cvr": "0.044386",
+          "rating": 3.6,
+          "impressions": "668108",
+          "clicks": "40553",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 1
+          }
+        },
+        {
+          "product_id": "SIM0017608",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017608 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 98.08,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017608",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.069159",
+          "cvr": "0.054054",
+          "rating": 4.1,
+          "impressions": "535",
+          "clicks": "37",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 2
+          }
+        },
+        {
+          "product_id": "SIM0017611",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017611 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 137.59,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017611",
+            "synthetic": true
+          },
+          "sales": 535,
+          "ctr": "0.070359",
+          "cvr": "0.058921",
+          "rating": 4.4,
+          "impressions": "129052",
+          "clicks": "9080",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 3
+          }
+        },
+        {
+          "product_id": "SIM0017623",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017623 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 89.43,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017623",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.023634",
+          "cvr": "0.032787",
+          "rating": 3.5,
+          "impressions": "2581",
+          "clicks": "61",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 4
+          }
+        },
+        {
+          "product_id": "SIM0017649",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017649 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 100.39,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017649",
+            "synthetic": true
+          },
+          "sales": 1686,
+          "ctr": "0.057989",
+          "cvr": "0.035288",
+          "rating": 3.8,
+          "impressions": "823908",
+          "clicks": "47778",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 5
+          }
+        },
+        {
+          "product_id": "SIM0017650",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017650 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 161.54,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017650",
+            "synthetic": true
+          },
+          "sales": 6,
+          "ctr": "0.016229",
+          "cvr": "0.018405",
+          "rating": 3.4,
+          "impressions": "20087",
+          "clicks": "326",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 6
+          }
+        },
+        {
+          "product_id": "SIM0017670",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017670 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 147.32,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017670",
+            "synthetic": true
+          },
+          "sales": 212,
+          "ctr": "0.085093",
+          "cvr": "0.056867",
+          "rating": 4.2,
+          "impressions": "43811",
+          "clicks": "3728",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 7
+          }
+        },
+        {
+          "product_id": "SIM0017671",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017671 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 196.96,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017671",
+            "synthetic": true
+          },
+          "sales": 6176,
+          "ctr": "0.072308",
+          "cvr": "0.055655",
+          "rating": 4.1,
+          "impressions": "1534679",
+          "clicks": "110970",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 8
+          }
+        },
+        {
+          "product_id": "SIM0017675",
+          "title": "九阳 铝合金 16cm 辅食奶锅 1包装 学习款0017675 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 128.42,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017675",
+            "synthetic": true
+          },
+          "sales": 970,
+          "ctr": "0.129545",
+          "cvr": "0.076234",
+          "rating": 4.7,
+          "impressions": "98221",
+          "clicks": "12724",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 9
+          }
+        },
+        {
+          "product_id": "SIM0017680",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017680 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 83.57,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017680",
+            "synthetic": true
+          },
+          "sales": 321,
+          "ctr": "0.097767",
+          "cvr": "0.070287",
+          "rating": 4.6,
+          "impressions": "46713",
+          "clicks": "4567",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.700507,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 10
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ]
+    }
+  },
+  {
+    "query": "100元左右的小奶锅",
+    "method": "vector",
+    "elapsed_ms": 18,
+    "response": {
+      "query": "100元左右的小奶锅",
+      "method": "vector",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "cosine",
+      "results": [
+        {
+          "product_id": "SIM0017740",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0017740 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 168.45,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017740",
+            "synthetic": true
+          },
+          "sales": 76,
+          "ctr": "0.085824",
+          "cvr": "0.072519",
+          "rating": 4.3,
+          "impressions": "12211",
+          "clicks": "1048",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.593045,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.593045
+          },
+          "route_ranks": {
+            "vector": 1
+          }
+        },
+        {
+          "product_id": "SIM0017725",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0017725 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 64.12,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017725",
+            "synthetic": true
+          },
+          "sales": 187,
+          "ctr": "0.056971",
+          "cvr": "0.043438",
+          "rating": 3.8,
+          "impressions": "75565",
+          "clicks": "4305",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.593014,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.593014
+          },
+          "route_ranks": {
+            "vector": 2
+          }
+        },
+        {
+          "product_id": "SIM0018000",
+          "title": "爱仕达 铝合金 16cm 辅食奶锅 1包装 学习款0018000 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "爱仕达",
+          "price": 83.34,
+          "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：铝合金、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018000",
+            "synthetic": true
+          },
+          "sales": 680,
+          "ctr": "0.100331",
+          "cvr": "0.070569",
+          "rating": 4.3,
+          "impressions": "96042",
+          "clicks": "9636",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.592883,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.592883
+          },
+          "route_ranks": {
+            "vector": 3
+          }
+        },
+        {
+          "product_id": "SIM0017838",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0017838 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 127.03,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017838",
+            "synthetic": true
+          },
+          "sales": 174,
+          "ctr": "0.03647",
+          "cvr": "0.037468",
+          "rating": 3.8,
+          "impressions": "127338",
+          "clicks": "4644",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.592827,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.592827
+          },
+          "route_ranks": {
+            "vector": 4
+          }
+        },
+        {
+          "product_id": "SIM0018048",
+          "title": "爱仕达 铝合金 16cm 辅食奶锅 1包装 学习款0018048 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "爱仕达",
+          "price": 185.3,
+          "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：铝合金、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018048",
+            "synthetic": true
+          },
+          "sales": 1,
+          "ctr": "0.034923",
+          "cvr": "0.019231",
+          "rating": 3.5,
+          "impressions": "1489",
+          "clicks": "52",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.592564,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.592564
+          },
+          "route_ranks": {
+            "vector": 5
+          }
+        },
+        {
+          "product_id": "SIM0017799",
+          "title": "爱仕达 铝合金 16cm 辅食奶锅 1包装 学习款0017799 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "爱仕达",
+          "price": 103.99,
+          "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：铝合金、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "16cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017799",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.025866",
+          "cvr": "0.018868",
+          "rating": 3.6,
+          "impressions": "4098",
+          "clicks": "106",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.592377,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.592377
+          },
+          "route_ranks": {
+            "vector": 6
+          }
+        },
+        {
+          "product_id": "SIM0018756",
+          "title": "爱仕达 铝合金 16cm 辅食奶锅 1包装 学习款0018756 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "爱仕达",
+          "price": 196.28,
+          "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：铝合金、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018756",
+            "synthetic": true
+          },
+          "sales": 1,
+          "ctr": "0.038911",
+          "cvr": "0.05",
+          "rating": 3.8,
+          "impressions": "514",
+          "clicks": "20",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.592005,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.592005
+          },
+          "route_ranks": {
+            "vector": 7
+          }
+        },
+        {
+          "product_id": "SIM0017709",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0017709 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 112.81,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017709",
+            "synthetic": true
+          },
+          "sales": 1552,
+          "ctr": "0.045233",
+          "cvr": "0.037095",
+          "rating": 3.7,
+          "impressions": "924945",
+          "clicks": "41838",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.591909,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.591909
+          },
+          "route_ranks": {
+            "vector": 8
+          }
+        },
+        {
+          "product_id": "SIM0018250",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0018250 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 215.11,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0018250",
+            "synthetic": true
+          },
+          "sales": 0,
+          "ctr": "0.024781",
+          "cvr": "0",
+          "rating": 3.6,
+          "impressions": "686",
+          "clicks": "17",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.591702,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.591702
+          },
+          "route_ranks": {
+            "vector": 9
+          }
+        },
+        {
+          "product_id": "SIM0018130",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0018130 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 167.25,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018130",
+            "synthetic": true
+          },
+          "sales": 243,
+          "ctr": "0.099737",
+          "cvr": "0.069667",
+          "rating": 4.7,
+          "impressions": "34972",
+          "clicks": "3488",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.591654,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.591654
+          },
+          "route_ranks": {
+            "vector": 10
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ],
+      "model": "BAAI/bge-small-zh-v1.5"
+    }
+  },
+  {
+    "query": "100元左右的小奶锅",
+    "method": "hybrid",
+    "elapsed_ms": 33,
+    "response": {
+      "query": "100元左右的小奶锅",
+      "method": "hybrid",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "rrf",
+      "results": [
+        {
+          "product_id": "SIM0017606",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017606 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 83.09,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017606",
+            "synthetic": true
+          },
+          "sales": 1800,
+          "ctr": "0.060698",
+          "cvr": "0.044386",
+          "rating": 3.6,
+          "impressions": "668108",
+          "clicks": "40553",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01639344,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 1
+          }
+        },
+        {
+          "product_id": "SIM0017740",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0017740 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 168.45,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017740",
+            "synthetic": true
+          },
+          "sales": 76,
+          "ctr": "0.085824",
+          "cvr": "0.072519",
+          "rating": 4.3,
+          "impressions": "12211",
+          "clicks": "1048",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01639344,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.593045
+          },
+          "route_ranks": {
+            "vector": 1
+          }
+        },
+        {
+          "product_id": "SIM0017608",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017608 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 98.08,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017608",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.069159",
+          "cvr": "0.054054",
+          "rating": 4.1,
+          "impressions": "535",
+          "clicks": "37",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01612903,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 2
+          }
+        },
+        {
+          "product_id": "SIM0017725",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0017725 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 64.12,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017725",
+            "synthetic": true
+          },
+          "sales": 187,
+          "ctr": "0.056971",
+          "cvr": "0.043438",
+          "rating": 3.8,
+          "impressions": "75565",
+          "clicks": "4305",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01612903,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.593014
+          },
+          "route_ranks": {
+            "vector": 2
+          }
+        },
+        {
+          "product_id": "SIM0017611",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017611 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 137.59,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017611",
+            "synthetic": true
+          },
+          "sales": 535,
+          "ctr": "0.070359",
+          "cvr": "0.058921",
+          "rating": 4.4,
+          "impressions": "129052",
+          "clicks": "9080",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01587302,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 3
+          }
+        },
+        {
+          "product_id": "SIM0018000",
+          "title": "爱仕达 铝合金 16cm 辅食奶锅 1包装 学习款0018000 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "爱仕达",
+          "price": 83.34,
+          "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：铝合金、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018000",
+            "synthetic": true
+          },
+          "sales": 680,
+          "ctr": "0.100331",
+          "cvr": "0.070569",
+          "rating": 4.3,
+          "impressions": "96042",
+          "clicks": "9636",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01587302,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.592883
+          },
+          "route_ranks": {
+            "vector": 3
+          }
+        },
+        {
+          "product_id": "SIM0017623",
+          "title": "九阳 铝合金 14cm 辅食奶锅 1包装 学习款0017623 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 89.43,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017623",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.023634",
+          "cvr": "0.032787",
+          "rating": 3.5,
+          "impressions": "2581",
+          "clicks": "61",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.015625,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 4
+          }
+        },
+        {
+          "product_id": "SIM0017838",
+          "title": "九阳 316L不锈钢 16cm 辅食奶锅 1包装 学习款0017838 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 127.03,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：316L不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017838",
+            "synthetic": true
+          },
+          "sales": 174,
+          "ctr": "0.03647",
+          "cvr": "0.037468",
+          "rating": 3.8,
+          "impressions": "127338",
+          "clicks": "4644",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.015625,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.592827
+          },
+          "route_ranks": {
+            "vector": 4
+          }
+        },
+        {
+          "product_id": "SIM0017649",
+          "title": "九阳 铝合金 18cm 辅食奶锅 1包装 学习款0017649 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 100.39,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：铝合金、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017649",
+            "synthetic": true
+          },
+          "sales": 1686,
+          "ctr": "0.057989",
+          "cvr": "0.035288",
+          "rating": 3.8,
+          "impressions": "823908",
+          "clicks": "47778",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01538462,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.700507
+          },
+          "route_ranks": {
+            "bm25": 5
+          }
+        },
+        {
+          "product_id": "SIM0018048",
+          "title": "爱仕达 铝合金 16cm 辅食奶锅 1包装 学习款0018048 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "爱仕达",
+          "price": 185.3,
+          "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：铝合金、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "铝合金",
+            "coating": true,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018048",
+            "synthetic": true
+          },
+          "sales": 1,
+          "ctr": "0.034923",
+          "cvr": "0.019231",
+          "rating": 3.5,
+          "impressions": "1489",
+          "clicks": "52",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01538462,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.592564
+          },
+          "route_ranks": {
+            "vector": 5
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ],
+      "model": "BAAI/bge-small-zh-v1.5",
+      "fusion": {
+        "method": "rrf",
+        "constant": 60,
+        "candidate_k_per_route": 50
+      }
+    }
+  },
+  {
+    "query": "不要涂层的不锈钢锅",
+    "method": "bm25",
+    "elapsed_ms": 3,
+    "response": {
+      "query": "不要涂层的不锈钢锅",
+      "method": "bm25",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "bm25",
+      "results": [
+        {
+          "product_id": "SIM0017604",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017604 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 187.46,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017604",
+            "synthetic": true
+          },
+          "sales": 9,
+          "ctr": "0.043685",
+          "cvr": "0.048913",
+          "rating": 3.8,
+          "impressions": "4212",
+          "clicks": "184",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 1
+          }
+        },
+        {
+          "product_id": "SIM0017614",
+          "title": "九阳 304不锈钢 16cm 辅食奶锅 1包装 学习款0017614 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 111.23,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017614",
+            "synthetic": true
+          },
+          "sales": 1520,
+          "ctr": "0.050986",
+          "cvr": "0.03412",
+          "rating": 3.8,
+          "impressions": "873747",
+          "clicks": "44549",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 2
+          }
+        },
+        {
+          "product_id": "SIM0017617",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017617 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 105.27,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017617",
+            "synthetic": true
+          },
+          "sales": 16,
+          "ctr": "0.058519",
+          "cvr": "0.038278",
+          "rating": 3.8,
+          "impressions": "7143",
+          "clicks": "418",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 3
+          }
+        },
+        {
+          "product_id": "SIM0017618",
+          "title": "九阳 304不锈钢 16cm 辅食奶锅 1包装 学习款0017618 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 171.46,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017618",
+            "synthetic": true
+          },
+          "sales": 2636,
+          "ctr": "0.114294",
+          "cvr": "0.072707",
+          "rating": 4.4,
+          "impressions": "317207",
+          "clicks": "36255",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 4
+          }
+        },
+        {
+          "product_id": "SIM0017632",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017632 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 97.36,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017632",
+            "synthetic": true
+          },
+          "sales": 8,
+          "ctr": "0.081158",
+          "cvr": "0.055944",
+          "rating": 4.0,
+          "impressions": "1762",
+          "clicks": "143",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 5
+          }
+        },
+        {
+          "product_id": "SIM0017653",
+          "title": "九阳 304不锈钢 18cm 辅食奶锅 1包装 学习款0017653 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 122.62,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017653",
+            "synthetic": true
+          },
+          "sales": 972,
+          "ctr": "0.029249",
+          "cvr": "0.024127",
+          "rating": 3.6,
+          "impressions": "1377358",
+          "clicks": "40286",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 6
+          }
+        },
+        {
+          "product_id": "SIM0017696",
+          "title": "九阳 304不锈钢 18cm 辅食奶锅 1包装 学习款0017696 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 157.2,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017696",
+            "synthetic": true
+          },
+          "sales": 31,
+          "ctr": "0.102356",
+          "cvr": "0.055755",
+          "rating": 4.3,
+          "impressions": "5432",
+          "clicks": "556",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 7
+          }
+        },
+        {
+          "product_id": "SIM0017712",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017712 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 75.82,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017712",
+            "synthetic": true
+          },
+          "sales": 51,
+          "ctr": "0.112312",
+          "cvr": "0.07113",
+          "rating": 4.4,
+          "impressions": "6384",
+          "clicks": "717",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 8
+          }
+        },
+        {
+          "product_id": "SIM0017721",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017721 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 105.26,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017721",
+            "synthetic": true
+          },
+          "sales": 298,
+          "ctr": "0.050979",
+          "cvr": "0.049411",
+          "rating": 3.7,
+          "impressions": "118303",
+          "clicks": "6031",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 9
+          }
+        },
+        {
+          "product_id": "SIM0017746",
+          "title": "九阳 304不锈钢 16cm 辅食奶锅 1包装 学习款0017746 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 64.3,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017746",
+            "synthetic": true
+          },
+          "sales": 1830,
+          "ctr": "0.068757",
+          "cvr": "0.062192",
+          "rating": 3.9,
+          "impressions": "427956",
+          "clicks": "29425",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 4.677773,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 10
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ]
+    }
+  },
+  {
+    "query": "不要涂层的不锈钢锅",
+    "method": "vector",
+    "elapsed_ms": 29,
+    "response": {
+      "query": "不要涂层的不锈钢锅",
+      "method": "vector",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "cosine",
+      "results": [
+        {
+          "product_id": "SIM0018798",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018798 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 207.07,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018798",
+            "synthetic": true
+          },
+          "sales": 11,
+          "ctr": "0.084458",
+          "cvr": "0.056701",
+          "rating": 4.4,
+          "impressions": "2297",
+          "clicks": "194",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.54334,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.54334
+          },
+          "route_ranks": {
+            "vector": 1
+          }
+        },
+        {
+          "product_id": "SIM0017979",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017979 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 143.01,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017979",
+            "synthetic": true
+          },
+          "sales": 7,
+          "ctr": "0.09009",
+          "cvr": "0.07",
+          "rating": 4.4,
+          "impressions": "1110",
+          "clicks": "100",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.543283,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.543283
+          },
+          "route_ranks": {
+            "vector": 2
+          }
+        },
+        {
+          "product_id": "SIM0017797",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017797 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 168.44,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017797",
+            "synthetic": true
+          },
+          "sales": 389,
+          "ctr": "0.122537",
+          "cvr": "0.083173",
+          "rating": 4.8,
+          "impressions": "38168",
+          "clicks": "4677",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.543254,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.543254
+          },
+          "route_ranks": {
+            "vector": 3
+          }
+        },
+        {
+          "product_id": "SIM0017757",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017757 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 49.6,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017757",
+            "synthetic": true
+          },
+          "sales": 121,
+          "ctr": "0.088502",
+          "cvr": "0.074645",
+          "rating": 4.5,
+          "impressions": "18316",
+          "clicks": "1621",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.542211,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.542211
+          },
+          "route_ranks": {
+            "vector": 4
+          }
+        },
+        {
+          "product_id": "SIM0018778",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018778 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 92.78,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018778",
+            "synthetic": true
+          },
+          "sales": 3,
+          "ctr": "0.038781",
+          "cvr": "0.053571",
+          "rating": 3.7,
+          "impressions": "1444",
+          "clicks": "56",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.541969,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.541969
+          },
+          "route_ranks": {
+            "vector": 5
+          }
+        },
+        {
+          "product_id": "SIM0017825",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017825 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 49.29,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017825",
+            "synthetic": true
+          },
+          "sales": 3,
+          "ctr": "0.032234",
+          "cvr": "0.022901",
+          "rating": 3.4,
+          "impressions": "4064",
+          "clicks": "131",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.541961,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.541961
+          },
+          "route_ranks": {
+            "vector": 6
+          }
+        },
+        {
+          "product_id": "SIM0017937",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017937 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 77.52,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017937",
+            "synthetic": true
+          },
+          "sales": 160,
+          "ctr": "0.097867",
+          "cvr": "0.070175",
+          "rating": 4.6,
+          "impressions": "23297",
+          "clicks": "2280",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.541915,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.541915
+          },
+          "route_ranks": {
+            "vector": 7
+          }
+        },
+        {
+          "product_id": "SIM0018758",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018758 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 89.49,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018758",
+            "synthetic": true
+          },
+          "sales": 2706,
+          "ctr": "0.049228",
+          "cvr": "0.045415",
+          "rating": 4.0,
+          "impressions": "1210378",
+          "clicks": "59584",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.541885,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.541885
+          },
+          "route_ranks": {
+            "vector": 8
+          }
+        },
+        {
+          "product_id": "SIM0018754",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018754 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 98.34,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0018754",
+            "synthetic": true
+          },
+          "sales": 391,
+          "ctr": "0.120796",
+          "cvr": "0.081782",
+          "rating": 4.8,
+          "impressions": "39579",
+          "clicks": "4781",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.541871,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.541871
+          },
+          "route_ranks": {
+            "vector": 9
+          }
+        },
+        {
+          "product_id": "SIM0017896",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017896 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 75.48,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017896",
+            "synthetic": true
+          },
+          "sales": 3591,
+          "ctr": "0.07824",
+          "cvr": "0.060362",
+          "rating": 4.0,
+          "impressions": "760363",
+          "clicks": "59491",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.541638,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.541638
+          },
+          "route_ranks": {
+            "vector": 10
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ],
+      "model": "BAAI/bge-small-zh-v1.5"
+    }
+  },
+  {
+    "query": "不要涂层的不锈钢锅",
+    "method": "hybrid",
+    "elapsed_ms": 19,
+    "response": {
+      "query": "不要涂层的不锈钢锅",
+      "method": "hybrid",
+      "requested_k": 10,
+      "returned_count": 10,
+      "score_type": "rrf",
+      "results": [
+        {
+          "product_id": "SIM0017604",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017604 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 187.46,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017604",
+            "synthetic": true
+          },
+          "sales": 9,
+          "ctr": "0.043685",
+          "cvr": "0.048913",
+          "rating": 3.8,
+          "impressions": "4212",
+          "clicks": "184",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01639344,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 1
+          }
+        },
+        {
+          "product_id": "SIM0018798",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018798 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 207.07,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018798",
+            "synthetic": true
+          },
+          "sales": 11,
+          "ctr": "0.084458",
+          "cvr": "0.056701",
+          "rating": 4.4,
+          "impressions": "2297",
+          "clicks": "194",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01639344,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.54334
+          },
+          "route_ranks": {
+            "vector": 1
+          }
+        },
+        {
+          "product_id": "SIM0017614",
+          "title": "九阳 304不锈钢 16cm 辅食奶锅 1包装 学习款0017614 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 111.23,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017614",
+            "synthetic": true
+          },
+          "sales": 1520,
+          "ctr": "0.050986",
+          "cvr": "0.03412",
+          "rating": 3.8,
+          "impressions": "873747",
+          "clicks": "44549",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01612903,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 2
+          }
+        },
+        {
+          "product_id": "SIM0017979",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017979 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 143.01,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017979",
+            "synthetic": true
+          },
+          "sales": 7,
+          "ctr": "0.09009",
+          "cvr": "0.07",
+          "rating": 4.4,
+          "impressions": "1110",
+          "clicks": "100",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01612903,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.543283
+          },
+          "route_ranks": {
+            "vector": 2
+          }
+        },
+        {
+          "product_id": "SIM0017617",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017617 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 105.27,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017617",
+            "synthetic": true
+          },
+          "sales": 16,
+          "ctr": "0.058519",
+          "cvr": "0.038278",
+          "rating": 3.8,
+          "impressions": "7143",
+          "clicks": "418",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01587302,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 3
+          }
+        },
+        {
+          "product_id": "SIM0017797",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017797 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 168.44,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017797",
+            "synthetic": true
+          },
+          "sales": 389,
+          "ctr": "0.122537",
+          "cvr": "0.083173",
+          "rating": 4.8,
+          "impressions": "38168",
+          "clicks": "4677",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01587302,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.543254
+          },
+          "route_ranks": {
+            "vector": 3
+          }
+        },
+        {
+          "product_id": "SIM0017618",
+          "title": "九阳 304不锈钢 16cm 辅食奶锅 1包装 学习款0017618 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 171.46,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017618",
+            "synthetic": true
+          },
+          "sales": 2636,
+          "ctr": "0.114294",
+          "cvr": "0.072707",
+          "rating": 4.4,
+          "impressions": "317207",
+          "clicks": "36255",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.015625,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 4
+          }
+        },
+        {
+          "product_id": "SIM0017757",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017757 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 49.6,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017757",
+            "synthetic": true
+          },
+          "sales": 121,
+          "ctr": "0.088502",
+          "cvr": "0.074645",
+          "rating": 4.5,
+          "impressions": "18316",
+          "clicks": "1621",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.015625,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.542211
+          },
+          "route_ranks": {
+            "vector": 4
+          }
+        },
+        {
+          "product_id": "SIM0017632",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017632 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 97.36,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017632",
+            "synthetic": true
+          },
+          "sales": 8,
+          "ctr": "0.081158",
+          "cvr": "0.055944",
+          "rating": 4.0,
+          "impressions": "1762",
+          "clicks": "143",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01538462,
+          "sources": [
+            "bm25"
+          ],
+          "route_scores": {
+            "bm25": 4.677773
+          },
+          "route_ranks": {
+            "bm25": 5
+          }
+        },
+        {
+          "product_id": "SIM0018778",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018778 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 92.78,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018778",
+            "synthetic": true
+          },
+          "sales": 3,
+          "ctr": "0.038781",
+          "cvr": "0.053571",
+          "rating": 3.7,
+          "impressions": "1444",
+          "clicks": "56",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.01538462,
+          "sources": [
+            "vector"
+          ],
+          "route_scores": {
+            "vector": 0.541969
+          },
+          "route_ranks": {
+            "vector": 5
+          }
+        }
+      ],
+      "warnings": [
+        "基础文本检索不执行预算、否定条件等硬过滤；相似度不代表满足全部约束。"
+      ],
+      "model": "BAAI/bge-small-zh-v1.5",
+      "fusion": {
+        "method": "rrf",
+        "constant": 60,
+        "candidate_k_per_route": 50
+      }
+    }
+  }
+]

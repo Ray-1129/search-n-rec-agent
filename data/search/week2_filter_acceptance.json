@@ -1,0 +1,1023 @@
+{
+  "llm_verified": false,
+  "status": "passed",
+  "cases": [
+    {
+      "analysis": {
+        "original_query": "100元以内的无涂层不锈钢奶锅",
+        "intent": {
+          "status": "ready",
+          "category": "辅食奶锅",
+          "price_min": null,
+          "price_max": 100.0,
+          "material": "不锈钢",
+          "coating": false,
+          "scenario": null,
+          "brands": [],
+          "excluded_brands": [],
+          "excluded_materials": [],
+          "keywords": [
+            "辅食奶锅",
+            "不锈钢",
+            "False"
+          ],
+          "message": "已提取商品需求，可交给后续召回模块。"
+        },
+        "parser": "rules-v1",
+        "warnings": []
+      },
+      "queries": [
+        "100元以内的无涂层不锈钢奶锅",
+        "不锈钢 无涂层 辅食奶锅",
+        "不锈钢 无涂层 宝宝奶锅",
+        "不锈钢 无涂层 婴儿辅食锅"
+      ],
+      "rewriter": "reviewed-aliases-v1",
+      "results": [
+        {
+          "product_id": "SIM0017757",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017757 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 49.6,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017757",
+            "synthetic": true
+          },
+          "sales": 121,
+          "ctr": "0.088502",
+          "cvr": "0.074645",
+          "rating": 4.5,
+          "impressions": "18316",
+          "clicks": "1621",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.0611074,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.015625,
+            "q1": 0.01612903,
+            "q2": 0.01612903,
+            "q3": 0.01587302
+          },
+          "route_ranks": {
+            "q0": 8,
+            "q1": 4,
+            "q2": 4,
+            "q3": 6
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0017632",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017632 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 97.36,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017632",
+            "synthetic": true
+          },
+          "sales": 8,
+          "ctr": "0.081158",
+          "cvr": "0.055944",
+          "rating": 4.0,
+          "impressions": "1762",
+          "clicks": "143",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.05797101,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01538462,
+            "q1": 0.01538462,
+            "q2": 0.01538462,
+            "q3": 0.01538462
+          },
+          "route_ranks": {
+            "q0": 9,
+            "q1": 9,
+            "q2": 9,
+            "q3": 9
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0017896",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017896 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 75.48,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017896",
+            "synthetic": true
+          },
+          "sales": 3591,
+          "ctr": "0.07824",
+          "cvr": "0.060362",
+          "rating": 4.0,
+          "impressions": "760363",
+          "clicks": "59491",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.05614788,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01333333,
+            "q1": 0.015625,
+            "q2": 0.015625,
+            "q3": 0.01612903
+          },
+          "route_ranks": {
+            "q0": 30,
+            "q1": 8,
+            "q2": 8,
+            "q3": 4
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0017712",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0017712 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 75.82,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017712",
+            "synthetic": true
+          },
+          "sales": 51,
+          "ctr": "0.112312",
+          "cvr": "0.07113",
+          "rating": 4.4,
+          "impressions": "6384",
+          "clicks": "717",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.05315789,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01470588,
+            "q1": 0.01470588,
+            "q2": 0.01470588,
+            "q3": 0.01470588
+          },
+          "route_ranks": {
+            "q0": 15,
+            "q1": 15,
+            "q2": 16,
+            "q3": 15
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0018778",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018778 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 92.78,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018778",
+            "synthetic": true
+          },
+          "sales": 3,
+          "ctr": "0.038781",
+          "cvr": "0.053571",
+          "rating": 3.7,
+          "impressions": "1444",
+          "clicks": "56",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.05270468,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01428571,
+            "q1": 0.01470588,
+            "q2": 0.01515152,
+            "q3": 0.01470588
+          },
+          "route_ranks": {
+            "q0": 20,
+            "q1": 16,
+            "q2": 12,
+            "q3": 16
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0018758",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018758 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 89.49,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018758",
+            "synthetic": true
+          },
+          "sales": 2706,
+          "ctr": "0.049228",
+          "cvr": "0.045415",
+          "rating": 4.0,
+          "impressions": "1210378",
+          "clicks": "59584",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.05135799,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01408451,
+            "q1": 0.01492537,
+            "q2": 0.01538462,
+            "q3": 0.01351351
+          },
+          "route_ranks": {
+            "q0": 22,
+            "q1": 14,
+            "q2": 10,
+            "q3": 28
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0017746",
+          "title": "九阳 304不锈钢 16cm 辅食奶锅 1包装 学习款0017746 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 64.3,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017746",
+            "synthetic": true
+          },
+          "sales": 1830,
+          "ctr": "0.068757",
+          "cvr": "0.062192",
+          "rating": 3.9,
+          "impressions": "427956",
+          "clicks": "29425",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.05063291,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01428571,
+            "q1": 0.01428571,
+            "q2": 0.01428571,
+            "q3": 0.01428571
+          },
+          "route_ranks": {
+            "q0": 19,
+            "q1": 19,
+            "q2": 19,
+            "q3": 19
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0017825",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017825 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 49.29,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017825",
+            "synthetic": true
+          },
+          "sales": 3,
+          "ctr": "0.032234",
+          "cvr": "0.022901",
+          "rating": 3.4,
+          "impressions": "4064",
+          "clicks": "131",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.04503968,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01388889,
+            "q1": 0.01204819,
+            "q2": 0.01333333,
+            "q3": 0.01428571
+          },
+          "route_ranks": {
+            "q0": 24,
+            "q1": 45,
+            "q2": 30,
+            "q3": 20
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0017808",
+          "title": "九阳 304不锈钢 18cm 辅食奶锅 1包装 学习款0017808 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 82.88,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017808",
+            "synthetic": true
+          },
+          "sales": 96,
+          "ctr": "0.096583",
+          "cvr": "0.069164",
+          "rating": 4.5,
+          "impressions": "14371",
+          "clicks": "1388",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.04494382,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01333333,
+            "q1": 0.01333333,
+            "q2": 0.01333333,
+            "q3": 0.01333333
+          },
+          "route_ranks": {
+            "q0": 29,
+            "q1": 29,
+            "q2": 29,
+            "q3": 29
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        },
+        {
+          "product_id": "SIM0018754",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018754 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 98.34,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0018754",
+            "synthetic": true
+          },
+          "sales": 391,
+          "ctr": "0.120796",
+          "cvr": "0.081782",
+          "rating": 4.8,
+          "impressions": "39579",
+          "clicks": "4781",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.04460632,
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01369863,
+            "q1": 0.01265823,
+            "q2": 0.01388889,
+            "q3": 0.01315789
+          },
+          "route_ranks": {
+            "q0": 26,
+            "q1": 38,
+            "q2": 24,
+            "q3": 32
+          },
+          "matched_queries": [
+            "100元以内的无涂层不锈钢奶锅",
+            "不锈钢 无涂层 辅食奶锅",
+            "不锈钢 无涂层 宝宝奶锅",
+            "不锈钢 无涂层 婴儿辅食锅"
+          ]
+        }
+      ],
+      "returned_count": 10,
+      "method": "hybrid",
+      "score_type": "multi_query_rrf",
+      "hard_filters_applied": true,
+      "query_map": {
+        "q0": "100元以内的无涂层不锈钢奶锅",
+        "q1": "不锈钢 无涂层 辅食奶锅",
+        "q2": "不锈钢 无涂层 宝宝奶锅",
+        "q3": "不锈钢 无涂层 婴儿辅食锅"
+      },
+      "candidate_count_before_filter": 68,
+      "candidate_count_after_filter": 24,
+      "candidate_k_per_query": 50,
+      "warnings": []
+    },
+    {
+      "analysis": {
+        "original_query": "贝亲奶瓶，不要玻璃，200元以内",
+        "intent": {
+          "status": "ready",
+          "category": "奶瓶",
+          "price_min": null,
+          "price_max": 200.0,
+          "material": null,
+          "coating": null,
+          "scenario": null,
+          "brands": [
+            "贝亲"
+          ],
+          "excluded_brands": [],
+          "excluded_materials": [
+            "玻璃"
+          ],
+          "keywords": [
+            "奶瓶",
+            "贝亲"
+          ],
+          "message": "已提取商品需求，可交给后续召回模块。"
+        },
+        "parser": "rules-v1",
+        "warnings": []
+      },
+      "queries": [
+        "贝亲奶瓶，不要玻璃，200元以内",
+        "贝亲 奶瓶",
+        "贝亲 喂奶瓶"
+      ],
+      "rewriter": "reviewed-aliases-v1",
+      "results": [
+        {
+          "product_id": "SIM0004069",
+          "title": "贝亲 PP 160ml 浅绿 奶瓶 2包装 学习款0004069 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 116.28,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PP、160ml、浅绿；每件商品含2包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PP",
+            "capacity_ml": 160,
+            "neck_type": "标准口径",
+            "color": "浅绿",
+            "pack_count": 2,
+            "model": "学习款0004069",
+            "synthetic": true
+          },
+          "sales": 9,
+          "ctr": "0.096985",
+          "cvr": "0.07563",
+          "rating": 4.5,
+          "impressions": "1227",
+          "clicks": "119",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.03225806,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.0274024,
+            "q2": 0.02527822
+          },
+          "route_ranks": {
+            "q1": 2,
+            "q2": 2
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0004138",
+          "title": "贝亲 PPSU 160ml 浅绿 奶瓶 2包装 学习款0004138 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 150.9,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PPSU、160ml、浅绿；每件商品含2包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PPSU",
+            "capacity_ml": 160,
+            "neck_type": "标准口径",
+            "color": "浅绿",
+            "pack_count": 2,
+            "model": "学习款0004138",
+            "synthetic": true
+          },
+          "sales": 10,
+          "ctr": "0.070903",
+          "cvr": "0.04717",
+          "rating": 4.2,
+          "impressions": "2990",
+          "clicks": "212",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.03174603,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.01992466,
+            "q2": 0.02296751
+          },
+          "route_ranks": {
+            "q1": 3,
+            "q2": 3
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0004158",
+          "title": "贝亲 PP 260ml 浅绿 奶瓶 1包装 学习款0004158 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 88.56,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PP、260ml、浅绿；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PP",
+            "capacity_ml": 260,
+            "neck_type": "宽口径",
+            "color": "浅绿",
+            "pack_count": 1,
+            "model": "学习款0004158",
+            "synthetic": true
+          },
+          "sales": 243,
+          "ctr": "0.043636",
+          "cvr": "0.028164",
+          "rating": 3.8,
+          "impressions": "197727",
+          "clicks": "8628",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.0298574,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.01808996,
+            "q2": 0.01831104
+          },
+          "route_ranks": {
+            "q1": 6,
+            "q2": 8
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0004385",
+          "title": "贝亲 PP 160ml 浅绿 奶瓶 1包装 学习款0004385 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 176.0,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PP、160ml、浅绿；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PP",
+            "capacity_ml": 160,
+            "neck_type": "宽口径",
+            "color": "浅绿",
+            "pack_count": 1,
+            "model": "学习款0004385",
+            "synthetic": true
+          },
+          "sales": 1042,
+          "ctr": "0.104275",
+          "cvr": "0.066829",
+          "rating": 4.6,
+          "impressions": "149528",
+          "clicks": "15592",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.02919864,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.01782531,
+            "q2": 0.01825573
+          },
+          "route_ranks": {
+            "q1": 8,
+            "q2": 9
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0004197",
+          "title": "贝亲 PPSU 180ml 浅绿 奶瓶 2包装 学习款0004197 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 168.31,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PPSU、180ml、浅绿；每件商品含2包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PPSU",
+            "capacity_ml": 180,
+            "neck_type": "宽口径",
+            "color": "浅绿",
+            "pack_count": 2,
+            "model": "学习款0004197",
+            "synthetic": true
+          },
+          "sales": 2,
+          "ctr": "0.031563",
+          "cvr": "0.018692",
+          "rating": 3.6,
+          "impressions": "3390",
+          "clicks": "107",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.02881426,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.01793758,
+            "q2": 0.01777813
+          },
+          "route_ranks": {
+            "q1": 7,
+            "q2": 12
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0004530",
+          "title": "贝亲 PP 160ml 浅绿 奶瓶 1包装 学习款0004530 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 115.82,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PP、160ml、浅绿；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PP",
+            "capacity_ml": 160,
+            "neck_type": "宽口径",
+            "color": "浅绿",
+            "pack_count": 1,
+            "model": "学习款0004530",
+            "synthetic": true
+          },
+          "sales": 14,
+          "ctr": "0.021406",
+          "cvr": "0.02269",
+          "rating": 3.6,
+          "impressions": "28824",
+          "clicks": "617",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.02779923,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.0176052,
+            "q2": 0.01683288
+          },
+          "route_ranks": {
+            "q1": 10,
+            "q2": 14
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0004120",
+          "title": "贝亲 PP 180ml 浅绿 奶瓶 2包装 学习款0004120 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 148.78,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PP、180ml、浅绿；每件商品含2包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PP",
+            "capacity_ml": 180,
+            "neck_type": "标准口径",
+            "color": "浅绿",
+            "pack_count": 2,
+            "model": "学习款0004120",
+            "synthetic": true
+          },
+          "sales": 2503,
+          "ctr": "0.093468",
+          "cvr": "0.059029",
+          "rating": 4.5,
+          "impressions": "453664",
+          "clicks": "42403",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.02703196,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.01711831,
+            "q2": 0.01676082
+          },
+          "route_ranks": {
+            "q1": 13,
+            "q2": 15
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0004114",
+          "title": "贝亲 PP 260ml 浅绿 奶瓶 1包装 学习款0004114 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 80.75,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PP、260ml、浅绿；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PP",
+            "capacity_ml": 260,
+            "neck_type": "标准口径",
+            "color": "浅绿",
+            "pack_count": 1,
+            "model": "学习款0004114",
+            "synthetic": true
+          },
+          "sales": 806,
+          "ctr": "0.03651",
+          "cvr": "0.040397",
+          "rating": 3.8,
+          "impressions": "546477",
+          "clicks": "19952",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.02614491,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.01652987,
+            "q2": 0.01667841
+          },
+          "route_ranks": {
+            "q1": 17,
+            "q2": 16
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0006231",
+          "title": "贝亲 PP 160ml 浅绿 奶瓶 2包装 学习款0006231 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 179.77,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PP、160ml、浅绿；每件商品含2包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PP",
+            "capacity_ml": 160,
+            "neck_type": "宽口径",
+            "color": "浅绿",
+            "pack_count": 2,
+            "model": "学习款0006231",
+            "synthetic": true
+          },
+          "sales": 17,
+          "ctr": "0.123663",
+          "cvr": "0.06391",
+          "rating": 4.8,
+          "impressions": "2151",
+          "clicks": "266",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.02564103,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.01639344,
+            "q2": 0.01639344
+          },
+          "route_ranks": {
+            "q1": 18,
+            "q2": 18
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        },
+        {
+          "product_id": "SIM0006176",
+          "title": "贝亲 PPSU 160ml 浅绿 奶瓶 2包装 学习款0006176 [模拟]",
+          "category": "奶瓶",
+          "brand": "贝亲",
+          "price": 72.08,
+          "description": "学习用模拟奶瓶，品牌名为贝亲。规格：PPSU、160ml、浅绿；每件商品含2包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "attributes": {
+            "material": "PPSU",
+            "capacity_ml": 160,
+            "neck_type": "宽口径",
+            "color": "浅绿",
+            "pack_count": 2,
+            "model": "学习款0006176",
+            "synthetic": true
+          },
+          "sales": 3,
+          "ctr": "0.025239",
+          "cvr": "0.029126",
+          "rating": 3.5,
+          "impressions": "4081",
+          "clicks": "103",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "score": 0.02469512,
+          "sources": [
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q1": 0.01612903,
+            "q2": 0.01612903
+          },
+          "route_ranks": {
+            "q1": 22,
+            "q2": 20
+          },
+          "matched_queries": [
+            "贝亲 奶瓶",
+            "贝亲 喂奶瓶"
+          ]
+        }
+      ],
+      "returned_count": 10,
+      "method": "hybrid",
+      "score_type": "multi_query_rrf",
+      "hard_filters_applied": true,
+      "query_map": {
+        "q0": "贝亲奶瓶，不要玻璃，200元以内",
+        "q1": "贝亲 奶瓶",
+        "q2": "贝亲 喂奶瓶"
+      },
+      "candidate_count_before_filter": 102,
+      "candidate_count_after_filter": 31,
+      "candidate_k_per_query": 50,
+      "warnings": []
+    }
+  ]
+}
