@@ -1,0 +1,1065 @@
+{
+  "pipeline": [
+    {
+      "stage": "Query",
+      "status": "completed",
+      "query": "100元以内给宝宝做辅食的锅，不要涂层"
+    },
+    {
+      "stage": "Intent",
+      "status": "completed",
+      "output": {
+        "original_query": "100元以内给宝宝做辅食的锅，不要涂层",
+        "intent": {
+          "status": "ready",
+          "category": "辅食奶锅",
+          "price_min": null,
+          "price_max": 100.0,
+          "material": null,
+          "coating": false,
+          "scenario": "给宝宝做辅食",
+          "brands": [],
+          "excluded_brands": [],
+          "excluded_materials": [],
+          "keywords": [
+            "辅食锅",
+            "婴儿辅食",
+            "无涂层"
+          ],
+          "message": ""
+        },
+        "parser": "llm-json-validated",
+        "warnings": []
+      }
+    },
+    {
+      "stage": "Rewrite Query",
+      "status": "completed",
+      "queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 辅食奶锅",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ]
+    },
+    {
+      "stage": "Recall",
+      "status": "completed",
+      "query_map": {
+        "q0": "100元以内给宝宝做辅食的锅，不要涂层",
+        "q1": "无涂层 辅食奶锅",
+        "q2": "无涂层 宝宝奶锅",
+        "q3": "无涂层 婴儿辅食锅"
+      },
+      "candidate_k_per_query": 150,
+      "unique_candidate_count": 251
+    },
+    {
+      "stage": "Filter",
+      "status": "completed",
+      "before": 251,
+      "after": 59,
+      "selected_for_rerank": 50
+    },
+    {
+      "stage": "Rerank",
+      "status": "completed",
+      "input_count": 50,
+      "output_count": 10,
+      "model": "BAAI/bge-reranker-base"
+    },
+    {
+      "stage": "Results",
+      "status": "completed",
+      "returned_count": 10
+    }
+  ],
+  "query": "100元以内给宝宝做辅食的锅，不要涂层",
+  "candidate_count": 50,
+  "requested_candidates": 50,
+  "top_k": 10,
+  "model": "BAAI/bge-reranker-base",
+  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+  "rerank_score_type": "cross_encoder_logit",
+  "hard_filters_applied": true,
+  "analysis": {
+    "original_query": "100元以内给宝宝做辅食的锅，不要涂层",
+    "intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": null,
+      "coating": false,
+      "scenario": "给宝宝做辅食",
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [
+        "辅食锅",
+        "婴儿辅食",
+        "无涂层"
+      ],
+      "message": ""
+    },
+    "parser": "llm-json-validated",
+    "warnings": []
+  },
+  "hybrid_results": [
+    {
+      "product_id": "SIM0017768",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017768 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 78.2,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": false,
+        "pack_count": 1,
+        "model": "学习款0017768",
+        "synthetic": true
+      },
+      "sales": 303,
+      "ctr": "0.100554",
+      "cvr": "0.071665",
+      "rating": 4.5,
+      "impressions": "42047",
+      "clicks": "4228",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.05237707,
+      "sources": [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.015625,
+        "q1": 0.00869565,
+        "q2": 0.01639344,
+        "q3": 0.01612903
+      },
+      "route_ranks": {
+        "q0": 8,
+        "q1": 109,
+        "q2": 2,
+        "q3": 4
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 辅食奶锅",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 1
+    },
+    {
+      "product_id": "SIM0017959",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017959 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 81.77,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0017959",
+        "synthetic": true
+      },
+      "sales": 620,
+      "ctr": "0.083793",
+      "cvr": "0.0605",
+      "rating": 4.1,
+      "impressions": "122301",
+      "clicks": "10248",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.0388934,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01612903,
+        "q2": 0.01388889,
+        "q3": 0.01351351
+      },
+      "route_ranks": {
+        "q0": 4,
+        "q2": 24,
+        "q3": 28
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 2
+    },
+    {
+      "product_id": "SIM0017857",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017857 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 82.83,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0017857",
+        "synthetic": true
+      },
+      "sales": 1,
+      "ctr": "0.031915",
+      "cvr": "0.033333",
+      "rating": 3.5,
+      "impressions": "940",
+      "clicks": "30",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.03817353,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01449275,
+        "q2": 0.01470588,
+        "q3": 0.01408451
+      },
+      "route_ranks": {
+        "q0": 18,
+        "q2": 16,
+        "q3": 22
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 3
+    },
+    {
+      "product_id": "SIM0017667",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017667 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 88.69,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": false,
+        "pack_count": 1,
+        "model": "学习款0017667",
+        "synthetic": true
+      },
+      "sales": 5,
+      "ctr": "0.045977",
+      "cvr": "0.046296",
+      "rating": 3.6,
+      "impressions": "2349",
+      "clicks": "108",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.03560464,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01408451,
+        "q2": 0.01351351,
+        "q3": 0.01369863
+      },
+      "route_ranks": {
+        "q0": 21,
+        "q2": 27,
+        "q3": 25
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 4
+    },
+    {
+      "product_id": "SIM0018110",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018110 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 73.55,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": false,
+        "pack_count": 1,
+        "model": "学习款0018110",
+        "synthetic": true
+      },
+      "sales": 7,
+      "ctr": "0.088149",
+      "cvr": "0.077778",
+      "rating": 4.4,
+      "impressions": "1021",
+      "clicks": "90",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.03257446,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01123596,
+        "q2": 0.01408451,
+        "q3": 0.01388889
+      },
+      "route_ranks": {
+        "q0": 58,
+        "q2": 22,
+        "q3": 24
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 5
+    },
+    {
+      "product_id": "SIM0017962",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017962 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 85.68,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0017962",
+        "synthetic": true
+      },
+      "sales": 2,
+      "ctr": "0.042857",
+      "cvr": "0.039216",
+      "rating": 3.9,
+      "impressions": "1190",
+      "clicks": "51",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.03193396,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01428571,
+        "q2": 0.0125,
+        "q3": 0.01204819
+      },
+      "route_ranks": {
+        "q0": 20,
+        "q2": 40,
+        "q3": 46
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 6
+    },
+    {
+      "product_id": "SIM0017964",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017964 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 55.71,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": false,
+        "pack_count": 1,
+        "model": "学习款0017964",
+        "synthetic": true
+      },
+      "sales": 3,
+      "ctr": "0.023673",
+      "cvr": "0.034483",
+      "rating": 3.4,
+      "impressions": "3675",
+      "clicks": "87",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.03188013,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01515152,
+        "q2": 0.01020408,
+        "q3": 0.01298701
+      },
+      "route_ranks": {
+        "q0": 12,
+        "q2": 76,
+        "q3": 34
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 7
+    },
+    {
+      "product_id": "SIM0018259",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018259 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 61.66,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0018259",
+        "synthetic": true
+      },
+      "sales": 11734,
+      "ctr": "0.107308",
+      "cvr": "0.079412",
+      "rating": 4.8,
+      "impressions": "1376985",
+      "clicks": "147761",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.03076923,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01219512,
+        "q2": 0.01449275,
+        "q3": 0.01111111
+      },
+      "route_ranks": {
+        "q0": 44,
+        "q2": 18,
+        "q3": 60
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 8
+    },
+    {
+      "product_id": "SIM0018458",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018458 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 97.29,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0018458",
+        "synthetic": true
+      },
+      "sales": 102,
+      "ctr": "0.09579",
+      "cvr": "0.072546",
+      "rating": 4.2,
+      "impressions": "14678",
+      "clicks": "1406",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.02802603,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01351351,
+        "q2": 0.01298701,
+        "q3": 0.00884956
+      },
+      "route_ranks": {
+        "q0": 28,
+        "q2": 34,
+        "q3": 106
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 9
+    },
+    {
+      "product_id": "SIM0017800",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017800 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 90.18,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": false,
+        "pack_count": 1,
+        "model": "学习款0017800",
+        "synthetic": true
+      },
+      "sales": 5825,
+      "ctr": "0.073811",
+      "cvr": "0.045629",
+      "rating": 4.1,
+      "impressions": "1729563",
+      "clicks": "127660",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": 0.02737747,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01470588,
+        "q2": 0.01162791,
+        "q3": 0.008
+      },
+      "route_ranks": {
+        "q0": 16,
+        "q2": 52,
+        "q3": 129
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 10
+    }
+  ],
+  "reranked_results": [
+    {
+      "product_id": "SIM0017800",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017800 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 90.18,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": false,
+        "pack_count": 1,
+        "model": "学习款0017800",
+        "synthetic": true
+      },
+      "sales": 5825,
+      "ctr": "0.073811",
+      "cvr": "0.045629",
+      "rating": 4.1,
+      "impressions": "1729563",
+      "clicks": "127660",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.1930495500564575,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01470588,
+        "q2": 0.01162791,
+        "q3": 0.008
+      },
+      "route_ranks": {
+        "q0": 16,
+        "q2": 52,
+        "q3": 129
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 10,
+      "recall_score": 0.02737747,
+      "rerank_score": -1.1930495500564575,
+      "rerank_rank": 1
+    },
+    {
+      "product_id": "SIM0017962",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017962 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 85.68,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0017962",
+        "synthetic": true
+      },
+      "sales": 2,
+      "ctr": "0.042857",
+      "cvr": "0.039216",
+      "rating": 3.9,
+      "impressions": "1190",
+      "clicks": "51",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.2281004190444946,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01428571,
+        "q2": 0.0125,
+        "q3": 0.01204819
+      },
+      "route_ranks": {
+        "q0": 20,
+        "q2": 40,
+        "q3": 46
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 6,
+      "recall_score": 0.03193396,
+      "rerank_score": -1.2281004190444946,
+      "rerank_rank": 2
+    },
+    {
+      "product_id": "SIM0017667",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017667 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 88.69,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": false,
+        "pack_count": 1,
+        "model": "学习款0017667",
+        "synthetic": true
+      },
+      "sales": 5,
+      "ctr": "0.045977",
+      "cvr": "0.046296",
+      "rating": 3.6,
+      "impressions": "2349",
+      "clicks": "108",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.292066216468811,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01408451,
+        "q2": 0.01351351,
+        "q3": 0.01369863
+      },
+      "route_ranks": {
+        "q0": 21,
+        "q2": 27,
+        "q3": 25
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 4,
+      "recall_score": 0.03560464,
+      "rerank_score": -1.292066216468811,
+      "rerank_rank": 3
+    },
+    {
+      "product_id": "SIM0018047",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018047 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 88.77,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": false,
+        "pack_count": 1,
+        "model": "学习款0018047",
+        "synthetic": true
+      },
+      "sales": 117,
+      "ctr": "0.08107",
+      "cvr": "0.065",
+      "rating": 4.2,
+      "impressions": "22203",
+      "clicks": "1800",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.313409447669983,
+      "sources": [
+        "q0"
+      ],
+      "route_scores": {
+        "q0": 0.00909091
+      },
+      "route_ranks": {
+        "q0": 100
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层"
+      ],
+      "recall_rank": 48,
+      "recall_score": 0.00625,
+      "rerank_score": -1.313409447669983,
+      "rerank_rank": 4
+    },
+    {
+      "product_id": "SIM0018022",
+      "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018022 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "苏泊尔",
+      "price": 65.02,
+      "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0018022",
+        "synthetic": true
+      },
+      "sales": 378,
+      "ctr": "0.016978",
+      "cvr": "0.030201",
+      "rating": 3.5,
+      "impressions": "737179",
+      "clicks": "12516",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.333041787147522,
+      "sources": [
+        "q1"
+      ],
+      "route_scores": {
+        "q1": 0.00970874
+      },
+      "route_ranks": {
+        "q1": 87
+      },
+      "matched_queries": [
+        "无涂层 辅食奶锅"
+      ],
+      "recall_rank": 45,
+      "recall_score": 0.00680272,
+      "rerank_score": -1.333041787147522,
+      "rerank_rank": 5
+    },
+    {
+      "product_id": "SIM0018312",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018312 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 93.81,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0018312",
+        "synthetic": true
+      },
+      "sales": 57,
+      "ctr": "0.085144",
+      "cvr": "0.06582",
+      "rating": 4.3,
+      "impressions": "10171",
+      "clicks": "866",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.3346326351165771,
+      "sources": [
+        "q0",
+        "q2"
+      ],
+      "route_scores": {
+        "q0": 0.00980392,
+        "q2": 0.008
+      },
+      "route_ranks": {
+        "q0": 84,
+        "q2": 130
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅"
+      ],
+      "recall_rank": 29,
+      "recall_score": 0.0122076,
+      "rerank_score": -1.3346326351165771,
+      "rerank_rank": 6
+    },
+    {
+      "product_id": "SIM0017635",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017635 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 67.02,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0017635",
+        "synthetic": true
+      },
+      "sales": 8,
+      "ctr": "0.091865",
+      "cvr": "0.061069",
+      "rating": 4.3,
+      "impressions": "1426",
+      "clicks": "131",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.3498386144638062,
+      "sources": [
+        "q0",
+        "q2"
+      ],
+      "route_scores": {
+        "q0": 0.01136364,
+        "q2": 0.00877193
+      },
+      "route_ranks": {
+        "q0": 55,
+        "q2": 107
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅"
+      ],
+      "recall_rank": 25,
+      "recall_score": 0.01468368,
+      "rerank_score": -1.3498386144638062,
+      "rerank_rank": 7
+    },
+    {
+      "product_id": "SIM0018259",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018259 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 61.66,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0018259",
+        "synthetic": true
+      },
+      "sales": 11734,
+      "ctr": "0.107308",
+      "cvr": "0.079412",
+      "rating": 4.8,
+      "impressions": "1376985",
+      "clicks": "147761",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.3723212480545044,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01219512,
+        "q2": 0.01449275,
+        "q3": 0.01111111
+      },
+      "route_ranks": {
+        "q0": 44,
+        "q2": 18,
+        "q3": 60
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 8,
+      "recall_score": 0.03076923,
+      "rerank_score": -1.3723212480545044,
+      "rerank_rank": 8
+    },
+    {
+      "product_id": "SIM0017959",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017959 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 81.77,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0017959",
+        "synthetic": true
+      },
+      "sales": 620,
+      "ctr": "0.083793",
+      "cvr": "0.0605",
+      "rating": 4.1,
+      "impressions": "122301",
+      "clicks": "10248",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.385846734046936,
+      "sources": [
+        "q0",
+        "q2",
+        "q3"
+      ],
+      "route_scores": {
+        "q0": 0.01612903,
+        "q2": 0.01388889,
+        "q3": 0.01351351
+      },
+      "route_ranks": {
+        "q0": 4,
+        "q2": 24,
+        "q3": 28
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅",
+        "无涂层 婴儿辅食锅"
+      ],
+      "recall_rank": 2,
+      "recall_score": 0.0388934,
+      "rerank_score": -1.385846734046936,
+      "rerank_rank": 9
+    },
+    {
+      "product_id": "SIM0018329",
+      "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018329 [模拟]",
+      "category": "辅食奶锅",
+      "brand": "爱仕达",
+      "price": 79.07,
+      "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+      "attributes": {
+        "material": "316L不锈钢",
+        "coating": false,
+        "size": "18cm",
+        "lid_included": true,
+        "pack_count": 1,
+        "model": "学习款0018329",
+        "synthetic": true
+      },
+      "sales": 5214,
+      "ctr": "0.066627",
+      "cvr": "0.057887",
+      "rating": 4.2,
+      "impressions": "1351882",
+      "clicks": "90072",
+      "currency": "CNY",
+      "is_synthetic": "true",
+      "score": -1.3910621404647827,
+      "sources": [
+        "q0",
+        "q2"
+      ],
+      "route_scores": {
+        "q0": 0.00943396,
+        "q2": 0.00952381
+      },
+      "route_ranks": {
+        "q0": 92,
+        "q2": 90
+      },
+      "matched_queries": [
+        "100元以内给宝宝做辅食的锅，不要涂层",
+        "无涂层 宝宝奶锅"
+      ],
+      "recall_rank": 27,
+      "recall_score": 0.01324561,
+      "rerank_score": -1.3910621404647827,
+      "rerank_rank": 10
+    }
+  ],
+  "overlap_count": 5,
+  "latency_ms": {
+    "recall": 6793.19,
+    "rerank": 4148.49,
+    "total": 10941.68
+  },
+  "warnings": []
+}

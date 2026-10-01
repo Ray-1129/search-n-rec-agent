@@ -50,3 +50,17 @@ class RerankTests(unittest.TestCase):
         self.assertEqual(asyncio.run(request('/search/rerank',{'query':'奶锅','top_k':51}))[0],422)
         with patch('backend.rerank.compare_rerank',side_effect=RerankerUnavailable()):
             self.assertEqual(asyncio.run(request('/search/rerank',{'query':'奶锅'}))[0],503)
+
+    def test_pipeline_complete_and_clarification(self):
+        context={'results':self.products(2),'analysis':{'intent':{'status':'ready'}},
+                 'hard_filters_applied':True,'queries':['奶锅','宝宝奶锅'],
+                 'candidate_count_before_filter':20,'candidate_count_after_filter':2}
+        with patch('ranking.service.filtered_search',return_value=context):
+            r=compare_rerank('奶锅',filtered=True,scorer=Scorer())
+        self.assertEqual([s['stage'] for s in r['pipeline']],['Query','Intent','Rewrite Query','Recall','Filter','Rerank','Results'])
+        self.assertEqual(r['pipeline'][4]['before'],20)
+        self.assertEqual(r['pipeline'][2]['queries'],['奶锅','宝宝奶锅'])
+        context.update(results=[],analysis={'intent':{'status':'clarify'}},hard_filters_applied=False,queries=[])
+        with patch('ranking.service.filtered_search',return_value=context):
+            r=compare_rerank('想买点东西',filtered=True,scorer=Scorer())
+        self.assertEqual(r['pipeline'][5]['status'],'skipped')
