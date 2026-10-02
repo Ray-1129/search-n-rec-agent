@@ -1,205 +1,190 @@
 # Search & Recommendation Optimization Agent
 
-电商搜索推荐智能 Agent 实习项目。最终目标是实现需求理解、商品召回、过滤、重排和推荐结果生成。
+面向母婴电商场景的搜索与推荐项目，将自然语言需求转成结构化条件，通过关键词与语义检索召回商品，再进行属性过滤和相关性重排，并提供可追溯的商品知识问答。
 
-## 当前进度
+目前已完成可运行的 **LLM 增强搜索原型**，具备完整搜索流程、检索对比页面和独立的用户画像召回。后续将围绕这些能力构建具备规划、工具调用、条件路由和记忆的 Agent。
 
-更新日期：2026-10-01。以下区分功能实现、实际验证与待验收内容。
+## 已完成的内容
 
-| 阶段 / 任务 | 已实现内容 | 验证状态 |
-| --- | --- | --- |
-| Week 1 / Task 1–2 | FastAPI 基础工程、20,000 条模拟商品数据 | 已完成本地基础验证 |
-| Week 1 / Task 3–6 | BM25、BGE + FAISS 向量检索、Hybrid 融合、统一 `/search` | 已完成本地检索验证；提供 `/compare` 三列对比页面和保存的演示结果 |
-| Week 2 / Task 1：Query Understanding | `/query/analyze`：LLM JSON 输出、JSON Schema 提示约束与 Pydantic 严格校验；保留规则备用模式 | 代码和离线测试通过；真实 LLM 解析待配置与验收 |
-| Week 2 / Task 2：Query Rewrite | `/query/rewrite`、`/search/multi`：受控同义查询扩展、多查询召回、去重与 RRF 融合 | 真实本地 BGE / FAISS / 商品库验证通过 |
-| Week 2 / Task 3：Attribute Filter | `/search/filtered`：品类、预算、品牌、材质、涂层及排除条件过滤 | 真实商品查询与条件检查通过 |
-| Week 2 / Task 4：Rerank | `/search/rerank`：本地 BGE Reranker，最多 50 条候选重排为 Top 10，同时返回前后结果 | 真实模型及 API 验证通过；相关性提升尚未通过人工标注指标证明 |
-| Week 2 / Task 5：Product RAG | `/product/ask`：商品知识检索、来源与原文引用校验、证据不足处理 | 真实 CSV 检索和离线测试通过；真实 LLM 回答待验收 |
+状态核对日期：2026-10-02。以下依据当前代码、仓库中的验收记录及本地回归测试整理。
 
-最近一次自动化回归：**128 项测试通过**。已保存离线查询、属性过滤、真实模型重排及 Product RAG 检索记录，见 `data/search/`。
+- **基础服务与数据**：FastAPI 服务、交互式 API 文档和健康检查已可用；生成了 20,000 条模拟商品，包含品类、品牌、价格、描述、属性、销量、CTR、CVR 和评分，并保存字段说明与数据校验报告。
+- **关键词、语义与混合检索**：实现 BM25、`BAAI/bge-small-zh-v1.5` 文本向量及 FAISS 检索；通过 RRF 按排名融合、去重，统一由 `/search` 提供。已有真实本地模型运行记录，`/compare` 可并列展示三路结果，下载 CSV 和 JSON。
+- **需求理解与查询改写**：LLM 输出 JSON，结合提示中的 JSON Schema 与 Pydantic 严格校验，提取品类、预算、品牌、材质、涂层和排除条件；保留规则模式。改写使用经过审核的同义表达，最多生成 5 条查询，避免添加用户没有提出的条件。已保存真实 LLM 对明确需求、模糊购物需求及范围外问题的验证记录。
+- **多查询召回与属性过滤**：各改写查询分别召回，按商品 ID 去重并进行 RRF 融合，再执行品类、价格、品牌、材质、涂层及排除条件的硬过滤。已有本地商品库与模型验证；不满足条件时不会补入无关商品。
+- **相关性重排与流程展示**：本地 `BAAI/bge-reranker-base` 对最多 50 条候选进行交叉编码器打分，默认返回 Top 10；同次请求保留重排前后结果、候选数量、阶段输出和耗时。完整流程已有真实 LLM 与本地模型运行记录，但尚未通过人工相关性标注证明重排效果提升。
+- **用户画像召回**：生成 1,000 条模拟用户与 24,000 条交互，使用 NumPy 实现并训练双塔，支持画像双塔、BM25 策略、采样 LLM 及混合召回。训练权重与留出评测已保存；目前与文本搜索流程分开，尚未接入最终重排和持久化对话记忆。
+- **商品知识问答（Product RAG）**：按商品 ID 将 CSV 事实拆成带来源的字段片段，使用 BM25 检索，再由 LLM 生成带引用的回答；校验来源 ID 与原文引文，支持证据不足时拒答。商品检索和离线回答分支已验证，仓库尚无真实 LLM 问答验收记录。
+- **自动化验证**：当前 **129 项测试通过**，覆盖接口、需求校验、过滤、融合、重排、RAG 和模型不可用等分支。真实模型及外部 LLM 验证另由验收脚本和记录提供，单元测试通过不代表所有外部服务已经就绪。
 
-**Week 2 待完成验收：**
+### 当前验证依据
 
-- 配置本地 DeepSeek 服务与新密钥，验证真实需求理解和 Product RAG 有据回答／拒答；不要将密钥上传 GitHub。
-- 完整流程已接通，但仍需集中展示 Query → Intent → Rewrite → Recall → Filter → Rerank → Results 的各阶段输出。当前重排响应未完整暴露改写列表及过滤前后数量。
-- 使用重排前后结果完成现场对比讲解；若要宣称效果提升，需补充人工相关性标注和 NDCG / MRR 等评测。
+- [基础搜索验收](data/search/acceptance.json)、[文本向量验收](data/embedding/acceptance.json)、[三路对比示例](data/search/compare_demo.json)。
+- [真实 LLM 需求理解](data/search/week2_live_acceptance.json)、[属性过滤](data/search/week2_filter_acceptance.json)、[重排对比](data/search/rerank_acceptance.json)。
+- [完整搜索流程实测](data/search/week2_pipeline_live_acceptance.json)：查询“100元以内给宝宝做辅食的锅，不要涂层”，生成 4 条查询，召回 251 个去重候选，过滤后 59 个，取 50 个重排并返回 10 个。
+- [Product RAG 离线验收](data/search/product_rag_offline_acceptance.json)：验证材质、涂层、容量证据检索及证据不足处理；`llm_verified=false`。
+- [双塔训练与评测](data/retrieval/training_report.json)：16,000 / 4,000 / 4,000 条训练、验证、测试交互；模拟留出集 Recall@500 为 0.55525，热度基线为 0.03125。该结果只反映模拟数据上的实验，不代表真实用户推荐效果。
 
-此前扩展的双塔召回、1,000 条模拟用户、BM25 策略召回及采样 LLM 召回由 `/recall` 提供；原规则接口 `/query/understand` 和 Week 1 搜索接口保持兼容。
+## 系统如何工作
 
-实施与验收文档：[需求理解和改写](docs/week2_query.md)、[属性过滤](docs/week2_filter.md)、[重排对比](docs/week2_rerank.md)、[Product RAG](docs/week2_product_rag.md)。
+启用过滤的搜索流程：
 
-## 环境要求
+```text
+自然语言 Query
+  → 需求理解（LLM JSON / 规则）
+  → 同义查询改写
+  → 多查询 BM25 + BGE / FAISS 召回
+  → RRF 融合与去重
+  → 属性硬过滤
+  → BGE Reranker
+  → Top K 商品、阶段输出和重排前后对比
+```
 
-- Python 3.12（本机验证版本为 3.12.7）
-- Git
-- 首次安装依赖需要联网
+BM25 擅长匹配具体词汇，向量检索补充语义相近的表达；RRF 融合排名，避免直接相加不同尺度的分数。预算、材质和否定条件由明确的过滤规则处理，重排负责候选之间的相关性排序。
 
-## Windows PowerShell 快速启动
+另外两条独立路径：`/recall` 使用用户画像和结构化特征进行推荐召回；`/product/ask` 在指定商品的知识片段中检索证据并生成回答。目前主搜索路径按固定流程执行，尚未实现 Agent 自主规划或动态工具选择。
 
-首次克隆项目时执行；已有本地项目可直接进入项目目录：
+## 模块与目录
+
+| 模块 | 当前作用与主要文件 |
+| --- | --- |
+| `main.py` | FastAPI 入口，注册路由，提供根路径与健康检查。 |
+| `backend/` | API 请求校验、响应和错误处理；按 query、search、recall、rerank、product_rag 分拆路由。`compare.py` 与 `static/compare.html` 提供三路检索对比页面。 |
+| `agent/` | `query_understanding.py` 做规则解析；`query_enhancement.py` 做 LLM 结构化解析、状态判断与同义改写。尚无 Planner、Agent State 或 Memory。 |
+| `retrieval/` | `catalog.py` 读取商品与检查候选；`keyword_search.py`、`vector_search.py`、`hybrid_search.py` 提供文本检索；`multi_query.py` 融合多查询；`attribute_filter.py` 执行硬过滤；`features.py`、`two_tower.py`、`strategy.py`、`service.py` 提供画像召回；`llm.py`、`config.py` 管理 LLM 调用与本地配置。 |
+| `ranking/` | `reranker.py` 加载本地交叉编码器并排序；`service.py` 串联候选召回、可选过滤、重排与阶段展示。 |
+| `rag/` | `knowledge.py` 将商品事实切片并检索；`service.py` 生成回答、验证结构与引用、处理证据不足。 |
+| `tools/` | 数据与模型准备、DeepSeek 配置、检索和问答验收脚本。目前是开发与验证工具，尚未形成 Agent 可调用的统一工具接口。 |
+| `evaluation/` | `evaluate_retrieval.py` 对双塔做模拟交互留出评测；尚未覆盖完整搜索相关性和 Agent 任务评测。 |
+| `database/` | 预留目录，目前没有 MySQL 或 Redis 实现。商品与用户来自本地文件。 |
+| `data/` | `week1_task2/` 保存商品 CSV、生成脚本及字段校验；`retrieval/` 保存用户、交互和训练报告；`embedding/`、`search/` 保存模型与流程验收记录。 |
+| `models/` | `retrieval/` 保存双塔权重与元数据；`embedding/`、`reranker/` 是被 Git 忽略的本地模型及索引目录。 |
+| `tests/` | unittest 回归测试，检查核心功能、API 和异常边界。 |
+| `docs/` | 各功能的设计、配置、使用与验证说明。部分文件名保留早期阶段编号，README 按当前能力组织。 |
+| `requirements*.txt` | 基础依赖与可选的向量检索、重排模型依赖。 |
+
+仓库根目录保留原始培养计划，作为后续能力路线的参考。
+
+## 快速启动
+
+使用 Python 3.12；本地验证版本为 3.12.7。
 
 ```powershell
 git clone https://github.com/Ray-1129/search-n-rec-agent.git
 cd search-n-rec-agent
-```
-
-创建环境、安装依赖并启动：
-
-```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m uvicorn main:app --reload
 ```
 
-当前开发目录为 `D:\Agent开发`，已经创建 `.venv`，日常开发只需进入该目录并运行最后一条启动命令。
+macOS / Linux 使用 `python3.12 -m venv .venv`，后续 Python 路径换成 `.venv/bin/python`。
 
-也可激活环境后使用计划中的启动方式：
+启动后访问 [API 文档](http://127.0.0.1:8000/docs)、[检索对比页面](http://127.0.0.1:8000/compare) 与 [健康检查](http://127.0.0.1:8000/health)。健康检查只确认应用可响应，不检查模型或外部服务是否就绪。
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-uvicorn main:app --reload
-```
-
-如果 PowerShell 限制执行激活脚本，使用上面的虚拟环境 Python 完整路径即可，无需修改系统执行策略。
-
-## macOS / Linux
-
-```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-uvicorn main:app --reload
-```
-
-## 启动验收
-
-启动后访问：
-
-- `http://127.0.0.1:8000/`：返回项目名称、版本和文档路径。
-- `http://127.0.0.1:8000/health`：返回 `{"status":"ok"}`。
-- `http://127.0.0.1:8000/docs`：查看交互式 API 文档。
-
-PowerShell 检查：
-
-```powershell
-Invoke-RestMethod http://127.0.0.1:8000/health
-```
-
-终端按 `Ctrl+C` 停止服务。当前健康检查仅确认应用能够响应，不代表后续数据库、模型或检索服务已就绪。
-
-## 目录结构
-
-```text
-search-n-rec-agent/
-├── main.py              # FastAPI 应用及启动入口
-├── requirements.txt     # 已安装依赖的固定版本
-├── agent/               # 后续 Agent 状态、规划与工作流
-├── tools/               # 后续工具封装
-├── retrieval/           # 后续 BM25、向量和混合检索
-├── ranking/             # 后续重排
-├── rag/                 # 后续商品知识库
-├── evaluation/          # 后续检索和 Agent 评测
-├── backend/             # 后续 API 路由与中间件
-├── database/            # 后续数据库与缓存访问
-├── data/                # 后续商品、用户和查询数据
-├── tests/               # 后续功能测试
-├── .gitignore
-├── .gitattributes
-└── README.md
-```
-
-agent/、backend/、retrieval/ 已实现需求理解和基础召回；tools/ 提供数据生成与训练，evaluation/ 提供留出评测，tests/ 包含自动化测试。原始培养计划 Word 文档保留在仓库根目录。
-
-## Git 与依赖约定
-
-`.venv`、Python 缓存、日志及 `.env` 等本地敏感配置不提交。每台机器根据 `requirements.txt` 重建环境，不要上传虚拟环境或 API 密钥。当前基础应用无需 API 密钥、数据库或外部模型。
-
-Task 1 完成标准：成功安装依赖，通过 `uvicorn main:app` 启动，根路径、健康检查及 API 文档均可访问。
-
-## 需求理解与 Query 改写
-
-使用 `POST /query/understand`，请求体为 `{"query": "贝亲奶瓶，预算100到200元，不要玻璃"}`。当前为无需 API Key 的规则解析版本，支持结构化条件与澄清引导。
-
-实施细节、接口示例和边界见 [需求理解说明](docs/query_understanding.md)。
-
-运行测试：`.\.venv\Scripts\python.exe -m unittest discover -s tests -v`。
-
-## 基础召回
-
-已提供 1000 条模拟用户、24000 条模拟交互与训练后的双塔权重。安装依赖后可以直接使用，无需首次启动时训练。
-
-`POST /recall` 示例：
-
-```json
-{"user_id":"U0001","method":"two_tower","product_limit":2000,"top_k":500}
-```
-
-默认候选库为全部 20000 商品；可选择 2000 条固定样本。支持 two_tower、strategy、llm、hybrid，默认 hybrid 不调用 LLM。条件不足或过滤结果不足时不会补齐无关商品。
-
-详细结构、训练/评测、LLM 环境变量、请求示例和局限见 [基础召回说明](docs/retrieval.md)。
-
-重新生成数据和训练：`python -m tools.prepare_retrieval`。仅重跑评测：`python -m evaluation.evaluate_retrieval`。
-
-## DeepSeek 本地接入
-
-第一次配置（隐藏输入新密钥，保存在 Git 忽略的 .env.local）：
-
-```powershell
-.\.venv\Scripts\python.exe -m tools.configure_deepseek
-```
-
-离线验收：`python -m tools.check_retrieval`。配置后真实调用验收：`python -m tools.check_retrieval --live`（产生 API 用量）。本地状态接口：`GET /recall/status`。
-
-详见 [模块 2 配置与验收](docs/module2_setup.md)。DeepSeek 默认 deepseek-flash 非思考模式；普通 hybrid 默认不发起 LLM 调用，需 include_llm=true。
-
-## 文本 Embedding Search（Week 1 / Task 4）
-
-新增独立的文本语义召回，使用商品标题、品类、品牌、属性和描述生成向量；与现有基于结构化特征的双塔召回区分。
-
-安装可选依赖并构建本地索引：
+### 准备向量检索和重排模型
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements-embedding.txt
 $env:OMP_NUM_THREADS = "4"
 .\.venv\Scripts\python.exe -m tools.prepare_embeddings
+.\.venv\Scripts\python.exe -m tools.prepare_reranker
 ```
 
-使用 `POST /search/vector`，请求示例：`{"query": "宝宝喝奶用的瓶子", "top_k": 10}`。也可直接调用 `retrieval.vector_search.vector_search(query, top_k)`。
+首次安装和下载需要联网。模型与向量索引不提交 Git，新机器需准备一次；在线请求使用本地模型。缺少模型时相关接口返回 503；BM25 可独立使用。
 
-本接口只做语义相似度检索；预算和否定属性等硬约束仍通过现有 /recall 执行。模型缓存和索引不提交 Git，其他机器需构建一次；在线查询只读本地模型。详见 [文本向量检索说明](docs/embedding_search.md)。
+### 配置 LLM
 
-## 统一文本搜索（Week 1 / Task 3、5、6）
+```powershell
+.\.venv\Scripts\python.exe -m tools.configure_deepseek
+```
 
-`POST /search` 默认使用 BM25+BGE 融合：
+配置脚本隐藏输入密钥并写入 Git 忽略的 `.env.local`；支持通过 `RECALL_LLM_PROVIDER`、`RECALL_LLM_URL`、`RECALL_LLM_MODEL`、`RECALL_LLM_API_KEY` 环境变量覆盖配置。配置方式见 [LLM 配置说明](docs/module2_setup.md)。
+
+基础搜索、规则解析和 `extractive` 资料检索无需密钥；`mode=llm` 的需求理解和商品回答会调用配置的服务并产生 API 用量。默认混合画像召回不调用 LLM。
+
+## 主要接口
+
+| 接口 | 用途 |
+| --- | --- |
+| `POST /query/understand` | 规则需求解析与澄清。 |
+| `POST /query/analyze` | 严格校验的结构化需求理解，支持 `llm`、`rules`、`auto`。 |
+| `POST /query/rewrite` | 基于已解析意图生成受控同义查询。 |
+| `POST /search` | 单查询文本搜索，支持 `bm25`、`vector`、`hybrid`，默认混合检索。 |
+| `POST /search/vector` | 独立文本向量检索。 |
+| `POST /search/multi` | 多查询召回、去重与排名融合。 |
+| `POST /search/filtered` | 多查询召回后执行属性硬过滤。 |
+| `POST /search/rerank` | 候选重排、阶段展示和前后对比；`filtered=true` 才启用完整需求解析与过滤。 |
+| `POST /recall` | 基于用户画像或查询进行双塔、策略、采样 LLM 或混合召回。 |
+| `GET /recall/status` | 查看画像召回与本地 LLM 配置状态。 |
+| `POST /product/ask` | 指定商品的证据问答；`extractive` 只展示检索资料。 |
+
+在 `/docs` 中可直接使用以下请求。
+
+基础搜索：
 
 ```json
-{"query":"适合宝宝做辅食的奶锅","top_k":10}
+{"query":"适合宝宝做辅食的奶锅","top_k":10,"method":"hybrid"}
 ```
 
-可添加 `"method":"bm25"` 或 `"method":"vector"` 切换单路；默认 `"hybrid"` 采用 RRF 合并去重，不调用 LLM。Python 入口为 `retrieval.keyword_search.search_by_keyword` 和 `retrieval.hybrid_search.hybrid_search`。
+完整搜索流程（已配置 LLM 与本地模型）：
 
-本接口不执行预算或否定属性硬过滤，与现有 /recall 的画像召回流程独立。缺失 BGE 模型时 hybrid/vector 返回 503，bm25 可独立使用。
+```json
+{"query":"100元以内给宝宝做辅食的锅，不要涂层","top_k":10,"filtered":true,"mode":"llm"}
+```
 
-真实本地模型接口检查：`python -m tools.check_search --output data/search/acceptance.json`。
+调用 `/search/rerank`，响应包含 `pipeline`、`hybrid_results`、`reranked_results` 和 `latency_ms`。无需 LLM 时可改用 `mode=rules`。单独的 `/search` 不执行预算或否定属性硬过滤。
 
-实现细节和使用方式见 [基础文本搜索说明](docs/search.md)。
+用户画像召回：
 
-## 三列检索对比页面
+```json
+{"user_id":"U0001","method":"two_tower","top_k":500}
+```
 
-启动后打开 http://127.0.0.1:8000/compare ，输入查询，分三列比较 BM25、Vector、Hybrid。支持下载本次 CSV 对比表及 JSON 原始结果，保留 /docs 现场调用能力。详见 [演示步骤](docs/search_demo.md)。
+商品资料检索：
 
-## Week 2 / Task 1–2
+```json
+{"product_id":"SIM0017601","question":"有没有涂层？","mode":"extractive"}
+```
 
-已实现 LLM JSON 需求理解与严格结构校验、同义查询扩展及 Multi Query Recall。新增 `POST /query/analyze`、`POST /query/rewrite`、`POST /search/multi`，不影响原 Week 1 接口。代码与离线测试通过，真实 LLM 验收需先配置本地服务与密钥。说明和演示步骤见 [Week 2 需求理解与改写](docs/week2_query.md)。
+调用 `/product/ask`；配置 LLM 后可改用 `mode=llm` 获取生成回答。
 
-## Week 2 / Task 3
+## 验证与复现
 
-已实现属性硬过滤与 `POST /search/filtered`，在多查询候选融合后执行过滤，再截取 Top K。真实本地检索验收与 112 项测试通过；LLM 真实验收仍需配置。见 [属性过滤说明](docs/week2_filter.md)。
+```powershell
+# 自动化回归，不需要真实 LLM 调用
+.\.venv\Scripts\python.exe -m unittest discover -s tests -q
 
-## Week 2 / Task 4
+# 本地模型与商品库验收
+.\.venv\Scripts\python.exe -m tools.check_search --output data/search/acceptance.json
+.\.venv\Scripts\python.exe -m tools.check_rerank
+.\.venv\Scripts\python.exe -m tools.check_product_rag --output data/search/product_rag_offline_acceptance.json
 
-新增 `POST /search/rerank`：Hybrid Top 50 经本地 BGE 交叉编码器重排得到 Top 10，同次请求返回重排前后对比。支持接入属性过滤。安装与验收见 [重排说明](docs/week2_rerank.md)。
+# 配置后的真实 LLM 验收，会产生 API 用量
+.\.venv\Scripts\python.exe -m tools.check_week2 --live --method hybrid --output data/search/week2_live_acceptance.json
+.\.venv\Scripts\python.exe -m tools.check_product_rag --live --output data/search/product_rag_live_acceptance.json
 
-## Week 2 / Task 5
+# 重建模拟用户、交互与双塔权重；仅重跑评测可执行最后一条
+.\.venv\Scripts\python.exe -m tools.prepare_retrieval
+.\.venv\Scripts\python.exe -m evaluation.evaluate_retrieval
+```
 
-新增 `POST /product/ask`：按商品 ID 检索知识片段，LLM 生成带来源引用的回答。无依据时拒答，支持无密钥的 extractive 资料展示。128 项测试通过，真实 LLM 尚待配置验收。见 [Product RAG 和讨论提纲](docs/week2_product_rag.md)。
+## 下一步
+
+1. **补齐商品问答的真实 LLM 验证**：验证有据回答、证据不足拒答和引用支持关系；逐步接入可靠商品说明书、FAQ 等真实知识来源。
+2. **将现有能力组织成 Agent**：封装搜索、商品详情、过滤、重排、画像与知识检索工具；建立共享状态、执行计划和工具历史，加入候选不足时的改写重搜及有限重试。
+3. **融合偏好与记忆**：把现有模拟用户画像接入搜索后的最终排序，区分显式硬约束与软偏好，支持同一查询在不同用户下产生可解释的排序差异，再完善对话记忆。
+4. **建立效果评测**：构造至少 100 条人工标注搜索查询，对比 BM25、Vector、Hybrid、Hybrid + Rerank 的 Recall@10、MRR、NDCG@10；增加 50～100 条 Agent 用例，记录任务成功率、工具调用准确率、重试率、延迟和 token 用量。
+5. **完善工程与演示**：增加统一 Agent 搜索、推荐和对话接口；接入 Redis 缓存、持久化存储、日志与指标，准备 Docker 部署，并扩展页面展示执行路径、商品结果和推荐理由。
+
+## 当前边界
+
+- 商品、用户与交互均为模拟数据；真实品牌名不代表真实在售型号或品牌承诺。
+- 目前支持 10 个母婴品类；歧义、冲突或无法可靠表示的需求需要澄清。
+- 当前已实现搜索阶段的功能与流程，Agent 规划、动态工具调用、条件重试和持久化记忆仍待开发。
+- 重排改变顺序不等于相关性提升；现有双塔模拟指标也不能替代真实搜索标注评测。
+- RAG 引用检查能验证来源和原文存在，不能单独保证答案语义正确；现有知识不覆盖真实厂商说明书、FAQ、评论或电磁炉兼容性证明。
+- `.venv`、模型缓存、日志及 `.env*` 本地配置不提交；勿上传 API 密钥。
+
+## 详细文档
+
+[规则需求理解](docs/query_understanding.md) · [关键词与混合搜索](docs/search.md) · [向量检索](docs/embedding_search.md) · [检索演示](docs/search_demo.md) · [画像召回与双塔](docs/retrieval.md) · [结构化理解与查询改写](docs/week2_query.md) · [属性过滤](docs/week2_filter.md) · [重排](docs/week2_rerank.md) · [商品 RAG](docs/week2_product_rag.md)
