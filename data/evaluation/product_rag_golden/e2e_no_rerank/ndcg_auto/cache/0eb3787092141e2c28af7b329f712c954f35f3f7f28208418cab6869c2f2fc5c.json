@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接说明资料未记载赠品，不应自行承诺，完整支持无法确认且不编造承诺。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅讨论材质属性，与赠品问题无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "用户评价和关注点，未提及赠品信息。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论参数不一致、缺件破损和说明书，与赠品无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "使用流程和操作参数，未涉及赠品。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与赠品无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "关于商品记录和价格促销，未提及赠品。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "品牌和选购场景介绍，未提供赠品信息。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2297.9973000001337,
+    "usage": {
+      "prompt_tokens": 1098,
+      "completion_tokens": 206,
+      "total_tokens": 1304,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 970
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "50203002-8e69-4b23-80f1-754443386340"
+  }
+}

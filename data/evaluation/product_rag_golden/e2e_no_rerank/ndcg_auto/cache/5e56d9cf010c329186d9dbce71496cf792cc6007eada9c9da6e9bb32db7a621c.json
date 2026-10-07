@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接给出规格中的材质字段为无纺布，完整回答材质问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅涉及用户对规格标注和说明的期望，未提及材质。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质内容。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "明确说明婴儿湿巾材质字段为无纺布，直接回答问题。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "描述使用流程和核对事项，未涉及材质。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "讨论参数不一致和缺件处理，未提供材质信息。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2205.8266999993066,
+    "usage": {
+      "prompt_tokens": 1046,
+      "completion_tokens": 181,
+      "total_tokens": 1227,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 790
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "35fa1db2-ee96-42f1-9550-5c7e8c30b4f4"
+  }
+}

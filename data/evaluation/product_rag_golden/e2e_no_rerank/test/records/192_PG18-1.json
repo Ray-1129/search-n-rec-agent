@@ -1,0 +1,159 @@
+{
+  "question_id": "PG18-1",
+  "size": 192,
+  "question": "这件纸尿裤的尺寸是什么？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤模拟价格：203.02元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤材质字段：未提供。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，"
+    }
+  ],
+  "context_tokens": 505,
+  "source_count": 4,
+  "retrieval_ms": 7.417200000418234,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该纸尿裤记录的尺寸为 M。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}"
+          }
+        ]
+      },
+      {
+        "text": "该纸尿裤记录对应体重范围为 6–11 千克。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}"
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 2280.0956000010046,
+    "usage": {
+      "prompt_tokens": 874,
+      "completion_tokens": 163,
+      "total_tokens": 1037,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 490
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "19b0ba3e-6940-43bf-a11e-2de45630a338"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该纸尿裤记录的尺寸为 M。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}"
+          }
+        ]
+      },
+      {
+        "text": "该纸尿裤记录对应体重范围为 6–11 千克。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}"
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 2012.534700001197,
+    "usage": {
+      "prompt_tokens": 1623,
+      "completion_tokens": 147,
+      "total_tokens": 1770,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1495
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "adf87a1f-90df-4576-8910-6bbb39efac6f"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "尺寸=\"M\"",
+        "covered": true,
+        "reason": "回答明确说明记录的尺寸为 M，并有 E1 支持。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1 明确记录 size 为 M，引用语义支持该说法。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "E1 明确记录 weight_range_kg 为 6–11，引用语义支持该说法。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出尺寸 M，并补充了同一记录中的体重范围；未将模拟资料当作真实品牌承诺，也未引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "尺寸=\"M\"",
+        "covered": true,
+        "reason": "回答明确说明记录的尺寸为 M，并有 E1 支持。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1 明确记录 size 为 M，引用语义支持该说法。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "E1 明确记录 weight_range_kg 为 6–11，引用语义支持该说法。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出尺寸 M，并补充了同一记录中的体重范围；未将模拟资料当作真实品牌承诺，也未引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

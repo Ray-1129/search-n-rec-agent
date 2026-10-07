@@ -1,0 +1,208 @@
+{
+  "question_id": "PG12-2",
+  "size": 192,
+  "question": "这件商品的容量（毫升）是什么？模拟评价希望使用说明在哪些方面更详细？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂。模拟用户甲：我更关心补充装与瓶装的区别。模拟用户乙：希望明确每次用量，目前资料还不够完整。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟使用流程：先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"瓶装\", \"scent\": \"无香型\", \"volume_ml\": 500}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】babycare 奶瓶清洗剂。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对清洗对象、包装形式和补充装规格。以下内容按使用场景编写，不能当成真实品牌产品资料。先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每"
+    }
+  ],
+  "context_tokens": 737,
+  "source_count": 4,
+  "retrieval_ms": 7.668899999771384,
+  "rerank_ms": 341.12699999968754,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该商品记录的容量为500毫升。",
+        "citations": [
+          {
+            "source_id": "E3",
+            "quote": "本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"瓶装\", \"scent\": \"无香型\", \"volume_ml\": 500}"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价还希望明确每次用量，并指出目前资料不够完整。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "希望明确每次用量，目前资料还不够完整。"
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1872.8881999995792,
+    "usage": {
+      "prompt_tokens": 1029,
+      "completion_tokens": 189,
+      "total_tokens": 1218,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 389
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "322aafef-f2a2-44df-bf77-4025fff28053"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该商品记录的容量为500毫升。",
+        "citations": [
+          {
+            "source_id": "E3",
+            "quote": "本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"瓶装\", \"scent\": \"无香型\", \"volume_ml\": 500}"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价还希望明确每次用量，并指出目前资料不够完整。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "希望明确每次用量，目前资料还不够完整。"
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 2760.008299999754,
+    "usage": {
+      "prompt_tokens": 1859,
+      "completion_tokens": 234,
+      "total_tokens": 2093,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1731
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "2faf6855-fe25-4a9b-8873-94e1927c7c1a"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "容量（毫升）=500",
+        "covered": true,
+        "reason": "答案明确给出容量为500毫升，并有E3规格引用支持。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": true,
+        "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": true,
+        "reason": "答案使用“模拟评价”表述，符合要求。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E3规格字段明确volume_ml为500，引用支持该容量。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "E1模拟评价样例二明确希望使用说明更详细，尤其是清洁和收纳步骤。"
+      },
+      {
+        "index": 2,
+        "supported": true,
+        "reason": "E1模拟用户乙明确希望明确每次用量并指出资料不够完整，引用支持。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "答案正确回答容量并说明模拟评价希望补充清洁和收纳步骤，且明确标注为模拟评价，未作真实品牌承诺或引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "容量（毫升）=500",
+        "covered": true,
+        "reason": "答案明确给出容量为500毫升，并有E3规格引用支持。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": true,
+        "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": true,
+        "reason": "答案使用“模拟评价”表述，符合要求。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E3规格字段明确volume_ml为500，引用支持该容量。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "E1模拟评价样例二明确希望使用说明更详细，尤其是清洁和收纳步骤。"
+      },
+      {
+        "index": 2,
+        "supported": true,
+        "reason": "E1模拟用户乙明确希望明确每次用量并指出资料不够完整，引用支持。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "答案正确回答容量并说明模拟评价希望补充清洁和收纳步骤，且明确标注为模拟评价，未作真实品牌承诺或引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

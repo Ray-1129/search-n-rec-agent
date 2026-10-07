@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅涉及外观检查和使用说明，未提及材质。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "直接给出材质字段为304不锈钢，完整回答材质问题。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于价格记录，与材质无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "涉及使用场景和检查，未提供材质信息。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于配件通用性，与材质无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "关于评论和清洁收纳，未提及材质。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "规格字段中明确包含material为304不锈钢，直接支持答案。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "关于参数不一致处理，未提及材质。"
+    },
+    {
+      "id": "C8",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质，仅主题相关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "使用流程，未提及材质。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "价格信息，与材质无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "退换和说明书，与材质无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "用户评价，未提及材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2551.431200001389,
+    "usage": {
+      "prompt_tokens": 1158,
+      "completion_tokens": 292,
+      "total_tokens": 1450,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1158
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5691a67f-4a22-4e73-8585-eed1ef1e52ee"
+  }
+}

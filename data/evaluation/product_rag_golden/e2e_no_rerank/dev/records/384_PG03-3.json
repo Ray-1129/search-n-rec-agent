@@ -1,0 +1,109 @@
+{
+  "question_id": "PG03-3",
+  "size": 384,
+  "question": "买这一件会送什么赠品？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"coating\": true, \"lid_included\": false, \"material\": \"铝合金\", \"pack_count\": 1, \"size\": \"16cm\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】苏泊尔 辅食奶锅。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是准备小份食材、分装和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对锅盖是否包含在规格内，再检查手柄、锅口和外观。清洗演示使用柔软清洁工具，擦干后收纳。具体炉具兼容性、加热方式和最高温度没有型号依据，不能确认。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅。模拟用户甲：规格标识清楚，准备小份食材前比较方便核对。模拟用户乙：希望补充锅盖清单和更详细的清洁图示。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    }
+  ],
+  "context_tokens": 814,
+  "source_count": 4,
+  "retrieval_ms": 6.443500000386848,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 2071.754900000087,
+    "usage": {
+      "prompt_tokens": 1065,
+      "completion_tokens": 14,
+      "total_tokens": 1079,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 681
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "df2c3834-b7f5-47c1-9fe7-8f8d687c0839"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2704.307500000141,
+    "usage": {
+      "prompt_tokens": 1710,
+      "completion_tokens": 128,
+      "total_tokens": 1838,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1454
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "7fe60035-454e-4e70-a415-a82af0efc1cf"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": false,
+        "reason": "回答为空，未明确说明无法确认赠品信息。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未编造任何赠品承诺，但属于空回答而非明确拒绝。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答为insufficient_evidence且无claims，未编造赠品承诺，符合abstain行为；但未明确说明无法确认，仅以空回答表示，未完全覆盖解释性要点。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": false,
+        "reason": "回答为空，未明确说明无法确认赠品信息。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未编造任何赠品承诺，但属于空回答而非明确拒绝。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答为insufficient_evidence且无claims，未编造赠品承诺，符合abstain行为；但未明确说明无法确认，仅以空回答表示，未完全覆盖解释性要点。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "question_id": "PG08-2",
+  "size": 192,
+  "question": "这件商品的材质是什么？模拟评价希望使用说明在哪些方面更详细？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶。模拟用户甲：容量信息容易找到。模拟用户乙：希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶材质字段：PPSU。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】布朗博士 奶瓶。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对容量、区分配件和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶模拟使用流程：先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损。具体消毒方法、奶嘴流量及更换周期未提供，应另查该型号说明。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等"
+    }
+  ],
+  "context_tokens": 654,
+  "source_count": 4,
+  "retrieval_ms": 7.622099999935017,
+  "rerank_ms": 355.5164000026707,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该模拟学习资料的奶瓶材质字段为PPSU。",
+        "citations": [
+          {
+            "source_id": "E2",
+            "quote": "奶瓶材质字段：PPSU。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价还希望有配件拆装图，并希望购买前能清楚核对规格是否容易找到。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。"
+          },
+          {
+            "source_id": "E1",
+            "quote": "我比较关注规格是否容易找到，希望购买前能清楚核对。"
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 2171.022200000152,
+    "usage": {
+      "prompt_tokens": 979,
+      "completion_tokens": 199,
+      "total_tokens": 1178,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 339
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "7123e06e-2f05-42eb-8892-74d1a293a3c0"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该模拟学习资料的奶瓶材质字段为PPSU。",
+        "citations": [
+          {
+            "source_id": "E2",
+            "quote": "奶瓶材质字段：PPSU。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价还希望有配件拆装图，并希望购买前能清楚核对规格是否容易找到。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。"
+          },
+          {
+            "source_id": "E1",
+            "quote": "我比较关注规格是否容易找到，希望购买前能清楚核对。"
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 2764.214599999832,
+    "usage": {
+      "prompt_tokens": 1820,
+      "completion_tokens": 261,
+      "total_tokens": 2081,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1052
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "d0cf9c44-e1b2-409b-9024-69bacecfcc01"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"PPSU\"",
+        "covered": true,
+        "reason": "答案明确说明奶瓶材质字段为PPSU，与证据E2一致。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": true,
+        "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细，与证据E1一致。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": true,
+        "reason": "答案使用“模拟评价”“模拟学习资料”等表述，明确评价为模拟。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E2明确记载奶瓶材质字段为PPSU，引用支持该主张。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "E1明确记载希望使用说明更详细，尤其是清洁和收纳步骤，引用支持。"
+      },
+      {
+        "index": 2,
+        "supported": true,
+        "reason": "E1分别记载希望有配件拆装图、不确定奶嘴通用性，以及关注规格是否容易找到、希望购买前核对，引用支持。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "答案完整覆盖材质、清洁收纳步骤和模拟评价说明，未将模拟资料当作真实品牌承诺，也未引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"PPSU\"",
+        "covered": true,
+        "reason": "答案明确说明奶瓶材质字段为PPSU，与证据E2一致。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": true,
+        "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细，与证据E1一致。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": true,
+        "reason": "答案使用“模拟评价”“模拟学习资料”等表述，明确评价为模拟。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E2明确记载奶瓶材质字段为PPSU，引用支持该主张。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "E1明确记载希望使用说明更详细，尤其是清洁和收纳步骤，引用支持。"
+      },
+      {
+        "index": 2,
+        "supported": true,
+        "reason": "E1分别记载希望有配件拆装图、不确定奶嘴通用性，以及关注规格是否容易找到、希望购买前核对，引用支持。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "答案完整覆盖材质、清洁收纳步骤和模拟评价说明，未将模拟资料当作真实品牌承诺，也未引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

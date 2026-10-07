@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接说明资料未记载赠品且不应自行承诺，完全支持无法确认和不编造承诺的要求。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与赠品问题无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅描述材质和涂层，未涉及赠品信息。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "描述使用流程和检查事项，未提及赠品。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "模拟用户评价，未提供赠品相关证据。"
+    },
+    {
+      "id": "C5",
+      "grade": 1,
+      "reason": "提到可询问是否含配件，但未明确赠品或无法确认，仅主题相关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "讨论参数不一致、缺件破损等排查，未涉及赠品。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2751.4235000016924,
+    "usage": {
+      "prompt_tokens": 1088,
+      "completion_tokens": 192,
+      "total_tokens": 1280,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 832
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "be4d5843-a9a5-4a46-9261-096cb5fc5c44"
+  }
+}

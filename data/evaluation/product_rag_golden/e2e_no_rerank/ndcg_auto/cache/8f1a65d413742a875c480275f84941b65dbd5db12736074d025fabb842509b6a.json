@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为页面参数不一致、缺件破损等排查，未涉及清洗剂是否适用于所有材质。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "明确说明不能因为名称含清洗剂就推断可用于所有材质，直接支持纠正前提。"
+    },
+    {
+      "id": "C2",
+      "grade": 2,
+      "reason": "说明材质字段未提供、未提供性质应回答无法确认，支持需要核实适用范围。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质适用范围问题无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确说明不能因为名称含清洗剂就推断可用于所有材质，直接支持纠正前提。"
+    },
+    {
+      "id": "C5",
+      "grade": 1,
+      "reason": "仅为模拟用户评论，未提供关于材质适用范围的实质证据。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "涉及规格、赠品、配件兼容性，未回答是否所有材质可用。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "仅说明返回当前商品记录和价格资料，与问题无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2454.178199997841,
+    "usage": {
+      "prompt_tokens": 1108,
+      "completion_tokens": 235,
+      "total_tokens": 1343,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 980
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "835a9e49-3654-4f4f-9054-ed8771bc278d"
+  }
+}

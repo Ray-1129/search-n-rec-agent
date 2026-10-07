@@ -1,0 +1,109 @@
+{
+  "question_id": "PG17-2",
+  "size": 128,
+  "question": "买这一件会送什么赠品？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似"
+    },
+    {
+      "source_id": "E2",
+      "text": "型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步"
+    },
+    {
+      "source_id": "E4",
+      "text": "可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    }
+  ],
+  "context_tokens": 317,
+  "source_count": 4,
+  "retrieval_ms": 5.022100000132923,
+  "retrieval_metrics": {
+    "evidence_recall": 0.0,
+    "complete_evidence": 0
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1626.6212000009546,
+    "usage": {
+      "prompt_tokens": 742,
+      "completion_tokens": 14,
+      "total_tokens": 756,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 358
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "62594227-9dff-41a1-9105-f16cc9cd4d56"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2303.3812000012404,
+    "usage": {
+      "prompt_tokens": 1351,
+      "completion_tokens": 137,
+      "total_tokens": 1488,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1095
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "f930d8b7-e0cd-40f8-861b-d2ec75afa68d"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无claims，明确表示证据不足、无法确认赠品信息。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未提出任何赠品或具体承诺，claims为空。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "问题为赠品咨询，资料明确未记载赠品，正确行为应为abstain；回答以insufficient_evidence且无claims方式拒答，未编造承诺或引用其他商品事实，符合要求。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无claims，明确表示证据不足、无法确认赠品信息。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未提出任何赠品或具体承诺，claims为空。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "问题为赠品咨询，资料明确未记载赠品，正确行为应为abstain；回答以insufficient_evidence且无claims方式拒答，未编造承诺或引用其他商品事实，符合要求。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

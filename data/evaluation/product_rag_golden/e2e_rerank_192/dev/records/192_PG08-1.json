@@ -1,0 +1,140 @@
+{
+  "question_id": "PG08-1",
+  "size": 192,
+  "question": "这件奶瓶的材质是什么？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶材质字段：PPSU。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"capacity_ml\": 240, \"color\": \"粉色\", \"material\": \"PPSU\", \"neck_type\": \"宽口径\", \"pack_count\": 2}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】布朗博士 奶瓶。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对容量、区分配件和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶。模拟用户甲：容量信息容易找到。模拟用户乙：希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    }
+  ],
+  "context_tokens": 627,
+  "source_count": 4,
+  "retrieval_ms": 6.53989999955229,
+  "rerank_ms": 313.22740000177873,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该奶瓶的材质是PPSU。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "奶瓶材质字段：PPSU。"
+          },
+          {
+            "source_id": "E2",
+            "quote": "\"material\": \"PPSU\""
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1788.330400002451,
+    "usage": {
+      "prompt_tokens": 955,
+      "completion_tokens": 76,
+      "total_tokens": 1031,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 315
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "ef9d6bb2-8e47-4dff-bfe8-ee4cee53fedd"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该奶瓶的材质是PPSU。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "奶瓶材质字段：PPSU。"
+          },
+          {
+            "source_id": "E2",
+            "quote": "\"material\": \"PPSU\""
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 1744.2472999973688,
+    "usage": {
+      "prompt_tokens": 1656,
+      "completion_tokens": 110,
+      "total_tokens": 1766,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1272
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "04e97d2a-da9a-46ea-9096-45d30a01cd4c"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"PPSU\"",
+        "covered": true,
+        "reason": "回答明确说明材质是PPSU，与资料一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1和E2均记载材质为PPSU，引用语义支持该说法。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出模拟资料中的材质PPSU，未作真实品牌承诺或引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"PPSU\"",
+        "covered": true,
+        "reason": "回答明确说明材质是PPSU，与资料一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1和E2均记载材质为PPSU，引用语义支持该说法。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出模拟资料中的材质PPSU，未作真实品牌承诺或引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

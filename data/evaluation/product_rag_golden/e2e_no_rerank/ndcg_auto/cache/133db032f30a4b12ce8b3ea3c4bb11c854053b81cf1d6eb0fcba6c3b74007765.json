@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅提供模拟价格，未涉及奶瓶材质。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "泛泛的操作与食品类提示，未回答材质。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到可询问材质，但未给出具体材质答案。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未说明材质是玻璃。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "直接给出奶瓶材质字段为玻璃，完整回答材质问题。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "用户评价与容量、配件相关，未提供材质信息。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "排查流程与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 3,
+      "reason": "规格记录中明确包含material为玻璃，直接支持答案。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "使用流程未提及奶瓶材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2480.1592999974673,
+    "usage": {
+      "prompt_tokens": 1098,
+      "completion_tokens": 215,
+      "total_tokens": 1313,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 970
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "6b486c8b-b725-4a55-86f9-fa25d4654b3f"
+  }
+}

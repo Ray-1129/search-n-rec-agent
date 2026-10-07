@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "讲材质字段和无法确认，未涉及赠品问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讲参数不一致、缺件破损等排查，未涉及赠品。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讲使用流程和核对包装，未涉及赠品。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "泛泛说不能猜测、以包装为准，未针对赠品问题提供证据。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "只讲模拟价格，与赠品无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "用户评价样例，未涉及赠品。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确回答资料未记载赠品、不应自行承诺，直接支持无法确认且不编造承诺。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "讲选购核对和未提供字段，未涉及赠品。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "讲选购询问和价格资料，未涉及赠品。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2373.3606999994663,
+    "usage": {
+      "prompt_tokens": 1076,
+      "completion_tokens": 237,
+      "total_tokens": 1313,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 948
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "bd3d6725-3888-4628-b925-ea1e5be4c6e7"
+  }
+}

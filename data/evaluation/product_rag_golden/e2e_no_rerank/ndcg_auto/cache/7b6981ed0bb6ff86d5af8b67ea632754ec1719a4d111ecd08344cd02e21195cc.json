@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "仅说明模拟资料和咨询场景，未提供容量或评价细节。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "涉及使用场景和未提供参数，但未回答容量或评价希望补充的内容。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于配件通用性，与容量和评价细节无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 2,
+      "reason": "提到清洁和收纳步骤，支持评价希望补充内容的一部分，但未提容量。"
+    },
+    {
+      "id": "C4",
+      "grade": 1,
+      "reason": "描述模拟使用流程，未提供容量或评价希望补充的具体方面。"
+    },
+    {
+      "id": "C5",
+      "grade": 1,
+      "reason": "提到清洁和保管要求，但未明确评价希望补充，也未提容量。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "关于材质字段，与问题无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "关于模拟价格，与容量和评价细节无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "关于退换和操作说明，与问题无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 2,
+      "reason": "包含模拟评价希望使用说明更详细，但句子不完整，未明确清洁和收纳步骤，也未提容量。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "关于价格记录，与问题无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "关于参数不一致和缺件排查，与问题无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 3,
+      "reason": "明确给出模拟容量volume_ml为400，直接回答容量部分。"
+    }
+  ],
+  "api": {
+    "latency_ms": 3044.101100000262,
+    "usage": {
+      "prompt_tokens": 1187,
+      "completion_tokens": 346,
+      "total_tokens": 1533,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1187
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "d3ee3cf7-dc92-4e52-bdf7-9831d6adb2b2"
+  }
+}

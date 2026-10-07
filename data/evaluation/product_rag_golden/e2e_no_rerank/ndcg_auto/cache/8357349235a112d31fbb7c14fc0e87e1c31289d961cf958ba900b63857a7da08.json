@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅提供模拟价格，未涉及材质信息。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讲外观检查和使用说明，未提及材质。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于配件通用性，与材质无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "关于价格记录，未涉及材质。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确给出材质字段为铝合金，直接回答材质问题。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "讲核对配件和清洗，未提供材质信息。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "关于评论虚构性，与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "关于参数不一致和缺件处理，未涉及材质。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "使用流程，未提及材质。"
+    },
+    {
+      "id": "C9",
+      "grade": 3,
+      "reason": "规格记录中明确包含material为铝合金，直接支持答案。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "提到核对材质但未给出具体材质，无实质证据。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "关于退换和说明书，与材质无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "用户评价样例，未涉及材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2399.156600000424,
+    "usage": {
+      "prompt_tokens": 1154,
+      "completion_tokens": 293,
+      "total_tokens": 1447,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1154
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "cca73ddb-224b-432d-99a8-55d880cda229"
+  }
+}

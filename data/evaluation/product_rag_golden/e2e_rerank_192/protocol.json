@@ -1,0 +1,13 @@
+{
+  "size": 192,
+  "rerank": true,
+  "model": "BAAI/bge-reranker-base",
+  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+  "test_status": "previously_used_paired_diagnostic",
+  "questions_sha256": "8da652828db73f6fd85c8eaeeda98842e1fdf5eac12929622963b1e37a92c6bd",
+  "source_reports": {
+    "dev": "e888ae9b87097820c8c6b2207458a478bb2cd3a3870068889de78f9bb8a2e02d",
+    "test": "736776c3a4cae596f796a8eb5de7cfa11023fb9c68d665d189cbfe88e8137b15"
+  },
+  "selection_unchanged": true
+}

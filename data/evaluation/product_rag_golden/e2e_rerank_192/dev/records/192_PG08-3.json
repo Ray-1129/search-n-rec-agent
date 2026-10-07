@@ -1,0 +1,110 @@
+{
+  "question_id": "PG08-3",
+  "size": 192,
+  "question": "现在下单，明天可以送到杭州吗？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "具体操作参数，不能自行猜测。食品类请以包装标注和正式指导为准。"
+    },
+    {
+      "source_id": "E2",
+      "text": "。具体消毒方法、奶嘴流量及更换周期未提供，应另查该型号说明。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶模拟使用流程：先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损。具体消毒方法、奶嘴流量及更换周期未提供，应另查该型号说明。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等"
+    }
+  ],
+  "context_tokens": 488,
+  "source_count": 4,
+  "retrieval_ms": 5.3222000005916925,
+  "rerank_ms": 338.4200000000419,
+  "retrieval_metrics": {
+    "evidence_recall": null,
+    "complete_evidence": null
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1813.8815999991493,
+    "usage": {
+      "prompt_tokens": 865,
+      "completion_tokens": 14,
+      "total_tokens": 879,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 481
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "515ebb69-c4de-4a6d-81d1-1acaad3e2afe"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 1968.621100000746,
+    "usage": {
+      "prompt_tokens": 1508,
+      "completion_tokens": 123,
+      "total_tokens": 1631,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1252
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5944127c-b23b-477b-9aed-e943f8f43ab7"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无任何claims，表明未确认配送时效，符合明确无法确认。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "回答未包含任何具体送达承诺或编造信息。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "资料中无配送时效信息，回答以insufficient_evidence且无claims方式正确弃答，未编造承诺或引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无任何claims，表明未确认配送时效，符合明确无法确认。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "回答未包含任何具体送达承诺或编造信息。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "资料中无配送时效信息，回答以insufficient_evidence且无claims方式正确弃答，未编造承诺或引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

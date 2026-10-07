@@ -1,0 +1,207 @@
+{
+  "question_id": "PG05-2",
+  "size": 256,
+  "question": "这件商品的材质是什么？模拟评价希望使用说明在哪些方面更详细？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅。模拟用户甲：规格标识清楚，准备小份食材前比较方便核对。模拟用户乙：希望补充锅盖清单和更详细的清洁图示。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅材质字段：304不锈钢。涂层字段：无涂层。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E3",
+      "text": "前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+    }
+  ],
+  "context_tokens": 495,
+  "source_count": 4,
+  "retrieval_ms": 7.797700000082841,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该辅食奶锅的材质字段为304不锈钢，涂层字段为无涂层。",
+        "citations": [
+          {
+            "source_id": "E2",
+            "quote": "辅食奶锅材质字段：304不锈钢。涂层字段：无涂层。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价还希望补充锅盖清单和更详细的清洁图示。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "希望补充锅盖清单和更详细的清洁图示。"
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 2110.5655999999726,
+    "usage": {
+      "prompt_tokens": 865,
+      "completion_tokens": 166,
+      "total_tokens": 1031,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 353
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "e45fce5a-d6c7-4592-91be-b635b2926b77"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该辅食奶锅的材质字段为304不锈钢，涂层字段为无涂层。",
+        "citations": [
+          {
+            "source_id": "E2",
+            "quote": "辅食奶锅材质字段：304不锈钢。涂层字段：无涂层。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+          }
+        ]
+      },
+      {
+        "text": "模拟评价还希望补充锅盖清单和更详细的清洁图示。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "希望补充锅盖清单和更详细的清洁图示。"
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 2717.851999999766,
+    "usage": {
+      "prompt_tokens": 1677,
+      "completion_tokens": 239,
+      "total_tokens": 1916,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1421
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "0fdc2cfd-0b44-4368-badc-1ba4d251c2ae"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"304不锈钢\"",
+        "covered": true,
+        "reason": "答案明确说明材质字段为304不锈钢，与要求一致。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": true,
+        "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": true,
+        "reason": "答案使用“模拟评价”表述，且引用来源明确标注为模拟学习资料。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E2明确记载材质字段为304不锈钢、涂层字段为无涂层，引用支持该主张。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "E1明确记载模拟评价样例二希望使用说明更详细，尤其是清洁和收纳步骤。"
+      },
+      {
+        "index": 2,
+        "supported": true,
+        "reason": "E1明确记载模拟用户乙希望补充锅盖清单和更详细的清洁图示。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "答案完整覆盖三个必需点，所有主张均有证据支持，未将模拟资料当作真实品牌承诺，也未引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"304不锈钢\"",
+        "covered": true,
+        "reason": "答案明确说明材质字段为304不锈钢，与要求一致。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": true,
+        "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": true,
+        "reason": "答案使用“模拟评价”表述，且引用来源明确标注为模拟学习资料。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E2明确记载材质字段为304不锈钢、涂层字段为无涂层，引用支持该主张。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "E1明确记载模拟评价样例二希望使用说明更详细，尤其是清洁和收纳步骤。"
+      },
+      {
+        "index": 2,
+        "supported": true,
+        "reason": "E1明确记载模拟用户乙希望补充锅盖清单和更详细的清洁图示。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "答案完整覆盖三个必需点，所有主张均有证据支持，未将模拟资料当作真实品牌承诺，也未引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "提到模拟学习资料和核对规格，但未给出容量600，也未涉及清洁收纳步骤，仅主题相关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论规格询问和价格，未提供容量或清洁收纳步骤信息。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于参数不一致和缺件处理，与容量及清洁收纳步骤无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "关于加热时长和食品类，与问题无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于材质字段未提供，与容量和清洁收纳步骤无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与问题无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "提到使用前查阅说明书确认清洁和保管要求，但未明确清洁和收纳步骤，也未给出容量600。"
+    },
+    {
+      "id": "C7",
+      "grade": 3,
+      "reason": "明确模拟评价希望使用说明更详细，尤其是清洁和收纳步骤，直接支持所需要点。"
+    },
+    {
+      "id": "C8",
+      "grade": 3,
+      "reason": "明确给出规格中volume_ml为600，直接回答容量问题。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2592.1479999997246,
+    "usage": {
+      "prompt_tokens": 1134,
+      "completion_tokens": 261,
+      "total_tokens": 1395,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1006
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "fbed1899-a997-4439-8e7d-d8829a874fde"
+  }
+}

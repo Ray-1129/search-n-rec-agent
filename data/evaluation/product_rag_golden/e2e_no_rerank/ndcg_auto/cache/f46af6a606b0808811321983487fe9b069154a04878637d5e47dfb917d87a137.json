@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "提到价格保存在模拟价格资料中，但未给出具体价格数值，无实质答案证据。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容关于规格、赠品和兼容性，与价格问题无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "内容关于使用流程和检查，未涉及价格。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "介绍商品和选购核对，未提供价格信息。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "内容关于材质和涂层，与价格无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "模拟用户评价，未提及价格。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "直接给出模拟价格183.39元人民币，并说明不代表实时售价，完整回答价格问题。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "内容关于排查和售后，与价格无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "内容关于操作参数和食品指导，与价格无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2526.5890000009676,
+    "usage": {
+      "prompt_tokens": 1112,
+      "completion_tokens": 231,
+      "total_tokens": 1343,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1112
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "f9ef30f9-83e1-4c87-b042-7adc904cfa6e"
+  }
+}

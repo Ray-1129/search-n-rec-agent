@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "讲外观、说明书和操作参数，未提及价格。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "提到价格保存在模拟价格资料中，但未给出具体价格数值。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讲规格核对、清洗和兼容性，与价格无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讲配件通用性，与价格无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "讲评论虚构和清洁收纳，与价格无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "讲参数不一致和缺件处理，与价格无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "讲使用流程和规格核对，与价格无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "介绍商品和选购字段，未提供价格。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "讲退换和操作说明，与价格无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "讲规格和赠品，与价格无关。"
+    },
+    {
+      "id": "C10",
+      "grade": 3,
+      "reason": "直接给出模拟价格215.56元人民币，并说明不代表实时售价。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "模拟用户评价，与价格无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "讲材质字段，与价格无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2835.308999998233,
+    "usage": {
+      "prompt_tokens": 1164,
+      "completion_tokens": 307,
+      "total_tokens": 1471,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1164
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "bd9060eb-05db-4b09-b6b2-051cfd1703d3"
+  }
+}

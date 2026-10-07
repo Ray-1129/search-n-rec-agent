@@ -1,4 +1,7 @@
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
+from pathlib import Path
+from backend.agent_search import router as agent_router
 from backend.product_rag import router as product_rag_router
 from backend.rerank import router as rerank_router
 from backend.query_enhancement import router as enhancement_router
@@ -15,6 +18,7 @@ app = FastAPI(
 )
 
 
+app.include_router(agent_router)
 app.include_router(query_router)
 app.include_router(product_rag_router)
 app.include_router(rerank_router)
@@ -25,7 +29,12 @@ app.include_router(search_router)
 app.include_router(compare_router)
 
 
-@app.get("/")
+@app.get("/", include_in_schema=False)
+def user_page():
+    return FileResponse(Path(__file__).parent / "backend/static/agent.html")
+
+
+@app.get("/api/info")
 def root() -> dict[str, str]:
     return {"name": "search-n-rec-agent", "version": "0.1.0", "docs": "/docs"}
 

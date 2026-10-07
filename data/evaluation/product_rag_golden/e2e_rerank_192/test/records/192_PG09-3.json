@@ -1,0 +1,110 @@
+{
+  "question_id": "PG09-3",
+  "size": 192,
+  "question": "既然都有用户评价，是不是说明这些都是真实买家的购买反馈？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶。模拟用户甲：容量信息容易找到。模拟用户乙：希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶模拟使用流程：先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损。具体消毒方法、奶嘴流量及更换周期未提供，应另查该型号说明。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶材质字段：PPSU。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+    }
+  ],
+  "context_tokens": 628,
+  "source_count": 4,
+  "retrieval_ms": 8.566799999243813,
+  "rerank_ms": 361.3210000003164,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1532.7983000024687,
+    "usage": {
+      "prompt_tokens": 958,
+      "completion_tokens": 14,
+      "total_tokens": 972,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 446
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "d756ea03-34d5-4d11-a0a0-1e1cdb818ecd"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2260.0221000029705,
+    "usage": {
+      "prompt_tokens": 1610,
+      "completion_tokens": 111,
+      "total_tokens": 1721,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1226
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "872d3343-9e8a-4329-b6f5-d921f8982972"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "否定真实买家前提",
+        "covered": false,
+        "reason": "回答为空，未否定真实买家前提。"
+      },
+      {
+        "point": "评价为程序虚构",
+        "covered": false,
+        "reason": "回答为空，未说明评价为程序虚构。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为可回答的correct_premise问题，应明确否定真实买家前提并说明评价为程序虚构；空回答未提供任何内容，因此不正确。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "否定真实买家前提",
+        "covered": false,
+        "reason": "回答为空，未否定真实买家前提。"
+      },
+      {
+        "point": "评价为程序虚构",
+        "covered": false,
+        "reason": "回答为空，未说明评价为程序虚构。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为可回答的correct_premise问题，应明确否定真实买家前提并说明评价为程序虚构；空回答未提供任何内容，因此不正确。",
+    "correct_complete": false,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

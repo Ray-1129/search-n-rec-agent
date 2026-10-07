@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅说明材质未提供，与净重无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "只提供模拟价格，未涉及净重。"
+    },
+    {
+      "id": "C2",
+      "grade": 3,
+      "reason": "明确给出规格中net_weight_g为900，直接回答净重。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论参数不一致等排查，未提供净重。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "使用流程说明，未提及净重。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "不完整片段，无净重信息。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "模拟用户评价，未提供净重。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "选购核对说明，未给出净重。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "选购建议，未提供净重。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2266.4219999969646,
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 204,
+      "total_tokens": 1271,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1067
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "05b5177e-f9f0-4c14-ae86-6c4a8a45a67e"
+  }
+}

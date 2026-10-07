@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "提到核对材质等字段，但未直接回答能否用于所有材质，且内容不完整。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "明确说明不能因为名称含清洗剂就推断可用于所有材质，直接支持纠正前提。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "主题相关但讨论参数不一致、缺件等问题，未涉及材质适用范围。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论加热时长和食品类，与清洗剂材质适用范围无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 2,
+      "reason": "指出材质字段未提供，不能证明兼容性，支持需要核实适用范围。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质适用范围无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确不能因为名称含清洗剂就推断可用于所有材质，并建议查阅说明书核实。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "模拟用户评论，未提供材质适用范围的实质证据。"
+    },
+    {
+      "id": "C8",
+      "grade": 1,
+      "reason": "涉及规格和兼容性咨询，但未直接回答是否所有材质可用。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2652.1526999968046,
+    "usage": {
+      "prompt_tokens": 1121,
+      "completion_tokens": 255,
+      "total_tokens": 1376,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 993
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5c5c8251-525e-446d-ac52-22a206e348f6"
+  }
+}

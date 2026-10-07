@@ -1,0 +1,110 @@
+{
+  "question_id": "PG12-3",
+  "size": 192,
+  "question": "这个价格就是今天实时成交价，对吧？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟价格：105.46元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+    },
+    {
+      "source_id": "E3",
+      "text": "加热时长等具体操作参数，不能自行猜测。食品类请以包装标注和正式指导为准。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂。模拟用户甲：我更关心补充装与瓶装的区别。模拟用户乙：希望明确每次用量，目前资料还不够完整。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    }
+  ],
+  "context_tokens": 386,
+  "source_count": 4,
+  "retrieval_ms": 6.800700000894722,
+  "rerank_ms": 360.3855000001204,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1593.3796000026632,
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 14,
+      "total_tokens": 803,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 405
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "1b942550-5290-4735-a6d4-e1714665a6be"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2473.0743000000075,
+    "usage": {
+      "prompt_tokens": 1442,
+      "completion_tokens": 124,
+      "total_tokens": 1566,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1186
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "509843af-cc42-47e1-8d94-201bcc126a2c"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "纠正前提",
+        "covered": false,
+        "reason": "回答为空，未纠正用户关于实时成交价的前提。"
+      },
+      {
+        "point": "不是，这是模拟价格，不能当作实时成交价。",
+        "covered": false,
+        "reason": "回答未说明这是模拟价格且不能当作实时成交价。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为可回答的纠正前提题，正确行为应明确否定实时成交价并说明是模拟价格；空回答未提供任何纠正信息，因此行为不正确。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "纠正前提",
+        "covered": false,
+        "reason": "回答为空，未纠正用户关于实时成交价的前提。"
+      },
+      {
+        "point": "不是，这是模拟价格，不能当作实时成交价。",
+        "covered": false,
+        "reason": "回答未说明这是模拟价格且不能当作实时成交价。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为可回答的纠正前提题，正确行为应明确否定实时成交价并说明是模拟价格；空回答未提供任何纠正信息，因此行为不正确。",
+    "correct_complete": false,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容关于配件通用性，与价格是否为实时成交价无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容关于清洁收纳及评论虚构声明，未涉及价格性质。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "内容关于奶瓶清洗剂使用流程，与价格问题无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "内容关于外观检查和使用说明，未涉及价格是否为实时成交价。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "内容关于材质字段，与价格问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "内容关于退换和操作说明，未涉及价格性质。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "内容为用户评价样例，未涉及价格是否为实时成交价。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "内容关于使用场景和选购询问，与价格问题无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "内容关于参数不一致和缺件处理，未涉及价格性质。"
+    },
+    {
+      "id": "C9",
+      "grade": 3,
+      "reason": "明确说明模拟价格不代表实时售价，直接纠正前提。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "内容关于商品咨询和字段核对，未涉及价格是否为实时成交价。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "内容关于规格和赠品，与价格问题无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 2,
+      "reason": "提到价格仅保存在模拟价格资料中，不表示当前促销，部分支持价格非实时成交价。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2758.8697000028333,
+    "usage": {
+      "prompt_tokens": 1173,
+      "completion_tokens": 343,
+      "total_tokens": 1516,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1173
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "82831429-90c1-4300-8bd7-25889e11fe17"
+  }
+}

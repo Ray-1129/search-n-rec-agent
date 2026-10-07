@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为模拟排查问答，未涉及容量或评价希望补充的说明方面。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅说明材质字段未提供，与容量和评价诉求无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅提供模拟价格，未回答容量或评价诉求。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到使用前查阅说明书及清洁保管要求，但未给出容量，也未明确评价希望补充清洁和收纳步骤。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确给出规格中volume_ml为400，直接回答容量问题。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "模拟评价样例二明确希望使用说明更详细，尤其是清洁和收纳步骤，直接回答评价诉求。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "内容为模拟商品咨询概述，未提供容量数值，也未涉及评价希望补充清洁和收纳步骤。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2582.920599998033,
+    "usage": {
+      "prompt_tokens": 1109,
+      "completion_tokens": 216,
+      "total_tokens": 1325,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 597
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "4b6cab38-2d70-4f41-a80e-7147e641df65"
+  }
+}

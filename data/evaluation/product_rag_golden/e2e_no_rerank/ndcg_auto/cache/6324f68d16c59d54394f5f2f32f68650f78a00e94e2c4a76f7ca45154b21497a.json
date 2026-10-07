@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅泛泛说明不能猜测，未涉及赠品问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "明确回答资料未记载赠品，不应自行承诺，直接支持无法确认且不编造承诺。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论材质属性，与赠品无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "用户评价和关注点，未提及赠品。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "排查参数不一致、缺件破损等，与赠品无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "选购核对字段，未涉及赠品。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "提及询问是否含配件，但未回答赠品问题。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "价格信息，与赠品无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "使用流程，未涉及赠品。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2274.3435999982466,
+    "usage": {
+      "prompt_tokens": 1110,
+      "completion_tokens": 220,
+      "total_tokens": 1330,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 982
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "3ee12f49-d299-4dd9-9609-1596dde3d6bb"
+  }
+}

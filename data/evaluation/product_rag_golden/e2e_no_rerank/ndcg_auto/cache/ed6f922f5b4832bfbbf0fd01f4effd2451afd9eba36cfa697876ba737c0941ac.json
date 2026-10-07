@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "与用户评价是否真实买家无关，未提供任何相关证据。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论消毒、规格和价格等，未涉及评价真实性或虚构性。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "标注为模拟资料，但未直接说明用户评价为虚构或无真实买家。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "标注为模拟学习资料，但未涉及用户评价的真实性或虚构性。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "仅涉及模拟价格，与用户评价真实性无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "明确说明评论为程序虚构，无真实买家、订单或购买验证，直接回答并支持否定前提。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "讨论参数不一致和售后排查，未涉及评价真实性。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "涉及规格和兼容性咨询，与用户评价真实性无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "涉及使用流程和消毒等，未涉及评价真实性。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2588.2357000009506,
+    "usage": {
+      "prompt_tokens": 1125,
+      "completion_tokens": 247,
+      "total_tokens": 1372,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1125
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "0c8a116a-0770-4c7c-a579-1378e5c089fb"
+  }
+}

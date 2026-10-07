@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与配件通用性问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 2,
+      "reason": "提到不同学习型号不可混用参数，并建议另查该型号说明，支持不能确认通用，但未直接回答配件通用问题。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "仅说明材质字段，未涉及配件与其他型号是否通用。"
+    },
+    {
+      "id": "C3",
+      "grade": 2,
+      "reason": "包含用户不能确定与其他奶嘴是否通用的模拟评价，可作为不能确认的间接证据。"
+    },
+    {
+      "id": "C4",
+      "grade": 2,
+      "reason": "强调没有操作说明应补充该型号正式说明书，不根据相似产品推断，支持不能确认通用。"
+    },
+    {
+      "id": "C5",
+      "grade": 2,
+      "reason": "要求查阅该型号正式说明书，不能自行猜测，支持不能确认与其他型号通用。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "直接回答暂无该型号兼容性证据，需要补充说明书，完整支持所需纠正和结论。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2982.8951000017696,
+    "usage": {
+      "prompt_tokens": 1093,
+      "completion_tokens": 222,
+      "total_tokens": 1315,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 965
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "f8f2b975-e4fb-4677-9f32-b0ca772cb208"
+  }
+}

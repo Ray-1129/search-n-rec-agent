@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容涉及产品使用与操作参数，与配送时效问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与配送时效无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论商品记录与价格，与配送时效无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "涉及产品规格与使用，与配送时效无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于配件兼容性，与配送时效无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "关于评论与清洁收纳，与配送时效无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "关于参数不一致与缺件处理，与配送时效无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "关于规格与赠品，与配送时效无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "关于使用流程与检查，与配送时效无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "关于产品选购与模拟咨询，与配送时效无关。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "关于退换与操作说明，与配送时效无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "模拟用户评价，与配送时效无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "关于材质属性，与配送时效无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2844.2782999991323,
+    "usage": {
+      "prompt_tokens": 1167,
+      "completion_tokens": 305,
+      "total_tokens": 1472,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1167
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "0dfc9d49-1ab9-4bdb-ad90-4fcd31e90e58"
+  }
+}

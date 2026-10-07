@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "直接给出模拟价格189.38元人民币，并说明不代表实时售价。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "仅提及价格保存在模拟资料中，未给出具体价格。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "未提及价格，与问题无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2479.881299997942,
+    "usage": {
+      "prompt_tokens": 1164,
+      "completion_tokens": 278,
+      "total_tokens": 1442,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1164
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "df103c82-33ba-4a1c-b073-a248b683ef8f"
+  }
+}

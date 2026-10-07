@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "提到价格保存在模拟价格资料中，但没有给出具体价格数值，未直接回答价格问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容为商品学习资料和选购清洗说明，未涉及价格信息。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "内容为使用流程和清洗说明，未涉及价格信息。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "内容为规格和赠品咨询，未涉及价格信息。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "内容为模拟用户评价，未涉及价格信息。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "直接给出模拟价格为215.56元人民币，并说明不代表实时售价，完整回答价格问题。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "内容为模拟排查问答，未涉及价格信息。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "内容为操作参数说明，未涉及价格信息。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "内容为材质字段说明，未涉及价格信息。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2189.9331000022357,
+    "usage": {
+      "prompt_tokens": 1116,
+      "completion_tokens": 239,
+      "total_tokens": 1355,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 988
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "d2525170-024e-42aa-95f3-31dbae10f667"
+  }
+}

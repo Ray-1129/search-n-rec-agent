@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为模拟排查问答，未提及容量（毫升）信息。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅说明选购核对字段和未提供信息，未给出容量数值。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论材质字段未提供，与容量无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "仅提供模拟价格，未涉及容量。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "描述使用流程，未提供容量数值。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "模拟用户评论，未包含容量信息。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确给出规格中volume_ml为600，直接回答容量问题。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "仅说明返回当前商品记录和价格资料，未提供容量。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2251.6739000020607,
+    "usage": {
+      "prompt_tokens": 1094,
+      "completion_tokens": 196,
+      "total_tokens": 1290,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 966
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "3ecd3428-fd59-4968-8ca9-70430ca250dd"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅说明材质字段和未提供性质应回答无法确认，未涉及赠品问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提及价格记录和促销，与赠品无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到未提供认证售后等，但未涉及赠品，仅泛泛相关。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "直接回答资料未记载赠品，不应自行承诺，完全支持所需答案。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "讨论使用流程和操作参数，未涉及赠品。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "模拟用户评价，未涉及赠品。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅模拟价格，与赠品无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "排查缺件破损等，未涉及赠品。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2671.3225999992574,
+    "usage": {
+      "prompt_tokens": 1103,
+      "completion_tokens": 208,
+      "total_tokens": 1311,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 975
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "23181848-57bf-4030-b8b4-fd06d16d0587"
+  }
+}

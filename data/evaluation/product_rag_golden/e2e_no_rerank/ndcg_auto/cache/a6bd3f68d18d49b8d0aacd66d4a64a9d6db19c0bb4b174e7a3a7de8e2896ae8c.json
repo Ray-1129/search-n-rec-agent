@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "仅介绍模拟商品和选购字段，未涉及名称与消毒作用的推断问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "明确说明不能因名称含清洗剂就推断具有消毒作用，直接支持纠正前提。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论配件通用性，与消毒作用无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论清洁收纳和评论虚构性，未涉及消毒推断。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确说明不能因名称含清洗剂就推断具有消毒作用，直接回答核心问题。"
+    },
+    {
+      "id": "C5",
+      "grade": 1,
+      "reason": "提到不能猜测操作参数，但未涉及名称与消毒作用的推断。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "说明材质字段未提供，不能证明特定性质，但未直接涉及消毒作用。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与问题无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "讨论退换和操作说明，与消毒作用无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 1,
+      "reason": "模拟用户关注补充装和用量，未涉及消毒作用推断。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "讨论商品记录和价格，与问题无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "讨论参数不一致和缺件处理，与消毒作用无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 1,
+      "reason": "提供规格信息，未涉及名称与消毒作用的推断。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2677.5129999987257,
+    "usage": {
+      "prompt_tokens": 1180,
+      "completion_tokens": 342,
+      "total_tokens": 1522,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1180
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "f1b3a27e-76ba-4f23-8bee-34ebb63b0374"
+  }
+}

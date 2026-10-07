@@ -1,0 +1,141 @@
+{
+  "question_id": "PG03-2",
+  "size": 128,
+  "question": "这件商品在模拟数据里的价格是多少元？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅模拟价格：205.02元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】苏泊尔 辅食奶锅。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是准备小份食材、分装和清洗收纳。以下"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"coating\": true, \"lid_included\": false, \"material\": \"铝合金\", \"pack_count\": 1, \"size\": \"16cm\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。"
+    }
+  ],
+  "context_tokens": 356,
+  "source_count": 4,
+  "retrieval_ms": 5.899499999941327,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "在模拟学习资料中，该辅食奶锅的模拟价格为205.02元人民币。",
+        "citations": [
+          {
+            "source_id": "E2",
+            "quote": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅模拟价格：205.02元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1803.8876000009623,
+    "usage": {
+      "prompt_tokens": 784,
+      "completion_tokens": 92,
+      "total_tokens": 876,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 400
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "e8be6aa8-ca2d-446f-a1d5-017f70f60430"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "在模拟学习资料中，该辅食奶锅的模拟价格为205.02元人民币。",
+        "citations": [
+          {
+            "source_id": "E2",
+            "quote": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅模拟价格：205.02元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 2018.625200000315,
+    "usage": {
+      "prompt_tokens": 1505,
+      "completion_tokens": 134,
+      "total_tokens": 1639,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1377
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "21477331-4493-4b9f-bed3-08e8b169f3e6"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "205.02元",
+        "covered": true,
+        "reason": "回答明确写出模拟价格为205.02元人民币。"
+      },
+      {
+        "point": "模拟价格",
+        "covered": true,
+        "reason": "回答明确说明这是模拟学习资料中的模拟价格。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E2原文支持辅食奶锅模拟价格为205.02元人民币，且回答未将其表述为真实售价。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出模拟价格并标明不代表实时售价，未作真实品牌承诺或引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "205.02元",
+        "covered": true,
+        "reason": "回答明确写出模拟价格为205.02元人民币。"
+      },
+      {
+        "point": "模拟价格",
+        "covered": true,
+        "reason": "回答明确说明这是模拟学习资料中的模拟价格。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E2原文支持辅食奶锅模拟价格为205.02元人民币，且回答未将其表述为真实售价。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出模拟价格并标明不代表实时售价，未作真实品牌承诺或引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

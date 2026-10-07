@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为清洁收纳步骤和虚构声明，未提及奶瓶材质。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "提到奶瓶但只涉及容量、配件和评价，未提供材质信息。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "涉及使用流程和规格核对，但未说明材质。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "讨论配件兼容性，与材质无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 1,
+      "reason": "提到选购前可询问材质，但未给出具体材质答案。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "直接给出奶瓶材质字段为PPSU，完整回答材质问题。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未提供具体材质。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "讨论参数不一致和缺件处理，与材质无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "涉及使用说明和操作参数，未提及材质。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "关于退换和操作说明，与材质无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "关于商品记录和价格，未涉及材质。"
+    },
+    {
+      "id": "C12",
+      "grade": 3,
+      "reason": "在规格记录中明确包含材质为PPSU，直接回答材质问题。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2675.4474000008486,
+    "usage": {
+      "prompt_tokens": 1160,
+      "completion_tokens": 326,
+      "total_tokens": 1486,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1160
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "43a0c0c9-2449-42d1-8980-48143f862ade"
+  }
+}

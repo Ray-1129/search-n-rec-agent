@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为排查流程，未提及容量毫升数。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论材质字段，与容量无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅提供价格，未涉及容量。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "使用流程说明，未给出容量数值。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于价格记录，与容量无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "明确给出规格中 volume_ml 为 400，直接回答容量。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "用户评论样例，未提供容量信息。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "选购提示，未提及容量毫升数。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2466.9453000024077,
+    "usage": {
+      "prompt_tokens": 1096,
+      "completion_tokens": 179,
+      "total_tokens": 1275,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 968
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "e6ee96fa-b4f2-4864-9bde-8dafd9150e93"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "未提及赠品，与问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论材质字段，未涉及赠品。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "未提及赠品信息。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论参数不一致和缺件，未涉及赠品。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "仅提供价格，与赠品无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "用户评价，未提及赠品。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "直接回答资料未记载赠品，不应自行承诺，完全支持所需修正。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2102.5558000001183,
+    "usage": {
+      "prompt_tokens": 1052,
+      "completion_tokens": 159,
+      "total_tokens": 1211,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 796
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5d70dbd5-6b6f-42e8-ac44-c5045f05311d"
+  }
+}

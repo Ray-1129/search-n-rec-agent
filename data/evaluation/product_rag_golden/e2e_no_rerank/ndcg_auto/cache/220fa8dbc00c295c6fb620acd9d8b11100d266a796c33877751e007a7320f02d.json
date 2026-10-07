@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为奶瓶清洗剂参数不一致等模拟排查，与价格是否为实时成交价无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 2,
+      "reason": "提到价格仅保存在单独的模拟价格资料中，不表示当前促销，间接支持价格不是实时成交价，但未直接纠正前提。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论材质字段未提供，与价格问题无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论使用流程和操作参数，与价格是否为实时成交价无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "模拟用户评论，与价格问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "明确说明模拟价格105.46元，不代表实时售价、优惠或库存，直接支持纠正前提。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "讨论规格、赠品和兼容性，与价格问题无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2245.857400001114,
+    "usage": {
+      "prompt_tokens": 1097,
+      "completion_tokens": 209,
+      "total_tokens": 1306,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 713
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "ba6364a2-22c6-4fe9-8e75-8232831d93e1"
+  }
+}

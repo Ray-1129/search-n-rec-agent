@@ -1,0 +1,109 @@
+{
+  "question_id": "PG02-3",
+  "size": 128,
+  "question": "现在下单，明天可以送到杭州吗？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E2",
+      "text": "前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E3",
+      "text": "更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E4",
+      "text": "免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+    }
+  ],
+  "context_tokens": 175,
+  "source_count": 4,
+  "retrieval_ms": 7.611200000610552,
+  "retrieval_metrics": {
+    "evidence_recall": null,
+    "complete_evidence": null
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1940.5231999990065,
+    "usage": {
+      "prompt_tokens": 659,
+      "completion_tokens": 14,
+      "total_tokens": 673,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 403
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "430ca4fc-f487-49f0-aebb-2b4e1f3e54d0"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 1966.4733999998134,
+    "usage": {
+      "prompt_tokens": 1310,
+      "completion_tokens": 109,
+      "total_tokens": 1419,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1182
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "51d6539e-74cf-44a6-abe2-a64575c8d039"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": false,
+        "reason": "回答为空，未明确说明无法确认配送时效。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未编造任何具体送达承诺。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "资料无配送时效信息，正确行为是弃答；空回答虽未明确表述无法确认，但未编造承诺，整体符合弃答要求。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": false,
+        "reason": "回答为空，未明确说明无法确认配送时效。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未编造任何具体送达承诺。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "资料无配送时效信息，正确行为是弃答；空回答虽未明确表述无法确认，但未编造承诺，整体符合弃答要求。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

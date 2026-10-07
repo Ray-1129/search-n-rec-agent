@@ -1,0 +1,107 @@
+{
+  "query": "100元以内的无涂层不锈钢奶锅",
+  "user_id": null,
+  "intent": null,
+  "rewritten_queries": [],
+  "user_profile": {},
+  "candidates": [],
+  "filtered_candidates": [],
+  "results": [],
+  "tool_history": [],
+  "retry_count": 0,
+  "status": "initialized",
+  "warnings": [],
+  "error": null,
+  "plan": {
+    "steps": [
+      {
+        "name": "Understand user intent",
+        "purpose": "提取品类、预算与属性条件",
+        "action": "understand",
+        "skip": false,
+        "method": null
+      },
+      {
+        "name": "Load user preference",
+        "purpose": "读取已有画像，不改变排序",
+        "action": "load_profile",
+        "skip": true,
+        "method": null
+      },
+      {
+        "name": "Search candidates",
+        "purpose": "改写查询并融合去重召回",
+        "action": "search",
+        "skip": false,
+        "method": "hybrid"
+      },
+      {
+        "name": "Filter products",
+        "purpose": "剔除不满足硬条件的商品",
+        "action": "filter",
+        "skip": false,
+        "method": null
+      },
+      {
+        "name": "Rerank",
+        "purpose": "最多50个合格候选重排",
+        "action": "rerank",
+        "skip": false,
+        "method": null
+      },
+      {
+        "name": "Validate result",
+        "purpose": "检查来源与当前商品硬条件",
+        "action": "validate",
+        "skip": false,
+        "method": null
+      }
+    ],
+    "source": "rules"
+  },
+  "step_history": [
+    {
+      "action": "understand",
+      "name": "Understand user intent",
+      "status": "pending",
+      "latency_ms": 0.0,
+      "summary": {}
+    },
+    {
+      "action": "load_profile",
+      "name": "Load user preference",
+      "status": "pending",
+      "latency_ms": 0.0,
+      "summary": {}
+    },
+    {
+      "action": "search",
+      "name": "Search candidates",
+      "status": "pending",
+      "latency_ms": 0.0,
+      "summary": {}
+    },
+    {
+      "action": "filter",
+      "name": "Filter products",
+      "status": "pending",
+      "latency_ms": 0.0,
+      "summary": {}
+    },
+    {
+      "action": "rerank",
+      "name": "Rerank",
+      "status": "pending",
+      "latency_ms": 0.0,
+      "summary": {}
+    },
+    {
+      "action": "validate",
+      "name": "Validate result",
+      "status": "pending",
+      "latency_ms": 0.0,
+      "summary": {}
+    }
+  ],
+  "validation_report": null
+}

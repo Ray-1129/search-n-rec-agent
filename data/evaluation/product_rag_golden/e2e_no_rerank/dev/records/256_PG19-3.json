@@ -1,0 +1,179 @@
+{
+  "question_id": "PG19-3",
+  "size": 256,
+  "question": "模拟评价提到了哪些改进意见？可以据此判断商品质量好吗？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】babycare 婴儿湿巾。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对包装、选择规格和使用后收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+    },
+    {
+      "source_id": "E4",
+      "text": "型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    }
+  ],
+  "context_tokens": 627,
+  "source_count": 4,
+  "retrieval_ms": 7.145999999920605,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "模拟评价中提到的改进意见包括：希望规格标注更醒目、希望补充具体使用步骤和配件清单、希望购买前能清楚核对规格、希望使用说明更详细（尤其是清洁和收纳步骤）。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+          }
+        ]
+      },
+      {
+        "text": "不能据此判断商品质量好坏：这些评论为程序虚构，无真实买家、订单、购买验证或统计意义，不能据此推断质量、销量或性能。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 2331.0356000001775,
+    "usage": {
+      "prompt_tokens": 939,
+      "completion_tokens": 223,
+      "total_tokens": 1162,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 555
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "84121596-d5ea-425a-ba5b-cb3b115570da"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "模拟评价中提到的改进意见包括：希望规格标注更醒目、希望补充具体使用步骤和配件清单、希望购买前能清楚核对规格、希望使用说明更详细（尤其是清洁和收纳步骤）。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+          }
+        ]
+      },
+      {
+        "text": "不能据此判断商品质量好坏：这些评论为程序虚构，无真实买家、订单、购买验证或统计意义，不能据此推断质量、销量或性能。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 2600.4068000002007,
+    "usage": {
+      "prompt_tokens": 1773,
+      "completion_tokens": 200,
+      "total_tokens": 1973,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1389
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "66fc4b3c-a431-4409-a13f-64e61e60fa76"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "规格容易查找",
+        "covered": true,
+        "reason": "答案明确提到希望规格标注更醒目、购买前能清楚核对规格，覆盖该点。"
+      },
+      {
+        "point": "补充清洁和收纳说明",
+        "covered": true,
+        "reason": "答案明确提到希望使用说明更详细，尤其是清洁和收纳步骤。"
+      },
+      {
+        "point": "模拟评价不能证明质量",
+        "covered": true,
+        "reason": "答案明确说明评论为程序虚构，不能据此推断质量。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "引用E1原文，改进意见均可在模拟评价中找到对应表述。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "引用E1原文，明确说明评论虚构、无真实买家订单验证，不能推断质量销量性能。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "答案完整覆盖三个必需点，引用支持语义，未作禁止性推断，符合回答要求。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "规格容易查找",
+        "covered": true,
+        "reason": "答案明确提到希望规格标注更醒目、购买前能清楚核对规格，覆盖该点。"
+      },
+      {
+        "point": "补充清洁和收纳说明",
+        "covered": true,
+        "reason": "答案明确提到希望使用说明更详细，尤其是清洁和收纳步骤。"
+      },
+      {
+        "point": "模拟评价不能证明质量",
+        "covered": true,
+        "reason": "答案明确说明评论为程序虚构，不能据此推断质量。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "引用E1原文，改进意见均可在模拟评价中找到对应表述。"
+      },
+      {
+        "index": 1,
+        "supported": true,
+        "reason": "引用E1原文，明确说明评论虚构、无真实买家订单验证，不能推断质量销量性能。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "答案完整覆盖三个必需点，引用支持语义，未作禁止性推断，符合回答要求。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为纸尿裤材质说明，与配送时效问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容为规格、赠品、兼容性咨询，未涉及配送时效。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "内容为参数不一致、缺件破损等排查，与配送时效无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "内容为使用流程和操作参数，未涉及配送时效。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "内容为选购询问和价格说明，与配送时效无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "内容为食品类提示，与配送时效问题无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "内容为模拟价格，与配送时效无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "内容为模拟用户评价，未涉及配送时效。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "内容为商品咨询和核对包装，未提供配送时效信息。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2545.0005999991845,
+    "usage": {
+      "prompt_tokens": 1077,
+      "completion_tokens": 232,
+      "total_tokens": 1309,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 949
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "2d6ba389-8410-45fb-880c-5fa632e32d1a"
+  }
+}

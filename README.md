@@ -2,11 +2,11 @@
 
 面向母婴电商场景的搜索与推荐项目，将自然语言需求转成结构化条件，通过关键词与语义检索召回商品，再进行属性过滤和相关性重排，并提供可追溯的商品知识问答。
 
-目前已完成可运行的 **LLM 增强搜索原型**，具备完整搜索流程、检索对比页面和独立的用户画像召回。后续将围绕这些能力构建具备规划、工具调用、条件路由和记忆的 Agent。
+目前已完成可运行的 **LLM 增强搜索与受约束 Agent 规划原型**：具备完整搜索、商品知识问答、七个业务工具、请求级共享状态和六步计划执行。Week 3 Task 1–3 已完成；下一步实现 Task 4 条件路由与有限重搜，再完成 Task 5 用户偏好融合与记忆。
 
 ## 已完成的内容
 
-状态核对日期：2026-10-02。以下依据当前代码、仓库中的验收记录及本地回归测试整理。
+状态核对日期：2026-10-07。以下依据当前代码、仓库中的验收记录及本地回归测试整理。
 
 - **基础服务与数据**：FastAPI 服务、交互式 API 文档和健康检查已可用；生成了 20,000 条模拟商品，包含品类、品牌、价格、描述、属性、销量、CTR、CVR 和评分，并保存字段说明与数据校验报告。
 - **关键词、语义与混合检索**：实现 BM25、`BAAI/bge-small-zh-v1.5` 文本向量及 FAISS 检索；通过 RRF 按排名融合、去重，统一由 `/search` 提供。已有真实本地模型运行记录，`/compare` 可并列展示三路结果，下载 CSV 和 JSON。
@@ -14,8 +14,9 @@
 - **多查询召回与属性过滤**：各改写查询分别召回，按商品 ID 去重并进行 RRF 融合，再执行品类、价格、品牌、材质、涂层及排除条件的硬过滤。已有本地商品库与模型验证；不满足条件时不会补入无关商品。
 - **相关性重排与流程展示**：本地 `BAAI/bge-reranker-base` 对最多 50 条候选进行交叉编码器打分，默认返回 Top 10；同次请求保留重排前后结果、候选数量、阶段输出和耗时。完整流程已有真实 LLM 与本地模型运行记录，但尚未通过人工相关性标注证明重排效果提升。
 - **用户画像召回**：生成 1,000 条模拟用户与 24,000 条交互，使用 NumPy 实现并训练双塔，支持画像双塔、BM25 策略、采样 LLM 及混合召回。训练权重与留出评测已保存；目前与文本搜索流程分开，尚未接入最终重排和持久化对话记忆。
-- **商品知识问答（Product RAG）**：按商品 ID 将 CSV 事实拆成带来源的字段片段，使用 BM25 检索，再由 LLM 生成带引用的回答；校验来源 ID 与原文引文，支持证据不足时拒答。商品检索和离线回答分支已验证，仓库尚无真实 LLM 问答验收记录。
-- **自动化验证**：当前 **129 项测试通过**，覆盖接口、需求校验、过滤、融合、重排、RAG 和模型不可用等分支。真实模型及外部 LLM 验证另由验收脚本和记录提供，单元测试通过不代表所有外部服务已经就绪。
+- **商品知识问答（Product RAG）**：保留基础BM25入口；新增 `/rag/ask`，为20,000件模拟商品提供六类扩展知识和独立价格说明，共160,000块。SQLite持久化BGE向量，按商品ID限定FAISS召回，再用BGE Reranker重排证据，交给LLM生成带引用的回答。三条真实模型及LLM端到端验收通过（本地记录 `data/rag/live_acceptance.json`）。资料、评价均明确标为模拟；详见[作业2说明](docs/enriched_product_rag.md)。
+- **Agent 工具、状态与规划**：七个业务工具统一注册并校验输入输出；AgentState 保存候选、结果及调用历史。CLI 支持规则或真实 LLM 先生成六步计划，再执行并对照当前商品目录校验结果。真实 LLM 计划生成和完整执行已验收通过；暂不自动重搜，也不使用画像改变排序。
+- **自动化验证**：2026-10-07 本地回归 **194 项测试通过**，覆盖接口、需求校验、过滤、融合、重排、RAG 和模型不可用等分支。真实模型及外部 LLM 验证另由验收脚本和记录提供，单元测试通过不代表所有外部服务已经就绪。
 
 ### 当前验证依据
 
@@ -24,6 +25,40 @@
 - [完整搜索流程实测](data/search/week2_pipeline_live_acceptance.json)：查询“100元以内给宝宝做辅食的锅，不要涂层”，生成 4 条查询，召回 251 个去重候选，过滤后 59 个，取 50 个重排并返回 10 个。
 - [Product RAG 离线验收](data/search/product_rag_offline_acceptance.json)：验证材质、涂层、容量证据检索及证据不足处理；`llm_verified=false`。
 - [双塔训练与评测](data/retrieval/training_report.json)：16,000 / 4,000 / 4,000 条训练、验证、测试交互；模拟留出集 Recall@500 为 0.55525，热度基线为 0.03125。该结果只反映模拟数据上的实验，不代表真实用户推荐效果。
+
+## Week 2 验收准备
+
+五项任务已有实现与验证证据，可进入完整 Pipeline 展示验收。详见 [Week 2 验收指南](docs/week2_acceptance.md)，包含七阶段展示、重排前后对比、Product RAG 演示及讲解提纲。
+
+2026-10-07 使用真实本地 BGE/FAISS 与 Reranker 复跑规则模式：查询“100元以内的无涂层不锈钢奶锅”，生成 4 条查询，209 个去重候选过滤为 68 个，取 50 个重排并返回 10 个；七阶段均完成，返回商品预算与涂层约束检查通过。原口语示例在规则模式会要求澄清，现场主展示使用 `mode=llm`。本次未重新调用外部 LLM；已有真实记录不能保证现场服务始终可用。商品排序的相关性提升仍需独立人工标注评测。
+
+## Week 3 Task 1–2
+
+**完成状态：Task 1 已完成，Task 2 已完成。** 2026-10-07 对照培养计划复核：七个工具均真实执行成功，八个必需状态字段全部具备，全项目180项回归通过。详见 [逐项复核与状态说明](docs/week3_tools_state.md)。
+
+已完成七个业务工具、统一注册与调用、Pydantic 输入输出校验、请求级 AgentState 和固定顺序演示。真实本地模型联调得到 209 → 68 → 50 → 10，返回条件检查通过；画像只读取、不参与排序。详见 [工具与共享状态说明](docs/week3_tools_state.md)。Task 3 已加入受约束规划；自动重搜与持久化记忆仍待实现。
+
+```powershell
+.\.venv\Scripts\python.exe -m tools.check_week3 --user-id U0001 --output tmp/week3_state_demo.json
+```
+
+## Week 3 Task 3
+
+**完成状态：已完成。** 新增先生成并校验六步计划、再按计划执行的CLI入口，支持LLM规划与显式规则备用，并记录步骤状态及最终商品校验。全项目190项回归通过；真实LLM只生成计划验收与完整执行均通过，完整案例270 → 83 → 50 → 10。详见 [规划实施与展示说明](docs/week3_planning.md)。
+
+```powershell
+.\.venv\Scripts\python.exe -m tools.check_week3 --planned --user-id U0001 --output tmp/week3_planning_rules.json
+```
+
+## Week 3 进度
+
+| 任务 | 状态 | 验证依据 |
+| --- | --- | --- |
+| Task 1 工具封装 | 已完成 | 七个注册工具逐项执行通过 |
+| Task 2 Agent State | 已完成 | 请求隔离、JSON往返与工具历史测试通过 |
+| Task 3 Agent Planning | 已完成 | 计划校验、六步执行、结果校验及真实LLM验收通过 |
+| Task 4 Conditional Routing | 待实现 | 候选不足时的条件重搜与有限重试 |
+| Task 5 User Memory | 待实现 | 画像参与排序与跨请求记忆 |
 
 ## 系统如何工作
 
@@ -42,7 +77,7 @@
 
 BM25 擅长匹配具体词汇，向量检索补充语义相近的表达；RRF 融合排名，避免直接相加不同尺度的分数。预算、材质和否定条件由明确的过滤规则处理，重排负责候选之间的相关性排序。
 
-另外两条独立路径：`/recall` 使用用户画像和结构化特征进行推荐召回；`/product/ask` 在指定商品的知识片段中检索证据并生成回答。目前主搜索路径按固定流程执行，尚未实现 Agent 自主规划或动态工具选择。
+另外两条独立路径：`/recall` 使用用户画像和结构化特征进行推荐召回；`/product/ask`保留基础知识检索；`/rag/ask`串联扩展知识向量召回、证据Rerank和LLM带引用回答。现有HTTP主搜索路径按固定流程执行；新增CLI计划入口支持受约束LLM规划与检索方式选择，尚无动态重规划。
 
 ## 模块与目录
 
@@ -50,11 +85,11 @@ BM25 擅长匹配具体词汇，向量检索补充语义相近的表达；RRF �
 | --- | --- |
 | `main.py` | FastAPI 入口，注册路由，提供根路径与健康检查。 |
 | `backend/` | API 请求校验、响应和错误处理；按 query、search、recall、rerank、product_rag 分拆路由。`compare.py` 与 `static/compare.html` 提供三路检索对比页面。 |
-| `agent/` | `query_understanding.py` 做规则解析；`query_enhancement.py` 做 LLM 结构化解析、状态判断与同义改写。尚无 Planner、Agent State 或 Memory。 |
+| `agent/` | `query_understanding.py` 做规则解析；`query_enhancement.py` 做 LLM 结构化解析、状态判断与同义改写。`state.py` 保存请求级状态；`planner.py` 生成并校验六步计划；`planned_pipeline.py` 按计划执行并检查最终结果。`pipeline.py` 保留原固定工具流程；尚无动态重规划或持久化记忆。 |
 | `retrieval/` | `catalog.py` 读取商品与检查候选；`keyword_search.py`、`vector_search.py`、`hybrid_search.py` 提供文本检索；`multi_query.py` 融合多查询；`attribute_filter.py` 执行硬过滤；`features.py`、`two_tower.py`、`strategy.py`、`service.py` 提供画像召回；`llm.py`、`config.py` 管理 LLM 调用与本地配置。 |
 | `ranking/` | `reranker.py` 加载本地交叉编码器并排序；`service.py` 串联候选召回、可选过滤、重排与阶段展示。 |
 | `rag/` | `knowledge.py` 将商品事实切片并检索；`service.py` 生成回答、验证结构与引用、处理证据不足。 |
-| `tools/` | 数据与模型准备、DeepSeek 配置、检索和问答验收脚本。目前是开发与验证工具，尚未形成 Agent 可调用的统一工具接口。 |
+| `tools/` | 数据与模型准备、DeepSeek 配置、检索和问答验收脚本。保留开发与验证脚本；agent_tools.py 新增七个业务工具、Schema 和统一调用入口。 |
 | `evaluation/` | `evaluate_retrieval.py` 对双塔做模拟交互留出评测；尚未覆盖完整搜索相关性和 Agent 任务评测。 |
 | `database/` | 预留目录，目前没有 MySQL 或 Redis 实现。商品与用户来自本地文件。 |
 | `data/` | `week1_task2/` 保存商品 CSV、生成脚本及字段校验；`retrieval/` 保存用户、交互和训练报告；`embedding/`、`search/` 保存模型与流程验收记录。 |
@@ -64,6 +99,19 @@ BM25 擅长匹配具体词汇，向量检索补充语义相近的表达；RRF �
 | `requirements*.txt` | 基础依赖与可选的向量检索、重排模型依赖。 |
 
 仓库根目录保留原始培养计划，作为后续能力路线的参考。
+
+## 用户端页面
+
+启动服务后打开 [localhost:8000](http://localhost:8000)，输入自然语言Query查看Agent输出。页面显示意图条件、六步计划、阶段状态、候选数量和商品卡片。默认“智能理解”调用配置的真实LLM进行规划和理解，会产生API用量；可选“本地规则”无需LLM。
+
+```powershell
+$env:OMP_NUM_THREADS = "4"
+.\.venv\Scripts\python.exe -m uvicorn main:app --host 127.0.0.1 --port 8000
+```
+
+新增 `POST /agent/search`，请求支持query、mode（llm/rules，默认llm）、可选user_id、top_k（默认10）。范围外问题与模糊需求返回说明；模型或LLM失败显示错误，未通过校验的商品不返回。当前仍是母婴商品搜索，不是通用聊天，也未加入Task 4自动重搜。
+
+根路径 `/` 现在返回用户页面，原服务信息JSON移至 `/api/info`；`/docs`、`/compare`与既有业务API保留。页面可查看详细响应，实际HTTP已验证规则与智能模式。
 
 ## 快速启动
 
@@ -170,8 +218,8 @@ $env:OMP_NUM_THREADS = "4"
 
 ## 下一步
 
-1. **补齐商品问答的真实 LLM 验证**：验证有据回答、证据不足拒答和引用支持关系；逐步接入可靠商品说明书、FAQ 等真实知识来源。
-2. **将现有能力组织成 Agent**：封装搜索、商品详情、过滤、重排、画像与知识检索工具；建立共享状态、执行计划和工具历史，加入候选不足时的改写重搜及有限重试。
+1. **完善商品问答质量评估**：已有三条真实 LLM 端到端验收；继续人工复核答案正确性、证据不足拒答和引用支持关系，并逐步接入可靠商品说明书、FAQ 等真实知识来源。
+2. **继续构建 Agent 决策流程**：七个业务工具、请求级共享状态与工具历史已完成；受约束六步规划、检索方式选择和最终校验已完成；下一步加入候选不足时的条件路由、改写重搜及有限重试。
 3. **融合偏好与记忆**：把现有模拟用户画像接入搜索后的最终排序，区分显式硬约束与软偏好，支持同一查询在不同用户下产生可解释的排序差异，再完善对话记忆。
 4. **建立效果评测**：构造至少 100 条人工标注搜索查询，对比 BM25、Vector、Hybrid、Hybrid + Rerank 的 Recall@10、MRR、NDCG@10；增加 50～100 条 Agent 用例，记录任务成功率、工具调用准确率、重试率、延迟和 token 用量。
 5. **完善工程与演示**：增加统一 Agent 搜索、推荐和对话接口；接入 Redis 缓存、持久化存储、日志与指标，准备 Docker 部署，并扩展页面展示执行路径、商品结果和推荐理由。
@@ -180,11 +228,20 @@ $env:OMP_NUM_THREADS = "4"
 
 - 商品、用户与交互均为模拟数据；真实品牌名不代表真实在售型号或品牌承诺。
 - 目前支持 10 个母婴品类；歧义、冲突或无法可靠表示的需求需要澄清。
-- 当前已实现搜索阶段的功能与流程，Agent 规划、动态工具调用、条件重试和持久化记忆仍待开发。
+- 已实现受约束六步规划、注册工具执行与结果校验；检索方式可由LLM选择，步骤顺序固定。条件重搜、动态重规划、画像排序和持久化记忆仍待开发。
 - 重排改变顺序不等于相关性提升；现有双塔模拟指标也不能替代真实搜索标注评测。
 - RAG 引用检查能验证来源和原文存在，不能单独保证答案语义正确；现有知识不覆盖真实厂商说明书、FAQ、评论或电磁炉兼容性证明。
 - `.venv`、模型缓存、日志及 `.env*` 本地配置不提交；勿上传 API 密钥。
 
 ## 详细文档
 
-[规则需求理解](docs/query_understanding.md) · [关键词与混合搜索](docs/search.md) · [向量检索](docs/embedding_search.md) · [检索演示](docs/search_demo.md) · [画像召回与双塔](docs/retrieval.md) · [结构化理解与查询改写](docs/week2_query.md) · [属性过滤](docs/week2_filter.md) · [重排](docs/week2_rerank.md) · [商品 RAG](docs/week2_product_rag.md)
+[规则需求理解](docs/query_understanding.md) · [关键词与混合搜索](docs/search.md) · [向量检索](docs/embedding_search.md) · [检索演示](docs/search_demo.md) · [画像召回与双塔](docs/retrieval.md) · [结构化理解与查询改写](docs/week2_query.md) · [属性过滤](docs/week2_filter.md) · [重排](docs/week2_rerank.md) · [商品 RAG](docs/week2_product_rag.md) · [Week 3 工具与状态](docs/week3_tools_state.md) · [Week 3 规划与展示](docs/week3_planning.md)
+
+## 商品RAG Golden Dataset
+
+已冻结20件商品、140份知识原文及60道人工确认的标准题（42开发/18保留测试）。2026-10-04完成无Rerank的完整RAG实验：五种chunk size共210组开发回答，自动初选192后运行18道保留测试。开发自动正确完整率34/42（80.95%），测试14/18（77.78%）；**生成答案评分待人工复核，人工NDCG未评估**。详见 [实验报告与Discussion](docs/product_rag_chunk_e2e_report.md)、[答案复核清单](data/evaluation/product_rag_golden/e2e_no_rerank/answers_review.md) 与 [标注和评测流程](docs/product_rag_golden.md)。保留测试已使用，不重复用于选参；未改变生产默认配置。
+
+
+### RAG Rerank配对实验
+
+固定192、复用同一候选池和相关性标签，开启Rerank后开发集自动正确完整率34/42→38/42，原18题配对诊断14/18→16/18；自动评分待人工复核，原测试集已见，不构成新的独立验收。详见[评估报告](docs/product_rag_rerank_evaluation.md)。生产默认值未调整。

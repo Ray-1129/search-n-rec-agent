@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅涉及价格，与配送时效无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "涉及规格、赠品、配件兼容性，未提及配送时效。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "涉及材质属性，与配送时效无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "用户评价关注规格和说明，未涉及配送时效。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "涉及参数不一致、缺件、说明书，与配送时效无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "涉及使用流程和操作参数，未提及配送时效。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "涉及价格记录，与配送时效无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "涉及商品咨询和选购核对，未提供配送时效信息。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2446.013499997207,
+    "usage": {
+      "prompt_tokens": 1105,
+      "completion_tokens": 194,
+      "total_tokens": 1299,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 977
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "82710088-aada-48df-8993-0ac3ce0ddec5"
+  }
+}

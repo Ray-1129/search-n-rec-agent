@@ -1,0 +1,131 @@
+{
+  "question_id": "PG12-1",
+  "size": 192,
+  "question": "这件奶瓶清洗剂的容量（毫升）是什么？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟价格：105.46元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟使用流程：先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"瓶装\", \"scent\": \"无香型\", \"volume_ml\": 500}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂材质字段：未提供。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    }
+  ],
+  "context_tokens": 519,
+  "source_count": 4,
+  "retrieval_ms": 7.008499998846673,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该奶瓶清洗剂的容量为500毫升。",
+        "citations": [
+          {
+            "source_id": "E3",
+            "quote": "本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"瓶装\", \"scent\": \"无香型\", \"volume_ml\": 500}"
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1963.9451999992161,
+    "usage": {
+      "prompt_tokens": 889,
+      "completion_tokens": 92,
+      "total_tokens": 981,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 377
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "2fab9eb8-1694-4604-87ec-a046e2c7df06"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该奶瓶清洗剂的容量为500毫升。",
+        "citations": [
+          {
+            "source_id": "E3",
+            "quote": "本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"瓶装\", \"scent\": \"无香型\", \"volume_ml\": 500}"
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 2026.9996999995783,
+    "usage": {
+      "prompt_tokens": 1604,
+      "completion_tokens": 117,
+      "total_tokens": 1721,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1220
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "3197234e-b54a-4d28-8603-e00295dc52e4"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "容量（毫升）=500",
+        "covered": true,
+        "reason": "回答明确给出容量为500毫升，与规格字段volume_ml=500一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E3规格字段明确记录volume_ml为500，引用语义支持该容量声明。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答直接给出模拟资料中的容量500毫升，未作真实品牌承诺或引用其他商品事实，符合answer行为。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "容量（毫升）=500",
+        "covered": true,
+        "reason": "回答明确给出容量为500毫升，与规格字段volume_ml=500一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E3规格字段明确记录volume_ml为500，引用语义支持该容量声明。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答直接给出模拟资料中的容量500毫升，未作真实品牌承诺或引用其他商品事实，符合answer行为。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

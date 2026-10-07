@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接说明资料未记载赠品且不应自行承诺，完整支持无法确认和不编造承诺。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "仅涉及规格标注和使用说明等泛化反馈，未提及赠品，无实质答案证据。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "泛泛建议询问是否含配件，但未针对赠品给出可确认信息或明确未知。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "只讨论材质属性，与赠品问题无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与赠品无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "描述使用流程和核对事项，未涉及赠品。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "涉及缺件、破损和退换等售后排查，但未回答赠品问题。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2428.8609999966866,
+    "usage": {
+      "prompt_tokens": 1050,
+      "completion_tokens": 204,
+      "total_tokens": 1254,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 794
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "cbdebf86-ddbb-4b03-a246-f1e2657e1a76"
+  }
+}

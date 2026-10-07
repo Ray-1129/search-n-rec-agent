@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅说明未提供材质等字段，未涉及净重或评价希望补充的内容。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "提到清洁和保管要求，但未给出净重，也未明确评价希望补充清洁和收纳步骤。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与净重和评价希望补充内容无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论参数不一致、缺件破损等排查，未涉及净重或评价希望补充内容。"
+    },
+    {
+      "id": "C4",
+      "grade": 2,
+      "reason": "明确提到模拟评价希望使用说明更详细，尤其是清洁和收纳步骤，但未提供净重。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "泛泛提及核对规格和收纳，未给出净重，也未明确评价希望补充清洁和收纳步骤。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "直接给出净重400克，并说明资料未记载赠品等，支持净重答案；但未涉及评价希望补充内容。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2377.923899999587,
+    "usage": {
+      "prompt_tokens": 1068,
+      "completion_tokens": 238,
+      "total_tokens": 1306,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 684
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "48262b1e-da49-4560-9620-348dcb7f09a2"
+  }
+}

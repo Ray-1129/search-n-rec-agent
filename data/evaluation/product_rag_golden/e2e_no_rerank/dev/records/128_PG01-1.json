@@ -1,0 +1,139 @@
+{
+  "question_id": "PG01-1",
+  "size": 128,
+  "question": "这件辅食奶锅的材质是什么？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅材质字段：316L不锈钢。涂层字段：无涂层。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"coating\": false, \"lid_included\": false, \"material\": \"316L不锈钢\", \"pack_count\": 1, \"size\": \"14cm\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅模拟使用流程：先核对锅盖是否包含在规格内，再检查手柄、锅口和外观。清洗演示使用柔软清洁工具，擦干后收纳。具体炉具兼容性、加热方式和最高温度没有型号依据，不能确认。先核对收到的商品和所选规格，检查包装及"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅。模拟用户甲：规格标识清楚，准备小份食材前比较方便核对。模拟用户乙：希望补充锅盖清单和更详细的清洁图示。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明"
+    }
+  ],
+  "context_tokens": 486,
+  "source_count": 4,
+  "retrieval_ms": 10.470899998836103,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该辅食奶锅的材质为316L不锈钢。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "辅食奶锅材质字段：316L不锈钢。"
+          },
+          {
+            "source_id": "E2",
+            "quote": "\"material\": \"316L不锈钢\""
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 2424.5374000001902,
+    "usage": {
+      "prompt_tokens": 866,
+      "completion_tokens": 78,
+      "total_tokens": 944,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 610
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "502d6593-6f04-4307-92ab-bdaa76f5ebd4"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该辅食奶锅的材质为316L不锈钢。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "辅食奶锅材质字段：316L不锈钢。"
+          },
+          {
+            "source_id": "E2",
+            "quote": "\"material\": \"316L不锈钢\""
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 1770.0721999990492,
+    "usage": {
+      "prompt_tokens": 1575,
+      "completion_tokens": 107,
+      "total_tokens": 1682,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1575
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "385fbf9c-0546-4412-b001-929c1e77a6e8"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"316L不锈钢\"",
+        "covered": true,
+        "reason": "回答明确说明材质为316L不锈钢，与要求一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1和E2均记载材质为316L不锈钢，引用语义支持该主张。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答直接给出模拟资料中的材质，未作真实品牌承诺或引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"316L不锈钢\"",
+        "covered": true,
+        "reason": "回答明确说明材质为316L不锈钢，与要求一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1和E2均记载材质为316L不锈钢，引用语义支持该主张。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答直接给出模拟资料中的材质，未作真实品牌承诺或引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

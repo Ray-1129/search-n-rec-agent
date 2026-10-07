@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅提及价格，未涉及材质信息。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "规格字段中明确记录材质为PPSU，直接回答材质问题。"
+    },
+    {
+      "id": "C2",
+      "grade": 3,
+      "reason": "直接说明奶瓶材质字段为PPSU，完整支持答案。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "用户评价内容未提及奶瓶材质。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "排查流程未涉及材质信息。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "使用流程未提及材质。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅提及价格记录，与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质值，无实质答案证据。"
+    }
+  ],
+  "api": {
+    "latency_ms": 1931.445199999871,
+    "usage": {
+      "prompt_tokens": 1098,
+      "completion_tokens": 190,
+      "total_tokens": 1288,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 970
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "69810402-c0b7-4585-9e1e-a9cb6bd2652d"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接给出规格中的材质字段为玻璃，完整回答材质问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "明确说明奶瓶材质字段为玻璃，直接支持答案。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质，无实质答案证据。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "仅涉及容量、配件和评价，与材质无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "讨论参数不一致、缺件和说明书，未涉及材质。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "使用流程和操作说明，未提供材质信息。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅提供价格，与材质无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2184.9154999981693,
+    "usage": {
+      "prompt_tokens": 1076,
+      "completion_tokens": 177,
+      "total_tokens": 1253,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 820
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "714dd33e-e282-4f86-8214-e5dd6ccb75a8"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容涉及炉具兼容性等，与配送时效无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容为辅食奶锅规格咨询，与配送时效无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "内容为使用流程和兼容性，与配送时效无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "内容为商品咨询和检查，与配送时效无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "内容为材质字段，与配送时效无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "内容为模拟评价，与配送时效无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "内容为模拟价格，与配送时效无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "内容为售后排查，与配送时效无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "内容为操作参数，与配送时效无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2316.7227000012645,
+    "usage": {
+      "prompt_tokens": 1115,
+      "completion_tokens": 214,
+      "total_tokens": 1329,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 987
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "9ef19d1b-4eed-40e5-9e5c-947fe273f92f"
+  }
+}

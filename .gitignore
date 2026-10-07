@@ -12,3 +12,12 @@ __pycache__/
 models/embedding/
 
 /models/reranker/
+
+# Local official manuals and unreviewed experiment evidence
+data/chunk_experiment/
+
+# Rebuildable enriched synthetic knowledge vectors
+data/rag/
+# Temporary downloads/dependencies; retain Week 3 acceptance snapshots
+/tmp/*
+!/tmp/week3*.json

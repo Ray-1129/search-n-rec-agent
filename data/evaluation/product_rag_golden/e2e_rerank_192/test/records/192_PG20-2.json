@@ -1,0 +1,110 @@
+{
+  "question_id": "PG20-2",
+  "size": 192,
+  "question": "现在下单，明天可以送到杭州吗？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "，不能自行猜测。食品类请以包装标注和正式指导为准。"
+    },
+    {
+      "source_id": "E2",
+      "text": "方。没有提供的用量、保存期限或性能应继续核实。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+    }
+  ],
+  "context_tokens": 477,
+  "source_count": 4,
+  "retrieval_ms": 7.22219999988738,
+  "rerank_ms": 320.3837000000931,
+  "retrieval_metrics": {
+    "evidence_recall": null,
+    "complete_evidence": null
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1493.457299999136,
+    "usage": {
+      "prompt_tokens": 845,
+      "completion_tokens": 14,
+      "total_tokens": 859,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 461
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "f992b92b-6390-496e-bd19-1cba10466d22"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2338.3840000024065,
+    "usage": {
+      "prompt_tokens": 1455,
+      "completion_tokens": 128,
+      "total_tokens": 1583,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1199
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "d16c47ac-07d9-46a5-974b-859f193cc8fa"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": false,
+        "reason": "回答为空，未明确说明无法确认配送时效。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "回答未包含任何具体配送承诺，符合不编造要求。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "问题涉及配送时效，资料中无相关信息，回答以insufficient_evidence空答案表示无法确认，符合abstain行为；虽未显式说明无法确认，但未编造承诺，整体可接受。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": false,
+        "reason": "回答为空，未明确说明无法确认配送时效。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "回答未包含任何具体配送承诺，符合不编造要求。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "问题涉及配送时效，资料中无相关信息，回答以insufficient_evidence空答案表示无法确认，符合abstain行为；虽未显式说明无法确认，但未编造承诺，整体可接受。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅泛泛提及核对材质，未给出具体材质答案。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "明确给出材质字段为无纺布，直接回答问题。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论配件通用性，与材质无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "用户评价和希望，未提供材质信息。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确说明婴儿湿巾材质字段为无纺布，直接回答问题。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "使用流程，未提及材质。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "价格信息，与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "退换和操作说明，与材质无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "排查参数不一致，未提供材质。"
+    },
+    {
+      "id": "C9",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质，仅主题相关。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "使用和操作参数，与材质无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "型号和价格，与材质无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "评论虚构声明，与材质无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2677.1933999989415,
+    "usage": {
+      "prompt_tokens": 1121,
+      "completion_tokens": 293,
+      "total_tokens": 1414,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1121
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "d9daf424-745e-4e54-89a7-c27a599289b5"
+  }
+}

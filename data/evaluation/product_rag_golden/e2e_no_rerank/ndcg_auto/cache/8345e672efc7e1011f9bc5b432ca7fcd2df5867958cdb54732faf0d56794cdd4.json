@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "讨论外观、操作参数和食品标注，未涉及赠品问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅描述材质和涂层，与赠品无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "提及价格和促销，但未说明赠品信息。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "涉及配件和包装数量，但未提及赠品。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于配件通用性，与赠品无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "讨论评论和清洁收纳，未涉及赠品。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "直接回答资料未记载赠品，不应自行承诺，完全支持所需答案。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "关于参数不一致和缺件处理，未提及赠品。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "介绍商品和选购核对，未涉及赠品。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "模拟使用流程，未提及赠品。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "仅提供价格信息，与赠品无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "关于退换和操作说明，未涉及赠品。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "模拟用户评价，未提及赠品。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2605.166900000768,
+    "usage": {
+      "prompt_tokens": 1164,
+      "completion_tokens": 313,
+      "total_tokens": 1477,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1036
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "f3e7a10c-6e1f-4f33-9717-2217a507c32a"
+  }
+}

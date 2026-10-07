@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "提到核对规格和操作说明，但未涉及模拟评价的改进意见，也未说明不能据此判断质量。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "涉及规格咨询，但未提及模拟评价的改进意见或质量判断。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于配件兼容性，与模拟评价改进意见和质量判断无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 2,
+      "reason": "包含规格容易查找、补充清洁和收纳步骤等改进意见，但未说明不能据此判断质量。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于材质属性，与模拟评价改进意见无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 1,
+      "reason": "涉及使用流程和核对规格，但未提及模拟评价改进意见或质量判断。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "关于价格，与问题无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "关于退换和操作说明，与模拟评价改进意见无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "关于排查参数不一致，与模拟评价改进意见无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 1,
+      "reason": "提到核对规格和模拟咨询场景，但未涉及模拟评价改进意见或质量判断。"
+    },
+    {
+      "id": "C10",
+      "grade": 1,
+      "reason": "涉及清洁和保管要求，但未提及模拟评价改进意见或质量判断。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "关于价格资料，与问题无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 3,
+      "reason": "明确提到补充清洁和收纳步骤，并说明模拟评论不能推断质量，直接支持答案。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2750.522300000739,
+    "usage": {
+      "prompt_tokens": 1148,
+      "completion_tokens": 362,
+      "total_tokens": 1510,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1020
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "7dafb2f3-0e23-4fd1-8a63-d18502ba1014"
+  }
+}

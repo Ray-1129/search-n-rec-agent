@@ -1,0 +1,16 @@
+{
+  "questions_sha256": "8da652828db73f6fd85c8eaeeda98842e1fdf5eac12929622963b1e37a92c6bd",
+  "corpus_sha256": "393733a1477ed8888ae018a4f86b2af24dbb7ddfcfb5e6fd54a603362154c220",
+  "report_sha256": "36279b158778ff091125c64d35d647a1c8b724c4af88b2f1dd5528c888f0ccb1",
+  "split": "dev",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "max_tokens": 1800,
+  "prompt_sha256": "f2eb1c08d2b369e7707375d26d931984185bcb4a5016e2937aa2ae095861468f",
+  "judge_prompt_sha256": "db74467ae8a1011d7274cf58e443067da18103e9ed7f7d815847d8dbad7cc414",
+  "context_policy": "ranked whole chunks; max4 AND max1024 BGE tokens; stop on overflow",
+  "rerank": true,
+  "overlap": 0,
+  "human_review_status": "pending",
+  "selection_policy": "automatic pass rate desc, correct refusal desc, false refusal asc, mean generator prompt tokens asc, size asc"
+}

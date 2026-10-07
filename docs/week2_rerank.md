@@ -43,7 +43,7 @@ $env:OMP_NUM_THREADS = "4"
 
 真实验收将三个课上查询及一个硬过滤查询保存到 data/search/rerank_acceptance.json。对比原 Top 10、重排 Top 10、商品排名变化、耗时与重合数量。首次耗时包含模型冷启动，不能直接当成稳定请求时延。
 
-排名改变或重合率低不代表效果更好；正式证明提升需要独立人工相关性标注并计算 NDCG@10/MRR 等指标。本次不虚构质量提升。默认不启用硬过滤时，重排模型不能保证预算或否定条件；应使用 filtered=true。Task 5 Product RAG 代码已实现，见 week2_product_rag.md；真实 LLM 尚待验收。
+排名改变或重合率低不代表效果更好；正式证明提升需要独立人工相关性标注并计算 NDCG@10/MRR 等指标。本次不虚构质量提升。默认不启用硬过滤时，重排模型不能保证预算或否定条件；应使用 filtered=true。完整搜索已有 [真实 LLM 七阶段记录](../data/search/week2_pipeline_live_acceptance.json)。Task 5 Product RAG 已通过增强路径真实 LLM 验收，见 [Product RAG 说明](week2_product_rag.md)。完整展示步骤见 [验收指南](week2_acceptance.md)。
 
 ## 文件
 
@@ -54,9 +54,9 @@ tools/prepare_reranker.py：模型下载。
 tools/check_rerank.py：真实验收。
 tests/test_rerank.py：排序、候选边界、缺模型、空结果等回归测试。
 
-## 本次真实验收结果
+## 验证记录
 
-119 项自动化测试通过。已下载固定版本模型并完成 4 个真实本地查询验收，记录位于 data/search/rerank_acceptance.json。三个不带硬过滤的查询均为 50 → 10；启用过滤的第四个查询返回商品也全部满足价格≤100、无涂层、不锈钢。
+Task 4 初次验收时 119 项自动化测试通过；2026-10-07 全项目 169 项通过。已下载固定版本模型并完成 4 个真实本地查询验收，记录位于 data/search/rerank_acceptance.json。三个不带硬过滤的查询均为 50 → 10；启用过滤的第四个查询返回商品也全部满足价格≤100、无涂层、不锈钢。
 
 | 查询 | Top 10 重合数 | 重排耗时（毫秒） |
 | --- | ---: | ---: |

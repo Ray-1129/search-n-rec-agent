@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-04",
+  "question_count": 60,
+  "before_sha256": "500e880391333a1667e541f4848e99c8018fe4d2b168c7c936f1b6088820a036",
+  "after_sha256": "8da652828db73f6fd85c8eaeeda98842e1fdf5eac12929622963b1e37a92c6bd",
+  "scope": "question and reference-evidence review only",
+  "status": "approved",
+  "metadata_amendment": {
+    "date": "2026-10-04",
+    "previous_sha256": "40c939c1eb48a42272c14afa6258cce859b2329ced1de192b9a81bf4567367e6",
+    "reason": "Removed quoted review notes; questions, answers and evidence unchanged."
+  }
+}

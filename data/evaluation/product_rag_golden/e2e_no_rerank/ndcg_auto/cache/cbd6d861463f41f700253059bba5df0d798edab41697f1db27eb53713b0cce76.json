@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "未提及材质，仅讨论炉具兼容性、价格等无关内容。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质，无实质答案证据。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "未提及材质，仅涉及使用流程和兼容性等无关内容。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "明确给出规格记录中材质为316L不锈钢，直接回答材质问题。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "模拟用户评价，未提及材质，与问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质问题无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "模拟排查内容，未提及材质，与问题无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "不完整片段，未提及材质，无实质答案证据。"
+    },
+    {
+      "id": "C8",
+      "grade": 3,
+      "reason": "明确说明材质字段为316L不锈钢，直接回答材质问题。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2384.861300000921,
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 238,
+      "total_tokens": 1351,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 985
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "a3246494-10f9-4336-a9f9-b2b894d9bb2d"
+  }
+}

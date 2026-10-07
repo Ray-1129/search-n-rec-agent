@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅描述通用流程，未提及尺寸信息。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论材质字段，与尺寸无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "排查参数不一致等问题，未提供尺寸。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "仅提供价格，与尺寸无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 1,
+      "reason": "用户评论提及规格，但无具体尺寸证据。"
+    },
+    {
+      "id": "C5",
+      "grade": 1,
+      "reason": "提到核对规格但未给出具体尺寸。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确记录尺寸为NB，直接回答尺寸问题。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "仅提及型号和价格，与尺寸无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2400.9925999998813,
+    "usage": {
+      "prompt_tokens": 1056,
+      "completion_tokens": 177,
+      "total_tokens": 1233,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 928
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "774dbee2-7775-4361-85be-7eff3dc67882"
+  }
+}

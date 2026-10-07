@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "未提及材质，仅讨论炉具兼容性、价格等无关内容。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "未提及材质，仅描述使用流程和核对事项。"
+    },
+    {
+      "id": "C2",
+      "grade": 3,
+      "reason": "直接给出材质字段为304不锈钢，完整回答材质问题。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质，无实质答案。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "规格记录中明确包含material为304不锈钢，直接支持答案。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "用户评价内容，未提及材质。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅提供价格，与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "排查问题，未提及材质。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "不完整片段，未提及材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2645.811099999264,
+    "usage": {
+      "prompt_tokens": 1109,
+      "completion_tokens": 215,
+      "total_tokens": 1324,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1109
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "39bf10d6-3823-4481-ab75-8b92a4c05170"
+  }
+}

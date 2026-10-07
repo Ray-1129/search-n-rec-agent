@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "未提及容量毫升数，仅说明其他字段未提供。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "未提及容量毫升数，仅说明用量等未提供。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "未提及容量毫升数，仅讨论参数不一致等排查。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "未提及容量毫升数，仅说明操作参数不能猜测。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "未提及容量毫升数，仅说明材质字段未提供。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提供模拟价格，未提及容量毫升数。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "未提及容量毫升数，仅说明使用流程和未提供参数。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "未提及容量毫升数，仅为模拟用户评论。"
+    },
+    {
+      "id": "C8",
+      "grade": 3,
+      "reason": "明确给出规格中volume_ml为600，直接回答容量问题。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2527.0553000009386,
+    "usage": {
+      "prompt_tokens": 1107,
+      "completion_tokens": 230,
+      "total_tokens": 1337,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 979
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "ff8fe5e0-6891-4769-98d7-c67fda4c9f59"
+  }
+}

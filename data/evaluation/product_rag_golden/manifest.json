@@ -1,0 +1,45 @@
+{
+  "version": "product-rag-golden-v1",
+  "status": "questions_human_reviewed",
+  "generation_version": "synthetic-knowledge-v2",
+  "catalog_sha256": "894158263f3db075631e5b27561159bf0926417e139e751fd03a20d25565bc46",
+  "generator_sha256": "123359c6e3e6e244e904224e9c366002ad07d9829bdf6ea56f1827ecec7904d9",
+  "documents_sha256": "393733a1477ed8888ae018a4f86b2af24dbb7ddfcfb5e6fd54a603362154c220",
+  "initial_questions_sha256": "500e880391333a1667e541f4848e99c8018fe4d2b168c7c936f1b6088820a036",
+  "calibration_question_ids": [
+    "PG01-1",
+    "PG01-2",
+    "PG01-3",
+    "PG06-1",
+    "PG06-2",
+    "PG06-3",
+    "PG11-1",
+    "PG11-2",
+    "PG11-3",
+    "PG15-1",
+    "PG15-2",
+    "PG15-3"
+  ],
+  "products": 20,
+  "questions": 60,
+  "split_counts": {
+    "dev": 42,
+    "test": 18
+  },
+  "type_counts": {
+    "single_fact": 24,
+    "unanswerable": 12,
+    "multi_evidence": 12,
+    "false_premise": 6,
+    "review_interpretation": 6
+  },
+  "duplicate_text_groups": 31,
+  "distinct_document_texts": 80,
+  "limitations": [
+    "Shared synthetic templates cross products/splits; this is not an independent real-world benchmark.",
+    "Production answerer may abstain on partially answerable requests; combined questions here require all points."
+  ],
+  "existing_knowledge_index_verified": true,
+  "human_reviewed_count": 60,
+  "review_date": "2026-10-04"
+}

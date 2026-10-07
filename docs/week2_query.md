@@ -2,7 +2,7 @@
 
 ## 完成状态
 
-代码与离线回归测试已完成；真实 DeepSeek 解析尚未验收（本次检查未配置服务和密钥）。离线 fixture 只验证协议与逻辑，不代表大模型语义效果。
+截至 2026-10-07，代码、离线回归与真实 LLM 解析验收已完成。记录 [week2_live_acceptance.json](../data/search/week2_live_acceptance.json) 中 llm_verified=true，覆盖明确需求、范围外问题和缺少品类的澄清；[完整流程记录](../data/search/week2_pipeline_live_acceptance.json) 使用 llm-json-validated 解析。2026-10-07 全项目 169 项测试通过；本次未重跑外部 LLM。离线 fixture 只验证协议与逻辑，少量真实例子也不代表所有查询的语义效果。
 
 Task 1：LLM JSON Output + JSON Schema 提示约束 + Pydantic 严格校验。Task 2：审核过的同义词模板生成多条查询，并逐条执行 BM25/Vector/Hybrid，按商品 ID 去重和 RRF 融合。
 
@@ -24,7 +24,7 @@ POST /query/analyze：
 {"query":"100元以内给宝宝做辅食的锅，不要涂层","mode":"llm"}
 ```
 
-预期 intent.category=辅食奶锅、price_max=100、coating=false、scenario=宝宝辅食；这是验收预期，未经真实服务验证前不要当成实测结果。
+已有真实验收记录显示 intent.category=辅食奶锅、price_max=100、coating=false、scenario=给宝宝做辅食。场景文本和改写表达可能随模型输出变化，现场应检查条件含义及结构校验。
 
 POST /query/rewrite：
 
@@ -40,7 +40,7 @@ POST /search/multi：
 {"query":"宝宝辅食锅","mode":"llm","method":"hybrid","top_k":10}
 ```
 
-无需密钥的本地演示使用 mode=rules；同一接口可将 method 改成 bm25（无需 BGE）或 vector。rules 只能理解已收录表达，不能代替 LLM 验收。
+无需密钥的本地演示使用 mode=rules；同一接口可将 method 改成 bm25（无需 BGE）或 vector。rules 只能理解已收录表达，不能代替 LLM 验收。完整流程备用示例使用“100元以内的无涂层不锈钢奶锅”；“100元以内给宝宝做辅食的锅，不要涂层”在当前规则模式返回 clarify。完整展示见 [验收指南](week2_acceptance.md)。
 
 ## 模式与异常
 

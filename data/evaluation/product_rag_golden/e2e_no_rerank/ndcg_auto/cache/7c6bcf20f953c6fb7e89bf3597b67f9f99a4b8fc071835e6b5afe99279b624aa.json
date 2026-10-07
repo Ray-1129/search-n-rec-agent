@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为配件通用性问答，与容量无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容为清洁收纳步骤及评论免责声明，未提及容量。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到核对包装标识和规格，但未给出具体容量数值。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "内容为使用前查阅说明书及操作参数，未涉及容量。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "内容为材质字段未提供，与容量无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "内容为退换和操作说明，未提及容量。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "提到希望明确规格，但未提供具体容量数值。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "提到选购前询问规格，但未给出容量数值。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "内容为参数不一致和缺件处理，未涉及容量。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "内容为模拟价格，与容量无关。"
+    },
+    {
+      "id": "C10",
+      "grade": 1,
+      "reason": "提到核对规格字段，但未给出具体容量数值。"
+    },
+    {
+      "id": "C11",
+      "grade": 3,
+      "reason": "明确给出规格中 volume_ml 为 500，直接回答容量问题。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "内容为返回商品记录和价格说明，未提及容量。"
+    }
+  ],
+  "api": {
+    "latency_ms": 3001.3812000033795,
+    "usage": {
+      "prompt_tokens": 1158,
+      "completion_tokens": 325,
+      "total_tokens": 1483,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1158
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "e5ae2798-e7da-4c71-ac8e-3665b91b1225"
+  }
+}

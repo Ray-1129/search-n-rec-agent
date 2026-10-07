@@ -23,7 +23,12 @@ class BGEReranker:
             raise RerankerUnavailable('Run python -m tools.prepare_reranker first.') from exc
 
     def score(self, query, products):
-        pairs = [(query, document(p)) for p in products]
+        return self.score_texts(query, [document(p) for p in products])
+
+    def score_texts(self, query, texts, strict=False):
+        pairs = [(query, text) for text in texts]
+        if strict and any(len(ids)>512 for ids in self.tokenizer(pairs,truncation=False)["input_ids"]):
+            raise RerankerUnavailable("Question plus evidence exceeds reranker token limit; shorten question")
         scores = []
         with self.torch.inference_mode():
             for start in range(0,len(pairs),4):

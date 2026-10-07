@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅介绍模拟学习资料和选购核对，未涉及价格是否为实时成交价。"
+    },
+    {
+      "id": "C1",
+      "grade": 2,
+      "reason": "提到价格仅保存在模拟价格资料中，不表示当前促销，部分支持价格非实时成交价。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论参数不一致、缺件破损和操作说明，与价格问题无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "关于加热时长和食品类指导，与价格问题无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于材质字段未提供，与价格问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "关于使用流程和规格核对，未涉及价格是否为实时成交价。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "模拟用户评论和评价，与价格问题无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 3,
+      "reason": "明确说明模拟价格不代表实时售价、优惠或库存，直接支持纠正前提。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "常见咨询涉及规格、赠品和兼容性，与价格问题无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2606.2755999992078,
+    "usage": {
+      "prompt_tokens": 1122,
+      "completion_tokens": 251,
+      "total_tokens": 1373,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 994
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5372bb52-21d4-4212-b7ca-4756c0113210"
+  }
+}

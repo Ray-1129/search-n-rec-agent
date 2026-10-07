@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅说明材质未提供，未涉及尺寸信息。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "明确给出规格中size为M，直接回答尺寸问题。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "讨论参数不一致处理，未提供具体尺寸。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提及核对规格但未给出具体尺寸。"
+    },
+    {
+      "id": "C4",
+      "grade": 1,
+      "reason": "建议询问规格，但无具体尺寸答案。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "无关食品类猜测，与纸尿裤尺寸无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅提供价格，与尺寸无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "用户评价提及规格标注，但无具体尺寸。"
+    },
+    {
+      "id": "C8",
+      "grade": 1,
+      "reason": "建议核对规格，但未提供具体尺寸。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2170.83730000013,
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 207,
+      "total_tokens": 1274,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1067
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "2974e6ab-bff3-41a0-ad5c-9106646ac98d"
+  }
+}

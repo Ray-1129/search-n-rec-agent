@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "未提及赠品，与问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "未提及赠品，与问题无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "未提及赠品，与问题无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "直接回答资料未记载赠品，不应自行承诺，完全支持无法确认且不编造承诺。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "未提及赠品，与问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅涉及价格，与赠品问题无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "未提及赠品，与问题无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "未提及赠品，与问题无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "未提及赠品，与问题无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2317.122399999789,
+    "usage": {
+      "prompt_tokens": 1117,
+      "completion_tokens": 208,
+      "total_tokens": 1325,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 989
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "488134f6-5935-428d-903b-77a4d800f239"
+  }
+}

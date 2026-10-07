@@ -22,19 +22,19 @@ POST /search/filtered 请求：
 {"query":"100元以内的无涂层不锈钢奶锅","mode":"rules","method":"hybrid","top_k":10}
 ```
 
-此请求无需 LLM 密钥，使用实际本地 BGE/FAISS 与商品库。配置模型后可改 mode=llm；目前真实 LLM 验收仍未完成。
+此请求无需 LLM 密钥，使用实际本地 BGE/FAISS 与商品库。已配置 LLM 时可改 mode=llm；已有 [真实 LLM 完整流程记录](../data/search/week2_pipeline_live_acceptance.json)，过滤前 251 个候选、过滤后 59 个，取 50 个重排。
 
 查看 hard_filters_applied、candidate_count_before_filter、candidate_count_after_filter、returned_count、results。若状态为 clarify/out_of_scope，则不会执行召回或过滤。过滤仅针对召回候选，数量不足不证明全库没有合格商品；也不会放宽用户条件。
 
-## 本次验收
+## 验证记录
 
-112 项自动化测试通过，包括缺失属性、真假布尔值、预算端点、品牌与材质排除、先过滤后 Top K、空结果及路由调用。
+Task 3 初次验收时 112 项自动化测试通过；2026-10-07 全项目 169 项通过，包括缺失属性、真假布尔值、预算端点、品牌与材质排除、先过滤后 Top K、空结果及路由调用。
 
-真实本地检索（mode=rules，method=hybrid）：
+以下是初次真实本地检索记录（mode=rules，method=hybrid），不是 2026-10-07 完整重排请求的候选数；不同候选深度会影响数量：
 
 | 查询 | 过滤前候选 | 过滤后候选 | 返回 |
 | --- | ---: | ---: | ---: |
 | 100元以内的无涂层不锈钢奶锅 | 68 | 24 | 10 |
 | 贝亲奶瓶，不要玻璃，200元以内 | 102 | 31 | 10 |
 
-返回商品逐条断言通过；原始记录：data/search/week2_filter_acceptance.json。该验收证明候选满足所解析的硬条件，不代表已验证真实 LLM 理解或 NDCG 提升。Task 4 Rerank 已实现（见 week2_rerank.md）；Task 5 Product RAG 代码已实现，见 week2_product_rag.md；真实 LLM 尚待验收。
+返回商品逐条断言通过；原始记录：data/search/week2_filter_acceptance.json。该验收证明候选满足所解析的硬条件，不代表已验证真实 LLM 理解或 NDCG 提升。Task 4 Rerank 已实现（见 week2_rerank.md）；Task 5 Product RAG 已通过增强知识库路径的真实 LLM 验收，见 [Product RAG 说明](week2_product_rag.md)。2026-10-07 完整规则流程复跑得到 209 → 68 → 50 → 10，详见 [验收指南](week2_acceptance.md)。

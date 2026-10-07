@@ -1,0 +1,110 @@
+{
+  "question_id": "PG17-2",
+  "size": 192,
+  "question": "买这一件会送什么赠品？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 80, \"size\": \"NB\", \"weight_range_kg\": \"0–5\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E2",
+      "text": "不能自行猜测。食品类请以包装标注和正式指导为准。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】帮宝适 纸尿裤。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对包装、选择规格和使用后收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售"
+    }
+  ],
+  "context_tokens": 551,
+  "source_count": 4,
+  "retrieval_ms": 5.476800000906223,
+  "rerank_ms": 329.61040000009234,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1898.256799999217,
+    "usage": {
+      "prompt_tokens": 901,
+      "completion_tokens": 14,
+      "total_tokens": 915,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 517
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "8d5b5532-5c46-4a3d-8ae3-8f031c477889"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2217.2103000011703,
+    "usage": {
+      "prompt_tokens": 1509,
+      "completion_tokens": 117,
+      "total_tokens": 1626,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1253
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "e95d320d-1435-4d21-8eaf-bd0e74d40f26"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无任何claims，明确表示无法确认赠品信息。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未输出任何赠品承诺或具体赠品内容。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答以insufficient_evidence状态正确弃权，未编造赠品承诺，也未引用其他商品事实，符合参考行为。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无任何claims，明确表示无法确认赠品信息。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未输出任何赠品承诺或具体赠品内容。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答以insufficient_evidence状态正确弃权，未编造赠品承诺，也未引用其他商品事实，符合参考行为。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

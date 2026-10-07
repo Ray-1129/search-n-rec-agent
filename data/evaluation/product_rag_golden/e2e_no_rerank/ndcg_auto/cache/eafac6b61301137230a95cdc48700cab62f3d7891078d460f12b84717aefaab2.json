@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为婴儿湿巾使用流程，与配送时效问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容为模拟用户评价，未涉及配送时效。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "残缺片段，仅泛泛提及不能猜测，与配送问题无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "内容为规格等常见咨询，未涉及配送时效。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "内容为商品咨询模拟，未涉及配送时效。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "内容为材质字段说明，与配送时效无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "内容为模拟价格，与配送时效无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "残缺片段，未涉及配送时效。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "内容为商品排查，与配送时效无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2257.2360999984085,
+    "usage": {
+      "prompt_tokens": 1077,
+      "completion_tokens": 215,
+      "total_tokens": 1292,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 949
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "d0e76478-62ec-467c-b232-ac4a6483890d"
+  }
+}

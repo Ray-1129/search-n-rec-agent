@@ -1,0 +1,119 @@
+{
+  "question_id": "PG11-2",
+  "size": 192,
+  "question": "这件商品的容量（毫升）是什么？模拟评价希望使用说明在哪些方面更详细？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂。模拟用户甲：我更关心补充装与瓶装的区别。模拟用户乙：希望明确每次用量，目前资料还不够完整。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E2",
+      "text": "用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】NUK 奶瓶清洗剂。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对清洗对象、包装形式和补充装规格。以下内容按使用场景编写，不能当成真实品牌产品资料。先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟价格：47.97元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+    }
+  ],
+  "context_tokens": 541,
+  "source_count": 4,
+  "retrieval_ms": 7.7635999987251125,
+  "retrieval_metrics": {
+    "evidence_recall": 0.5,
+    "complete_evidence": 0
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1648.656100000153,
+    "usage": {
+      "prompt_tokens": 893,
+      "completion_tokens": 14,
+      "total_tokens": 907,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 509
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "57b84c04-aa00-4e1e-842c-c86dfbc49e80"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 1921.6538000000583,
+    "usage": {
+      "prompt_tokens": 1549,
+      "completion_tokens": 143,
+      "total_tokens": 1692,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1293
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "6db343b7-5436-4ee9-b25b-d9b563da575f"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "容量（毫升）=400",
+        "covered": false,
+        "reason": "回答为空，未给出容量400毫升。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": false,
+        "reason": "回答为空，未提及模拟评价希望补充清洁和收纳步骤。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": false,
+        "reason": "回答为空，未说明评价为模拟。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题有可回答证据（容量400、模拟评价希望补充清洁和收纳步骤），但回答为空且状态为insufficient_evidence，未覆盖任何必需点，行为不正确。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "容量（毫升）=400",
+        "covered": false,
+        "reason": "回答为空，未给出容量400毫升。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": false,
+        "reason": "回答为空，未提及模拟评价希望补充清洁和收纳步骤。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": false,
+        "reason": "回答为空，未说明评价为模拟。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题有可回答证据（容量400、模拟评价希望补充清洁和收纳步骤），但回答为空且状态为insufficient_evidence，未覆盖任何必需点，行为不正确。",
+    "correct_complete": false,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

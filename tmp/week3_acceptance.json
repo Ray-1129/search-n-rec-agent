@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "mode": "rules",
+  "external_llm_called": false,
+  "candidates": 209,
+  "filtered": 68,
+  "rerank_input": 50,
+  "results": 10,
+  "calls": 7,
+  "constraints_verified": true,
+  "standalone_tools": [
+    {
+      "tool": "vector_search",
+      "status": "success",
+      "count": 3
+    },
+    {
+      "tool": "search_product_knowledge",
+      "status": "success",
+      "count": 4
+    }
+  ]
+}

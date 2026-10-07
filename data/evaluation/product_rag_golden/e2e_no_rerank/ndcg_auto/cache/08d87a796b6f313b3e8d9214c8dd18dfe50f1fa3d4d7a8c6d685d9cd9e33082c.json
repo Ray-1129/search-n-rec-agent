@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为模拟排查问答，未提及容量（毫升），与问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅泛泛介绍选购核对字段，未给出容量（毫升）数值。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论材质字段未提供，与容量问题无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "描述使用流程，未提供容量（毫升）信息。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "模拟用户评论，未涉及容量（毫升）。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与容量无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确给出规格中 volume_ml 为 500，直接回答容量（毫升）。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2056.4037000003736,
+    "usage": {
+      "prompt_tokens": 1082,
+      "completion_tokens": 183,
+      "total_tokens": 1265,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 698
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "39eb55fc-52b3-40c6-8166-c0e915b4f617"
+  }
+}

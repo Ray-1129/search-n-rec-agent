@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅泛泛提醒以包装标注为准，未涉及材质或评价希望补充的内容。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "提到消毒、清洁等未提供，但未直接回答材质或评价希望补充清洁和收纳步骤。"
+    },
+    {
+      "id": "C2",
+      "grade": 3,
+      "reason": "明确给出模拟材质为PPSU，并说明为模拟资料，直接支持材质要点。"
+    },
+    {
+      "id": "C3",
+      "grade": 2,
+      "reason": "提到清洗收纳场景，但未明确评价希望补充清洁和收纳步骤，也未给出材质。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "仅涉及模拟价格，与材质和评价希望补充内容无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "明确模拟评价希望使用说明更详细，尤其是清洁和收纳步骤，并说明为虚构评价。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "涉及排查和说明书问题，未回答材质或评价希望补充内容。"
+    },
+    {
+      "id": "C7",
+      "grade": 3,
+      "reason": "明确记录材质为PPSU，直接回答材质问题。"
+    },
+    {
+      "id": "C8",
+      "grade": 1,
+      "reason": "提到清洁和保管要求，但未明确评价希望补充清洁和收纳步骤，也未给出材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2740.966600002139,
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 277,
+      "total_tokens": 1410,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 749
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "f684a87d-f32a-4902-a232-5dd628df151a"
+  }
+}

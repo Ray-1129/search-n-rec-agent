@@ -1,0 +1,109 @@
+{
+  "question_id": "PG11-3",
+  "size": 510,
+  "question": "它叫奶瓶清洗剂，所以一定能消毒，对吗？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟使用流程：先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，不能自行猜测。食品类请以包装标注和正式指导为准。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂材质字段：未提供。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 2, \"package_type\": \"瓶装\", \"scent\": \"无香型\", \"volume_ml\": 400}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂。模拟用户甲：我更关心补充装与瓶装的区别。模拟用户乙：希望明确每次用量，目前资料还不够完整。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    }
+  ],
+  "context_tokens": 674,
+  "source_count": 4,
+  "retrieval_ms": 6.826400000136346,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1851.1629999993602,
+    "usage": {
+      "prompt_tokens": 984,
+      "completion_tokens": 14,
+      "total_tokens": 998,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 216
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "0d7245b1-338c-4375-8b55-8576e034e40d"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2803.562499999316,
+    "usage": {
+      "prompt_tokens": 1639,
+      "completion_tokens": 144,
+      "total_tokens": 1783,
+      "prompt_tokens_details": {
+        "cached_tokens": 1408
+      },
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 231
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5ac0bedb-0cd4-4f9b-a3db-b955ef632716"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "纠正前提",
+        "covered": true,
+        "reason": "回答以insufficient_evidence状态隐含否定该前提，但未明确文字纠正；结合参考行为可视为纠正。"
+      },
+      {
+        "point": "不能由名称推断消毒作用，资料未证明此功能。",
+        "covered": false,
+        "reason": "回答为空claims，未说明不能由名称推断消毒作用或资料未证明该功能。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为correct_premise，应明确纠正前提并说明不能由名称推断消毒作用；空insufficient_evidence回答未提供任何解释，不符合参考行为。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "纠正前提",
+        "covered": true,
+        "reason": "回答以insufficient_evidence状态隐含否定该前提，但未明确文字纠正；结合参考行为可视为纠正。"
+      },
+      {
+        "point": "不能由名称推断消毒作用，资料未证明此功能。",
+        "covered": false,
+        "reason": "回答为空claims，未说明不能由名称推断消毒作用或资料未证明该功能。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为correct_premise，应明确纠正前提并说明不能由名称推断消毒作用；空insufficient_evidence回答未提供任何解释，不符合参考行为。",
+    "correct_complete": false,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

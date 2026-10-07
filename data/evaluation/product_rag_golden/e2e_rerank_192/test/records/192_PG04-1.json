@@ -1,0 +1,140 @@
+{
+  "question_id": "PG04-1",
+  "size": 192,
+  "question": "这件辅食奶锅的材质是什么？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅材质字段：铝合金。涂层字段：有涂层。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"coating\": true, \"lid_included\": false, \"material\": \"铝合金\", \"pack_count\": 1, \"size\": \"14cm\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅。模拟用户甲：规格标识清楚，准备小份食材前比较方便核对。模拟用户乙：希望补充锅盖清单和更详细的清洁图示。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】爱仕达 辅食奶锅。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是准备小份食材、分装和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对锅盖是否包含在规格内，再检查手柄、锅口和外观。清洗演示使用柔软清洁工具，擦干"
+    }
+  ],
+  "context_tokens": 645,
+  "source_count": 4,
+  "retrieval_ms": 7.362700000157929,
+  "rerank_ms": 345.26869999899645,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该辅食奶锅的材质字段为铝合金。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "辅食奶锅材质字段：铝合金。"
+          },
+          {
+            "source_id": "E2",
+            "quote": "\"material\": \"铝合金\""
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1893.615900000441,
+    "usage": {
+      "prompt_tokens": 962,
+      "completion_tokens": 73,
+      "total_tokens": 1035,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 450
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "d483747f-5833-49a1-ab5d-6f4a51d66402"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该辅食奶锅的材质字段为铝合金。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "辅食奶锅材质字段：铝合金。"
+          },
+          {
+            "source_id": "E2",
+            "quote": "\"material\": \"铝合金\""
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 2071.535999999469,
+    "usage": {
+      "prompt_tokens": 1658,
+      "completion_tokens": 103,
+      "total_tokens": 1761,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1530
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "867e9df4-92df-4cf8-92d2-08eb0954d655"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"铝合金\"",
+        "covered": true,
+        "reason": "回答明确说明材质字段为铝合金，与要求一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1和E2均记载材质字段为铝合金，引用语义支持该主张。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出模拟资料中的材质，未作真实品牌承诺或引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "材质=\"铝合金\"",
+        "covered": true,
+        "reason": "回答明确说明材质字段为铝合金，与要求一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1和E2均记载材质字段为铝合金，引用语义支持该主张。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出模拟资料中的材质，未作真实品牌承诺或引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

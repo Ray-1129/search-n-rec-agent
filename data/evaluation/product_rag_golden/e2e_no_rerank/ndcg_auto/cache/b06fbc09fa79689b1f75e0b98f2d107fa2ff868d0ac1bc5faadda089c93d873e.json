@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅说明材质字段未提供，未涉及净重或评价希望补充的内容。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与净重和评价希望补充的内容无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论配件通用性，与净重和评价希望补充的内容无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论参数不一致和缺件处理，未涉及净重或评价希望补充的内容。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确提到模拟评价希望使用说明更详细，尤其是清洁和收纳步骤，直接支持评价部分。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅说明价格资料，与净重和评价希望补充的内容无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "讨论使用场景和核对规格，未提供净重或评价希望补充的内容。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "仅说明评论为虚构，未涉及净重或评价希望补充的内容。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "讨论使用前查阅说明书，未涉及净重或评价希望补充的内容。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "讨论使用流程和核对包装，未提供净重或评价希望补充的内容。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "仅提及模拟商品咨询，未提供净重或评价希望补充的内容。"
+    },
+    {
+      "id": "C11",
+      "grade": 3,
+      "reason": "明确给出净重（克）=400，直接回答净重部分。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "讨论退换和操作说明，未涉及净重或评价希望补充的内容。"
+    }
+  ],
+  "api": {
+    "latency_ms": 3022.430799999711,
+    "usage": {
+      "prompt_tokens": 1140,
+      "completion_tokens": 376,
+      "total_tokens": 1516,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1140
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "f820bfa0-b868-4e98-acc0-f656c181047b"
+  }
+}

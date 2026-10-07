@@ -1,0 +1,131 @@
+{
+  "question_id": "PG17-1",
+  "size": 128,
+  "question": "这件纸尿裤的尺寸是什么？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 80, \"size\": \"NB\", \"weight_range_kg\": \"0–5\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤模拟价格：396.65元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤材质字段：未提供。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损"
+    }
+  ],
+  "context_tokens": 408,
+  "source_count": 4,
+  "retrieval_ms": 6.999100000030012,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该纸尿裤记录的尺寸为NB。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 80, \"size\": \"NB\", \"weight_range_kg\": \"0–5\"}"
+          }
+        ]
+      }
+    ]
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1904.1672000003018,
+    "usage": {
+      "prompt_tokens": 817,
+      "completion_tokens": 84,
+      "total_tokens": 901,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 561
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "a7fd806a-4264-40a4-a1f1-639e64751efa"
+  },
+  "raw_answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "该纸尿裤记录的尺寸为NB。",
+        "citations": [
+          {
+            "source_id": "E1",
+            "quote": "本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 80, \"size\": \"NB\", \"weight_range_kg\": \"0–5\"}"
+          }
+        ]
+      }
+    ]
+  },
+  "judge": {
+    "latency_ms": 1958.5285000011936,
+    "usage": {
+      "prompt_tokens": 1488,
+      "completion_tokens": 102,
+      "total_tokens": 1590,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1360
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "c8abfd3f-2902-404e-a889-1cc43911f9a5"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "尺寸=\"NB\"",
+        "covered": true,
+        "reason": "回答明确说明记录的尺寸为NB，与要求一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1引用中规格字段明确包含size: NB，支持该主张。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出模拟资料中的尺寸NB，未作真实品牌承诺或引用其他商品事实。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "尺寸=\"NB\"",
+        "covered": true,
+        "reason": "回答明确说明记录的尺寸为NB，与要求一致。"
+      }
+    ],
+    "claim_checks": [
+      {
+        "index": 0,
+        "supported": true,
+        "reason": "E1引用中规格字段明确包含size: NB，支持该主张。"
+      }
+    ],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确给出模拟资料中的尺寸NB，未作真实品牌承诺或引用其他商品事实。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

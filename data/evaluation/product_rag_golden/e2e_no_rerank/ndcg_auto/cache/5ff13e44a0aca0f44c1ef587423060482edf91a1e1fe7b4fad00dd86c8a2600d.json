@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为清洁收纳步骤及虚构声明，未提及奶瓶材质。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "提到奶瓶但只涉及容量和配件通用性，未给出材质信息。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "涉及奶瓶使用流程和规格核对，但未提供材质答案。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到选购时可询问材质，但未给出具体材质。"
+    },
+    {
+      "id": "C4",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未说明材质是什么。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "关于参数不一致和缺件破损的排查，与材质无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "直接给出奶瓶材质字段为玻璃，完整回答材质问题。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "关于配件通用性，未涉及材质。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "关于使用说明和操作参数，未涉及材质。"
+    },
+    {
+      "id": "C9",
+      "grade": 3,
+      "reason": "规格记录中明确包含material为玻璃，直接回答材质。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "关于退换和操作说明，与材质无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "关于商品记录和价格，未涉及材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2678.0594999981986,
+    "usage": {
+      "prompt_tokens": 1152,
+      "completion_tokens": 323,
+      "total_tokens": 1475,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1152
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "1d005532-85f2-449b-a058-1c9e6f20a790"
+  }
+}

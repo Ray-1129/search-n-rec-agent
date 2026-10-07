@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "讨论参数不一致和缺件破损，未涉及赠品问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅为虚构评论免责声明，与赠品无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论材质字段缺失，未涉及赠品。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到可询问是否含配件，但未直接回答赠品问题。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "讨论使用操作参数，与赠品无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "讨论配件兼容性，与赠品无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "列出未提供字段，但未提及赠品。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "讨论退换和操作说明，与赠品无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与赠品无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "模拟用户评价，未涉及赠品。"
+    },
+    {
+      "id": "C10",
+      "grade": 3,
+      "reason": "直接回答资料未记载赠品，不应自行承诺，完全支持所需答案。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "讨论使用流程和核对包装，未涉及赠品。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "讨论价格资料，与赠品无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2470.2652000014496,
+    "usage": {
+      "prompt_tokens": 1127,
+      "completion_tokens": 311,
+      "total_tokens": 1438,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 999
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "3c3361f8-7ba6-4f66-94c5-1ac8bc88e270"
+  }
+}

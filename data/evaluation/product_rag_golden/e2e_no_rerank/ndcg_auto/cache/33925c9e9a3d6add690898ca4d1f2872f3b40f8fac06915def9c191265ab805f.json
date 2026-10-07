@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为参数不一致、缺件等排查，未涉及名称与消毒作用的推断。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讲加热时长和食品包装标注，与奶瓶清洗剂消毒问题无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到材质名称不能证明耐温、认证等，但未直接回应名称不能推断消毒作用。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与消毒作用问题无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确说明不能因为名称含清洗剂就推断具有消毒作用，直接支持纠正前提。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "涉及规格、赠品、兼容性，未涉及消毒作用。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "模拟用户评论，未提供关于消毒作用的实质证据。"
+    },
+    {
+      "id": "C7",
+      "grade": 3,
+      "reason": "明确不能因为名称含清洗剂就推断具有消毒作用，直接支持纠正前提。"
+    },
+    {
+      "id": "C8",
+      "grade": 1,
+      "reason": "提到核对材质规格等，但未直接回应名称不能推断消毒作用。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2558.390499998495,
+    "usage": {
+      "prompt_tokens": 1127,
+      "completion_tokens": 259,
+      "total_tokens": 1386,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 999
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "2c0a56d3-df94-4a5c-9bf7-e16b2f072d1f"
+  }
+}

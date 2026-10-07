@@ -1,0 +1,109 @@
+{
+  "question_id": "PG14-3",
+  "size": 510,
+  "question": "既然是清洗剂，所有材质都可以用，对吗？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂材质字段：未提供。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟使用流程：先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，不能自行猜测。食品类请以包装标注和正式指导为准。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】babycare 奶瓶清洗剂。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对清洗对象、包装形式和补充装规格。以下内容按使用场景编写，不能当成真实品牌产品资料。先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂。模拟用户甲：我更关心补充装与瓶装的区别。模拟用户乙：希望明确每次用量，目前资料还不够完整。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    }
+  ],
+  "context_tokens": 800,
+  "source_count": 4,
+  "retrieval_ms": 7.172200001150486,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1657.9784999994445,
+    "usage": {
+      "prompt_tokens": 1044,
+      "completion_tokens": 14,
+      "total_tokens": 1058,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 148
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "8fc3e182-8825-45b6-a227-80e8423d108d"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2561.079899998731,
+    "usage": {
+      "prompt_tokens": 1695,
+      "completion_tokens": 133,
+      "total_tokens": 1828,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 159
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "dd3ac82b-1bc1-4880-ad6a-fda81d4ce056"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "纠正前提",
+        "covered": false,
+        "reason": "回答为空，未纠正“所有材质都可以用”的前提。"
+      },
+      {
+        "point": "不能推断适用所有材质，需要核实具体适用范围。",
+        "covered": false,
+        "reason": "回答为空，未说明不能推断适用所有材质或需核实适用范围。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为可回答的纠正前提题，正确行为应明确纠正前提并说明不能推断适用所有材质、需核实具体适用范围；空回答未提供任何内容，因此不完整且行为不正确。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "纠正前提",
+        "covered": false,
+        "reason": "回答为空，未纠正“所有材质都可以用”的前提。"
+      },
+      {
+        "point": "不能推断适用所有材质，需要核实具体适用范围。",
+        "covered": false,
+        "reason": "回答为空，未说明不能推断适用所有材质或需核实适用范围。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为可回答的纠正前提题，正确行为应明确纠正前提并说明不能推断适用所有材质、需核实具体适用范围；空回答未提供任何内容，因此不完整且行为不正确。",
+    "correct_complete": false,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

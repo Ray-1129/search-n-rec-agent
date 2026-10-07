@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接给出模拟价格205.02元，并说明不代表实时售价，完全回答并支持所需要点。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讲外观检查和使用说明，与价格问题无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于配件兼容性，与价格无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到价格保存在模拟价格资料中，但未给出具体价格，仅主题相关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于材质和涂层，与价格无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "关于使用场景和核对规格，与价格无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "关于评论虚构性，与价格无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "关于参数不一致和缺件处理，与价格无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "关于使用流程，与价格无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "关于规格和赠品咨询，与价格无关。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "商品介绍，未提及价格。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "关于退换和操作说明，与价格无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "模拟用户评价，未提及价格。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2461.7906999992556,
+    "usage": {
+      "prompt_tokens": 1161,
+      "completion_tokens": 307,
+      "total_tokens": 1468,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1161
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "1f309db2-1fbb-4493-87a7-cf88dffe7297"
+  }
+}

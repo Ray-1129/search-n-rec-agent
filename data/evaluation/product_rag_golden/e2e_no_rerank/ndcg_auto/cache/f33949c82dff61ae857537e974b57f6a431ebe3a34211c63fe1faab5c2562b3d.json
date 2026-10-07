@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "提到核对规格和清洁保管要求，但未涉及模拟评价的改进意见，也未说明不能据此判断质量。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论材质字段缺失，与模拟评价改进意见及质量判断无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到核对规格和收纳场景，但未提及模拟评价的具体改进意见，也未说明不能据此判断质量。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论参数不一致和缺件破损处理，与模拟评价改进意见无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "直接列出模拟评价希望规格更醒目、补充清洁和收纳步骤，并明确不能据此推断质量，完整覆盖所需要点。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "提供规格确认信息，但未涉及模拟评价改进意见或质量判断。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2137.8151000026264,
+    "usage": {
+      "prompt_tokens": 1075,
+      "completion_tokens": 219,
+      "total_tokens": 1294,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 819
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "4e097414-860e-4a63-b2f1-38d6ab2f12ff"
+  }
+}

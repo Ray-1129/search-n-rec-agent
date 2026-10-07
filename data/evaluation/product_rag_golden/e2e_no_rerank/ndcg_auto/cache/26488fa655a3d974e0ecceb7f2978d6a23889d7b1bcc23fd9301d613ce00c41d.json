@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "未提及容量，仅讨论用量、材质等无关内容。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论参数不一致等排查，未提供容量信息。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于加热时长和食品包装，与容量无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论材质字段未提供，未涉及容量。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "讨论使用流程和未提供用量，未提及容量。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提供价格，未涉及容量。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "用户评论和关注点，未提供容量。"
+    },
+    {
+      "id": "C7",
+      "grade": 3,
+      "reason": "明确给出规格中volume_ml为400，直接回答容量问题。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "讨论选购核对字段，但未提供具体容量数值。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2121.2422999997216,
+    "usage": {
+      "prompt_tokens": 1108,
+      "completion_tokens": 215,
+      "total_tokens": 1323,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 980
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "25da6ca9-0c9d-4660-892b-07fb0dd9a602"
+  }
+}

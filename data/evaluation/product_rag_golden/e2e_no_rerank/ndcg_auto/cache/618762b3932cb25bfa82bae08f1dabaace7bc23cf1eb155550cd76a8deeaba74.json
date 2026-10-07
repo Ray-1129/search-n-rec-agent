@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容关于记录和价格，与配送时效问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "奶瓶商品资料，未涉及配送时效或杭州送达问题。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅说明奶瓶材质，与配送时效无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "模拟用户评价，未提供配送时效信息。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "模拟排查问答，与配送时效无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "模拟价格信息，与配送时效无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "常见咨询关于规格和赠品，未涉及配送时效。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "使用流程说明，与配送时效无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2194.8068000019703,
+    "usage": {
+      "prompt_tokens": 1099,
+      "completion_tokens": 188,
+      "total_tokens": 1287,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 971
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "724e308d-96f1-49c9-b4a6-6f9d2873ea69"
+  }
+}

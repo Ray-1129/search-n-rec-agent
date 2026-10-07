@@ -1,0 +1,8 @@
+{
+  "sizes": [
+    192,
+    256
+  ],
+  "selection_rule": "complete_evidence, evidence_recall, budget_evidence_recall descending; context_tokens, size ascending",
+  "status": "development_candidates_not_production_selection"
+}

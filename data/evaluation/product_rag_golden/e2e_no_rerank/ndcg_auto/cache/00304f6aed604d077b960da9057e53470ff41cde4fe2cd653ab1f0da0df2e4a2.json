@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "讲外观破损和操作参数，未涉及赠品。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讲价格记录，与赠品无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讲锅盖规格和清洗，未涉及赠品。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讲配件通用性，与赠品无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "讲评论虚构，未涉及赠品。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "讲参数不一致和缺件，未涉及赠品。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "讲使用流程和核对规格，未涉及赠品。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "讲选购核对字段，未涉及赠品。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "讲退换和操作说明，与赠品无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 3,
+      "reason": "明确回答资料未记载赠品，不应自行承诺，直接支持无法确认。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "讲模拟价格，与赠品无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "模拟评价，未涉及赠品。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "讲材质字段，与赠品无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2732.843600002525,
+    "usage": {
+      "prompt_tokens": 1165,
+      "completion_tokens": 302,
+      "total_tokens": 1467,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1165
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "91112aba-64ff-4fe2-a216-a070c094bc24"
+  }
+}

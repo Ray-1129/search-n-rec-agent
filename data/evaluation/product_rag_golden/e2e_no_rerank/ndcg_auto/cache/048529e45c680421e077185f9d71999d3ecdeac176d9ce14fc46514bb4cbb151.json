@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容关于记录和价格，与材质及使用说明详细程度无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提供模拟价格，未涉及材质或评价希望补充的内容。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到清洗收纳场景，但未明确材质为玻璃，也未直接说明评价希望补充清洁和收纳步骤。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "直接给出模拟材质为玻璃，并说明材质字段仅表示模拟属性。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确模拟评价希望使用说明更详细，尤其是清洁和收纳步骤，并说明评论为虚构。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "关于参数不一致、缺件破损和操作说明，未回答材质或评价希望补充的内容。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "涉及清洁和保管要求，但未明确材质为玻璃，也未直接说明评价希望补充清洁和收纳步骤。"
+    },
+    {
+      "id": "C7",
+      "grade": 2,
+      "reason": "在规格记录中明确材质为玻璃，但未涉及评价希望使用说明更详细的方面。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2721.720399997139,
+    "usage": {
+      "prompt_tokens": 1112,
+      "completion_tokens": 254,
+      "total_tokens": 1366,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 984
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "efc796d3-e4ff-4979-bc4e-44be1a5f2933"
+  }
+}

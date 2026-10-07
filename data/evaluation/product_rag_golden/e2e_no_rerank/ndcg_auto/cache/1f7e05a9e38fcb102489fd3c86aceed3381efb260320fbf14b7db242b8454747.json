@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为排查流程，未提及容量信息。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "关于加热时长和食品类，与容量无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论材质字段，未提供容量。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "仅提供价格，未涉及容量。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "使用流程，未给出容量数值。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "明确记录规格中volume_ml为400，直接回答容量。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "用户评论，未提供容量信息。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "讨论用量和选购，未提及容量。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "介绍NUK产品，未提供容量数值。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2338.881499999843,
+    "usage": {
+      "prompt_tokens": 1107,
+      "completion_tokens": 199,
+      "total_tokens": 1306,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 979
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "b3ba577d-fdda-4760-b66c-f0ef952314a0"
+  }
+}

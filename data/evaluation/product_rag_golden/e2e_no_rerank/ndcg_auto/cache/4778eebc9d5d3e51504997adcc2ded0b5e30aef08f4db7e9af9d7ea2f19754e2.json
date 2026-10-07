@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为奶瓶规格和赠品咨询，与配送时效问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "介绍奶瓶选购字段，未涉及配送时效。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于价格资料，与配送时效无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "关于评论虚构性，与配送时效无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "模拟用户评价，与配送时效无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "奶瓶使用流程，与配送时效无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "配件兼容性问题，与配送时效无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "奶瓶材质说明，与配送时效无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "奶瓶排查问题，与配送时效无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "奶瓶使用和选购说明，与配送时效无关。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "使用说明和参数，与配送时效无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "价格信息，与配送时效无关。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "退换和操作说明，与配送时效无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2470.2443000023777,
+    "usage": {
+      "prompt_tokens": 1162,
+      "completion_tokens": 296,
+      "total_tokens": 1458,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1034
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "990edd86-38be-4216-9bfd-c15db6ede1cb"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接给出规格中的材质为316L不锈钢，完整回答问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "仅涉及使用流程和清洁，未提供材质信息。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "用户评价样例，未提及材质，无实质答案证据。"
+    },
+    {
+      "id": "C3",
+      "grade": 2,
+      "reason": "提到选购应核对材质，但未给出具体材质，仅部分相关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "仅涉及价格，与材质问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "排查流程，未涉及材质。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确给出材质字段为316L不锈钢，直接回答问题。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2140.5374000023585,
+    "usage": {
+      "prompt_tokens": 1088,
+      "completion_tokens": 171,
+      "total_tokens": 1259,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 960
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "519b0bc1-17e9-4862-81b2-61968e58dd16"
+  }
+}

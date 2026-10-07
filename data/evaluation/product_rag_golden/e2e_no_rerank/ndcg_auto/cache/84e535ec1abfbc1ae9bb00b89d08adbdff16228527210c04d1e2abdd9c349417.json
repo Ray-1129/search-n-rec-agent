@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "未提及材质，仅说明其他信息无法确认。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "规格字段中明确给出材质为铝合金，直接回答问题。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "未提及材质，只涉及使用流程和无法确认事项。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质。"
+    },
+    {
+      "id": "C4",
+      "grade": 3,
+      "reason": "明确说明材质字段为铝合金，直接回答问题。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "用户评价内容，未提及材质。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "排查问题，未提及材质。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "不完整片段，未提及材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2397.110400001111,
+    "usage": {
+      "prompt_tokens": 1105,
+      "completion_tokens": 203,
+      "total_tokens": 1308,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 849
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "7a68b68c-5339-4587-b0e4-c69e13a1f6ef"
+  }
+}

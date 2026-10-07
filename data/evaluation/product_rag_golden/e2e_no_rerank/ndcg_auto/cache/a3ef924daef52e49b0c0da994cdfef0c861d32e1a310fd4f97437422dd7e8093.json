@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅涉及规格确认和赠品等，未提及模拟评价的改进意见，也未说明不能据此判断质量。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "泛泛介绍核对规格和收纳场景，没有模拟评价改进意见，也没有质量判断结论。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "描述使用流程和核实要求，未涉及模拟评价改进意见或质量判断。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "直接列出模拟评价希望规格容易查找、补充清洁和收纳步骤，并明确不能据此推断质量。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "不完整片段，与模拟评价改进意见和质量判断无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅说明材质字段不能证明某些性质，未涉及模拟评价改进意见或质量判断。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与问题无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "片段涉及询问规格和价格说明，未提及模拟评价改进意见或质量判断。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "模拟排查问答，未涉及模拟评价改进意见或质量判断。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2424.864599997818,
+    "usage": {
+      "prompt_tokens": 1097,
+      "completion_tokens": 269,
+      "total_tokens": 1366,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 969
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "7d93fdcb-6d3b-4207-b7a2-50982bc66b8e"
+  }
+}

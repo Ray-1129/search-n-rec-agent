@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容关于配件通用性，与清洗剂适用材质无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容关于清洁收纳步骤和评论虚构声明，未涉及材质适用范围。"
+    },
+    {
+      "id": "C2",
+      "grade": 3,
+      "reason": "直接指出不能因为名称含清洗剂就推断可用于所有材质，纠正了问题前提。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到查阅说明书和不能猜测，但未直接回应清洗剂是否适用所有材质。"
+    },
+    {
+      "id": "C4",
+      "grade": 2,
+      "reason": "说明材质字段未提供，不能证明特定设备兼容性，支持无法确认适用材质。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "内容为模拟价格，与材质适用范围无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 1,
+      "reason": "提到不根据相似产品推断，但未直接涉及清洗剂适用所有材质的问题。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "用户评价关注规格和用量，未提供材质适用范围的实质证据。"
+    },
+    {
+      "id": "C8",
+      "grade": 1,
+      "reason": "列出规格参数，但未回答是否所有材质可用。"
+    },
+    {
+      "id": "C9",
+      "grade": 3,
+      "reason": "明确不能因为名称含清洗剂就推断可用于所有材质，直接纠正前提。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "内容关于参数不一致和缺件处理，与材质适用范围无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 1,
+      "reason": "提到核对材质字段，但未直接回答是否所有材质可用。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "内容关于返回商品记录和价格，与材质适用范围无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2816.4365000011458,
+    "usage": {
+      "prompt_tokens": 1172,
+      "completion_tokens": 358,
+      "total_tokens": 1530,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1172
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5a3d6562-0a5e-4835-a669-a877d167aadc"
+  }
+}

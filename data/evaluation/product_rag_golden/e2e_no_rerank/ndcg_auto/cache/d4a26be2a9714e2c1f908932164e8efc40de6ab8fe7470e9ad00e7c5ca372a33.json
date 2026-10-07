@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅说明材质未提供，与净重无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讲使用流程和核对事项，未提供净重数值。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "提供的是模拟价格，与净重无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "介绍商品和选购注意事项，未给出净重。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "排查问答，未涉及净重。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "残缺片段，仅提价格，与净重无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "模拟评价，未提供净重。"
+    },
+    {
+      "id": "C7",
+      "grade": 3,
+      "reason": "规格字段明确给出净重（克）为400，直接回答问题。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2321.270000000368,
+    "usage": {
+      "prompt_tokens": 1051,
+      "completion_tokens": 189,
+      "total_tokens": 1240,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 923
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "9f50743e-e7e3-4af7-8db7-bf5ae6440d8b"
+  }
+}

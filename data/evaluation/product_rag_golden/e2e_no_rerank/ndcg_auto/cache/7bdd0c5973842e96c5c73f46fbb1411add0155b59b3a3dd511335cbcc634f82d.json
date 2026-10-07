@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接给出材质为304不锈钢，并说明未提供的性质无法确认，支持材质部分的回答。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提及价格和商品记录，与材质及使用说明详细程度无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 2,
+      "reason": "提到清洗收纳场景，但未明确评价希望补充清洁和收纳步骤，也未给出材质。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "明确给出材质304不锈钢，并说明需补充说明书，支持材质和说明不足部分。"
+    },
+    {
+      "id": "C4",
+      "grade": 2,
+      "reason": "包含清洗、擦干后收纳等步骤，但未明确这是模拟评价希望补充的内容，也未给出材质。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "明确模拟评价希望使用说明更详细，尤其是清洁和收纳步骤，并说明评论为虚构。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅涉及模拟价格，与材质和使用说明详细程度无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "提到没有操作说明需补充说明书，但未涉及材质或清洁收纳步骤，仅主题相关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2510.9117000029073,
+    "usage": {
+      "prompt_tokens": 1123,
+      "completion_tokens": 255,
+      "total_tokens": 1378,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 995
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "ed96c01f-d1e6-4e41-8255-4da80188db59"
+  }
+}

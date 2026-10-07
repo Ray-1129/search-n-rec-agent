@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "讲的是评论虚构和清洁收纳，与赠品问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "内容为容量、配件通用性等模拟评价，未涉及赠品。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讲使用流程和核对规格，未涉及赠品。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讲使用场景和选购询问，未涉及赠品。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "介绍模拟商品和未提供字段，未涉及赠品。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "讲参数不一致和缺件处理，未涉及赠品。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "讲材质字段，未涉及赠品。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "讲配件通用性，未涉及赠品。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "讲使用说明和操作参数，未涉及赠品。"
+    },
+    {
+      "id": "C9",
+      "grade": 3,
+      "reason": "直接回答资料未记载赠品，不应自行承诺，完全支持无法确认。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "讲模拟价格，未涉及赠品。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "讲退换和操作说明，未涉及赠品。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "讲商品记录和价格资料，未涉及赠品。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2701.204200002394,
+    "usage": {
+      "prompt_tokens": 1161,
+      "completion_tokens": 322,
+      "total_tokens": 1483,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1033
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "2a8144b9-9505-4d20-9f4f-16c00204830b"
+  }
+}

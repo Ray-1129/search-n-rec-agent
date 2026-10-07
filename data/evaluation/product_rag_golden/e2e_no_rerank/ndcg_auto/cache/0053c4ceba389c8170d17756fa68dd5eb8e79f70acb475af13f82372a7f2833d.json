@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容涉及规格、材质、价格等，未提及破损退换或核实销售方政策，与问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 3,
+      "reason": "明确说明发现破损应联系销售方，退换条件尚未提供，不能承诺免费退换，直接支持纠正前提和所需答案。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论加热时长和食品包装指导，与破损退换问题无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论材质字段和未提供性质，未涉及破损退换政策。"
+    },
+    {
+      "id": "C4",
+      "grade": 2,
+      "reason": "提到发现破损应暂停使用并联系售后，提供部分相关证据，但未明确不能承诺免费退换或需核实政策。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与破损退换问题无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "模拟用户评论，未涉及破损退换或销售方政策。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "讨论规格、赠品和兼容性，未涉及破损退换问题。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "介绍商品模拟资料，提到售后政策尚未提供，但未针对破损退换给出实质回答。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2675.7409000019834,
+    "usage": {
+      "prompt_tokens": 1123,
+      "completion_tokens": 287,
+      "total_tokens": 1410,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1123
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "eb2942f1-8d08-450b-8abf-d06332dfbb60"
+  }
+}

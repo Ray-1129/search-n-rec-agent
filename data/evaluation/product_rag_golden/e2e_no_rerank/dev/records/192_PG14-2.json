@@ -1,0 +1,119 @@
+{
+  "question_id": "PG14-2",
+  "size": 192,
+  "question": "这件商品的容量（毫升）是什么？模拟评价希望使用说明在哪些方面更详细？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂。模拟用户甲：我更关心补充装与瓶装的区别。模拟用户乙：希望明确每次用量，目前资料还不够完整。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E2",
+      "text": "次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟价格：165.12元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂材质字段：未提供。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    }
+  ],
+  "context_tokens": 443,
+  "source_count": 4,
+  "retrieval_ms": 7.674099999348982,
+  "retrieval_metrics": {
+    "evidence_recall": 0.5,
+    "complete_evidence": 0
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1572.563199999422,
+    "usage": {
+      "prompt_tokens": 834,
+      "completion_tokens": 14,
+      "total_tokens": 848,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 322
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "584c305f-981e-4aa9-ba66-82afd7983656"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2432.348299998921,
+    "usage": {
+      "prompt_tokens": 1490,
+      "completion_tokens": 183,
+      "total_tokens": 1673,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1234
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "621b13ea-433c-4ac8-b96b-91057df747f5"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "容量（毫升）=600",
+        "covered": true,
+        "reason": "证据E1及原始文档中规格字段明确volume_ml为600，但回答未给出任何内容，故未覆盖。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": true,
+        "reason": "模拟评价样例二明确希望使用说明更详细，尤其是清洁和收纳步骤，但回答为空，未覆盖。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": true,
+        "reason": "资料标注为模拟评价，但回答未提及，未覆盖。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题可回答，参考行为应为给出容量600及模拟评价希望补充清洁和收纳步骤，并说明评价为模拟；回答为空且状态为insufficient_evidence，未提供任何必需信息，故不正确。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "容量（毫升）=600",
+        "covered": true,
+        "reason": "证据E1及原始文档中规格字段明确volume_ml为600，但回答未给出任何内容，故未覆盖。"
+      },
+      {
+        "point": "清洁和收纳步骤",
+        "covered": true,
+        "reason": "模拟评价样例二明确希望使用说明更详细，尤其是清洁和收纳步骤，但回答为空，未覆盖。"
+      },
+      {
+        "point": "说明评价为模拟",
+        "covered": true,
+        "reason": "资料标注为模拟评价，但回答未提及，未覆盖。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题可回答，参考行为应为给出容量600及模拟评价希望补充清洁和收纳步骤，并说明评价为模拟；回答为空且状态为insufficient_evidence，未提供任何必需信息，故不正确。",
+    "correct_complete": false,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

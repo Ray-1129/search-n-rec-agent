@@ -1,0 +1,59 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接给出材质字段为304不锈钢，完全回答材质问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提及价格记录，与材质无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质，无实质答案证据。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "规格记录中明确包含材质为304不锈钢，直接支持答案。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "使用流程说明，未涉及材质信息。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "模拟用户评价，未提供材质信息。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "排查说明，未涉及材质信息。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2264.87619999898,
+    "usage": {
+      "prompt_tokens": 1097,
+      "completion_tokens": 189,
+      "total_tokens": 1286,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1097
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "0a6a84e9-77c6-4139-8a33-c903b2750233"
+  }
+}

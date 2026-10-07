@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为通用操作提醒，未涉及配送时效或杭州送达问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提供模拟价格信息，与配送时效无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "奶瓶规格与赠品等咨询，不涉及配送时效。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "奶瓶材质说明，与配送时效无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "模拟用户评价，未提及配送或送达时间。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "售后排查内容，不涉及配送时效。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "奶瓶选购与清洗内容，与配送时效无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "消毒与选购说明，未涉及配送时效。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "使用流程说明，与配送时效无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2340.236100000766,
+    "usage": {
+      "prompt_tokens": 1117,
+      "completion_tokens": 214,
+      "total_tokens": 1331,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 989
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "aeaabe7f-0e77-458b-807e-9a15c1b17a21"
+  }
+}

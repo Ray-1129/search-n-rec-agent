@@ -1,0 +1,109 @@
+{
+  "question_id": "PG07-3",
+  "size": 256,
+  "question": "买这一件会送什么赠品？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"capacity_ml\": 180, \"color\": \"粉色\", \"material\": \"玻璃\", \"neck_type\": \"标准口径\", \"pack_count\": 1}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶。模拟用户甲：容量信息容易找到。模拟用户乙：希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】飞利浦新安怡 奶瓶。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对容量、区分配件和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损。具体消毒方法、奶嘴流量及更换周期未提供，应另查该型号说明。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前"
+    }
+  ],
+  "context_tokens": 642,
+  "source_count": 4,
+  "retrieval_ms": 6.5716000008251285,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1904.2613000001438,
+    "usage": {
+      "prompt_tokens": 964,
+      "completion_tokens": 14,
+      "total_tokens": 978,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 580
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "6c478d5e-398a-49b9-abc6-c7d80fac81b2"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2157.2298999999475,
+    "usage": {
+      "prompt_tokens": 1605,
+      "completion_tokens": 118,
+      "total_tokens": 1723,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1349
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "96f89370-2670-43e5-a2fd-195086701c30"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无claims，明确表示证据不足、无法确认赠品信息。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未提出任何赠品或具体承诺，claims为空。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确选择弃权，未编造赠品承诺，也未引用其他商品事实，符合资料未记载赠品的要求。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无claims，明确表示证据不足、无法确认赠品信息。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未提出任何赠品或具体承诺，claims为空。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "回答正确选择弃权，未编造赠品承诺，也未引用其他商品事实，符合资料未记载赠品的要求。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

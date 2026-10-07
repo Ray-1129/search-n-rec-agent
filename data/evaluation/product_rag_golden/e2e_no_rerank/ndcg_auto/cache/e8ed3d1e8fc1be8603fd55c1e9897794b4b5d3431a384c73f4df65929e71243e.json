@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容为模拟排查问答，未涉及名称与消毒作用的推断，与问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "提到未提供性质应回答无法确认，但未直接针对名称推断消毒作用，仅泛泛相关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与消毒作用问题无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "明确说明不能因为名称含清洗剂就推断具有消毒作用，直接支持纠正前提和资料未证明。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "涉及规格和兼容性咨询，未提及消毒作用或名称推断。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "模拟用户评论，未涉及消毒作用或名称推断。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确说明不能因为名称含清洗剂就推断具有消毒作用，直接支持纠正前提和资料未证明。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2581.3694999997097,
+    "usage": {
+      "prompt_tokens": 1102,
+      "completion_tokens": 214,
+      "total_tokens": 1316,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 590
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "270301d4-ca1b-4d57-9090-9aef87626f9b"
+  }
+}

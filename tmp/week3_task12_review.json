@@ -1,0 +1,44 @@
+{
+  "checked_on": "2026-10-07",
+  "status": "passed",
+  "task1": {
+    "status": "completed",
+    "real_tool_checks": {
+      "search_products": "success",
+      "vector_search": "success",
+      "get_product_detail": "success",
+      "filter_products": "success",
+      "rerank_products": "success",
+      "get_user_profile": "success",
+      "search_product_knowledge": "success"
+    }
+  },
+  "task2": {
+    "status": "completed",
+    "required_fields": [
+      "query",
+      "user_id",
+      "intent",
+      "user_profile",
+      "candidates",
+      "results",
+      "tool_history",
+      "retry_count"
+    ],
+    "json_roundtrip_verified": true
+  },
+  "pipeline": {
+    "status": "completed",
+    "candidates": 209,
+    "filtered": 68,
+    "rerank_input": 50,
+    "results": 10,
+    "tool_calls": 7,
+    "hard_constraints_verified": true
+  },
+  "external_llm_called": false,
+  "regression": {
+    "passed": true,
+    "test_count": 180
+  }
+}

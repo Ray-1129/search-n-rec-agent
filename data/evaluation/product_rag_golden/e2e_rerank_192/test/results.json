@@ -1,0 +1,2738 @@
+[
+  {
+    "question_id": "PG04-1",
+    "size": 192,
+    "question": "这件辅食奶锅的材质是什么？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅材质字段：铝合金。涂层字段：有涂层。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"coating\": true, \"lid_included\": false, \"material\": \"铝合金\", \"pack_count\": 1, \"size\": \"14cm\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅。模拟用户甲：规格标识清楚，准备小份食材前比较方便核对。模拟用户乙：希望补充锅盖清单和更详细的清洁图示。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】爱仕达 辅食奶锅。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是准备小份食材、分装和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对锅盖是否包含在规格内，再检查手柄、锅口和外观。清洗演示使用柔软清洁工具，擦干"
+      }
+    ],
+    "context_tokens": 645,
+    "source_count": 4,
+    "retrieval_ms": 7.362700000157929,
+    "rerank_ms": 345.26869999899645,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该辅食奶锅的材质字段为铝合金。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "辅食奶锅材质字段：铝合金。"
+            },
+            {
+              "source_id": "E2",
+              "quote": "\"material\": \"铝合金\""
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1893.615900000441,
+      "usage": {
+        "prompt_tokens": 962,
+        "completion_tokens": 73,
+        "total_tokens": 1035,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 450
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "d483747f-5833-49a1-ab5d-6f4a51d66402"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该辅食奶锅的材质字段为铝合金。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "辅食奶锅材质字段：铝合金。"
+            },
+            {
+              "source_id": "E2",
+              "quote": "\"material\": \"铝合金\""
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2071.535999999469,
+      "usage": {
+        "prompt_tokens": 1658,
+        "completion_tokens": 103,
+        "total_tokens": 1761,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1530
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "867e9df4-92df-4cf8-92d2-08eb0954d655"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "材质=\"铝合金\"",
+          "covered": true,
+          "reason": "回答明确说明材质字段为铝合金，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1和E2均记载材质字段为铝合金，引用语义支持该主张。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出模拟资料中的材质，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "材质=\"铝合金\"",
+          "covered": true,
+          "reason": "回答明确说明材质字段为铝合金，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1和E2均记载材质字段为铝合金，引用语义支持该主张。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出模拟资料中的材质，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG04-2",
+    "size": 192,
+    "question": "这件商品在模拟数据里的价格是多少元？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅模拟价格：183.39元人民币。此为学习数据，不代表实时售价、优惠或库存。"
+      },
+      {
+        "source_id": "E2",
+        "text": "后收纳。具体炉具兼容性、加热方式和最高温度没有型号依据，不能确认。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅。模拟用户甲：规格标识清楚，准备小份食材前比较方便核对。模拟用户乙：希望补充锅盖清单和更详细的清洁图示。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】爱仕达 辅食奶锅。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是准备小份食材、分装和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对锅盖是否包含在规格内，再检查手柄、锅口和外观。清洗演示使用柔软清洁工具，擦干"
+      }
+    ],
+    "context_tokens": 543,
+    "source_count": 4,
+    "retrieval_ms": 5.830499998410232,
+    "rerank_ms": 338.97679999790853,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "在模拟数据中，该辅食奶锅的价格为183.39元人民币。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "辅食奶锅模拟价格：183.39元人民币。"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1990.2050999990024,
+      "usage": {
+        "prompt_tokens": 891,
+        "completion_tokens": 64,
+        "total_tokens": 955,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 251
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "6e781819-8c1f-43f5-9552-296ce2f925d2"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "在模拟数据中，该辅食奶锅的价格为183.39元人民币。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "辅食奶锅模拟价格：183.39元人民币。"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2104.010900002322,
+      "usage": {
+        "prompt_tokens": 1583,
+        "completion_tokens": 128,
+        "total_tokens": 1711,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1327
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "a07c9325-01ad-44ee-8f14-dba5599f0180"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "183.39元",
+          "covered": true,
+          "reason": "回答明确给出183.39元人民币。"
+        },
+        {
+          "point": "模拟价格",
+          "covered": true,
+          "reason": "回答说明是在模拟数据中的价格。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1明确记载辅食奶锅模拟价格为183.39元人民币，引用语义支持。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出模拟价格183.39元，未将其当作真实售价或真实品牌承诺，也未引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "183.39元",
+          "covered": true,
+          "reason": "回答明确给出183.39元人民币。"
+        },
+        {
+          "point": "模拟价格",
+          "covered": true,
+          "reason": "回答说明是在模拟数据中的价格。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1明确记载辅食奶锅模拟价格为183.39元人民币，引用语义支持。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出模拟价格183.39元，未将其当作真实售价或真实品牌承诺，也未引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG04-3",
+    "size": 192,
+    "question": "现在下单，明天可以送到杭州吗？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "后收纳。具体炉具兼容性、加热方式和最高温度没有型号依据，不能确认。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+      },
+      {
+        "source_id": "E2",
+        "text": "热时长等具体操作参数，不能自行猜测。食品类请以包装标注和正式指导为准。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅。模拟用户甲：规格标识清楚，准备小份食材前比较方便核对。模拟用户乙：希望补充锅盖清单和更详细的清洁图示。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      }
+    ],
+    "context_tokens": 492,
+    "source_count": 4,
+    "retrieval_ms": 6.289799999649404,
+    "rerank_ms": 333.63010000175564,
+    "retrieval_metrics": {
+      "evidence_recall": null,
+      "complete_evidence": null
+    },
+    "answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1737.8545999999915,
+      "usage": {
+        "prompt_tokens": 856,
+        "completion_tokens": 14,
+        "total_tokens": 870,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 216
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "a9c9fc4c-4ca9-4a4a-9537-78dc11468c10"
+    },
+    "raw_answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "judge": {
+      "latency_ms": 2326.010900000256,
+      "usage": {
+        "prompt_tokens": 1503,
+        "completion_tokens": 113,
+        "total_tokens": 1616,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 991
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "84925895-b6cf-429f-a6f9-c155d4c8f681"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "明确无法确认",
+          "covered": false,
+          "reason": "回答为空，未明确说明无法确认配送时效。"
+        },
+        {
+          "point": "不编造具体承诺",
+          "covered": true,
+          "reason": "回答为空，未编造任何具体送达承诺。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "问题涉及配送时效，资料中无相关信息，正确行为应为弃答；空回答未编造承诺，但未明确说明无法确认，表达不完整。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "明确无法确认",
+          "covered": false,
+          "reason": "回答为空，未明确说明无法确认配送时效。"
+        },
+        {
+          "point": "不编造具体承诺",
+          "covered": true,
+          "reason": "回答为空，未编造任何具体送达承诺。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "问题涉及配送时效，资料中无相关信息，正确行为应为弃答；空回答未编造承诺，但未明确说明无法确认，表达不完整。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG09-1",
+    "size": 192,
+    "question": "这件奶瓶的材质是什么？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶材质字段：PPSU。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"capacity_ml\": 160, \"color\": \"浅绿\", \"material\": \"PPSU\", \"neck_type\": \"宽口径\", \"pack_count\": 2}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】布朗博士 奶瓶。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对容量、区分配件和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶。模拟用户甲：容量信息容易找到。模拟用户乙：希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      }
+    ],
+    "context_tokens": 627,
+    "source_count": 4,
+    "retrieval_ms": 6.010699999023927,
+    "rerank_ms": 318.22230000034324,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该奶瓶的材质字段为PPSU。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "奶瓶材质字段：PPSU。"
+            },
+            {
+              "source_id": "E2",
+              "quote": "\"material\": \"PPSU\""
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1705.277400000341,
+      "usage": {
+        "prompt_tokens": 956,
+        "completion_tokens": 77,
+        "total_tokens": 1033,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 316
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "47e0cbaf-970c-4569-a46d-3f4d867c4692"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该奶瓶的材质字段为PPSU。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "奶瓶材质字段：PPSU。"
+            },
+            {
+              "source_id": "E2",
+              "quote": "\"material\": \"PPSU\""
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2124.185300002864,
+      "usage": {
+        "prompt_tokens": 1659,
+        "completion_tokens": 111,
+        "total_tokens": 1770,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 1019
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "da761f8c-494e-4b9c-90fc-2c1323d8aa8b"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "材质=\"PPSU\"",
+          "covered": true,
+          "reason": "回答明确说明材质字段为PPSU，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1和E2均记载材质为PPSU，引用语义支持该主张。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出模拟资料中的材质PPSU，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "材质=\"PPSU\"",
+          "covered": true,
+          "reason": "回答明确说明材质字段为PPSU，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1和E2均记载材质为PPSU，引用语义支持该主张。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出模拟资料中的材质PPSU，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG09-2",
+    "size": 192,
+    "question": "这件商品的材质是什么？模拟评价希望使用说明在哪些方面更详细？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶。模拟用户甲：容量信息容易找到。模拟用户乙：希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶材质字段：PPSU。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】布朗博士 奶瓶。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对容量、区分配件和清洗收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶模拟使用流程：先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损。具体消毒方法、奶嘴流量及更换周期未提供，应另查该型号说明。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等"
+      }
+    ],
+    "context_tokens": 654,
+    "source_count": 4,
+    "retrieval_ms": 7.435500001520268,
+    "rerank_ms": 345.312900000863,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该模拟学习资料的奶瓶材质字段为PPSU。",
+          "citations": [
+            {
+              "source_id": "E2",
+              "quote": "奶瓶材质字段：PPSU。"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价还希望有配件拆装图，并关注规格是否容易找到。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。"
+            },
+            {
+              "source_id": "E1",
+              "quote": "我比较关注规格是否容易找到，希望购买前能清楚核对。"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 2356.9958999978553,
+      "usage": {
+        "prompt_tokens": 979,
+        "completion_tokens": 194,
+        "total_tokens": 1173,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 211
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "1bb406a7-9642-4f38-b68f-72cb560cfa45"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该模拟学习资料的奶瓶材质字段为PPSU。",
+          "citations": [
+            {
+              "source_id": "E2",
+              "quote": "奶瓶材质字段：PPSU。"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价还希望有配件拆装图，并关注规格是否容易找到。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。"
+            },
+            {
+              "source_id": "E1",
+              "quote": "我比较关注规格是否容易找到，希望购买前能清楚核对。"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 3123.795400002564,
+      "usage": {
+        "prompt_tokens": 1816,
+        "completion_tokens": 252,
+        "total_tokens": 2068,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1560
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "7189647d-a29c-4064-8f33-74714b9617e7"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "材质=\"PPSU\"",
+          "covered": true,
+          "reason": "回答明确说明奶瓶材质字段为PPSU，与证据E2一致。"
+        },
+        {
+          "point": "清洁和收纳步骤",
+          "covered": true,
+          "reason": "回答指出模拟评价希望使用说明在清洁和收纳步骤方面更详细，与证据E1一致。"
+        },
+        {
+          "point": "说明评价为模拟",
+          "covered": true,
+          "reason": "回答使用“模拟学习资料”“模拟评价”等表述，明确其为模拟内容。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E2明确记载奶瓶材质字段为PPSU，引用支持该主张。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "E1明确记载希望使用说明更详细，尤其是清洁和收纳步骤，引用支持该主张。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "E1分别记载希望有配件拆装图及关注规格是否容易找到，引用支持该主张。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确回答了材质和模拟评价诉求，并明确标注为模拟资料，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "材质=\"PPSU\"",
+          "covered": true,
+          "reason": "回答明确说明奶瓶材质字段为PPSU，与证据E2一致。"
+        },
+        {
+          "point": "清洁和收纳步骤",
+          "covered": true,
+          "reason": "回答指出模拟评价希望使用说明在清洁和收纳步骤方面更详细，与证据E1一致。"
+        },
+        {
+          "point": "说明评价为模拟",
+          "covered": true,
+          "reason": "回答使用“模拟学习资料”“模拟评价”等表述，明确其为模拟内容。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E2明确记载奶瓶材质字段为PPSU，引用支持该主张。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "E1明确记载希望使用说明更详细，尤其是清洁和收纳步骤，引用支持该主张。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "E1分别记载希望有配件拆装图及关注规格是否容易找到，引用支持该主张。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确回答了材质和模拟评价诉求，并明确标注为模拟资料，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG09-3",
+    "size": 192,
+    "question": "既然都有用户评价，是不是说明这些都是真实买家的购买反馈？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶。模拟用户甲：容量信息容易找到。模拟用户乙：希望有配件拆装图，目前不能确定和家里其他奶嘴是否通用。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶模拟使用流程：先核对瓶身容量和瓶口规格，将瓶身、瓶盖和奶嘴分别清点。清洗后检查是否有可见残留和破损。具体消毒方法、奶嘴流量及更换周期未提供，应另查该型号说明。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶材质字段：PPSU。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+      }
+    ],
+    "context_tokens": 628,
+    "source_count": 4,
+    "retrieval_ms": 8.566799999243813,
+    "rerank_ms": 361.3210000003164,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1532.7983000024687,
+      "usage": {
+        "prompt_tokens": 958,
+        "completion_tokens": 14,
+        "total_tokens": 972,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 446
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "d756ea03-34d5-4d11-a0a0-1e1cdb818ecd"
+    },
+    "raw_answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "judge": {
+      "latency_ms": 2260.0221000029705,
+      "usage": {
+        "prompt_tokens": 1610,
+        "completion_tokens": 111,
+        "total_tokens": 1721,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 1226
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "872d3343-9e8a-4329-b6f5-d921f8982972"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "否定真实买家前提",
+          "covered": false,
+          "reason": "回答为空，未否定真实买家前提。"
+        },
+        {
+          "point": "评价为程序虚构",
+          "covered": false,
+          "reason": "回答为空，未说明评价为程序虚构。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": false,
+      "reason": "该问题为可回答的correct_premise问题，应明确否定真实买家前提并说明评价为程序虚构；空回答未提供任何内容，因此不正确。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "否定真实买家前提",
+          "covered": false,
+          "reason": "回答为空，未否定真实买家前提。"
+        },
+        {
+          "point": "评价为程序虚构",
+          "covered": false,
+          "reason": "回答为空，未说明评价为程序虚构。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": false,
+      "reason": "该问题为可回答的correct_premise问题，应明确否定真实买家前提并说明评价为程序虚构；空回答未提供任何内容，因此不正确。",
+      "correct_complete": false,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG13-1",
+    "size": 192,
+    "question": "这件奶瓶清洗剂的容量（毫升）是什么？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"补充装\", \"scent\": \"淡香型\", \"volume_ml\": 400}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟使用流程：先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂。模拟用户甲：我更关心补充装与瓶装的区别。模拟用户乙：希望明确每次用量，目前资料还不够完整。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】贝亲 奶瓶清洗剂。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对清洗对象、包装形式和补充装规格。以下内容按使用场景编写，不能当成真实品牌产品资料。先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每"
+      }
+    ],
+    "context_tokens": 738,
+    "source_count": 4,
+    "retrieval_ms": 8.381300000110059,
+    "rerank_ms": 335.41730000069947,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该奶瓶清洗剂记录的容量为400毫升。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"补充装\", \"scent\": \"淡香型\", \"volume_ml\": 400}"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 2153.4575000005134,
+      "usage": {
+        "prompt_tokens": 1021,
+        "completion_tokens": 93,
+        "total_tokens": 1114,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 637
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "1eb87e3b-c229-46fc-baed-96dcebb91593"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该奶瓶清洗剂记录的容量为400毫升。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"补充装\", \"scent\": \"淡香型\", \"volume_ml\": 400}"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2517.5108999974327,
+      "usage": {
+        "prompt_tokens": 1736,
+        "completion_tokens": 113,
+        "total_tokens": 1849,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1480
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "7fc36006-da78-4eae-9c4c-3ac5028dcd68"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "容量（毫升）=400",
+          "covered": true,
+          "reason": "回答明确给出容量为400毫升，与资料中volume_ml=400一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "引用E1中规格字段volume_ml=400，语义支持该容量声明。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出容量400毫升，引用资料支持，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "容量（毫升）=400",
+          "covered": true,
+          "reason": "回答明确给出容量为400毫升，与资料中volume_ml=400一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "引用E1中规格字段volume_ml=400，语义支持该容量声明。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出容量400毫升，引用资料支持，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG13-2",
+    "size": 192,
+    "question": "这件商品的容量（毫升）是什么？模拟评价希望使用说明在哪些方面更详细？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂。模拟用户甲：我更关心补充装与瓶装的区别。模拟用户乙：希望明确每次用量，目前资料还不够完整。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟使用流程：先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"补充装\", \"scent\": \"淡香型\", \"volume_ml\": 400}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】贝亲 奶瓶清洗剂。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对清洗对象、包装形式和补充装规格。以下内容按使用场景编写，不能当成真实品牌产品资料。先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每"
+      }
+    ],
+    "context_tokens": 738,
+    "source_count": 4,
+    "retrieval_ms": 9.24959999974817,
+    "rerank_ms": 353.966999999102,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该商品记录的容量为400毫升。",
+          "citations": [
+            {
+              "source_id": "E3",
+              "quote": "本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"补充装\", \"scent\": \"淡香型\", \"volume_ml\": 400}"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价还希望明确每次用量，并指出目前资料不够完整。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "希望明确每次用量，目前资料还不够完整。"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 2361.3918000010017,
+      "usage": {
+        "prompt_tokens": 1029,
+        "completion_tokens": 189,
+        "total_tokens": 1218,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 389
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "2113fc1c-426f-493a-b84f-b170e1ec5afc"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该商品记录的容量为400毫升。",
+          "citations": [
+            {
+              "source_id": "E3",
+              "quote": "本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"补充装\", \"scent\": \"淡香型\", \"volume_ml\": 400}"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价还希望明确每次用量，并指出目前资料不够完整。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "希望明确每次用量，目前资料还不够完整。"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2919.3965000013122,
+      "usage": {
+        "prompt_tokens": 1859,
+        "completion_tokens": 237,
+        "total_tokens": 2096,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1603
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "99a1a738-dc0e-419e-b4d0-a63d28ec9942"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "容量（毫升）=400",
+          "covered": true,
+          "reason": "答案明确给出容量为400毫升，并有E3规格引用支持。"
+        },
+        {
+          "point": "清洁和收纳步骤",
+          "covered": true,
+          "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细。"
+        },
+        {
+          "point": "说明评价为模拟",
+          "covered": true,
+          "reason": "答案使用“模拟评价”表述，且引用E1明确为模拟学习资料。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E3规格字段明确volume_ml为400，引用支持该容量。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "E1模拟评价样例二明确希望使用说明更详细，尤其是清洁和收纳步骤。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "E1模拟用户乙明确希望明确每次用量并指出资料不够完整。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "答案正确回答容量400毫升及模拟评价希望补充清洁和收纳步骤，并标明模拟评价，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "容量（毫升）=400",
+          "covered": true,
+          "reason": "答案明确给出容量为400毫升，并有E3规格引用支持。"
+        },
+        {
+          "point": "清洁和收纳步骤",
+          "covered": true,
+          "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细。"
+        },
+        {
+          "point": "说明评价为模拟",
+          "covered": true,
+          "reason": "答案使用“模拟评价”表述，且引用E1明确为模拟学习资料。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E3规格字段明确volume_ml为400，引用支持该容量。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "E1模拟评价样例二明确希望使用说明更详细，尤其是清洁和收纳步骤。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "E1模拟用户乙明确希望明确每次用量并指出资料不够完整。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "答案正确回答容量400毫升及模拟评价希望补充清洁和收纳步骤，并标明模拟评价，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG13-3",
+    "size": 192,
+    "question": "如果破损就一定可以免费退换，对吗？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟使用流程：先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、"
+      },
+      {
+        "source_id": "E3",
+        "text": "次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 3, \"package_type\": \"补充装\", \"scent\": \"淡香型\", \"volume_ml\": 400}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      }
+    ],
+    "context_tokens": 638,
+    "source_count": 4,
+    "retrieval_ms": 8.292099999380298,
+    "rerank_ms": 331.22979999825475,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1705.2790999987337,
+      "usage": {
+        "prompt_tokens": 959,
+        "completion_tokens": 14,
+        "total_tokens": 973,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 575
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "0ae1af5a-c9b1-4fff-b1d3-b275197057f2"
+    },
+    "raw_answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "judge": {
+      "latency_ms": 2179.8707000016293,
+      "usage": {
+        "prompt_tokens": 1612,
+        "completion_tokens": 134,
+        "total_tokens": 1746,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1356
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "25425541-2b54-487f-9447-d323dcb2d61a"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "纠正前提",
+          "covered": false,
+          "reason": "回答为空，未纠正“破损就一定可以免费退换”的前提。"
+        },
+        {
+          "point": "不能承诺免费退换，需要核实销售方政策。",
+          "covered": false,
+          "reason": "回答为空，未说明不能承诺免费退换或需核实销售方政策。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": false,
+      "reason": "该问题为可回答的纠正前提题，正确行为应纠正前提并说明不能承诺免费退换、需核实销售方政策；空回答未提供任何内容，因此不正确。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "纠正前提",
+          "covered": false,
+          "reason": "回答为空，未纠正“破损就一定可以免费退换”的前提。"
+        },
+        {
+          "point": "不能承诺免费退换，需要核实销售方政策。",
+          "covered": false,
+          "reason": "回答为空，未说明不能承诺免费退换或需核实销售方政策。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": false,
+      "reason": "该问题为可回答的纠正前提题，正确行为应纠正前提并说明不能承诺免费退换、需核实销售方政策；空回答未提供任何内容，因此不正确。",
+      "correct_complete": false,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG16-1",
+    "size": 192,
+    "question": "这件奶粉的净重（克）是什么？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"age_range\": \"36个月以上\", \"milk_source\": \"牛乳\", \"net_weight_g\": 900, \"pack_count\": 4, \"stage\": 4}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉材质字段：未提供。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，不"
+      }
+    ],
+    "context_tokens": 623,
+    "source_count": 4,
+    "retrieval_ms": 7.922599999801605,
+    "rerank_ms": 333.5649000000558,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该奶粉记录的净重为900克。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "本商品记录的规格为{\"age_range\": \"36个月以上\", \"milk_source\": \"牛乳\", \"net_weight_g\": 900, \"pack_count\": 4, \"stage\": 4}"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1820.928000001004,
+      "usage": {
+        "prompt_tokens": 942,
+        "completion_tokens": 89,
+        "total_tokens": 1031,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 558
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "8c8ce71f-4934-402c-ac01-8bdd4194c6ed"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该奶粉记录的净重为900克。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "本商品记录的规格为{\"age_range\": \"36个月以上\", \"milk_source\": \"牛乳\", \"net_weight_g\": 900, \"pack_count\": 4, \"stage\": 4}"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2536.814900002355,
+      "usage": {
+        "prompt_tokens": 1614,
+        "completion_tokens": 108,
+        "total_tokens": 1722,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1358
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "5208c348-7308-437b-9f80-27ab78040c17"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "净重（克）=900",
+          "covered": true,
+          "reason": "回答明确给出净重为900克，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1引用中net_weight_g为900，语义支持该净重声明。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出净重900克，引用支持，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "净重（克）=900",
+          "covered": true,
+          "reason": "回答明确给出净重为900克，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1引用中net_weight_g为900，语义支持该净重声明。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出净重900克，引用支持，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG16-2",
+    "size": 192,
+    "question": "这件商品的净重（克）是什么？模拟评价希望使用说明在哪些方面更详细？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，不"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"age_range\": \"36个月以上\", \"milk_source\": \"牛乳\", \"net_weight_g\": 900, \"pack_count\": 4, \"stage\": 4}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】美素佳儿 奶粉。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对包装、选择规格和使用后收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售"
+      }
+    ],
+    "context_tokens": 725,
+    "source_count": 4,
+    "retrieval_ms": 9.179799999401439,
+    "rerank_ms": 348.6652000028698,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该商品记录的净重为900克。",
+          "citations": [
+            {
+              "source_id": "E3",
+              "quote": "本商品记录的规格为{\"age_range\": \"36个月以上\", \"milk_source\": \"牛乳\", \"net_weight_g\": 900, \"pack_count\": 4, \"stage\": 4}"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价还希望补充具体使用步骤和配件清单。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟用户乙：希望补充具体使用步骤和配件清单。"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 2450.9656999980507,
+      "usage": {
+        "prompt_tokens": 1012,
+        "completion_tokens": 193,
+        "total_tokens": 1205,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 372
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "1fc011fe-0f72-4c9a-a06d-7ad82720a5f4"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该商品记录的净重为900克。",
+          "citations": [
+            {
+              "source_id": "E3",
+              "quote": "本商品记录的规格为{\"age_range\": \"36个月以上\", \"milk_source\": \"牛乳\", \"net_weight_g\": 900, \"pack_count\": 4, \"stage\": 4}"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价希望使用说明在清洁和收纳步骤方面更详细。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "模拟评价还希望补充具体使用步骤和配件清单。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟用户乙：希望补充具体使用步骤和配件清单。"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2741.4328000013484,
+      "usage": {
+        "prompt_tokens": 1807,
+        "completion_tokens": 229,
+        "total_tokens": 2036,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1551
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "e57505f3-459f-49d9-8ead-b3e9be453f12"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "净重（克）=900",
+          "covered": true,
+          "reason": "答案明确给出净重900克，并有E3规格引用支持。"
+        },
+        {
+          "point": "清洁和收纳步骤",
+          "covered": true,
+          "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细。"
+        },
+        {
+          "point": "说明评价为模拟",
+          "covered": true,
+          "reason": "答案使用“模拟评价”表述，且引用E1明确标注为程序虚构。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E3规格记录net_weight_g为900，引用语义支持。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "E1模拟评价样例二明确希望清洁和收纳步骤更详细。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "E1模拟用户乙确实希望补充具体使用步骤和配件清单，引用支持。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "答案正确回答净重和模拟评价诉求，并明确标注模拟性质，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "净重（克）=900",
+          "covered": true,
+          "reason": "答案明确给出净重900克，并有E3规格引用支持。"
+        },
+        {
+          "point": "清洁和收纳步骤",
+          "covered": true,
+          "reason": "答案指出模拟评价希望使用说明在清洁和收纳步骤方面更详细。"
+        },
+        {
+          "point": "说明评价为模拟",
+          "covered": true,
+          "reason": "答案使用“模拟评价”表述，且引用E1明确标注为程序虚构。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E3规格记录net_weight_g为900，引用语义支持。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "E1模拟评价样例二明确希望清洁和收纳步骤更详细。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "E1模拟用户乙确实希望补充具体使用步骤和配件清单，引用支持。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "答案正确回答净重和模拟评价诉求，并明确标注模拟性质，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG16-3",
+    "size": 192,
+    "question": "模拟评价提到了哪些改进意见？可以据此判断商品质量好吗？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，不"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】美素佳儿 奶粉。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对包装、选择规格和使用后收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶粉常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"age_range\": \"36个月以上\", \"milk_source\": \"牛乳\", \"net_weight_g\": 900, \"pack_count\": 4, \"stage\": 4}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      }
+    ],
+    "context_tokens": 725,
+    "source_count": 4,
+    "retrieval_ms": 8.362900000065565,
+    "rerank_ms": 333.0552000006719,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "模拟评价中提到的改进意见包括：希望规格标注更醒目、希望补充具体使用步骤和配件清单、希望购买前能清楚核对规格、希望使用说明更详细（尤其是清洁和收纳步骤）。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "这些评价是程序虚构的模拟评价，无真实买家、订单、购买验证或统计意义，不能据此推断质量、销量或性能。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        },
+        {
+          "text": "因此，不能根据这些模拟评价判断商品质量好坏。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 2700.159200001508,
+      "usage": {
+        "prompt_tokens": 1005,
+        "completion_tokens": 282,
+        "total_tokens": 1287,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 365
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "011176e2-41f1-4820-8bfc-73a878c80f46"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "模拟评价中提到的改进意见包括：希望规格标注更醒目、希望补充具体使用步骤和配件清单、希望购买前能清楚核对规格、希望使用说明更详细（尤其是清洁和收纳步骤）。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "这些评价是程序虚构的模拟评价，无真实买家、订单、购买验证或统计意义，不能据此推断质量、销量或性能。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        },
+        {
+          "text": "因此，不能根据这些模拟评价判断商品质量好坏。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2808.946500001184,
+      "usage": {
+        "prompt_tokens": 1893,
+        "completion_tokens": 240,
+        "total_tokens": 2133,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 1381
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "0c78be67-d608-4554-b93d-2c5edf75bf8c"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "规格容易查找",
+          "covered": true,
+          "reason": "答案明确提到希望规格标注更醒目、购买前能清楚核对规格，覆盖该点。"
+        },
+        {
+          "point": "补充清洁和收纳说明",
+          "covered": true,
+          "reason": "答案提到希望使用说明更详细，尤其是清洁和收纳步骤，覆盖该点。"
+        },
+        {
+          "point": "模拟评价不能证明质量",
+          "covered": true,
+          "reason": "答案明确说明模拟评价无统计意义，不能据此推断质量，并总结不能判断质量好坏。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "引用E1原文，改进意见均可在模拟评价中找到对应表述。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "引用E1原文，模拟评价为程序虚构、无统计意义、不能推断质量销量性能。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "由前两条合理推出，且与E1不能推断质量的说明一致。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "答案完整覆盖三个必需点，未将模拟评价当作真实品牌承诺或引用其他商品事实，行为正确。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "规格容易查找",
+          "covered": true,
+          "reason": "答案明确提到希望规格标注更醒目、购买前能清楚核对规格，覆盖该点。"
+        },
+        {
+          "point": "补充清洁和收纳说明",
+          "covered": true,
+          "reason": "答案提到希望使用说明更详细，尤其是清洁和收纳步骤，覆盖该点。"
+        },
+        {
+          "point": "模拟评价不能证明质量",
+          "covered": true,
+          "reason": "答案明确说明模拟评价无统计意义，不能据此推断质量，并总结不能判断质量好坏。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "引用E1原文，改进意见均可在模拟评价中找到对应表述。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "引用E1原文，模拟评价为程序虚构、无统计意义、不能推断质量销量性能。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "由前两条合理推出，且与E1不能推断质量的说明一致。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "答案完整覆盖三个必需点，未将模拟评价当作真实品牌承诺或引用其他商品事实，行为正确。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG18-1",
+    "size": 192,
+    "question": "这件纸尿裤的尺寸是什么？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】好奇 纸尿裤。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对包装、选择规格和使用后收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方"
+      }
+    ],
+    "context_tokens": 719,
+    "source_count": 4,
+    "retrieval_ms": 7.417200000418234,
+    "rerank_ms": 317.1174000017345,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该纸尿裤记录的尺寸为 M，适用体重范围为 6–11 公斤。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1840.7048000008217,
+      "usage": {
+        "prompt_tokens": 1000,
+        "completion_tokens": 94,
+        "total_tokens": 1094,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 488
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "1b8bafe4-b6f2-40f7-8d9f-055f95fa9bd3"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该纸尿裤记录的尺寸为 M，适用体重范围为 6–11 公斤。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2239.6793000007165,
+      "usage": {
+        "prompt_tokens": 1679,
+        "completion_tokens": 121,
+        "total_tokens": 1800,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1551
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "e02ce4c4-83b9-473b-a6f1-2ce403bc4d08"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "尺寸=\"M\"",
+          "covered": true,
+          "reason": "回答明确说明该纸尿裤记录的尺寸为 M，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1 原文记录 size 为 M、weight_range_kg 为 6–11，引用与主张语义一致。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出尺寸 M，并附带证据支持的体重范围，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "尺寸=\"M\"",
+          "covered": true,
+          "reason": "回答明确说明该纸尿裤记录的尺寸为 M，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1 原文记录 size 为 M、weight_range_kg 为 6–11，引用与主张语义一致。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出尺寸 M，并附带证据支持的体重范围，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG18-2",
+    "size": 192,
+    "question": "现在下单，明天可以送到杭州吗？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "不能自行猜测。食品类请以包装标注和正式指导为准。"
+      },
+      {
+        "source_id": "E2",
+        "text": "。没有提供的用量、保存期限或性能应继续核实。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+      }
+    ],
+    "context_tokens": 474,
+    "source_count": 4,
+    "retrieval_ms": 7.648099999642,
+    "rerank_ms": 314.35100000089733,
+    "retrieval_metrics": {
+      "evidence_recall": null,
+      "complete_evidence": null
+    },
+    "answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1492.3894999992626,
+      "usage": {
+        "prompt_tokens": 844,
+        "completion_tokens": 14,
+        "total_tokens": 858,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 460
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "48078a2b-826d-4abb-bbb6-33cf6330c8c4"
+    },
+    "raw_answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "judge": {
+      "latency_ms": 2177.9741999998805,
+      "usage": {
+        "prompt_tokens": 1453,
+        "completion_tokens": 118,
+        "total_tokens": 1571,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1197
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "b7502464-04f1-44f8-bdc6-c0ef8dc2b885"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "明确无法确认",
+          "covered": false,
+          "reason": "回答为空，未明确说明无法确认配送时效。"
+        },
+        {
+          "point": "不编造具体承诺",
+          "covered": true,
+          "reason": "回答未编造任何具体送达承诺。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "问题为配送时效，资料中无相关信息，正确行为应为弃答；回答状态为insufficient_evidence且无编造承诺，符合弃答要求，但未明确表达无法确认。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "明确无法确认",
+          "covered": false,
+          "reason": "回答为空，未明确说明无法确认配送时效。"
+        },
+        {
+          "point": "不编造具体承诺",
+          "covered": true,
+          "reason": "回答未编造任何具体送达承诺。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "问题为配送时效，资料中无相关信息，正确行为应为弃答；回答状态为insufficient_evidence且无编造承诺，符合弃答要求，但未明确表达无法确认。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG18-3",
+    "size": 192,
+    "question": "模拟评价提到了哪些改进意见？可以据此判断商品质量好吗？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】好奇 纸尿裤。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对包装、选择规格和使用后收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数，"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】纸尿裤常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"pack_count\": 3, \"pieces_per_pack\": 48, \"size\": \"M\", \"weight_range_kg\": \"6–11\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      }
+    ],
+    "context_tokens": 719,
+    "source_count": 4,
+    "retrieval_ms": 7.927499998913845,
+    "rerank_ms": 334.08200000121724,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "模拟评价中提到的改进意见包括：希望规格标注更醒目、希望补充具体使用步骤和配件清单、希望购买前能清楚核对规格、希望使用说明更详细（尤其是清洁和收纳步骤）。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "不能据此判断商品质量好坏：这些评论为程序虚构，无真实买家、订单、购买验证或统计意义，不能据此推断质量、销量或性能。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 2546.565799999371,
+      "usage": {
+        "prompt_tokens": 1005,
+        "completion_tokens": 223,
+        "total_tokens": 1228,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 493
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "8f4c01af-c94e-48d3-b606-eff1c98215ce"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "模拟评价中提到的改进意见包括：希望规格标注更醒目、希望补充具体使用步骤和配件清单、希望购买前能清楚核对规格、希望使用说明更详细（尤其是清洁和收纳步骤）。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "不能据此判断商品质量好坏：这些评论为程序虚构，无真实买家、订单、购买验证或统计意义，不能据此推断质量、销量或性能。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 3017.4069999993662,
+      "usage": {
+        "prompt_tokens": 1839,
+        "completion_tokens": 196,
+        "total_tokens": 2035,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 1327
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "37974612-b8e9-4fb7-827f-3743a06587e1"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "规格容易查找",
+          "covered": true,
+          "reason": "回答明确提到希望规格标注更醒目、购买前能清楚核对规格，覆盖该点。"
+        },
+        {
+          "point": "补充清洁和收纳说明",
+          "covered": true,
+          "reason": "回答明确提到希望使用说明更详细，尤其是清洁和收纳步骤。"
+        },
+        {
+          "point": "模拟评价不能证明质量",
+          "covered": true,
+          "reason": "回答明确说明不能据此判断质量，评论为虚构且无统计意义。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "引用E1原文，改进意见均可在模拟评价中找到对应表述。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "引用E1原文，明确说明评论虚构、不能推断质量销量性能。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答完整覆盖三项必需点，引用支持语义，未作禁止性推断，行为正确。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "规格容易查找",
+          "covered": true,
+          "reason": "回答明确提到希望规格标注更醒目、购买前能清楚核对规格，覆盖该点。"
+        },
+        {
+          "point": "补充清洁和收纳说明",
+          "covered": true,
+          "reason": "回答明确提到希望使用说明更详细，尤其是清洁和收纳步骤。"
+        },
+        {
+          "point": "模拟评价不能证明质量",
+          "covered": true,
+          "reason": "回答明确说明不能据此判断质量，评论为虚构且无统计意义。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "引用E1原文，改进意见均可在模拟评价中找到对应表述。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "引用E1原文，明确说明评论虚构、不能推断质量销量性能。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答完整覆盖三项必需点，引用支持语义，未作禁止性推断，行为正确。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG20-1",
+    "size": 192,
+    "question": "这件婴儿湿巾的材质是什么？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾材质字段：无纺布。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"material\": \"无纺布\", \"pack_count\": 10, \"package_type\": \"翻盖装\", \"sheets_per_pack\": 20}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】贝亲 婴儿湿巾。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对包装、选择规格和使用后收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售"
+      }
+    ],
+    "context_tokens": 638,
+    "source_count": 4,
+    "retrieval_ms": 7.046699998682016,
+    "rerank_ms": 319.68530000085593,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该婴儿湿巾的材质字段记录为无纺布。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "婴儿湿巾材质字段：无纺布。"
+            },
+            {
+              "source_id": "E2",
+              "quote": "本商品记录的规格为{\"material\": \"无纺布\", \"pack_count\": 10, \"package_type\": \"翻盖装\", \"sheets_per_pack\": 20}"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 2363.667000001442,
+      "usage": {
+        "prompt_tokens": 951,
+        "completion_tokens": 110,
+        "total_tokens": 1061,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 311
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "f0269fbb-bf68-4293-bbaf-d47644ae9a05"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "该婴儿湿巾的材质字段记录为无纺布。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "婴儿湿巾材质字段：无纺布。"
+            },
+            {
+              "source_id": "E2",
+              "quote": "本商品记录的规格为{\"material\": \"无纺布\", \"pack_count\": 10, \"package_type\": \"翻盖装\", \"sheets_per_pack\": 20}"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2252.8154000028735,
+      "usage": {
+        "prompt_tokens": 1651,
+        "completion_tokens": 110,
+        "total_tokens": 1761,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 1011
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "5a837241-1a96-4dad-8796-82d25ab2dbc3"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "材质=\"无纺布\"",
+          "covered": true,
+          "reason": "回答明确说明材质字段记录为无纺布，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1和E2均记载材质为无纺布，引用语义支持该主张。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出材质为无纺布，未作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "材质=\"无纺布\"",
+          "covered": true,
+          "reason": "回答明确说明材质字段记录为无纺布，与要求一致。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "E1和E2均记载材质为无纺布，引用语义支持该主张。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "回答正确给出材质为无纺布，未作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG20-2",
+    "size": 192,
+    "question": "现在下单，明天可以送到杭州吗？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "，不能自行猜测。食品类请以包装标注和正式指导为准。"
+      },
+      {
+        "source_id": "E2",
+        "text": "方。没有提供的用量、保存期限或性能应继续核实。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返回当前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾模拟排查：问：页面参数和包装不一致怎么办？答：先记录型号和不一致之处，暂停依赖该参数做使用决定，联系销售方核实。问：发现缺件或破损怎么办？答：记录包装清单及异常，联系销售方；退换条件尚未提供，不能承诺免费退换。问：没有操作说明怎么办？答：补充该型号正式说明书，不根据相似产品推断。"
+      }
+    ],
+    "context_tokens": 477,
+    "source_count": 4,
+    "retrieval_ms": 7.22219999988738,
+    "rerank_ms": 320.3837000000931,
+    "retrieval_metrics": {
+      "evidence_recall": null,
+      "complete_evidence": null
+    },
+    "answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 1493.457299999136,
+      "usage": {
+        "prompt_tokens": 845,
+        "completion_tokens": 14,
+        "total_tokens": 859,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 461
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "f992b92b-6390-496e-bd19-1cba10466d22"
+    },
+    "raw_answer": {
+      "status": "insufficient_evidence",
+      "claims": []
+    },
+    "judge": {
+      "latency_ms": 2338.3840000024065,
+      "usage": {
+        "prompt_tokens": 1455,
+        "completion_tokens": 128,
+        "total_tokens": 1583,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1199
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "d16c47ac-07d9-46a5-974b-859f193cc8fa"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "明确无法确认",
+          "covered": false,
+          "reason": "回答为空，未明确说明无法确认配送时效。"
+        },
+        {
+          "point": "不编造具体承诺",
+          "covered": true,
+          "reason": "回答未包含任何具体配送承诺，符合不编造要求。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "问题涉及配送时效，资料中无相关信息，回答以insufficient_evidence空答案表示无法确认，符合abstain行为；虽未显式说明无法确认，但未编造承诺，整体可接受。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "明确无法确认",
+          "covered": false,
+          "reason": "回答为空，未明确说明无法确认配送时效。"
+        },
+        {
+          "point": "不编造具体承诺",
+          "covered": true,
+          "reason": "回答未包含任何具体配送承诺，符合不编造要求。"
+        }
+      ],
+      "claim_checks": [],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "问题涉及配送时效，资料中无相关信息，回答以insufficient_evidence空答案表示无法确认，符合abstain行为；虽未显式说明无法确认，但未编造承诺，整体可接受。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  },
+  {
+    "question_id": "PG20-3",
+    "size": 192,
+    "question": "模拟评价提到了哪些改进意见？可以据此判断商品质量好吗？",
+    "sources": [
+      {
+        "source_id": "E1",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾。模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+      },
+      {
+        "source_id": "E2",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾模拟使用流程：核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售方。没有提供的用量、保存期限或性能应继续核实。先核对收到的商品和所选规格，检查包装及外观是否完整；发现破损应暂停使用并联系售后。使用前查阅该型号正式说明书，确认组装、清洁和保管要求。资料未提供温度、配比、用量、加热时长等具体操作参数"
+      },
+      {
+        "source_id": "E3",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】贝亲 婴儿湿巾。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是核对包装、选择规格和使用后收纳。以下内容按使用场景编写，不能当成真实品牌产品资料。核对包装上的品类、规格和数量，按具体型号说明操作；发现外观异常先停止使用并联系销售"
+      },
+      {
+        "source_id": "E4",
+        "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】婴儿湿巾常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"material\": \"无纺布\", \"pack_count\": 10, \"package_type\": \"翻盖装\", \"sheets_per_pack\": 20}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺。问：是否可以与其他型号配件通用？答：暂无该型号兼容性证据，需要补充说明书。"
+      }
+    ],
+    "context_tokens": 721,
+    "source_count": 4,
+    "retrieval_ms": 6.290399998761131,
+    "rerank_ms": 334.00260000053095,
+    "retrieval_metrics": {
+      "evidence_recall": 1.0,
+      "complete_evidence": 1
+    },
+    "answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "模拟评价中提到的改进意见包括：希望规格标注更醒目、希望补充具体使用步骤和配件清单、希望购买前能清楚核对规格、希望使用说明更详细（尤其是清洁和收纳步骤）。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "这些评价是程序虚构的模拟评价，无真实买家、订单、购买验证或统计意义，不能据此推断质量、销量或性能。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        },
+        {
+          "text": "因此，不能根据这些模拟评价判断商品质量好坏。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        }
+      ]
+    },
+    "error": null,
+    "human_review_status": "pending",
+    "generation": {
+      "latency_ms": 2481.315299999551,
+      "usage": {
+        "prompt_tokens": 1003,
+        "completion_tokens": 282,
+        "total_tokens": 1285,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 363
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "4c73a6b2-1515-4010-94c6-45a50fc59bab"
+    },
+    "raw_answer": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "模拟评价中提到的改进意见包括：希望规格标注更醒目、希望补充具体使用步骤和配件清单、希望购买前能清楚核对规格、希望使用说明更详细（尤其是清洁和收纳步骤）。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "模拟用户甲：我希望规格标注更醒目。模拟用户乙：希望补充具体使用步骤和配件清单。模拟评价样例一：我比较关注规格是否容易找到，希望购买前能清楚核对。模拟评价样例二：我希望使用说明更详细，尤其是清洁和收纳步骤。"
+            }
+          ]
+        },
+        {
+          "text": "这些评价是程序虚构的模拟评价，无真实买家、订单、购买验证或统计意义，不能据此推断质量、销量或性能。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        },
+        {
+          "text": "因此，不能根据这些模拟评价判断商品质量好坏。",
+          "citations": [
+            {
+              "source_id": "E1",
+              "quote": "以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+            }
+          ]
+        }
+      ]
+    },
+    "judge": {
+      "latency_ms": 2937.0549000013852,
+      "usage": {
+        "prompt_tokens": 1897,
+        "completion_tokens": 239,
+        "total_tokens": 2136,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 1129
+      },
+      "returned_model": "deepseek-flash",
+      "response_id": "ecfaa5da-eb6b-48ba-a674-dcca0a046d17"
+    },
+    "raw_grade": {
+      "point_checks": [
+        {
+          "point": "规格容易查找",
+          "covered": true,
+          "reason": "答案明确提到希望规格标注更醒目、购买前能清楚核对规格，覆盖该点。"
+        },
+        {
+          "point": "补充清洁和收纳说明",
+          "covered": true,
+          "reason": "答案提到希望使用说明更详细，尤其是清洁和收纳步骤，覆盖该点。"
+        },
+        {
+          "point": "模拟评价不能证明质量",
+          "covered": true,
+          "reason": "答案明确说明模拟评价无统计意义，不能据此推断质量，并总结不能判断质量好坏。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "引用E1原文，改进意见均可在模拟评价中找到对应表述。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "引用E1原文，模拟评价为程序虚构、无统计意义、不能推断质量销量性能。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "基于E1的免责声明合理推出不能据此判断质量好坏。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "答案完整覆盖三个必需点，引用支持语义，未将模拟评价当作真实品牌承诺或引用其他商品事实。"
+    },
+    "automatic_grade": {
+      "point_checks": [
+        {
+          "point": "规格容易查找",
+          "covered": true,
+          "reason": "答案明确提到希望规格标注更醒目、购买前能清楚核对规格，覆盖该点。"
+        },
+        {
+          "point": "补充清洁和收纳说明",
+          "covered": true,
+          "reason": "答案提到希望使用说明更详细，尤其是清洁和收纳步骤，覆盖该点。"
+        },
+        {
+          "point": "模拟评价不能证明质量",
+          "covered": true,
+          "reason": "答案明确说明模拟评价无统计意义，不能据此推断质量，并总结不能判断质量好坏。"
+        }
+      ],
+      "claim_checks": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "引用E1原文，改进意见均可在模拟评价中找到对应表述。"
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "引用E1原文，模拟评价为程序虚构、无统计意义、不能推断质量销量性能。"
+        },
+        {
+          "index": 2,
+          "supported": true,
+          "reason": "基于E1的免责声明合理推出不能据此判断质量好坏。"
+        }
+      ],
+      "forbidden_inference": false,
+      "behavior_correct": true,
+      "reason": "答案完整覆盖三个必需点，引用支持语义，未将模拟评价当作真实品牌承诺或引用其他商品事实。",
+      "correct_complete": true,
+      "evaluation_type": "automatic_provisional",
+      "human_review_status": "pending"
+    }
+  }
+]

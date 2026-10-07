@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅描述使用流程和核对事项，未提及材质。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "用户评价和规格关注，未提供材质信息。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "不完整片段，无材质相关内容。"
+    },
+    {
+      "id": "C3",
+      "grade": 3,
+      "reason": "明确记录材质为无纺布，直接回答问题。"
+    },
+    {
+      "id": "C4",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "直接说明材质字段为无纺布，并给出必要限定。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅涉及模拟价格，与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "提到可询问材质，但未提供具体材质答案。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "排查参数不一致，未涉及材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2123.4361000024364,
+    "usage": {
+      "prompt_tokens": 1071,
+      "completion_tokens": 210,
+      "total_tokens": 1281,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 943
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "a92794cf-515e-4fa4-b52a-fe89d533f3fb"
+  }
+}

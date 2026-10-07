@@ -1,0 +1,54 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅涉及价格，与配送时效无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "涉及规格和赠品咨询，未提及配送时效。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "涉及使用流程和操作参数，与配送时效无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "用户评价样例，未提供配送时效信息。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "商品选购说明，未涉及配送时效。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "排查参数不一致等问题，与配送时效无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "材质字段说明，与配送时效无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2272.924699998839,
+    "usage": {
+      "prompt_tokens": 1094,
+      "completion_tokens": 160,
+      "total_tokens": 1254,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 966
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "54cdc456-b6d4-413d-b588-a353a12aa3f1"
+  }
+}

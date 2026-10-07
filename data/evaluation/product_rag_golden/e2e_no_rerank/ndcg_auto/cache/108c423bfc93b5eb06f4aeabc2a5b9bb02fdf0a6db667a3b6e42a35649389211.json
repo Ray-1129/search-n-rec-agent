@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅涉及外观检查和使用说明，未提及材质。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论价格记录，未涉及材质。"
+    },
+    {
+      "id": "C3",
+      "grade": 1,
+      "reason": "提到可询问材质，但未给出具体材质答案。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于配件通用性，与材质无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "关于评论和清洁收纳，未涉及材质。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "关于参数不一致和缺件处理，未涉及材质。"
+    },
+    {
+      "id": "C7",
+      "grade": 3,
+      "reason": "明确给出规格中材质为316L不锈钢，直接回答材质问题。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "使用流程，未提及材质。"
+    },
+    {
+      "id": "C9",
+      "grade": 1,
+      "reason": "提到选购应核对材质，但未给出具体材质。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "关于退换和操作说明，与材质无关。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "用户评价，未涉及材质。"
+    },
+    {
+      "id": "C12",
+      "grade": 3,
+      "reason": "明确说明材质字段为316L不锈钢，直接回答材质问题。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2714.746199999354,
+    "usage": {
+      "prompt_tokens": 1161,
+      "completion_tokens": 298,
+      "total_tokens": 1459,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1161
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "aa2a75e2-a6b7-4036-82cd-5adf1813aa8f"
+  }
+}

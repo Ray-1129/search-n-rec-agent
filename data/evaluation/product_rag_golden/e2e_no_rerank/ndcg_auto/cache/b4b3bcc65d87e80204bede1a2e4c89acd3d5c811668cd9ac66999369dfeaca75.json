@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅说明材质未提供，未涉及净重。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与净重无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论配件通用性，与净重无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "讨论参数不一致和缺件处理，未提供净重。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "用户评价和希望，未提供净重。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "仅提及价格资料，与净重无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "建议核对规格数量，但未给出净重数值。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "评论虚构声明，与净重无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "使用安全说明，未提供净重。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "使用流程，未提供净重。"
+    },
+    {
+      "id": "C10",
+      "grade": 0,
+      "reason": "介绍模拟商品，未提供净重。"
+    },
+    {
+      "id": "C11",
+      "grade": 3,
+      "reason": "明确给出规格中净重为400克，直接回答问题。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "退换和操作说明，与净重无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2321.9435999999405,
+    "usage": {
+      "prompt_tokens": 1111,
+      "completion_tokens": 296,
+      "total_tokens": 1407,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1111
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "0791266b-28b5-4832-9620-5555f5c5f5a1"
+  }
+}

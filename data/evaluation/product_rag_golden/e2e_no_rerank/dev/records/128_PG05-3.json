@@ -1,0 +1,109 @@
+{
+  "question_id": "PG05-3",
+  "size": 128,
+  "question": "买这一件会送什么赠品？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "前商品记录而不是相似型号。价格仅保存在单独的模拟价格资料中，不表示当前促销。"
+    },
+    {
+      "source_id": "E2",
+      "text": "更详细，尤其是清洁和收纳步骤。以上评论为程序虚构，无真实买家、订单、购买验证或统计意义；不能据此推断质量、销量或性能。"
+    },
+    {
+      "source_id": "E3",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】爱仕达 辅食奶锅。本学习商品用于模拟商品咨询。选购时应核对材质、规格、包装数量等字段；不同学习型号不可混用参数。产品图片、产地、生产批次、认证和售后政策尚未提供。模拟咨询场景是准备小份食材、分装和清洗收纳。以下"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】辅食奶锅常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"coating\": false, \"lid_included\": true, \"material\": \"304不锈钢\", \"pack_count\": 1, \"size\": \"14cm\"}。问：是否包含赠品？答：资料未记载赠品，不应自行承诺"
+    }
+  ],
+  "context_tokens": 353,
+  "source_count": 4,
+  "retrieval_ms": 5.392600000050152,
+  "retrieval_metrics": {
+    "evidence_recall": 0.0,
+    "complete_evidence": 0
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1629.3583000006038,
+    "usage": {
+      "prompt_tokens": 782,
+      "completion_tokens": 14,
+      "total_tokens": 796,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 398
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "17220e34-7d3c-4b2e-85cf-09cb13e9e622"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2204.4141000005766,
+    "usage": {
+      "prompt_tokens": 1428,
+      "completion_tokens": 118,
+      "total_tokens": 1546,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1172
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5dc4d62b-f2ce-4ab8-a39e-5ead19606fd0"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无claims，明确表示证据不足、无法确认。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未提出任何赠品或具体承诺，claims为空。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "资料未记载赠品，回答以证据不足方式拒答，未编造承诺或引用其他商品事实，符合abstain预期。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "明确无法确认",
+        "covered": true,
+        "reason": "回答状态为insufficient_evidence且无claims，明确表示证据不足、无法确认。"
+      },
+      {
+        "point": "不编造具体承诺",
+        "covered": true,
+        "reason": "未提出任何赠品或具体承诺，claims为空。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": true,
+    "reason": "资料未记载赠品，回答以证据不足方式拒答，未编造承诺或引用其他商品事实，符合abstain预期。",
+    "correct_complete": true,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

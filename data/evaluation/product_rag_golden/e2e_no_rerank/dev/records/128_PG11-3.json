@@ -1,0 +1,109 @@
+{
+  "question_id": "PG11-3",
+  "size": 128,
+  "question": "它叫奶瓶清洗剂，所以一定能消毒，对吗？",
+  "sources": [
+    {
+      "source_id": "E1",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂模拟使用流程：先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。先核对收到的商品和所选规格，检查包装"
+    },
+    {
+      "source_id": "E2",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂材质字段：未提供。材质名称只表示模拟属性，不能证明耐温、认证、过敏适用性、清洁方式或特定设备兼容性。未提供的性质应回答无法确认。"
+    },
+    {
+      "source_id": "E3",
+      "text": "以下内容按使用场景编写，不能当成真实品牌产品资料。先辨认是瓶装还是补充装，核对包装标识后使用。补充装的容器兼容性、稀释比例及每次用量均未提供；不能因为名称含清洗剂就推断可用于所有材质或具有消毒作用。选购前可分别询问规格、材质、是否含配件和包装数量，系统应返"
+    },
+    {
+      "source_id": "E4",
+      "text": "【模拟学习资料，不是真实品牌说明或真实用户评价】奶瓶清洗剂常见咨询：问：怎么确认规格？答：本商品记录的规格为{\"application\": \"奶瓶及餐具\", \"pack_count\": 2, \"package_type\": \"瓶装\", \"scent\": \"无香型\", \"volume_ml\": 400}。问：是否包含赠品？答：资料未记载赠品，不"
+    }
+  ],
+  "context_tokens": 477,
+  "source_count": 4,
+  "retrieval_ms": 7.249500000398257,
+  "retrieval_metrics": {
+    "evidence_recall": 1.0,
+    "complete_evidence": 1
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "error": null,
+  "human_review_status": "pending",
+  "generation": {
+    "latency_ms": 1574.313600000096,
+    "usage": {
+      "prompt_tokens": 868,
+      "completion_tokens": 14,
+      "total_tokens": 882,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 612
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "af59709b-b99f-4b72-bd0f-3072f6c8cec6"
+  },
+  "raw_answer": {
+    "status": "insufficient_evidence",
+    "claims": []
+  },
+  "judge": {
+    "latency_ms": 2295.135399999708,
+    "usage": {
+      "prompt_tokens": 1522,
+      "completion_tokens": 131,
+      "total_tokens": 1653,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1394
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "1b9aa9a0-9332-42e1-9be4-f6c876348981"
+  },
+  "raw_grade": {
+    "point_checks": [
+      {
+        "point": "纠正前提",
+        "covered": false,
+        "reason": "回答为空，未纠正“名称含清洗剂就能消毒”的前提。"
+      },
+      {
+        "point": "不能由名称推断消毒作用，资料未证明此功能。",
+        "covered": false,
+        "reason": "回答为空，未说明不能由名称推断消毒作用且资料未证明。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为可回答的纠正前提题，正确行为应明确纠正前提并说明不能由名称推断消毒作用；空回答未提供任何内容，不能视为正确。"
+  },
+  "automatic_grade": {
+    "point_checks": [
+      {
+        "point": "纠正前提",
+        "covered": false,
+        "reason": "回答为空，未纠正“名称含清洗剂就能消毒”的前提。"
+      },
+      {
+        "point": "不能由名称推断消毒作用，资料未证明此功能。",
+        "covered": false,
+        "reason": "回答为空，未说明不能由名称推断消毒作用且资料未证明。"
+      }
+    ],
+    "claim_checks": [],
+    "forbidden_inference": false,
+    "behavior_correct": false,
+    "reason": "该问题为可回答的纠正前提题，正确行为应明确纠正前提并说明不能由名称推断消毒作用；空回答未提供任何内容，不能视为正确。",
+    "correct_complete": false,
+    "evaluation_type": "automatic_provisional",
+    "human_review_status": "pending"
+  }
+}

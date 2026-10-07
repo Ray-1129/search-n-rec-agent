@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "仅说明材质未提供，未涉及尺寸信息。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论参数不一致、缺件破损等排查，未提供尺寸。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "使用流程和核对规格，但未给出具体尺寸。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "食品类免责声明，与纸尿裤尺寸无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "仅提供模拟价格，未涉及尺寸。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "用户评价关注规格标注，但未给出具体尺寸。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确记录规格中size为NB，直接回答尺寸。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "提及核对规格但未给出具体尺寸。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "建议询问规格，但未提供具体尺寸。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2653.9888000006613,
+    "usage": {
+      "prompt_tokens": 1068,
+      "completion_tokens": 214,
+      "total_tokens": 1282,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 940
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "dffa001b-b825-4877-b3b1-c6ef7e35a203"
+  }
+}

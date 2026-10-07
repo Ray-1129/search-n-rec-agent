@@ -1,0 +1,84 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "讨论参数不一致的处理，未提及尺寸。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "仅为虚构评论免责声明，与尺寸无关。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "讨论材质字段未提供，未涉及尺寸。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "泛泛说明核对规格，未给出具体尺寸。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "讨论使用与操作参数，未涉及尺寸。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "讨论配件兼容性，与尺寸无关。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "提到核对规格字段，但未给出具体尺寸。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "讨论退换和说明书，未涉及尺寸。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与尺寸无关。"
+    },
+    {
+      "id": "C9",
+      "grade": 0,
+      "reason": "模拟用户评价，未提供尺寸信息。"
+    },
+    {
+      "id": "C10",
+      "grade": 3,
+      "reason": "明确给出规格中size为NB，直接回答尺寸问题。"
+    },
+    {
+      "id": "C11",
+      "grade": 0,
+      "reason": "泛泛说明核对规格，未给出具体尺寸。"
+    },
+    {
+      "id": "C12",
+      "grade": 0,
+      "reason": "讨论型号和价格，未涉及尺寸。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2399.905000002036,
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 292,
+      "total_tokens": 1411,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1119
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "5735e423-4ede-4119-bf8b-61d55aa2c70b"
+  }
+}

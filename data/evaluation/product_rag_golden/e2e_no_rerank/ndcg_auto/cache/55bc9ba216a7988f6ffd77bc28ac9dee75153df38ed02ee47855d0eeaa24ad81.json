@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 3,
+      "reason": "直接给出规格中的材质字段为无纺布，完整回答材质问题。"
+    },
+    {
+      "id": "C1",
+      "grade": 1,
+      "reason": "提到应核对材质字段，但未给出具体材质，无实质答案证据。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅讲使用流程和核对包装，未涉及材质。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "用户评价和规格标注讨论，未提供材质信息。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "不完整片段，与材质问题无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 3,
+      "reason": "明确说明婴儿湿巾材质字段为无纺布，直接回答问题。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与材质无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 1,
+      "reason": "提到可询问材质，但未给出具体材质，无实质答案。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "排查参数不一致等，未涉及材质。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2586.6175000010116,
+    "usage": {
+      "prompt_tokens": 1070,
+      "completion_tokens": 227,
+      "total_tokens": 1297,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 942
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "b46486df-47c8-4468-9655-593e2359c694"
+  }
+}

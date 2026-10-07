@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 1,
+      "reason": "提到模拟商品和核对规格，但未给出容量500，也未涉及清洁收纳步骤，仅主题相关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "讨论规格材质询问和价格，未回答容量或评价希望补充的内容。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "关于参数不一致、缺件破损和操作说明缺失的排查，与容量和清洁收纳步骤无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "关于加热时长和食品类指导，与本题无关。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于材质字段未提供，未涉及容量或评价内容。"
+    },
+    {
+      "id": "C5",
+      "grade": 1,
+      "reason": "提到使用流程和清洁保管要求，但未给出容量500，也未明确评价希望补充清洁和收纳步骤。"
+    },
+    {
+      "id": "C6",
+      "grade": 3,
+      "reason": "明确模拟评价希望使用说明更详细，尤其是清洁和收纳步骤，直接支持评价部分。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与容量和评价内容无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 3,
+      "reason": "明确给出规格中volume_ml为500，直接回答容量部分。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2744.931599998381,
+    "usage": {
+      "prompt_tokens": 1134,
+      "completion_tokens": 270,
+      "total_tokens": 1404,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1006
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "ffbd585a-65cd-4030-a4c5-eb26daa94521"
+  }
+}

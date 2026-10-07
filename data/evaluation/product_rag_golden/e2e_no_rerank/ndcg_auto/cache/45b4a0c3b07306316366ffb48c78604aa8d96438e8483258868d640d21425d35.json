@@ -1,0 +1,64 @@
+{
+  "grades": [
+    {
+      "id": "C0",
+      "grade": 0,
+      "reason": "内容涉及炉具兼容性等，与配送时效问题无关。"
+    },
+    {
+      "id": "C1",
+      "grade": 0,
+      "reason": "介绍辅食奶锅选购和清洗，未涉及配送时效。"
+    },
+    {
+      "id": "C2",
+      "grade": 0,
+      "reason": "仅提供模拟价格，与配送时效无关。"
+    },
+    {
+      "id": "C3",
+      "grade": 0,
+      "reason": "描述使用流程和售后，未涉及配送时效。"
+    },
+    {
+      "id": "C4",
+      "grade": 0,
+      "reason": "关于规格和赠品咨询，与配送时效无关。"
+    },
+    {
+      "id": "C5",
+      "grade": 0,
+      "reason": "模拟用户评价，未涉及配送时效。"
+    },
+    {
+      "id": "C6",
+      "grade": 0,
+      "reason": "模拟排查售后问题，与配送时效无关。"
+    },
+    {
+      "id": "C7",
+      "grade": 0,
+      "reason": "片段涉及操作参数和食品指导，与配送时效无关。"
+    },
+    {
+      "id": "C8",
+      "grade": 0,
+      "reason": "材质字段说明，与配送时效无关。"
+    }
+  ],
+  "api": {
+    "latency_ms": 2536.545599999954,
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 214,
+      "total_tokens": 1333,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 991
+    },
+    "returned_model": "deepseek-flash",
+    "response_id": "b5128c36-1dce-4166-8cdc-aa55dd8afed3"
+  }
+}
