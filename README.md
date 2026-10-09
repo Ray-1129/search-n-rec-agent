@@ -251,3 +251,5 @@ $env:OMP_NUM_THREADS = "4"
 固定192、复用同一候选池和相关性标签，开启Rerank后开发集自动正确完整率34/42→38/42，原18题配对诊断14/18→16/18；自动评分待人工复核，原测试集已见，不构成新的独立验收。详见[评估报告](docs/product_rag_rerank_evaluation.md)。生产默认值未调整。
 
 Task 4 补充：重排结果支持显式功能词证据检查及有限质量补搜，和数量补搜共用最多2轮额度；API、CLI及页面返回quality_history与事实模板answer。规则范围与验收见 [Task 4说明](docs/week3_routing.md)。
+
+Task 5 已实现模拟用户画像与综合排序，默认权重为相关性0.50、偏好0.20、CTR0.15、CVR0.15。用户端填写user_001或user_002即可演示，当前明确条件优先于历史偏好。实施、限制及验收见 [Task 5说明](docs/week3_memory.md)。

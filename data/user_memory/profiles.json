@@ -1,0 +1,4 @@
+[
+  {"user_id":"user_001","preferred_price":[50,120],"preferred_material":["316","316L"],"recent_categories":["辅食奶锅"]},
+  {"user_id":"user_002","preferred_price":[30,80],"preferred_material":["304"],"recent_categories":["辅食奶锅"]}
+]

@@ -153,7 +153,9 @@ def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='
                         state.warnings.append('补搜结束仍不足5个合格候选；仅返回已有合格商品，未放宽条件，不证明全库无合格商品。')
             elif step.action=='rerank':
                 registry.invoke('rerank_products',{'query':state.query,'products':[p.model_dump() for p in state.filtered_candidates[:50]],
-                    'top_k':top_k},state,'results')
+                    'top_k':top_k,**({'user_profile':state.user_profile} if state.user_profile else {})},state,'results')
+                state.ranking_history.append({'round':state.retry_count,'personalized':bool(state.user_profile),
+                    'input_count':min(50,len(state.filtered_candidates)),'returned_count':len(state.results)})
                 record.summary={'input_count':min(50,len(state.filtered_candidates)),'returned_count':len(state.results)}
             elif step.action=='validate':
                 state.validation_report=validate_results(state,top_k,current_catalog)
@@ -195,7 +197,9 @@ def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='
                         if rerank_pool:
                             registry.invoke('rerank_products',{'query':state.query,
                                 'products':[p.model_dump() for p in rerank_pool],
-                                'top_k':top_k},state,'results')
+                                'top_k':top_k,**({'user_profile':state.user_profile} if state.user_profile else {})},state,'results')
+                        state.ranking_history.append({'round':state.retry_count,'personalized':bool(state.user_profile),
+                            'input_count':len(rerank_pool),'returned_count':len(state.results)})
                         if state.status=='failed':break
                         state.validation_report=validate_results(state,top_k,current_catalog)
                         if not state.validation_report.passed:break

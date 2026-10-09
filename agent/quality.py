@@ -31,6 +31,9 @@ def generate_answer(state):
     lines = ['找到以下商品，已核对当前目录中的硬条件和支持的功能词证据：']
     for i, p in enumerate(state.results, 1):
         lines.append(f'{i}. {p.title}，¥{p.price:.2f}（商品 ID：{p.product_id}）')
+        reasons=p.model_dump().get('preference_reasons',[])
+        if reasons:
+            lines.append('   画像匹配：'+'；'.join(reasons))
     lines.append('排序供参考；资料中的功能描述不等于实际效果验证。')
     if state.warnings:
         lines.extend(dict.fromkeys(state.warnings))

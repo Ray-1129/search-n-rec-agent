@@ -32,6 +32,7 @@ def agent_search(request: AgentSearchRequest):
         'validation':{'passed':state.validation_report.passed,'checked_count':state.validation_report.checked_count,
             'violations':state.validation_report.violations} if state.validation_report else None,
         'message':state.error.message if state.error else (state.intent.message if state.intent and state.status in {'clarify','out_of_scope'} else ''),
+        'user_profile':state.user_profile,'ranking_history':state.ranking_history,
         'answer':state.answer,'quality_history':state.quality_history,
         'retry_count':state.retry_count,'routing_history':state.routing_history,'search_rounds':state.search_rounds,
         'warnings':state.warnings,'error':state.error.model_dump() if state.error else None}

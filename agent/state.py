@@ -35,6 +35,7 @@ class AgentState(BaseModel):
     search_rounds: list[dict[str, Any]] = Field(default_factory=list)
     quality_history: list[dict[str, Any]] = Field(default_factory=list)
     answer: str = ''
+    ranking_history: list[dict[str, Any]] = Field(default_factory=list)
 
     @field_validator('query', 'user_id')
     @classmethod

@@ -48,6 +48,14 @@ class FilterInput(ToolInput):
 class RerankInput(SearchInput):
     top_k: int = Field(default=10, ge=1, le=50)
     products: list[ProductRecord] = Field(max_length=50)
+    user_profile: dict[str, Any] | None = None
+    @field_validator('user_profile')
+    @classmethod
+    def valid_profile(cls,value):
+        if value:
+            from agent.user_memory import UserMemory
+            UserMemory.model_validate({k:v for k,v in value.items() if k in UserMemory.model_fields})
+        return value
     @model_validator(mode='after')
     def unique(self):
         if len({p.product_id for p in self.products}) != len(self.products):
@@ -157,11 +165,22 @@ def filter_products(args):
 
 def rerank_products(args):
     from ranking.reranker import rerank_products as rank
-    results = rank(args.query, [p.model_dump() for p in args.products], args.top_k)
+    results = rank(args.query, [p.model_dump() for p in args.products],
+                   len(args.products) if args.user_profile and args.products else args.top_k)
+    if args.user_profile:
+        from ranking.personalization import personalize
+        results = personalize(results,args.user_profile,args.top_k)
     return {'results': results, 'input_count': len(args.products), 'returned_count': len(results)}
 
 def get_user_profile(args):
-    return {'user_profile': deepcopy(user_profiles()[args.user_id])}
+    from agent.user_memory import load_memories
+    memories=load_memories()
+    if args.user_id in memories:
+        return {'user_profile': deepcopy(memories[args.user_id])}
+    profile=deepcopy(user_profiles()[args.user_id])
+    profile.update(preferred_price=None,preferred_material=[],
+        recent_categories=list(profile['preferred_categories']),source='synthetic-csv')
+    return {'user_profile': profile}
 
 def search_product_knowledge(args):
     from rag.vector_knowledge import retrieve
@@ -316,6 +335,6 @@ REGISTRY = ToolRegistry([
     ToolSpec('get_product_detail', '按商品 ID 获取当前目录详情。', ProductIdInput, get_product_detail, DetailData),
     ToolSpec('filter_products', '按 ready 意图执行属性硬过滤，保留顺序。', FilterInput, filter_products, FilterData),
     ToolSpec('rerank_products', '对最多50个唯一候选使用BGE重排。', RerankInput, rerank_products, RerankData),
-    ToolSpec('get_user_profile', '从CSV读取模拟画像，不加载双塔或调整排序。', UserInput, get_user_profile, ProfileData),
+    ToolSpec('get_user_profile', '读取文件中的模拟画像，作为可选排序特征，不加载双塔。', UserInput, get_user_profile, ProfileData),
     ToolSpec('search_product_knowledge', '限定商品检索增强知识与来源，不生成答案。', KnowledgeInput, search_product_knowledge, KnowledgeData),
 ])
