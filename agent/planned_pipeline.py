@@ -70,7 +70,7 @@ def execute_search_round(state,registry,tasks,rankings,route_ids,attempted,strat
     return record
 
 def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='rules',
-                         registry=None,client=None,planner_client=None,plan_only=False,on_plan=None,current_catalog=None):
+                         registry=None,client=None,planner_client=None,plan_only=False,on_plan=None,current_catalog=None,conversation=None):
     request=PipelineInput(query=query,user_id=user_id,mode=mode,top_k=top_k)
     state=AgentState(query=request.query,user_id=request.user_id)
     registry=registry or REGISTRY
@@ -99,7 +99,7 @@ def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='
         started=perf_counter()
         try:
             if step.action=='understand':
-                analysis=analyze_query(state.query,mode=mode,client=client)
+                analysis=analyze_query(state.query,mode=mode,client=client,conversation=conversation)
                 state.intent=analysis.intent
                 state.warnings.extend(analysis.warnings)
                 record.summary={'intent_status':state.intent.status,'parser':analysis.parser}

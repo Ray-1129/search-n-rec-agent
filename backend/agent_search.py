@@ -1,16 +1,21 @@
 """Local user-facing agent API backed by the validated Task 3 executor."""
 from threading import Lock
 from typing import Literal
-from fastapi import APIRouter
-from pydantic import field_validator
+from fastapi import APIRouter, HTTPException
+from pydantic import Field, field_validator
+from time import monotonic
+from agent.conversation import Conversation, ConversationStore, merge_reply, MAX_ROUNDS
+from agent.clarification import clarification
 from agent.pipeline import PipelineInput
 from agent.planned_pipeline import run_planned_pipeline
 
 router = APIRouter(tags=['Agent 用户端'])
 _execution_lock = Lock()
+_conversations = ConversationStore()
 
 class AgentSearchRequest(PipelineInput):
     mode: Literal['rules','llm'] = 'llm'
+    conversation_id: str | None = Field(default=None,min_length=32,max_length=32,pattern=r'^[0-9a-f]{32}$')
     @field_validator('query','user_id')
     @classmethod
     def nonblank(cls,value):
@@ -22,8 +27,49 @@ class AgentSearchRequest(PipelineInput):
 def agent_search(request: AgentSearchRequest):
     # Local CPU models are shared; serialize execution to bound memory/CPU load.
     with _execution_lock:
-        state = run_planned_pipeline(request.query,request.user_id,request.mode,request.top_k,
-                                     planner_mode=request.mode)
+        session=None
+        if request.conversation_id:
+            try:session=_conversations.get(request.conversation_id)
+            except KeyError:raise HTTPException(410,'追问会话已过期或结束，请开始新需求。') from None
+            if (request.user_id,request.mode,request.top_k)!=(session.user_id,session.mode,session.top_k):
+                raise HTTPException(409,'追问期间请保持用户编号、模式和Top K不变，或开始新需求。')
+            try:effective=merge_reply(session,request.query)
+            except ValueError:raise HTTPException(422,'对话过长，请开始新需求。') from None
+            session.rounds+=1
+            session.history.append({'role':'user','content':request.query})
+            state=run_planned_pipeline(effective,session.user_id,session.mode,session.top_k,
+                planner_mode=session.mode,conversation=session.history)
+            session.query=effective
+        else:
+            state = run_planned_pipeline(request.query,request.user_id,request.mode,request.top_k,
+                                         planner_mode=request.mode)
+        followup=None
+        if state.status=='clarify':
+            if session is None:
+                session=Conversation(request.query,request.mode,request.user_id,request.top_k)
+                session.history.append({'role':'user','content':request.query})
+                try:_conversations.add(session)
+                except OverflowError:raise HTTPException(503,'当前追问会话较多，请稍后再试。') from None
+            followup=clarification(state.intent)
+            session.reason=followup['reason']
+            session.history.append({'role':'assistant','content':followup['question']})
+            session.updated=monotonic()
+            if session.rounds>=MAX_ROUNDS:
+                followup.update(can_reply=False,question='已达到5轮澄清上限。请开始新需求，并一次写明品类及需要保留的条件。')
+                session.history[-1]['content']=followup['question']
+                _conversations.sessions.pop(session.conversation_id,None)
+            else:followup['can_reply']=True
+        elif session:
+            session.history.append({'role':'assistant','content':state.answer or (state.intent.message if state.intent else '执行未完成。')})
+            _conversations.sessions.pop(session.conversation_id,None)
+    response=state_response(state)
+    if followup:response['message']=followup['question']
+    response.update(conversation_id=session.conversation_id if session and followup and followup['can_reply'] else None,
+        clarification=followup,conversation_history=session.history if session else [],
+        clarification_count=session.rounds if session else 0)
+    return response
+
+def state_response(state):
     return {'status':state.status,'query':state.query,'intent':state.intent.model_dump() if state.intent else None,
         'plan':state.plan.model_dump() if state.plan else None,
         'steps':[s.model_dump() for s in state.step_history],

@@ -1,0 +1,736 @@
+[
+  {
+    "status": "clarify",
+    "query": "想买点东西",
+    "intent": {
+      "status": "clarify",
+      "category": null,
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": "请补充要找的商品品类，例如奶粉、奶瓶、奶瓶清洗剂或纸尿裤。"
+    },
+    "plan": {
+      "steps": [
+        {
+          "name": "Understand user intent",
+          "purpose": "提取品类、预算与属性条件",
+          "action": "understand",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Load user preference",
+          "purpose": "读取已有画像，不改变排序",
+          "action": "load_profile",
+          "skip": true,
+          "method": null
+        },
+        {
+          "name": "Search candidates",
+          "purpose": "改写查询并融合去重召回",
+          "action": "search",
+          "skip": false,
+          "method": "hybrid"
+        },
+        {
+          "name": "Filter products",
+          "purpose": "剔除不满足硬条件的商品",
+          "action": "filter",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Rerank",
+          "purpose": "最多50个合格候选重排",
+          "action": "rerank",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Validate result",
+          "purpose": "检查来源与当前商品硬条件",
+          "action": "validate",
+          "skip": false,
+          "method": null
+        }
+      ],
+      "source": "rules"
+    },
+    "steps": [
+      {
+        "action": "understand",
+        "name": "Understand user intent",
+        "status": "completed",
+        "latency_ms": 4.8,
+        "summary": {
+          "intent_status": "clarify",
+          "parser": "rules-v1"
+        }
+      },
+      {
+        "action": "load_profile",
+        "name": "Load user preference",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      },
+      {
+        "action": "search",
+        "name": "Search candidates",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      },
+      {
+        "action": "filter",
+        "name": "Filter products",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      },
+      {
+        "action": "rerank",
+        "name": "Rerank",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      },
+      {
+        "action": "validate",
+        "name": "Validate result",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      }
+    ],
+    "counts": {
+      "candidates": 0,
+      "filtered": 0,
+      "returned": 0
+    },
+    "results": [],
+    "validation": null,
+    "message": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。",
+    "user_profile": {},
+    "ranking_history": [],
+    "answer": "",
+    "quality_history": [],
+    "retry_count": 0,
+    "routing_history": [
+      {
+        "round": 0,
+        "action": "stop",
+        "reason": "clarify",
+        "qualified_count": 0
+      }
+    ],
+    "search_rounds": [],
+    "warnings": [],
+    "error": null,
+    "conversation_id": "030054bc418c400887690d838f8ecc3e",
+    "clarification": {
+      "reason": "category",
+      "question": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。",
+      "options": [
+        "奶瓶清洗剂",
+        "奶瓶刷",
+        "奶粉",
+        "奶瓶",
+        "纸尿裤",
+        "拉拉裤",
+        "婴儿湿巾",
+        "儿童餐具",
+        "辅食奶锅",
+        "儿童水杯"
+      ],
+      "can_reply": true
+    },
+    "conversation_history": [
+      {
+        "role": "user",
+        "content": "想买点东西"
+      },
+      {
+        "role": "assistant",
+        "content": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。"
+      }
+    ],
+    "clarification_count": 0
+  },
+  {
+    "status": "clarify",
+    "query": "想买点东西 100元以内",
+    "intent": {
+      "status": "clarify",
+      "category": null,
+      "price_min": null,
+      "price_max": 100.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": "请补充要找的商品品类，例如奶粉、奶瓶、奶瓶清洗剂或纸尿裤。"
+    },
+    "plan": {
+      "steps": [
+        {
+          "name": "Understand user intent",
+          "purpose": "提取品类、预算与属性条件",
+          "action": "understand",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Load user preference",
+          "purpose": "读取已有画像，不改变排序",
+          "action": "load_profile",
+          "skip": true,
+          "method": null
+        },
+        {
+          "name": "Search candidates",
+          "purpose": "改写查询并融合去重召回",
+          "action": "search",
+          "skip": false,
+          "method": "hybrid"
+        },
+        {
+          "name": "Filter products",
+          "purpose": "剔除不满足硬条件的商品",
+          "action": "filter",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Rerank",
+          "purpose": "最多50个合格候选重排",
+          "action": "rerank",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Validate result",
+          "purpose": "检查来源与当前商品硬条件",
+          "action": "validate",
+          "skip": false,
+          "method": null
+        }
+      ],
+      "source": "rules"
+    },
+    "steps": [
+      {
+        "action": "understand",
+        "name": "Understand user intent",
+        "status": "completed",
+        "latency_ms": 0.86,
+        "summary": {
+          "intent_status": "clarify",
+          "parser": "rules-v1"
+        }
+      },
+      {
+        "action": "load_profile",
+        "name": "Load user preference",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      },
+      {
+        "action": "search",
+        "name": "Search candidates",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      },
+      {
+        "action": "filter",
+        "name": "Filter products",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      },
+      {
+        "action": "rerank",
+        "name": "Rerank",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      },
+      {
+        "action": "validate",
+        "name": "Validate result",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "task_clarify"
+        }
+      }
+    ],
+    "counts": {
+      "candidates": 0,
+      "filtered": 0,
+      "returned": 0
+    },
+    "results": [],
+    "validation": null,
+    "message": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。",
+    "user_profile": {},
+    "ranking_history": [],
+    "answer": "",
+    "quality_history": [],
+    "retry_count": 0,
+    "routing_history": [
+      {
+        "round": 0,
+        "action": "stop",
+        "reason": "clarify",
+        "qualified_count": 0
+      }
+    ],
+    "search_rounds": [],
+    "warnings": [],
+    "error": null,
+    "conversation_id": "030054bc418c400887690d838f8ecc3e",
+    "clarification": {
+      "reason": "category",
+      "question": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。",
+      "options": [
+        "奶瓶清洗剂",
+        "奶瓶刷",
+        "奶粉",
+        "奶瓶",
+        "纸尿裤",
+        "拉拉裤",
+        "婴儿湿巾",
+        "儿童餐具",
+        "辅食奶锅",
+        "儿童水杯"
+      ],
+      "can_reply": true
+    },
+    "conversation_history": [
+      {
+        "role": "user",
+        "content": "想买点东西"
+      },
+      {
+        "role": "assistant",
+        "content": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。"
+      },
+      {
+        "role": "user",
+        "content": "100元以内"
+      },
+      {
+        "role": "assistant",
+        "content": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。"
+      }
+    ],
+    "clarification_count": 1
+  },
+  {
+    "status": "completed",
+    "query": "想买点东西 100元以内 奶锅，不要涂层",
+    "intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": null,
+      "coating": false,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [
+        "辅食奶锅",
+        "False"
+      ],
+      "message": "已提取商品需求，可交给后续召回模块。"
+    },
+    "plan": {
+      "steps": [
+        {
+          "name": "Understand user intent",
+          "purpose": "提取品类、预算与属性条件",
+          "action": "understand",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Load user preference",
+          "purpose": "读取已有画像，不改变排序",
+          "action": "load_profile",
+          "skip": true,
+          "method": null
+        },
+        {
+          "name": "Search candidates",
+          "purpose": "改写查询并融合去重召回",
+          "action": "search",
+          "skip": false,
+          "method": "hybrid"
+        },
+        {
+          "name": "Filter products",
+          "purpose": "剔除不满足硬条件的商品",
+          "action": "filter",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Rerank",
+          "purpose": "最多50个合格候选重排",
+          "action": "rerank",
+          "skip": false,
+          "method": null
+        },
+        {
+          "name": "Validate result",
+          "purpose": "检查来源与当前商品硬条件",
+          "action": "validate",
+          "skip": false,
+          "method": null
+        }
+      ],
+      "source": "rules"
+    },
+    "steps": [
+      {
+        "action": "understand",
+        "name": "Understand user intent",
+        "status": "completed",
+        "latency_ms": 0.18,
+        "summary": {
+          "intent_status": "ready",
+          "parser": "rules-v1"
+        }
+      },
+      {
+        "action": "load_profile",
+        "name": "Load user preference",
+        "status": "skipped",
+        "latency_ms": 0,
+        "summary": {
+          "reason": "no_user_id"
+        }
+      },
+      {
+        "action": "search",
+        "name": "Search candidates",
+        "status": "completed",
+        "latency_ms": 5081.75,
+        "summary": {
+          "method": "hybrid",
+          "query_count": 4,
+          "candidate_count": 310,
+          "rounds": 1
+        }
+      },
+      {
+        "action": "filter",
+        "name": "Filter products",
+        "status": "completed",
+        "latency_ms": 10.86,
+        "summary": {
+          "before": 310,
+          "after": 58,
+          "rounds": 1
+        }
+      },
+      {
+        "action": "rerank",
+        "name": "Rerank",
+        "status": "completed",
+        "latency_ms": 4221.48,
+        "summary": {
+          "input_count": 50,
+          "returned_count": 3
+        }
+      },
+      {
+        "action": "validate",
+        "name": "Validate result",
+        "status": "completed",
+        "latency_ms": 141.06,
+        "summary": {
+          "passed": true,
+          "checked_count": 3
+        }
+      }
+    ],
+    "counts": {
+      "candidates": 310,
+      "filtered": 58,
+      "returned": 3
+    },
+    "results": [
+      {
+        "product_id": "SIM0017603",
+        "title": "爱仕达 316L不锈钢 14cm 辅食奶锅 1包装 学习款0017603 [模拟]",
+        "category": "辅食奶锅",
+        "brand": "爱仕达",
+        "price": 45.19,
+        "attributes": {
+          "material": "316L不锈钢",
+          "coating": false,
+          "size": "14cm",
+          "lid_included": true,
+          "pack_count": 1,
+          "model": "学习款0017603",
+          "synthetic": true
+        },
+        "score": -2.806915760040283,
+        "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+        "sales": 124,
+        "ctr": "0.068851",
+        "cvr": "0.058025",
+        "rating": 3.9,
+        "impressions": "31038",
+        "clicks": "2137",
+        "currency": "CNY",
+        "is_synthetic": "true",
+        "sources": [
+          "q2"
+        ],
+        "route_scores": {
+          "q2": 0.00862069
+        },
+        "route_ranks": {
+          "q2": 111
+        },
+        "recall_rank": 47,
+        "recall_score": 0.00584795,
+        "rerank_score": -2.806915760040283,
+        "rerank_rank": 1
+      },
+      {
+        "product_id": "SIM0017964",
+        "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017964 [模拟]",
+        "category": "辅食奶锅",
+        "brand": "爱仕达",
+        "price": 55.71,
+        "attributes": {
+          "material": "316L不锈钢",
+          "coating": false,
+          "size": "18cm",
+          "lid_included": false,
+          "pack_count": 1,
+          "model": "学习款0017964",
+          "synthetic": true
+        },
+        "score": -2.8153395652770996,
+        "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+        "sales": 3,
+        "ctr": "0.023673",
+        "cvr": "0.034483",
+        "rating": 3.4,
+        "impressions": "3675",
+        "clicks": "87",
+        "currency": "CNY",
+        "is_synthetic": "true",
+        "sources": [
+          "q2",
+          "q3"
+        ],
+        "route_scores": {
+          "q2": 0.01020408,
+          "q3": 0.01298701
+        },
+        "route_ranks": {
+          "q2": 76,
+          "q3": 34
+        },
+        "recall_rank": 10,
+        "recall_score": 0.01799124,
+        "rerank_score": -2.8153395652770996,
+        "rerank_rank": 2
+      },
+      {
+        "product_id": "SIM0017630",
+        "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017630 [模拟]",
+        "category": "辅食奶锅",
+        "brand": "爱仕达",
+        "price": 56.69,
+        "attributes": {
+          "material": "316L不锈钢",
+          "coating": false,
+          "size": "18cm",
+          "lid_included": false,
+          "pack_count": 1,
+          "model": "学习款0017630",
+          "synthetic": true
+        },
+        "score": -2.819098949432373,
+        "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+        "sales": 9615,
+        "ctr": "0.080497",
+        "cvr": "0.060881",
+        "rating": 4.3,
+        "impressions": "1961952",
+        "clicks": "157931",
+        "currency": "CNY",
+        "is_synthetic": "true",
+        "sources": [
+          "q2",
+          "q3"
+        ],
+        "route_scores": {
+          "q2": 0.00917431,
+          "q3": 0.0078125
+        },
+        "route_ranks": {
+          "q2": 97,
+          "q3": 135
+        },
+        "recall_rank": 26,
+        "recall_score": 0.01149763,
+        "rerank_score": -2.819098949432373,
+        "rerank_rank": 3
+      }
+    ],
+    "validation": {
+      "passed": true,
+      "checked_count": 3,
+      "violations": []
+    },
+    "message": "",
+    "user_profile": {},
+    "ranking_history": [
+      {
+        "round": 0,
+        "personalized": false,
+        "input_count": 50,
+        "returned_count": 3
+      }
+    ],
+    "answer": "找到以下商品，已核对当前目录中的硬条件和支持的功能词证据：\n1. 爱仕达 316L不锈钢 14cm 辅食奶锅 1包装 学习款0017603 [模拟]，¥45.19（商品 ID：SIM0017603）\n2. 爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017964 [模拟]，¥55.71（商品 ID：SIM0017964）\n3. 爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017630 [模拟]，¥56.69（商品 ID：SIM0017630）\n排序供参考；资料中的功能描述不等于实际效果验证。",
+    "quality_history": [
+      {
+        "passed": true,
+        "features": [],
+        "checked_count": 3,
+        "unsupported": [],
+        "method": "explicit-feature-evidence-v1",
+        "limitation": "仅检查已支持功能词的文字证据，不证明使用效果、安全性或整体语义相关性。",
+        "round": 0
+      }
+    ],
+    "retry_count": 0,
+    "routing_history": [
+      {
+        "round": 0,
+        "action": "rerank",
+        "reason": "enough_candidates",
+        "qualified_count": 58,
+        "threshold": 5
+      }
+    ],
+    "search_rounds": [
+      {
+        "round": 0,
+        "strategy": "initial",
+        "tasks": [
+          {
+            "query": "想买点东西 100元以内 奶锅，不要涂层",
+            "method": "hybrid",
+            "depth": 150,
+            "status": "success",
+            "returned_count": 150
+          },
+          {
+            "query": "无涂层 辅食奶锅",
+            "method": "hybrid",
+            "depth": 150,
+            "status": "success",
+            "returned_count": 150
+          },
+          {
+            "query": "无涂层 宝宝奶锅",
+            "method": "hybrid",
+            "depth": 150,
+            "status": "success",
+            "returned_count": 150
+          },
+          {
+            "query": "无涂层 婴儿辅食锅",
+            "method": "hybrid",
+            "depth": 150,
+            "status": "success",
+            "returned_count": 150
+          }
+        ],
+        "status": "completed",
+        "candidate_count": 310,
+        "qualified_count": 58,
+        "latency_ms": 5081.72,
+        "query_map": {
+          "q0": "想买点东西 100元以内 奶锅，不要涂层",
+          "q1": "无涂层 辅食奶锅",
+          "q2": "无涂层 宝宝奶锅",
+          "q3": "无涂层 婴儿辅食锅"
+        }
+      }
+    ],
+    "warnings": [],
+    "error": null,
+    "conversation_id": null,
+    "clarification": null,
+    "conversation_history": [
+      {
+        "role": "user",
+        "content": "想买点东西"
+      },
+      {
+        "role": "assistant",
+        "content": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。"
+      },
+      {
+        "role": "user",
+        "content": "100元以内"
+      },
+      {
+        "role": "assistant",
+        "content": "你想买哪类母婴商品？例如奶瓶、纸尿裤、辅食奶锅或儿童水杯。"
+      },
+      {
+        "role": "user",
+        "content": "奶锅，不要涂层"
+      },
+      {
+        "role": "assistant",
+        "content": "找到以下商品，已核对当前目录中的硬条件和支持的功能词证据：\n1. 爱仕达 316L不锈钢 14cm 辅食奶锅 1包装 学习款0017603 [模拟]，¥45.19（商品 ID：SIM0017603）\n2. 爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017964 [模拟]，¥55.71（商品 ID：SIM0017964）\n3. 爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017630 [模拟]，¥56.69（商品 ID：SIM0017630）\n排序供参考；资料中的功能描述不等于实际效果验证。"
+      }
+    ],
+    "clarification_count": 2
+  }
+]
