@@ -1,0 +1,50 @@
+[
+  {
+    "case": "normal",
+    "status": "completed",
+    "retries": 0,
+    "candidates": 209,
+    "qualified": 68,
+    "results": 10,
+    "routes": [
+      {
+        "round": 0,
+        "action": "rerank",
+        "reason": "enough_candidates",
+        "qualified_count": 68,
+        "threshold": 5
+      }
+    ]
+  },
+  {
+    "case": "empty",
+    "status": "completed",
+    "retries": 2,
+    "candidates": 614,
+    "qualified": 0,
+    "results": 0,
+    "routes": [
+      {
+        "round": 0,
+        "action": "retry_search",
+        "reason": "insufficient_candidates",
+        "qualified_count": 0,
+        "threshold": 5
+      },
+      {
+        "round": 1,
+        "action": "retry_search",
+        "reason": "insufficient_candidates",
+        "qualified_count": 0,
+        "threshold": 5
+      },
+      {
+        "round": 2,
+        "action": "finish_empty",
+        "reason": "retry_limit",
+        "qualified_count": 0,
+        "threshold": 5
+      }
+    ]
+  }
+]

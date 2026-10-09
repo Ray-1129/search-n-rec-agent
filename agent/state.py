@@ -24,13 +24,17 @@ class AgentState(BaseModel):
     filtered_candidates: list[ProductRecord] = Field(default_factory=list)
     results: list[ProductRecord] = Field(default_factory=list)
     tool_history: list[ToolCall] = Field(default_factory=list)
-    retry_count: int = Field(default=0, ge=0, strict=True)
+    retry_count: int = Field(default=0, ge=0, le=2, strict=True)
     status: Literal['initialized', 'running', 'completed', 'clarify', 'out_of_scope', 'failed'] = 'initialized'
     warnings: list[str] = Field(default_factory=list)
     error: ToolError | None = None
     plan: TaskPlan | None = None
     step_history: list[StepRecord] = Field(default_factory=list)
     validation_report: ValidationReport | None = None
+    routing_history: list[dict[str, Any]] = Field(default_factory=list)
+    search_rounds: list[dict[str, Any]] = Field(default_factory=list)
+    quality_history: list[dict[str, Any]] = Field(default_factory=list)
+    answer: str = ''
 
     @field_validator('query', 'user_id')
     @classmethod

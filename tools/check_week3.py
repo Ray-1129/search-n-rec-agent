@@ -39,7 +39,7 @@ def main():
         'warnings': state.warnings, 'error': state.error.model_dump() if state.error else None,
         'results': [p.model_dump() for p in state.results]}
     if args.planned or args.plan_only:
-        report.update(plan=state.plan.model_dump() if state.plan else None,
+        report.update(answer=state.answer,quality_history=state.quality_history,routing_history=state.routing_history,search_rounds=state.search_rounds,plan=state.plan.model_dump() if state.plan else None,
             step_history=[r.model_dump() for r in state.step_history],
             validation_report=state.validation_report.model_dump() if state.validation_report else None)
     print(json.dumps(report, ensure_ascii=False, indent=2))
