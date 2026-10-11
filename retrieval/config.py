@@ -5,6 +5,8 @@ from pathlib import Path
 
 CONFIG_PATH = Path(__file__).resolve().parents[1] / ".env.local"
 KEYS = {"RECALL_LLM_PROVIDER", "RECALL_LLM_URL", "RECALL_LLM_MODEL", "RECALL_LLM_API_KEY"}
+KEYS |= {'QWEN_LLM_URL','QWEN_LLM_MODEL','QWEN_LLM_API_KEY'}
+KEYS |= {'VISION_LLM_URL', 'VISION_LLM_MODEL', 'VISION_LLM_API_KEY'}
 DEEPSEEK_URL = "https://api.deepseek.com/chat/completions"
 DEEPSEEK_MODEL = "deepseek-flash"
 
@@ -49,6 +51,7 @@ def save_deepseek_key(api_key, path=CONFIG_PATH):
         raise ConfigError("Enter a valid DeepSeek secret key, without spaces.")
     values = {"RECALL_LLM_PROVIDER": "deepseek", "RECALL_LLM_URL": DEEPSEEK_URL,
               "RECALL_LLM_MODEL": DEEPSEEK_MODEL, "RECALL_LLM_API_KEY": api_key}
+    values.update({k:v for k,v in load_config(path,environ={}).items() if k.startswith(('QWEN_', 'VISION_'))})
     target = Path(path)
     content = "# Local credentials. Never commit this file.\n" + "".join(f"{k}={json.dumps(v)}\n" for k, v in values.items())
     # Mode applies on POSIX; Windows uses the existing user-directory permissions.

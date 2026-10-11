@@ -1,0 +1,122 @@
+{
+  "status": "pending_real_ui_replay",
+  "benchmark_complete": true,
+  "smoke": true,
+  "required_case_types": [
+    "A胜",
+    "B胜",
+    "共同正确",
+    "共同错误"
+  ],
+  "observed_case_counts": {
+    "A胜": 1,
+    "B胜": 0,
+    "共同正确": 9,
+    "共同错误": 0
+  },
+  "warning": "真实UI重放有额外调用费用；不得将保存结果渲染图称为真实重放截图。",
+  "cases": [
+    {
+      "id": "DBG04",
+      "type": "A胜",
+      "query": "请帮我找奶瓶，总预算不能超过300元",
+      "models": [
+        "default",
+        "qwen_plus"
+      ],
+      "planner_mode": "rules",
+      "top_k": 10,
+      "user_id": null,
+      "urls": {
+        "default": "http://127.0.0.1:8000/?benchmark_replay=1&model=default&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E5%A5%B6%E7%93%B6%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83",
+        "qwen_plus": "http://127.0.0.1:8000/?benchmark_replay=1&model=qwen_plus&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E5%A5%B6%E7%93%B6%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83"
+      },
+      "caption": "UI重放，非冻结批次原始输出"
+    },
+    {
+      "id": "DBG01",
+      "type": "共同正确",
+      "query": "请帮我找奶瓶清洗剂，总预算不能超过300元",
+      "models": [
+        "default",
+        "qwen_plus"
+      ],
+      "planner_mode": "rules",
+      "top_k": 10,
+      "user_id": null,
+      "urls": {
+        "default": "http://127.0.0.1:8000/?benchmark_replay=1&model=default&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E5%A5%B6%E7%93%B6%E6%B8%85%E6%B4%97%E5%89%82%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83",
+        "qwen_plus": "http://127.0.0.1:8000/?benchmark_replay=1&model=qwen_plus&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E5%A5%B6%E7%93%B6%E6%B8%85%E6%B4%97%E5%89%82%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83"
+      },
+      "caption": "UI重放，非冻结批次原始输出"
+    },
+    {
+      "id": "DBG02",
+      "type": "共同正确",
+      "query": "请帮我找奶瓶刷，总预算不能超过300元",
+      "models": [
+        "default",
+        "qwen_plus"
+      ],
+      "planner_mode": "rules",
+      "top_k": 10,
+      "user_id": null,
+      "urls": {
+        "default": "http://127.0.0.1:8000/?benchmark_replay=1&model=default&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E5%A5%B6%E7%93%B6%E5%88%B7%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83",
+        "qwen_plus": "http://127.0.0.1:8000/?benchmark_replay=1&model=qwen_plus&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E5%A5%B6%E7%93%B6%E5%88%B7%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83"
+      },
+      "caption": "UI重放，非冻结批次原始输出"
+    },
+    {
+      "id": "DBG03",
+      "type": "共同正确",
+      "query": "请帮我找奶粉，总预算不能超过300元",
+      "models": [
+        "default",
+        "qwen_plus"
+      ],
+      "planner_mode": "rules",
+      "top_k": 10,
+      "user_id": null,
+      "urls": {
+        "default": "http://127.0.0.1:8000/?benchmark_replay=1&model=default&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E5%A5%B6%E7%B2%89%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83",
+        "qwen_plus": "http://127.0.0.1:8000/?benchmark_replay=1&model=qwen_plus&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E5%A5%B6%E7%B2%89%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83"
+      },
+      "caption": "UI重放，非冻结批次原始输出"
+    },
+    {
+      "id": "DBG05",
+      "type": "共同正确",
+      "query": "请帮我找纸尿裤，总预算不能超过300元",
+      "models": [
+        "default",
+        "qwen_plus"
+      ],
+      "planner_mode": "rules",
+      "top_k": 10,
+      "user_id": null,
+      "urls": {
+        "default": "http://127.0.0.1:8000/?benchmark_replay=1&model=default&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E7%BA%B8%E5%B0%BF%E8%A3%A4%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83",
+        "qwen_plus": "http://127.0.0.1:8000/?benchmark_replay=1&model=qwen_plus&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E7%BA%B8%E5%B0%BF%E8%A3%A4%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83"
+      },
+      "caption": "UI重放，非冻结批次原始输出"
+    },
+    {
+      "id": "DBG06",
+      "type": "共同正确",
+      "query": "请帮我找拉拉裤，总预算不能超过300元",
+      "models": [
+        "default",
+        "qwen_plus"
+      ],
+      "planner_mode": "rules",
+      "top_k": 10,
+      "user_id": null,
+      "urls": {
+        "default": "http://127.0.0.1:8000/?benchmark_replay=1&model=default&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E6%8B%89%E6%8B%89%E8%A3%A4%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83",
+        "qwen_plus": "http://127.0.0.1:8000/?benchmark_replay=1&model=qwen_plus&query=%E8%AF%B7%E5%B8%AE%E6%88%91%E6%89%BE%E6%8B%89%E6%8B%89%E8%A3%A4%EF%BC%8C%E6%80%BB%E9%A2%84%E7%AE%97%E4%B8%8D%E8%83%BD%E8%B6%85%E8%BF%87300%E5%85%83"
+      },
+      "caption": "UI重放，非冻结批次原始输出"
+    }
+  ]
+}

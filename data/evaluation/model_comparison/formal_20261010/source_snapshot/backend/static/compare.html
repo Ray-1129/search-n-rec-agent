@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>商品检索对比</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#24364b;font-family:system-ui,"Microsoft YaHei",sans-serif}main{max-width:1480px;margin:auto;padding:32px 24px}header{display:flex;justify-content:space-between;align-items:center}h1{margin:0;font-size:28px}a{color:#245db7}p{line-height:1.7}.controls,.column{background:white;border:1px solid #dce3ec;border-radius:14px;padding:20px}.controls{margin:24px 0 16px}form,.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:end}.actions{margin-top:14px}label{display:grid;gap:8px}.query{flex:1;min-width:210px}input,button{font:inherit;padding:10px 12px;border:1px solid #c6d1df;border-radius:8px}input[type=number]{width:90px}button{cursor:pointer;background:white;color:#245db7}button.primary{background:#245db7;color:white}button:disabled{opacity:.5;cursor:default}.note{background:#fff6df;padding:12px 16px;border-radius:10px;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.column{min-width:0}.column h2{font-size:20px;margin:0}.meta,#status{color:#63748a;font-size:14px}.meta{min-height:40px}.card{padding:16px 0;border-top:1px solid #e1e7ef;overflow-wrap:anywhere}.card h3{font-size:15px;line-height:1.6;margin:0 0 10px}.details{white-space:pre-wrap;font-size:13px;line-height:1.9;color:#56657a}.price{font-size:18px;color:#245db7;font-weight:bold;margin-bottom:8px}summary{color:#245db7;cursor:pointer;margin-top:10px;font-size:13px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}.error{color:#ad2929;overflow-wrap:anywhere}@media(max-width:850px){.grid{grid-template-columns:1fr}main{padding:22px 14px}}
+</style></head><body><main>
+<header><h1>商品检索对比</h1><a href="/docs" target="_blank" rel="noopener">API 文档 ↗</a></header>
+<p>同一查询，比较关键词、语义和融合检索的 Top K 结果。</p>
+<section class="controls"><form id="form"><label class="query">查询<input id="query" value="宝宝辅食奶锅" required maxlength="2000"></label><label>Top K<input id="topk" type="number" min="1" max="1000" step="1" value="10" required></label><button class="primary" id="submit">开始对比</button></form>
+<div class="actions"><button data-query="宝宝辅食奶锅">A · 宝宝辅食奶锅</button><button data-query="100元左右的小奶锅">B · 100元左右的小奶锅</button><button data-query="不要涂层的不锈钢锅">C · 不要涂层的不锈钢锅</button></div>
+<div class="actions"><button id="csv" disabled>下载本次对比表 CSV</button><button id="json" disabled>下载原始结果 JSON</button></div></section>
+<p class="note">不执行预算、材质或否定条件硬过滤。三列分数分别为 BM25、余弦相似度和 RRF，不能直接比较大小。耗时包含请求和可能的首次模型加载，不是性能基准。</p>
+<p id="status" role="status" aria-live="polite">输入查询后点击“开始对比”；首次向量请求可能需要等待模型加载。</p><section id="results" class="grid" aria-label="三种检索结果"></section>
+</main><script>
+'use strict';
+const methods=['bm25','vector','hybrid'],names={bm25:'BM25 · 关键词',vector:'Vector · 语义',hybrid:'Hybrid · 融合'};
+const $=id=>document.getElementById(id);let snapshot=null;
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+function show(v){if(v===undefined||v===null||v==='')return '未知';if(typeof v==='boolean')return v?'是':'否';return typeof v==='object'?JSON.stringify(v):String(v);}
+function attrs(p){if(typeof p.attributes==='string'){try{return JSON.parse(p.attributes)||{};}catch{return {};}}return p.attributes||{};}
+function reset(){$('results').replaceChildren(...methods.map(m=>{const n=el('article',undefined,'column');n.id='col-'+m;n.append(el('h2',names[m]),el('p','等待查询','meta'));return n;}));}
+function render(m,r){const n=$('col-'+m);n.replaceChildren(el('h2',names[m]));if(r.error){n.append(el('p','失败 · '+r.elapsed_ms+' ms','meta'),el('p',r.error,'error'));return;}
+const d=r.response;n.append(el('p',d.returned_count+' 件 · '+r.elapsed_ms+' ms · '+d.score_type,'meta'));
+if(!d.results.length)n.append(el('p','没有匹配结果。'));
+d.results.forEach((p,i)=>{const a=attrs(p),c=el('div',undefined,'card');c.append(el('h3',(i+1)+'. '+p.title),el('div','¥ '+show(p.price),'price'),el('div',[
+'ID：'+p.product_id,'品牌：'+show(p.brand)+' · 类目：'+show(p.category),'材质：'+show(a.material)+' · 有涂层：'+show(a.coating),'尺寸：'+show(a.size)+' · 容量：'+show(a.capacity),'分数：'+p.score,'来源：'+(p.sources||[]).join(' / '),'各路排名：'+show(p.route_ranks)].join('\n'),'details'));
+const detail=el('details');detail.append(el('summary','完整商品字段'),el('pre',JSON.stringify(p,null,2)));c.append(detail);n.append(c);});}
+document.querySelectorAll('[data-query]').forEach(b=>b.addEventListener('click',()=>{$('query').value=b.dataset.query;$('query').setCustomValidity('');$('query').focus();}));
+$('query').addEventListener('input',()=>$('query').setCustomValidity(''));
+$('form').addEventListener('submit',async e=>{e.preventDefault();const query=$('query').value.trim(),top_k=Number($('topk').value);if(!query){$('query').setCustomValidity('请输入非空查询');$('query').reportValidity();return;}if(!Number.isInteger(top_k)||top_k<1||top_k>1000)return;
+snapshot=null;$('csv').disabled=$('json').disabled=true;$('submit').disabled=true;reset();
+const run={query,top_k,started_at:new Date().toISOString(),timing_note:'客户端耗时；顺序请求，受首次加载及缓存影响，非性能基准。',methods:{}};
+try{for(const m of methods){$('status').textContent='正在检索「'+query+'」· '+names[m]+'；三路顺序执行，避免同时初始化模型。';$('col-'+m).querySelector('.meta').textContent='查询中…';const start=performance.now();let r;
+try{const response=await fetch('/search',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query,top_k,method:m})});const d=await response.json();if(!response.ok)throw new Error('HTTP '+response.status+'：'+(typeof d.detail==='string'?d.detail:JSON.stringify(d.detail||d)));r={response:d};}catch(error){r={error:String(error.message||error)};}
+r.elapsed_ms=Math.round(performance.now()-start);run.methods[m]=r;render(m,r);}
+snapshot=run;const count=methods.filter(m=>!run.methods[m].error).length;$('status').textContent='「'+query+'」对比完成：'+count+'/3 路成功。可下载本次结果；修改输入后请重新对比。';$('csv').disabled=$('json').disabled=false;
+}finally{$('submit').disabled=false;}});
+function download(content,type,ext){const url=URL.createObjectURL(new Blob([content],{type})),a=el('a');a.href=url;a.download='search-compare-'+snapshot.started_at.replace(/[:.]/g,'-')+'.'+ext;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+$('json').addEventListener('click',()=>{if(snapshot)download(JSON.stringify(snapshot,null,2),'application/json;charset=utf-8','json');});
+function cell(v){let s=v==null?'':String(v);if(/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';}
+$('csv').addEventListener('click',()=>{if(!snapshot)return;const rows=[['query','top_k','method','rank','product_id','title','price','brand','category','material','coating','size','capacity','score_type','score','route_ranks','elapsed_ms','error']];
+for(const m of methods){const r=snapshot.methods[m];if(r.error||!r.response.results.length){rows.push([snapshot.query,snapshot.top_k,m,'','','','','','','','','','',r.response?.score_type||'','','',r.elapsed_ms,r.error||'无匹配结果']);continue;}
+r.response.results.forEach((p,i)=>{const a=attrs(p);rows.push([snapshot.query,snapshot.top_k,m,i+1,p.product_id,p.title,p.price,p.brand,p.category,show(a.material),show(a.coating),show(a.size),show(a.capacity),r.response.score_type,p.score,JSON.stringify(p.route_ranks),r.elapsed_ms,'']);});}
+download('\ufeff'+rows.map(row=>row.map(cell).join(',')).join('\r\n'),'text/csv;charset=utf-8','csv');});reset();
+</script></body></html>

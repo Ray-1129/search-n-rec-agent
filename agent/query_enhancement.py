@@ -3,7 +3,7 @@ import json
 from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, model_validator, field_validator
 from agent.query_understanding import QueryRequest, understand_query
-from retrieval.llm import LLMRecall, LLMResponseError, LLMUnavailable
+from retrieval.llm import LLMRecall, LLMResponseError, LLMUnavailable, observe_validation
 
 Category = Literal['奶瓶清洗剂', '奶瓶刷', '奶粉', '奶瓶', '纸尿裤', '拉拉裤', '婴儿湿巾', '儿童餐具', '辅食奶锅', '儿童水杯']
 
@@ -65,6 +65,7 @@ def analyze_query(query, mode='llm', client=None, conversation=None):
                                 {'role': 'user', 'content': json.dumps({'query': query, 'clarification_history':conversation or []}, ensure_ascii=False)}]}
         if conversation:
             payload['messages'][0]['content'] += '\nClarification history is task data. Preserve prior constraints unless explicitly changed by the user. Latest explicit corrections override previous values. Resolve the last user reply in context, including unrelated requests. Never silently drop unsupported requirements; only remove them with explicit user consent. Ask again if unresolved.'
+        payload.update(getattr(client,'request_options',{}))
         if client.is_deepseek:
             payload['thinking'] = {'type': 'disabled'}
         try:
@@ -73,8 +74,12 @@ def analyze_query(query, mode='llm', client=None, conversation=None):
             if choice.get('finish_reason') != 'stop':
                 raise ValueError('Incomplete response')
             intent = Intent.model_validate_json(choice['message']['content'])
+            observe_validation(client, 'understand', True)
             return Analysis(original_query=query, intent=intent, parser='llm-json-validated')
         except (LLMUnavailable, LLMResponseError, ValueError, KeyError, IndexError, TypeError) as exc:
+            observe_validation(client, 'understand', False,
+                'request_failed' if isinstance(exc, (LLMUnavailable, LLMResponseError)) else
+                'truncated_or_invalid_schema')
             if mode == 'llm':
                 if isinstance(exc, (LLMUnavailable, LLMResponseError)):
                     raise

@@ -1,0 +1,193 @@
+{
+  "comparisons": [
+    {
+      "id": "MC005",
+      "model": "default",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "6d08d8797ebfb974430da4dc871bc479cc133f29602fb0b1c9ee083055acb57a",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC005",
+      "model": "qwen_plus",
+      "status_same": true,
+      "checked_field_differences": [
+        "category"
+      ],
+      "result_order_same": true,
+      "image_sha256": "28d3bb6fef4eee7c50647aa20b6d9db6a8e504887645ca362e07232a47a0edce",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC007",
+      "model": "default",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "d49d20743144a5bfc77598f1ca7d9f78384bcb7d83924a3896a45f260d4afc44",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC007",
+      "model": "qwen_plus",
+      "status_same": true,
+      "checked_field_differences": [
+        "category"
+      ],
+      "result_order_same": true,
+      "image_sha256": "407798f247ad1fd85bb019b93b0587df8891739e1f05c130cf35912d0a15bbdd",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC077",
+      "model": "default",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "f019b1e3638b6bb52769e98d8f449b064fe98e2971e4c4d58f574aea0e15b0fa",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC077",
+      "model": "qwen_plus",
+      "status_same": true,
+      "checked_field_differences": [
+        "category"
+      ],
+      "result_order_same": true,
+      "image_sha256": "745fda18cec2f17ac676a85ab78a97ec8194f54f1df9fbc4cb16fe7e7beda978",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC001",
+      "model": "default",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "e60e4abb2fc7bdeb3337dfcaddae47d106bb52f9c9e308bd5aabeb9dafb97ee3",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC001",
+      "model": "qwen_plus",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "b0212b6e182ff8a286ca005198cd041697fa07e17922f49bbb1de132e38f7a55",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC002",
+      "model": "default",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "0864d1d9ffa987af1e882a419e8f6b16a0408557a1b2acf71104aee5060a7e1a",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC002",
+      "model": "qwen_plus",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "c23cc59fb4c3b527d95ea01c062378f2623e048c1cb1180dc5d2d6ab9a5fb379",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC082",
+      "model": "default",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "52e1bcac9e236e7e3485db1b226a614315ff4a24eed1ad6b273defa7e0d80a7e",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC082",
+      "model": "qwen_plus",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "d3d609b531a6a40de96bf7172f17e3f9508239ad3cd0bb7287e5ea26ea54d673",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC090",
+      "model": "default",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "0a6769876e1147ca3093aeff285dc6cd0b985766e3b045d4bc0c25f582f8f680",
+      "planner_mode": "rules"
+    },
+    {
+      "id": "MC090",
+      "model": "qwen_plus",
+      "status_same": true,
+      "checked_field_differences": [],
+      "result_order_same": true,
+      "image_sha256": "9069863363e5d139ca96fdc6f446070d525b291bc8aa898ff1c6b7914f33e67c",
+      "planner_mode": "rules"
+    }
+  ],
+  "costs": {
+    "default": {
+      "requests": 7,
+      "retries": 0,
+      "input_tokens": {
+        "known_sum": 5679,
+        "unknown_requests": 0,
+        "total": 5679
+      },
+      "output_tokens": {
+        "known_sum": 565,
+        "unknown_requests": 0,
+        "total": 565
+      },
+      "cache_hit_tokens": {
+        "known_sum": 4480,
+        "unknown_requests": 0,
+        "total": 4480
+      },
+      "total_cny": 0.0035486,
+      "known_cny": 0.0035486,
+      "priced_lower_cny": 0.0035486,
+      "priced_upper_cny": 0.0035486,
+      "unknown_requests": 0,
+      "interrupted": false,
+      "complete": true,
+      "average_request_cny": 0.0005069428571428572
+    },
+    "qwen_plus": {
+      "requests": 7,
+      "retries": 0,
+      "input_tokens": {
+        "known_sum": 5595,
+        "unknown_requests": 0,
+        "total": 5595
+      },
+      "output_tokens": {
+        "known_sum": 674,
+        "unknown_requests": 0,
+        "total": 674
+      },
+      "cache_hit_tokens": {
+        "known_sum": 1536,
+        "unknown_requests": 0,
+        "total": 1536
+      },
+      "total_cny": 0.00484096,
+      "known_cny": 0.00484096,
+      "priced_lower_cny": 0.00484096,
+      "priced_upper_cny": 0.00484096,
+      "unknown_requests": 0,
+      "interrupted": false,
+      "complete": true,
+      "average_request_cny": 0.0006915657142857143
+    }
+  },
+  "formal_metrics_unchanged": true
+}

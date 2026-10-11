@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from pathlib import Path
 from backend.agent_search import router as agent_router
+from backend.image_search import router as image_router
 from backend.product_rag import router as product_rag_router
 from backend.rerank import router as rerank_router
 from backend.query_enhancement import router as enhancement_router
@@ -19,6 +20,7 @@ app = FastAPI(
 
 
 app.include_router(agent_router)
+app.include_router(image_router)
 app.include_router(query_router)
 app.include_router(product_rag_router)
 app.include_router(rerank_router)

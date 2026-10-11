@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-10",
+  "currency": "CNY",
+  "billing_basis": "官方按量原价估算，非账户实际账单；不计赠送额度与促销。只支持本实验短上下文、非思考、无显式缓存创建的请求。",
+  "models": {
+    "default": {
+      "model_id": "deepseek-flash", "verified": true,
+      "endpoint_host": "api.deepseek.com", "region": "China",
+      "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "max_input_tokens": 1000000,
+      "rates": {"input": 1.0, "cached_input": 0.02, "output": 4.0},
+      "peak_rates": {"input": 2.0, "cached_input": 0.04, "output": 8.0},
+      "holiday_calendar_complete": false, "holidays": [],
+      "note": "北京时间工作日9-12及14-18为高峰；周末及中国法定节假日空闲。未校验节假日日历时，高峰窗口给出区间，不宣称精确计费。"
+    },
+    "qwen_plus": {
+      "model_id": "qwen-plus", "verified": true,
+      "endpoint_host": "dashscope.aliyuncs.com", "region": "华北2（北京）",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-plus",
+      "cache_source": "https://help.aliyun.com/zh/model-studio/context-cache",
+      "max_input_tokens": 128000,
+      "rates": {"input": 0.8, "cached_input": 0.16, "output": 2.0},
+      "note": "非思考、输入不超过128K、隐式缓存；缓存用量未返回时报告估算区间。其他地域或业务空间地址不得自动套用北京价格。"
+    }
+  }
+}

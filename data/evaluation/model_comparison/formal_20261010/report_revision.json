@@ -1,0 +1,7 @@
+{
+  "original_sha256": "d9fcd5fa04c604a96ea90c160531c8e5c3d2315d85129348c406154e7be26266",
+  "revised_sha256": "87c115a1a76ab1363976a67c5e4b3e861ad3b5fa3bd0e7ab8c38408ab9d4b481",
+  "scoring_unchanged": true,
+  "additional_api_calls": 0,
+  "reason": "报告决策先检查错误推荐，再检查请求失败；完善解释，不修改评分、题集或模型输出。"
+}

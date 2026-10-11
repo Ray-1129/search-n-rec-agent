@@ -2,8 +2,8 @@
 from time import perf_counter
 from agent.pipeline import PipelineInput
 from agent.state import AgentState
-from agent.planner import generate_plan, StepRecord, ValidationReport
-from agent.query_enhancement import analyze_query, rewrite_query, ALIASES
+from agent.planner import generate_plan, StepRecord, ValidationReport, TaskPlan
+from agent.query_enhancement import analyze_query, rewrite_query, ALIASES, Analysis
 from tools.agent_tools import REGISTRY, ToolError, catalog
 from retrieval.hybrid_search import fuse_rankings
 from retrieval.attribute_filter import rejection_reasons
@@ -70,36 +70,47 @@ def execute_search_round(state,registry,tasks,rankings,route_ids,attempted,strat
     return record
 
 def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='rules',
-                         registry=None,client=None,planner_client=None,plan_only=False,on_plan=None,current_catalog=None,conversation=None):
+                         registry=None,client=None,planner_client=None,plan_only=False,on_plan=None,current_catalog=None,conversation=None,checkpoint=None):
     request=PipelineInput(query=query,user_id=user_id,mode=mode,top_k=top_k)
     state=AgentState(query=request.query,user_id=request.user_id)
     registry=registry or REGISTRY
+    boundary=checkpoint.boundary() if checkpoint else None
+    if boundary:
+        state=AgentState.model_validate(boundary['state'])
+        checkpoint.cursor=boundary['cursor']
+    if checkpoint:
+        registry=checkpoint.registry(registry)
+        checkpoint.state=state
     try:
-        state.plan=generate_plan(state.query,state.user_id,planner_mode,planner_client or client)
+        if not boundary:state.plan=(checkpoint.call('plan', {'query':state.query,'user_id':state.user_id,'mode':planner_mode}, lambda:generate_plan(state.query,state.user_id,planner_mode,planner_client or client), TaskPlan) if checkpoint else generate_plan(state.query,state.user_id,planner_mode,planner_client or client))
     except (LLMUnavailable,LLMResponseError,ValueError):
         state.status='failed'
         state.error=ToolError(code='planning_failed',message='计划生成或校验失败，未执行商品搜索。')
         return state
-    state.step_history=[StepRecord(action=s.action,name=s.name) for s in state.plan.steps]
+    if checkpoint:checkpoint.save(state)
+    if not boundary:state.step_history=[StepRecord(action=s.action,name=s.name) for s in state.plan.steps]
     if on_plan:
         on_plan(state.plan)
     if plan_only:
         return state
     state.status='running'
-    analysis=None
-    rankings={}
-    route_ids={}
-    attempted=set()
-    for step,record in zip(state.plan.steps,state.step_history):
+    analysis=Analysis.model_validate(boundary['analysis']) if boundary and boundary['analysis'] else None
+    rankings=boundary['rankings'] if boundary else {}
+    route_ids={(q,m):r for q,m,r in boundary['routes']} if boundary else {}
+    attempted={tuple(t) for t in boundary['attempted']} if boundary else set()
+    for stage_index,(step,record) in enumerate(zip(state.plan.steps,state.step_history)):
+        if boundary and stage_index<boundary['next_stage']:continue
         if step.skip or (step.action=='rerank' and not state.filtered_candidates):
             record.status='skipped'
             record.summary={'reason':'no_user_id' if step.action=='load_profile' else 'no_qualified_candidates'}
+            if checkpoint:checkpoint.finish_stage(state,analysis,rankings,route_ids,attempted,stage_index+1)
             continue
         record.status='running'
+        if checkpoint:checkpoint.save(state)
         started=perf_counter()
         try:
             if step.action=='understand':
-                analysis=analyze_query(state.query,mode=mode,client=client,conversation=conversation)
+                analysis=(checkpoint.call('understand',{'query':state.query,'mode':mode,'conversation':conversation},lambda:analyze_query(state.query,mode=mode,client=client,conversation=conversation),Analysis) if checkpoint else analyze_query(state.query,mode=mode,client=client,conversation=conversation))
                 state.intent=analysis.intent
                 state.warnings.extend(analysis.warnings)
                 record.summary={'intent_status':state.intent.status,'parser':analysis.parser}
@@ -217,7 +228,9 @@ def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='
         except (LLMUnavailable,LLMResponseError):
             record.status='failed';state.status='failed'
             state.error=ToolError(code='understanding_failed',message='意图理解调用或校验失败。')
-        except Exception:
+        except Exception as exc:
+            from agent.checkpoint import TaskConflict
+            if isinstance(exc,TaskConflict):raise
             record.status='failed';state.status='failed'
             state.error=ToolError(code='execution_failed',message='计划步骤执行失败，请检查本地资源。')
         finally:
@@ -228,6 +241,9 @@ def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='
                         rejected_results=[p.model_dump() for p in state.results])
                 state.results=[]
             record.latency_ms=round((perf_counter()-started)*1000,2)
+        if checkpoint:
+            if record.status=='completed':checkpoint.finish_stage(state,analysis,rankings,route_ids,attempted,stage_index+1)
+            checkpoint.save(state)
         if state.status in {'failed','clarify','out_of_scope'}:
             if not state.routing_history or state.routing_history[-1]['action']!='stop':
                 state.routing_history.append({'round':state.retry_count,'action':'stop','reason':state.status,
@@ -241,4 +257,5 @@ def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='
         if len(state.results)<top_k:
             state.warnings.append('结果少于Top K，未补入不合格商品。')
         state.answer=generate_answer(state)
+    if checkpoint:checkpoint.save(state)
     return state

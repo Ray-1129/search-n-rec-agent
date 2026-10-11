@@ -2,7 +2,7 @@
 import json
 from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, model_validator
-from retrieval.llm import LLMRecall, LLMUnavailable, LLMResponseError
+from retrieval.llm import LLMRecall, LLMUnavailable, LLMResponseError, observe_validation
 
 ACTIONS = ('understand', 'load_profile', 'search', 'filter', 'rerank', 'validate')
 NAMES = ('Understand user intent', 'Load user preference', 'Search candidates',
@@ -72,6 +72,7 @@ def generate_plan(query, user_id=None, mode='rules', client=None):
             'messages':[{'role':'system','content':PROMPT+'\nJSON Schema:\n'+json.dumps(PlanBody.model_json_schema(),ensure_ascii=False)},
                 {'role':'user','content':json.dumps({'query':query,'has_user_id':user_id is not None,
                     'step_names':NAMES,'actions':ACTIONS,'tools':REGISTRY.describe()},ensure_ascii=False)}]}
+        payload.update(getattr(client,'request_options',{}))
         if client.is_deepseek:
             payload['thinking']={'type':'disabled'}
         try:
@@ -81,9 +82,15 @@ def generate_plan(query, user_id=None, mode='rules', client=None):
                 raise ValueError('Truncated plan')
             body=PlanBody.model_validate_json(choice['message']['content'])
         except LLMUnavailable:
+            observe_validation(client, 'plan', False, 'unavailable')
             raise
         except (LLMResponseError,ValueError,KeyError,IndexError,TypeError):
+            observe_validation(client, 'plan', False, 'truncated_or_invalid_schema')
             raise LLMResponseError('Plan JSON or dependency validation failed.') from None
     if body.steps[1].skip != (user_id is None):
+        if mode == 'llm':
+            observe_validation(client, 'plan', False, 'profile_skip_mismatch')
         raise LLMResponseError('Profile step does not match user ID availability.')
+    if mode == 'llm':
+        observe_validation(client, 'plan', True)
     return TaskPlan(**body.model_dump(),source='rules' if mode=='rules' else 'llm-json-validated')

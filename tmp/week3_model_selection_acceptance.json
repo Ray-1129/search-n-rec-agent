@@ -1,0 +1,30 @@
+{
+  "models": {
+    "models": [
+      {
+        "id": "default",
+        "label": "当前默认模型",
+        "provider": "deepseek",
+        "model_id": "deepseek-flash",
+        "configured": true,
+        "live_verified": false,
+        "message": "本地配置齐全，实际API访问尚未验证。"
+      },
+      {
+        "id": "qwen_plus",
+        "label": "千问 Plus",
+        "provider": "aliyun-bailian",
+        "model_id": "qwen-plus",
+        "configured": false,
+        "live_verified": false,
+        "message": "未配置或配置无效，请在服务器本地补充API Key与配置。"
+      }
+    ]
+  },
+  "qwen_missing_key": {
+    "detail": "千问 Plus 尚未配置或配置无效，请在服务器 .env.local 补充 QWEN_LLM_API_KEY 和配置。 不会自动切换模型。"
+  },
+  "rules_status": "clarify",
+  "page_model_selector": true,
+  "qwen_live_verified": false
+}

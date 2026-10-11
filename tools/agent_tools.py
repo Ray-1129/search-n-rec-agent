@@ -184,6 +184,18 @@ def get_user_profile(args):
 
 def search_product_knowledge(args):
     from rag.vector_knowledge import retrieve
+    if args.product_id.startswith('REAL_'):
+        from agent.image_catalog import load_real_products, CATALOG, KNOWLEDGE_DB, VERSION
+        product = next((p for p in load_real_products() if p['product_id'] == args.product_id), None)
+        if product is None:
+            raise KeyError(args.product_id)
+        result = retrieve(args.product_id, args.question, args.candidate_k, args.top_k, args.rerank,
+                          path=KNOWLEDGE_DB, catalog_path=CATALOG, generation_version=VERSION, synthetic=False)
+        # document_N is a stable source locator inside this catalog generation.
+        for item in result['sources'] + result['candidates']:
+            source = product['documents'][int(item['field'].split('_')[1])]
+            item.update(source_url=source['source_url'], title=source['title'])
+        return result
     # Resolve ID before index availability, giving unknown IDs a deterministic error.
     if args.product_id not in catalog():
         raise KeyError(args.product_id)
@@ -286,7 +298,7 @@ class ToolRegistry:
                     else:
                         data[key] = [ProductRecord.model_validate(p).model_dump() for p in data[key]]
                 warnings = list(data.pop('warnings', []))
-                if name in {'get_product_detail', 'get_user_profile', 'search_product_knowledge'}:
+                if name in {'get_product_detail', 'get_user_profile', 'search_product_knowledge'} and not (name=='search_product_knowledge' and args.product_id.startswith('REAL_')):
                     warnings.append('数据为模拟学习资料，不代表真实商品或用户。')
                 result = ToolResult(status='success', data=data, warnings=warnings)
         except ValidationError:

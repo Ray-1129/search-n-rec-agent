@@ -2,12 +2,19 @@
 from threading import Lock
 from typing import Literal
 from fastapi import APIRouter, HTTPException
+from fastapi.responses import FileResponse
+from pathlib import Path
 from pydantic import Field, field_validator
 from time import monotonic
 from agent.conversation import Conversation, ConversationStore, merge_reply, MAX_ROUNDS
 from agent.clarification import clarification
+from agent.model_registry import model_client,model_info,available_models,require_model
+from retrieval.llm import LLMUnavailable
 from agent.pipeline import PipelineInput
 from agent.planned_pipeline import run_planned_pipeline
+from agent.checkpoint import TaskStore, TaskConflict, dependencies, run_task, progress, digest
+from agent.state import AgentState
+_tasks = TaskStore()
 
 router = APIRouter(tags=['Agent 用户端'])
 _execution_lock = Lock()
@@ -15,6 +22,9 @@ _conversations = ConversationStore()
 
 class AgentSearchRequest(PipelineInput):
     mode: Literal['rules','llm'] = 'llm'
+    llm_model: Literal['default','qwen_plus'] = 'default'
+    planner_mode: Literal['rules','llm'] | None = None
+    request_id: str | None = Field(default=None,min_length=32,max_length=32,pattern=r'^[0-9a-f]{32}$')
     conversation_id: str | None = Field(default=None,min_length=32,max_length=32,pattern=r'^[0-9a-f]{32}$')
     @field_validator('query','user_id')
     @classmethod
@@ -23,30 +33,72 @@ class AgentSearchRequest(PipelineInput):
             raise ValueError('请输入有效文本')
         return value.strip() if value is not None else None
 
+@router.get('/agent/models')
+def agent_models():
+    try:return {'models':available_models()}
+    except LLMUnavailable:raise HTTPException(503,'模型配置无法读取，请检查本地配置。') from None
+
+@router.get('/agent/voice.js',include_in_schema=False)
+def voice_script():
+    return FileResponse(Path(__file__).parent/'static/voice.js',media_type='text/javascript')
+
+@router.get('/agent/comparison_replay.js',include_in_schema=False)
+def comparison_replay_script():
+    return FileResponse(Path(__file__).parent/'static/comparison_replay.js',media_type='text/javascript')
+
 @router.post('/agent/search')
 def agent_search(request: AgentSearchRequest):
+    if request.request_id:
+        try:
+            previous=_tasks.get(request.request_id)
+            if previous['request'].get('_submission') != digest(request.model_dump(exclude={'request_id'})):
+                raise HTTPException(409,'同一请求标识不能用于不同需求。')
+            if previous.get('response') and previous['execution_status'] not in {'running','interrupted'}:return previous['response']
+            return task_response(previous)
+        except KeyError:pass
     # Local CPU models are shared; serialize execution to bound memory/CPU load.
     with _execution_lock:
+        if request.request_id:
+            try:
+                previous=_tasks.get(request.request_id)
+                if previous['request'].get('_submission')!=digest(request.model_dump(exclude={'request_id'})):raise HTTPException(409,'同一请求标识不能用于不同需求。')
+                return previous.get('response') or task_response(previous)
+            except KeyError:pass
         session=None
+        planner_mode=request.planner_mode or request.mode
+        if request.mode == 'rules' and planner_mode == 'llm':
+            raise HTTPException(422,'本地规则理解不能启用智能规划。')
+        try:client=model_client(request.llm_model) if request.mode=='llm' else None
+        except LLMUnavailable:raise HTTPException(503,'所选模型配置无效，请检查服务器本地配置。') from None
+        signature=(client.provider,client.model,client.endpoint) if client else ()
+        if client and planner_mode != request.mode:
+            signature += (planner_mode,)
         if request.conversation_id:
             try:session=_conversations.get(request.conversation_id)
             except KeyError:raise HTTPException(410,'追问会话已过期或结束，请开始新需求。') from None
-            if (request.user_id,request.mode,request.top_k)!=(session.user_id,session.mode,session.top_k):
-                raise HTTPException(409,'追问期间请保持用户编号、模式和Top K不变，或开始新需求。')
+            if (request.user_id,request.mode,request.top_k,request.llm_model,signature)!=(session.user_id,session.mode,session.top_k,session.llm_model,session.model_signature):
+                raise HTTPException(409,'追问期间请保持用户编号、模式、模型和Top K不变，或开始新需求。')
+        if client:
+            try:require_model(request.llm_model,client)
+            except LLMUnavailable:
+                message=('千问 Plus 尚未配置或配置无效，请在服务器 .env.local 补充 QWEN_LLM_API_KEY 和配置。'
+                    if request.llm_model=='qwen_plus' else '默认模型未配置或配置无效，请检查本地配置。')
+                raise HTTPException(503,message+' 不会自动切换模型。') from None
+        kwargs={'client':client,'planner_client':client} if client else {}
+        if session:
             try:effective=merge_reply(session,request.query)
             except ValueError:raise HTTPException(422,'对话过长，请开始新需求。') from None
             session.rounds+=1
             session.history.append({'role':'user','content':request.query})
-            state=run_planned_pipeline(effective,session.user_id,session.mode,session.top_k,
-                planner_mode=session.mode,conversation=session.history)
+            state,task_id=execute_persisted(request,effective,planner_mode,client,session.history)
             session.query=effective
         else:
-            state = run_planned_pipeline(request.query,request.user_id,request.mode,request.top_k,
-                                         planner_mode=request.mode)
+            state,task_id=execute_persisted(request,request.query,planner_mode,client)
         followup=None
         if state.status=='clarify':
             if session is None:
-                session=Conversation(request.query,request.mode,request.user_id,request.top_k)
+                session=Conversation(request.query,request.mode,request.user_id,request.top_k,
+                    llm_model=request.llm_model,model_signature=signature)
                 session.history.append({'role':'user','content':request.query})
                 try:_conversations.add(session)
                 except OverflowError:raise HTTPException(503,'当前追问会话较多，请稍后再试。') from None
@@ -63,10 +115,13 @@ def agent_search(request: AgentSearchRequest):
             session.history.append({'role':'assistant','content':state.answer or (state.intent.message if state.intent else '执行未完成。')})
             _conversations.sessions.pop(session.conversation_id,None)
     response=state_response(state)
+    response['llm']=model_info(request.llm_model,client) if client else {'id':None,'provider':None,'model_id':None,'mode':'rules','message':'规则模式未调用LLM。'}
     if followup:response['message']=followup['question']
     response.update(conversation_id=session.conversation_id if session and followup and followup['can_reply'] else None,
         clarification=followup,conversation_history=session.history if session else [],
         clarification_count=session.rounds if session else 0)
+    response.update(progress(_tasks.get(task_id)))
+    item=_tasks.get(task_id);item['response']=response;_tasks.save(item)
     return response
 
 def state_response(state):
@@ -82,3 +137,62 @@ def state_response(state):
         'answer':state.answer,'quality_history':state.quality_history,
         'retry_count':state.retry_count,'routing_history':state.routing_history,'search_rounds':state.search_rounds,
         'warnings':state.warnings,'error':state.error.model_dump() if state.error else None}
+
+
+def execute_persisted(request, query, planner_mode, client, conversation=None):
+    values=dict(query=query,user_id=request.user_id,mode=request.mode,top_k=request.top_k,
+                planner_mode=planner_mode,llm_model=request.llm_model,conversation=conversation,
+                _submission=digest(request.model_dump(exclude={'request_id'})))
+    item,created=_tasks.create(values,dependencies(client),request.request_id)
+    if not created:
+        raise HTTPException(409,'任务已存在，请查询进度或继续执行。')
+    return run_task(_tasks,item['task_id'],client,executor=run_planned_pipeline),item['task_id']
+
+def task_response(item):
+    state=AgentState.model_validate(item['state']) if item.get('state') else AgentState(query=item['request']['query'],user_id=item['request'].get('user_id'))
+    response=state_response(state)
+    response.update(progress(item))
+    response['results']=[] if item['execution_status'] not in {'completed'} else response['results']
+    return response
+
+@router.get('/agent/tasks/{task_id}')
+def task_progress(task_id: str):
+    try:item=_tasks.get(task_id)
+    except KeyError:raise HTTPException(404,'任务不存在。') from None
+    response=(item.get('response') if item['execution_status'] not in {'running','interrupted'} else None) or task_response(item)
+    response={**response,**progress(item)}
+    if response.get('conversation_id') and item['execution_status']=='clarify':
+        try:_conversations.get(response['conversation_id'])
+        except KeyError:
+            response['conversation_id']=None
+            response['clarification']={**(response.get('clarification') or {}),'can_reply':False}
+            response['message']='追问会话已失效，请开始新需求。'
+    return response
+
+@router.post('/agent/tasks/{task_id}/resume')
+def resume_task(task_id: str):
+    try:item=_tasks.get(task_id)
+    except KeyError:raise HTTPException(404,'任务不存在。') from None
+    if item['execution_status']=='completed':return item.get('response') or task_response(item)
+    if not _execution_lock.acquire(blocking=False):raise HTTPException(409,'本地 Agent 正在执行任务，请稍后恢复。')
+    try:
+        request=item['request']
+        client=model_client(request.get('llm_model','default')) if request['mode']=='llm' else None
+        if client:require_model(request.get('llm_model','default'),client)
+        state=run_task(_tasks,task_id,client)
+        response=state_response(state)
+        if state.status=='clarify':
+            signature=(client.provider,client.model,client.endpoint) if client else ()
+            if client and request['planner_mode']!=request['mode']:signature+=(request['planner_mode'],)
+            session=Conversation(state.query,request['mode'],state.user_id,request['top_k'],llm_model=request.get('llm_model','default'),model_signature=signature)
+            followup=clarification(state.intent);followup['can_reply']=True
+            session.reason=followup['reason'];session.history=[{'role':'user','content':state.query},{'role':'assistant','content':followup['question']}]
+            _conversations.add(session)
+            response.update(conversation_id=session.conversation_id,clarification=followup,conversation_history=session.history,clarification_count=0,message=followup['question'])
+        response['llm']=model_info(request.get('llm_model','default'),client) if client else {'mode':'rules'}
+        response.update(progress(_tasks.get(task_id)))
+        item=_tasks.get(task_id);item['response']=response;_tasks.save(item)
+        return response
+    except TaskConflict as exc:raise HTTPException(409,str(exc)) from None
+    except LLMUnavailable:raise HTTPException(503,'模型配置不可用，请修复后继续执行。') from None
+    finally:_execution_lock.release()

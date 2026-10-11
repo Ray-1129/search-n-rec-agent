@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-10-10T13:30:36.449057+00:00",
+  "dataset_hashes": {
+    "questions.jsonl": "c1134b15d4774e856d9463203fdc0f56fe92063e49b94affa71e1b675403ff1e",
+    "qrels.jsonl": "f5f256f6124282058343513e9d239e8c16b22bc985ae17f807a0ed9b6ca5f3a2",
+    "products.jsonl": "1b10c3fc64cc534e4575153e1ea010a912e9c34a973dfde5007a2a4f8d072053",
+    "smoke_questions.jsonl": "c8ca8695b28f20364b45424f9e3732cfe526721cf85f6a64900ceecac1e1196a",
+    "smoke_qrels.jsonl": "7f0c4d0d6ffb2a5fa12f59e5e4932abc434115083b7473054c73f6ce9fbecf56"
+  },
+  "question_count": 100,
+  "relevant_label_count": 67597,
+  "human_review": "pending",
+  "synthetic_only": true
+}

@@ -21,3 +21,9 @@ data/rag/
 # Temporary downloads/dependencies; retain Week 3 acceptance snapshots
 /tmp/*
 !/tmp/week3*.json
+# Rebuildable real knowledge index; raw user photos stay private.
+data/real_products/*.sqlite3
+data/real_products/photos/
+
+# Private durable Agent tasks
+data/agent_tasks/

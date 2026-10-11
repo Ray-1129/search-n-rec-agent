@@ -15,6 +15,8 @@ class Conversation:
     mode: str
     user_id: str | None
     top_k: int
+    llm_model: str='default'
+    model_signature: tuple=()
     conversation_id: str=field(default_factory=lambda:uuid4().hex)
     history: list=field(default_factory=list)
     reason: str=''

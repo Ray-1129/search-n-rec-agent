@@ -1,0 +1,708 @@
+{
+  "smoke": true,
+  "complete": true,
+  "human_review": false,
+  "summaries": {
+    "default": {
+      "main": {
+        "planned": 10,
+        "executed": 10,
+        "missing": 0,
+        "cost": {
+          "requests": 10,
+          "retries": 0,
+          "input_tokens": {
+            "known_sum": 8166,
+            "unknown_requests": 0,
+            "total": 8166
+          },
+          "output_tokens": {
+            "known_sum": 730,
+            "unknown_requests": 0,
+            "total": 730
+          },
+          "cache_hit_tokens": {
+            "known_sum": 6400,
+            "unknown_requests": 0,
+            "total": 6400
+          },
+          "total_cny": 0.004814,
+          "known_cny": 0.004814,
+          "priced_lower_cny": 0.004814,
+          "priced_upper_cny": 0.004814,
+          "unknown_requests": 0,
+          "interrupted": false,
+          "complete": true,
+          "average_request_cny": 0.0004814
+        },
+        "mean_trial_ms": 8452.166049998777,
+        "p95_trial_ms": 9219.131140000172,
+        "mean_success_ms": 8452.166049998777,
+        "p95_success_ms": 9219.131140000172,
+        "average_trial_cny": 0.0004814,
+        "http_failures": 0,
+        "invalid_validations": 0,
+        "truncated_requests": 0,
+        "actual_models": {
+          "deepseek-flash": 10
+        },
+        "intent_correct": 1.0,
+        "status_correct": 1.0,
+        "failed": 0.0,
+        "wrong_clarify": 0.0,
+        "wrong_recommendation": 0.0,
+        "hard_violation": 0.0,
+        "recall@5": 0.0034972124392558287,
+        "recall@5_denominator": 10,
+        "recall@10": 0.0069944248785116575,
+        "recall@10_denominator": 10,
+        "ndcg@5": 1.0,
+        "ndcg@5_denominator": 10,
+        "ndcg@10": 1.0,
+        "ndcg@10_denominator": 10,
+        "hit@5": 1,
+        "hit@5_denominator": 10,
+        "hit@10": 1,
+        "hit@10_denominator": 10,
+        "correct_empty": null,
+        "correct_empty_denominator": 0,
+        "fields": {
+          "brands": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "category": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "coating": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "excluded_brands": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "excluded_materials": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "material": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "price_max": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "price_min": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "status": {
+            "correct": 10,
+            "denominator": 10
+          }
+        },
+        "states": {
+          "ready": {
+            "denominator": 10,
+            "correct": 10,
+            "accuracy": 1
+          },
+          "clarify": {
+            "denominator": 0,
+            "correct": 0,
+            "accuracy": null
+          },
+          "out_of_scope": {
+            "denominator": 0,
+            "correct": 0,
+            "accuracy": null
+          }
+        }
+      },
+      "plan": {
+        "planned": 10,
+        "executed": 10,
+        "missing": 0,
+        "cost": {
+          "requests": 10,
+          "retries": 0,
+          "input_tokens": {
+            "known_sum": 56096,
+            "unknown_requests": 0,
+            "total": 56096
+          },
+          "output_tokens": {
+            "known_sum": 2854,
+            "unknown_requests": 0,
+            "total": 2854
+          },
+          "cache_hit_tokens": {
+            "known_sum": 2560,
+            "unknown_requests": 0,
+            "total": 2560
+          },
+          "total_cny": 0.0650032,
+          "known_cny": 0.0650032,
+          "priced_lower_cny": 0.0650032,
+          "priced_upper_cny": 0.0650032,
+          "unknown_requests": 0,
+          "interrupted": false,
+          "complete": true,
+          "average_request_cny": 0.0065003199999999995
+        },
+        "mean_trial_ms": 3062.0871900006023,
+        "p95_trial_ms": 3671.8660249982345,
+        "mean_success_ms": 3062.0871900006023,
+        "p95_success_ms": 3671.8660249982345,
+        "average_trial_cny": 0.0065003199999999995,
+        "http_failures": 0,
+        "invalid_validations": 0,
+        "truncated_requests": 0,
+        "actual_models": {
+          "deepseek-flash": 10
+        },
+        "plan_valid_rate": 1.0,
+        "failed": 0,
+        "search_methods": {
+          "hybrid": 10
+        }
+      }
+    },
+    "qwen_plus": {
+      "main": {
+        "planned": 10,
+        "executed": 10,
+        "missing": 0,
+        "cost": {
+          "requests": 10,
+          "retries": 0,
+          "input_tokens": {
+            "known_sum": 8058,
+            "unknown_requests": 0,
+            "total": 8058
+          },
+          "output_tokens": {
+            "known_sum": 863,
+            "unknown_requests": 0,
+            "total": 863
+          },
+          "cache_hit_tokens": {
+            "known_sum": 2048,
+            "unknown_requests": 0,
+            "total": 2048
+          },
+          "total_cny": 0.00686168,
+          "known_cny": 0.00686168,
+          "priced_lower_cny": 0.00686168,
+          "priced_upper_cny": 0.00686168,
+          "unknown_requests": 0,
+          "interrupted": false,
+          "complete": true,
+          "average_request_cny": 0.000686168
+        },
+        "mean_trial_ms": 10790.45393000124,
+        "p95_trial_ms": 13429.483805002747,
+        "mean_success_ms": 10790.45393000124,
+        "p95_success_ms": 13429.483805002747,
+        "average_trial_cny": 0.000686168,
+        "http_failures": 0,
+        "invalid_validations": 0,
+        "truncated_requests": 0,
+        "actual_models": {
+          "qwen-plus": 10
+        },
+        "intent_correct": 0.9,
+        "status_correct": 0.9,
+        "failed": 0.0,
+        "wrong_clarify": 0.1,
+        "wrong_recommendation": 0.0,
+        "hard_violation": 0.0,
+        "recall@5": 0.0032957619960648538,
+        "recall@5_denominator": 10,
+        "recall@10": 0.0065915239921297076,
+        "recall@10_denominator": 10,
+        "ndcg@5": 0.9,
+        "ndcg@5_denominator": 10,
+        "ndcg@10": 0.9,
+        "ndcg@10_denominator": 10,
+        "hit@5": 0.9,
+        "hit@5_denominator": 10,
+        "hit@10": 0.9,
+        "hit@10_denominator": 10,
+        "correct_empty": null,
+        "correct_empty_denominator": 0,
+        "fields": {
+          "brands": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "category": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "coating": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "excluded_brands": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "excluded_materials": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "material": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "price_max": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "price_min": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "status": {
+            "correct": 9,
+            "denominator": 10
+          }
+        },
+        "states": {
+          "ready": {
+            "denominator": 10,
+            "correct": 9,
+            "accuracy": 0.9
+          },
+          "clarify": {
+            "denominator": 0,
+            "correct": 0,
+            "accuracy": null
+          },
+          "out_of_scope": {
+            "denominator": 0,
+            "correct": 0,
+            "accuracy": null
+          }
+        }
+      },
+      "plan": {
+        "planned": 10,
+        "executed": 10,
+        "missing": 0,
+        "cost": {
+          "requests": 10,
+          "retries": 0,
+          "input_tokens": {
+            "known_sum": 55118,
+            "unknown_requests": 0,
+            "total": 55118
+          },
+          "output_tokens": {
+            "known_sum": 3362,
+            "unknown_requests": 0,
+            "total": 3362
+          },
+          "cache_hit_tokens": {
+            "known_sum": 512,
+            "unknown_requests": 0,
+            "total": 512
+          },
+          "total_cny": 0.05049072,
+          "known_cny": 0.05049072,
+          "priced_lower_cny": 0.05049072,
+          "priced_upper_cny": 0.05049072,
+          "unknown_requests": 0,
+          "interrupted": false,
+          "complete": true,
+          "average_request_cny": 0.005049072
+        },
+        "mean_trial_ms": 11711.647259999881,
+        "p95_trial_ms": 13881.553850000999,
+        "mean_success_ms": 11711.647259999881,
+        "p95_success_ms": 13881.553850000999,
+        "average_trial_cny": 0.005049072,
+        "http_failures": 0,
+        "invalid_validations": 0,
+        "truncated_requests": 0,
+        "actual_models": {
+          "qwen-plus": 10
+        },
+        "plan_valid_rate": 1.0,
+        "failed": 0,
+        "search_methods": {
+          "hybrid": 10
+        }
+      }
+    }
+  },
+  "by_group": {
+    "default": {
+      "调试": {
+        "planned": 10,
+        "executed": 10,
+        "missing": 0,
+        "cost": {
+          "requests": 10,
+          "retries": 0,
+          "input_tokens": {
+            "known_sum": 8166,
+            "unknown_requests": 0,
+            "total": 8166
+          },
+          "output_tokens": {
+            "known_sum": 730,
+            "unknown_requests": 0,
+            "total": 730
+          },
+          "cache_hit_tokens": {
+            "known_sum": 6400,
+            "unknown_requests": 0,
+            "total": 6400
+          },
+          "total_cny": 0.004814,
+          "known_cny": 0.004814,
+          "priced_lower_cny": 0.004814,
+          "priced_upper_cny": 0.004814,
+          "unknown_requests": 0,
+          "interrupted": false,
+          "complete": true,
+          "average_request_cny": 0.0004814
+        },
+        "mean_trial_ms": 8452.166049998777,
+        "p95_trial_ms": 9219.131140000172,
+        "mean_success_ms": 8452.166049998777,
+        "p95_success_ms": 9219.131140000172,
+        "average_trial_cny": 0.0004814,
+        "http_failures": 0,
+        "invalid_validations": 0,
+        "truncated_requests": 0,
+        "actual_models": {
+          "deepseek-flash": 10
+        },
+        "intent_correct": 1.0,
+        "status_correct": 1.0,
+        "failed": 0.0,
+        "wrong_clarify": 0.0,
+        "wrong_recommendation": 0.0,
+        "hard_violation": 0.0,
+        "recall@5": 0.0034972124392558287,
+        "recall@5_denominator": 10,
+        "recall@10": 0.0069944248785116575,
+        "recall@10_denominator": 10,
+        "ndcg@5": 1.0,
+        "ndcg@5_denominator": 10,
+        "ndcg@10": 1.0,
+        "ndcg@10_denominator": 10,
+        "hit@5": 1,
+        "hit@5_denominator": 10,
+        "hit@10": 1,
+        "hit@10_denominator": 10,
+        "correct_empty": null,
+        "correct_empty_denominator": 0,
+        "fields": {
+          "brands": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "category": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "coating": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "excluded_brands": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "excluded_materials": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "material": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "price_max": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "price_min": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "status": {
+            "correct": 10,
+            "denominator": 10
+          }
+        },
+        "states": {
+          "ready": {
+            "denominator": 10,
+            "correct": 10,
+            "accuracy": 1
+          },
+          "clarify": {
+            "denominator": 0,
+            "correct": 0,
+            "accuracy": null
+          },
+          "out_of_scope": {
+            "denominator": 0,
+            "correct": 0,
+            "accuracy": null
+          }
+        }
+      }
+    },
+    "qwen_plus": {
+      "调试": {
+        "planned": 10,
+        "executed": 10,
+        "missing": 0,
+        "cost": {
+          "requests": 10,
+          "retries": 0,
+          "input_tokens": {
+            "known_sum": 8058,
+            "unknown_requests": 0,
+            "total": 8058
+          },
+          "output_tokens": {
+            "known_sum": 863,
+            "unknown_requests": 0,
+            "total": 863
+          },
+          "cache_hit_tokens": {
+            "known_sum": 2048,
+            "unknown_requests": 0,
+            "total": 2048
+          },
+          "total_cny": 0.00686168,
+          "known_cny": 0.00686168,
+          "priced_lower_cny": 0.00686168,
+          "priced_upper_cny": 0.00686168,
+          "unknown_requests": 0,
+          "interrupted": false,
+          "complete": true,
+          "average_request_cny": 0.000686168
+        },
+        "mean_trial_ms": 10790.45393000124,
+        "p95_trial_ms": 13429.483805002747,
+        "mean_success_ms": 10790.45393000124,
+        "p95_success_ms": 13429.483805002747,
+        "average_trial_cny": 0.000686168,
+        "http_failures": 0,
+        "invalid_validations": 0,
+        "truncated_requests": 0,
+        "actual_models": {
+          "qwen-plus": 10
+        },
+        "intent_correct": 0.9,
+        "status_correct": 0.9,
+        "failed": 0.0,
+        "wrong_clarify": 0.1,
+        "wrong_recommendation": 0.0,
+        "hard_violation": 0.0,
+        "recall@5": 0.0032957619960648538,
+        "recall@5_denominator": 10,
+        "recall@10": 0.0065915239921297076,
+        "recall@10_denominator": 10,
+        "ndcg@5": 0.9,
+        "ndcg@5_denominator": 10,
+        "ndcg@10": 0.9,
+        "ndcg@10_denominator": 10,
+        "hit@5": 0.9,
+        "hit@5_denominator": 10,
+        "hit@10": 0.9,
+        "hit@10_denominator": 10,
+        "correct_empty": null,
+        "correct_empty_denominator": 0,
+        "fields": {
+          "brands": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "category": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "coating": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "excluded_brands": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "excluded_materials": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "material": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "price_max": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "price_min": {
+            "correct": 10,
+            "denominator": 10
+          },
+          "status": {
+            "correct": 9,
+            "denominator": 10
+          }
+        },
+        "states": {
+          "ready": {
+            "denominator": 10,
+            "correct": 9,
+            "accuracy": 0.9
+          },
+          "clarify": {
+            "denominator": 0,
+            "correct": 0,
+            "accuracy": null
+          },
+          "out_of_scope": {
+            "denominator": 0,
+            "correct": 0,
+            "accuracy": null
+          }
+        }
+      }
+    }
+  },
+  "paired_bootstrap": {
+    "intent_correct": {
+      "direction": "qwen_plus - default",
+      "pairs": 10,
+      "delta": -0.1,
+      "ci95": [
+        -0.3,
+        0.0
+      ],
+      "seed": 20261010,
+      "repeats": 2000
+    },
+    "status_correct": {
+      "direction": "qwen_plus - default",
+      "pairs": 10,
+      "delta": -0.1,
+      "ci95": [
+        -0.3,
+        0.0
+      ],
+      "seed": 20261010,
+      "repeats": 2000
+    },
+    "failed": {
+      "direction": "qwen_plus - default",
+      "pairs": 10,
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "seed": 20261010,
+      "repeats": 2000
+    },
+    "hard_violation": {
+      "direction": "qwen_plus - default",
+      "pairs": 10,
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "seed": 20261010,
+      "repeats": 2000
+    },
+    "ndcg@5": {
+      "direction": "qwen_plus - default",
+      "pairs": 10,
+      "delta": -0.1,
+      "ci95": [
+        -0.3,
+        0.0
+      ],
+      "seed": 20261010,
+      "repeats": 2000
+    },
+    "ndcg@10": {
+      "direction": "qwen_plus - default",
+      "pairs": 10,
+      "delta": -0.1,
+      "ci95": [
+        -0.3,
+        0.0
+      ],
+      "seed": 20261010,
+      "repeats": 2000
+    },
+    "recall@5": {
+      "direction": "qwen_plus - default",
+      "pairs": 10,
+      "delta": -0.000201450443190975,
+      "ci95": [
+        -0.000604351329572925,
+        0.0
+      ],
+      "seed": 20261010,
+      "repeats": 2000
+    },
+    "recall@10": {
+      "direction": "qwen_plus - default",
+      "pairs": 10,
+      "delta": -0.00040290088638195,
+      "ci95": [
+        -0.00120870265914585,
+        0.0
+      ],
+      "seed": 20261010,
+      "repeats": 2000
+    }
+  },
+  "case_counts": {
+    "A胜": 1,
+    "B胜": 0,
+    "共同正确": 9,
+    "共同错误": 0
+  },
+  "cases": [
+    {
+      "id": "DBG04",
+      "type": "A胜"
+    },
+    {
+      "id": "DBG01",
+      "type": "共同正确"
+    },
+    {
+      "id": "DBG02",
+      "type": "共同正确"
+    },
+    {
+      "id": "DBG03",
+      "type": "共同正确"
+    },
+    {
+      "id": "DBG05",
+      "type": "共同正确"
+    },
+    {
+      "id": "DBG06",
+      "type": "共同正确"
+    }
+  ],
+  "recommendation": "本报告仅为10道独立调试题的冒烟诊断，标签尚未人工确认；不得作为100题正式实验或模型选型结论。"
+}

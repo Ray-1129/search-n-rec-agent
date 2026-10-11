@@ -1,0 +1,56 @@
+{
+  "default": {
+    "requests": 7,
+    "retries": 0,
+    "input_tokens": {
+      "known_sum": 5679,
+      "unknown_requests": 0,
+      "total": 5679
+    },
+    "output_tokens": {
+      "known_sum": 565,
+      "unknown_requests": 0,
+      "total": 565
+    },
+    "cache_hit_tokens": {
+      "known_sum": 4480,
+      "unknown_requests": 0,
+      "total": 4480
+    },
+    "total_cny": 0.0035486,
+    "known_cny": 0.0035486,
+    "priced_lower_cny": 0.0035486,
+    "priced_upper_cny": 0.0035486,
+    "unknown_requests": 0,
+    "interrupted": false,
+    "complete": true,
+    "average_request_cny": 0.0005069428571428572
+  },
+  "qwen_plus": {
+    "requests": 7,
+    "retries": 0,
+    "input_tokens": {
+      "known_sum": 5595,
+      "unknown_requests": 0,
+      "total": 5595
+    },
+    "output_tokens": {
+      "known_sum": 674,
+      "unknown_requests": 0,
+      "total": 674
+    },
+    "cache_hit_tokens": {
+      "known_sum": 1536,
+      "unknown_requests": 0,
+      "total": 1536
+    },
+    "total_cny": 0.00484096,
+    "known_cny": 0.00484096,
+    "priced_lower_cny": 0.00484096,
+    "priced_upper_cny": 0.00484096,
+    "unknown_requests": 0,
+    "interrupted": false,
+    "complete": true,
+    "average_request_cny": 0.0006915657142857143
+  }
+}

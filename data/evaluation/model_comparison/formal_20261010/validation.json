@@ -1,0 +1,15 @@
+{
+  "local_tests_passed": 81,
+  "human_review": true,
+  "reviewer": "吴琼靖",
+  "smoke_directory": "D:\\Agent开发\\data\\evaluation\\model_comparison\\smoke_20261010_v2",
+  "smoke_logical_calls": 40,
+  "formal_expected_trials": 400,
+  "ui_replay": "complete",
+  "formal_trials": 400,
+  "formal_api_requests": 400,
+  "formal_retries": 0,
+  "ui_images": 14,
+  "ui_logical_calls": 14,
+  "report_numeric_metrics_unchanged": true
+}

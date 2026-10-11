@@ -1,0 +1,177 @@
+<!doctype html><meta charset="utf-8"><title>模型配对实验</title><style>body{max-width:1300px;margin:30px auto;font:15px system-ui;color:#183044}pre{white-space:pre-wrap;line-height:1.7}</style><h1>模型对比报告</h1><pre># DeepSeek Flash 与千问 Plus 对比
+
+本报告仅为10道独立调试题的冒烟诊断，标签尚未人工确认；不得作为100题正式实验或模型选型结论。
+
+批次状态：完整；正式标注人工确认：否；题数：10；类型：冒烟调试（非正式实验）。
+
+数据为2万条合成商品目录，不代表真实用户或真实商品市场的泛化表现。
+主实验固定规则规划、智能意图理解、Top K=10、无画像、无对话历史；规划诊断仅生成计划。
+查询扩展与过滤依赖模型意图，最终推荐文案为规则生成。模型别名可能被厂商更新，实际返回模型名已记录。
+
+## 对比表
+
+|维度|DeepSeek Flash（A）|千问 Plus（B）|
+|---|---:|---:|
+|测试Query数量|10|10|
+|已完成尝试数|10|10|
+|意图识别正确率|100.00%|90.00%|
+|状态正确率|100.00%|90.00%|
+|Recall@5|0.35%|0.33%|
+|Recall@10|0.70%|0.66%|
+|NDCG@5|1.000000|0.900000|
+|NDCG@10|1.000000|0.900000|
+|Top-5命中率|100.00%|90.00%|
+|Top-10命中率|100.00%|90.00%|
+|整题失败率|0.00%|0.00%|
+|错误追问率|0.00%|10.00%|
+|错误推荐率|0.00%|0.00%|
+|硬条件违规率|0.00%|0.00%|
+|整题平均耗时（ms）|8452.166050|10790.453930|
+|整题P95（ms）|9219.131140|13429.483805|
+|成功整题平均耗时（ms）|8452.166050|10790.453930|
+|成功整题P95（ms）|9219.131140|13429.483805|
+|HTTP/网络失败次数|0|0|
+|校验失败事件数|0|0|
+|截断请求数|0|0|
+|输入Token总量|8166（已知8166，未知请求0）|8058（已知8058，未知请求0）|
+|输出Token总量|730（已知730，未知请求0）|863（已知863，未知请求0）|
+|缓存命中Token|6400（已知6400，未知请求0）|2048（已知2048，未知请求0）|
+|总API成本估算（元）|0.004814|0.006862|
+|平均底层API请求成本（元）|0.000481|0.000686|
+|平均每题成本（元）|0.000481|0.000686|
+
+检索分母固定为标准答案ready且至少有一个相关商品的题目，失败或误追问按空结果计零。
+Recall统计全部相关商品；宽泛查询有大量相关商品，因此Recall@10可能很低，须结合命中率和NDCG解释。
+未知成本不填零；summary.json保留已知部分与可定价请求的上下界，未知失败请求不包含在上界内。
+
+## 分组与字段
+
+|题型|题数|A意图正确率|B意图正确率|A NDCG@10|B NDCG@10|
+|---|---:|---:|---:|---:|---:|
+|调试|10|100.00%|90.00%|1.000000|0.900000|
+
+|字段|A正确／分母|B正确／分母|
+|---|---:|---:|
+|brands|10/10|10/10|
+|category|10/10|10/10|
+|coating|10/10|10/10|
+|excluded_brands|10/10|10/10|
+|excluded_materials|10/10|10/10|
+|material|10/10|10/10|
+|price_max|10/10|10/10|
+|price_min|10/10|10/10|
+|status|10/10|9/10|
+
+## 配对差异（B−A）
+
+|指标|配对题数|差值|95% bootstrap区间|
+|---|---:|---:|---|
+|intent_correct|10|-0.100000|[-0.300000, 0.000000]|
+|status_correct|10|-0.100000|[-0.300000, 0.000000]|
+|failed|10|0.000000|[0.000000, 0.000000]|
+|hard_violation|10|0.000000|[0.000000, 0.000000]|
+|ndcg@5|10|-0.100000|[-0.300000, 0.000000]|
+|ndcg@10|10|-0.100000|[-0.300000, 0.000000]|
+|recall@5|10|-0.000201|[-0.000604, 0.000000]|
+|recall@10|10|-0.000403|[-0.001209, 0.000000]|
+
+区间按问题配对重采样2000次，随机种子20261010；每题每模型仅运行一次。
+题目模板与品类存在相关性，100题不是随机抽取的真实用户总体，区间仅供本批诊断，不据此声称普遍显著性。
+
+## 典型结果
+
+- 本批未观察到“B胜”案例，不能虚构该类示例。
+- 本批未观察到“共同错误”案例，不能虚构该类示例。
+### DBG04 · A胜
+
+请帮我找奶瓶，总预算不能超过300元
+
+标准：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶瓶&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: []}`
+
+- default：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0004101&#x27;, &#x27;SIM0004050&#x27;, &#x27;SIM0004087&#x27;, &#x27;SIM0004089&#x27;, &#x27;SIM0004109&#x27;, &#x27;SIM0004088&#x27;, &#x27;SIM0004024&#x27;, &#x27;SIM0004020&#x27;, &#x27;SIM0004084&#x27;, &#x27;SIM0004090&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶瓶&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+- qwen_plus：状态=clarify；错误字段=[&#x27;status&#x27;]；NDCG@10=0.000000；结果=[]
+  意图：`{&quot;status&quot;: &quot;clarify&quot;, &quot;category&quot;: &quot;奶瓶&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;请问您对奶瓶的材质（如玻璃、PP、PPSU）、容量（如120ml、240ml）、是否需要防胀气设计、品牌偏好或适用月龄有具体要求吗？&quot;}`
+
+### DBG01 · 共同正确
+
+请帮我找奶瓶清洗剂，总预算不能超过300元
+
+标准：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶瓶清洗剂&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: []}`
+
+- default：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0006748&#x27;, &#x27;SIM0008237&#x27;, &#x27;SIM0006608&#x27;, &#x27;SIM0006675&#x27;, &#x27;SIM0006625&#x27;, &#x27;SIM0006635&#x27;, &#x27;SIM0006637&#x27;, &#x27;SIM0006610&#x27;, &#x27;SIM0006615&#x27;, &#x27;SIM0006813&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶瓶清洗剂&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [&quot;奶瓶清洗剂&quot;], &quot;message&quot;: &quot;&quot;}`
+- qwen_plus：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0006748&#x27;, &#x27;SIM0008237&#x27;, &#x27;SIM0006608&#x27;, &#x27;SIM0006675&#x27;, &#x27;SIM0006625&#x27;, &#x27;SIM0006635&#x27;, &#x27;SIM0006637&#x27;, &#x27;SIM0006610&#x27;, &#x27;SIM0006615&#x27;, &#x27;SIM0006813&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶瓶清洗剂&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+
+### DBG02 · 共同正确
+
+请帮我找奶瓶刷，总预算不能超过300元
+
+标准：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶瓶刷&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: []}`
+
+- default：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0015074&#x27;, &#x27;SIM0015660&#x27;, &#x27;SIM0015014&#x27;, &#x27;SIM0015006&#x27;, &#x27;SIM0015026&#x27;, &#x27;SIM0015059&#x27;, &#x27;SIM0015004&#x27;, &#x27;SIM0015080&#x27;, &#x27;SIM0015245&#x27;, &#x27;SIM0015450&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶瓶刷&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [&quot;奶瓶刷&quot;], &quot;message&quot;: &quot;&quot;}`
+- qwen_plus：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0015074&#x27;, &#x27;SIM0015660&#x27;, &#x27;SIM0015014&#x27;, &#x27;SIM0015006&#x27;, &#x27;SIM0015026&#x27;, &#x27;SIM0015059&#x27;, &#x27;SIM0015004&#x27;, &#x27;SIM0015080&#x27;, &#x27;SIM0015245&#x27;, &#x27;SIM0015450&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶瓶刷&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+
+### DBG03 · 共同正确
+
+请帮我找奶粉，总预算不能超过300元
+
+标准：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶粉&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: []}`
+
+- default：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0003869&#x27;, &#x27;SIM0003865&#x27;, &#x27;SIM0003847&#x27;, &#x27;SIM0000017&#x27;, &#x27;SIM0003807&#x27;, &#x27;SIM0002691&#x27;, &#x27;SIM0003095&#x27;, &#x27;SIM0000075&#x27;, &#x27;SIM0002495&#x27;, &#x27;SIM0002658&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶粉&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+- qwen_plus：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0003869&#x27;, &#x27;SIM0003865&#x27;, &#x27;SIM0003847&#x27;, &#x27;SIM0000017&#x27;, &#x27;SIM0003807&#x27;, &#x27;SIM0002691&#x27;, &#x27;SIM0003095&#x27;, &#x27;SIM0000075&#x27;, &#x27;SIM0002495&#x27;, &#x27;SIM0002658&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;奶粉&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+
+### DBG05 · 共同正确
+
+请帮我找纸尿裤，总预算不能超过300元
+
+标准：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;纸尿裤&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: []}`
+
+- default：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0009625&#x27;, &#x27;SIM0009895&#x27;, &#x27;SIM0009593&#x27;, &#x27;SIM0011632&#x27;, &#x27;SIM0009676&#x27;, &#x27;SIM0009995&#x27;, &#x27;SIM0009066&#x27;, &#x27;SIM0009663&#x27;, &#x27;SIM0009621&#x27;, &#x27;SIM0009769&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;纸尿裤&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+- qwen_plus：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0009625&#x27;, &#x27;SIM0009895&#x27;, &#x27;SIM0009593&#x27;, &#x27;SIM0011632&#x27;, &#x27;SIM0009676&#x27;, &#x27;SIM0009995&#x27;, &#x27;SIM0009066&#x27;, &#x27;SIM0009663&#x27;, &#x27;SIM0009621&#x27;, &#x27;SIM0009769&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;纸尿裤&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+
+### DBG06 · 共同正确
+
+请帮我找拉拉裤，总预算不能超过300元
+
+标准：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;拉拉裤&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: []}`
+
+- default：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0013005&#x27;, &#x27;SIM0013570&#x27;, &#x27;SIM0012477&#x27;, &#x27;SIM0013261&#x27;, &#x27;SIM0012663&#x27;, &#x27;SIM0012915&#x27;, &#x27;SIM0013000&#x27;, &#x27;SIM0012706&#x27;, &#x27;SIM0012948&#x27;, &#x27;SIM0012270&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;拉拉裤&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+- qwen_plus：状态=completed；错误字段=[]；NDCG@10=1.000000；结果=[&#x27;SIM0013005&#x27;, &#x27;SIM0013570&#x27;, &#x27;SIM0012477&#x27;, &#x27;SIM0013261&#x27;, &#x27;SIM0012663&#x27;, &#x27;SIM0012915&#x27;, &#x27;SIM0013000&#x27;, &#x27;SIM0012706&#x27;, &#x27;SIM0012948&#x27;, &#x27;SIM0012270&#x27;]
+  意图：`{&quot;status&quot;: &quot;ready&quot;, &quot;category&quot;: &quot;拉拉裤&quot;, &quot;price_min&quot;: null, &quot;price_max&quot;: 300.0, &quot;material&quot;: null, &quot;coating&quot;: null, &quot;scenario&quot;: null, &quot;brands&quot;: [], &quot;excluded_brands&quot;: [], &quot;excluded_materials&quot;: [], &quot;keywords&quot;: [], &quot;message&quot;: &quot;&quot;}`
+
+## 规划诊断（单独计费）
+
+|维度|A|B|
+|---|---:|---:|
+|已尝试题数|10|10|
+|计划合法率|100.00%|100.00%|
+|成功平均耗时ms|3062.087190|11711.647260|
+|成功P95 ms|3671.866025|13881.553850|
+- default 搜索方式分布：{&#x27;hybrid&#x27;: 10}；规划成本估算：0.065003元。
+- qwen_plus 搜索方式分布：{&#x27;hybrid&#x27;: 10}；规划成本估算：0.050491元。
+计划合法性依赖现有六步Schema与画像跳过校验；搜索方式分布不等于搜索方式质量。
+
+## 价格与可复现性
+
+官方按量原价估算，非账户实际账单；不计赠送额度与促销。只支持本实验短上下文、非思考、无显式缓存创建的请求。
+价格核对日期：2026-10-10；配置参数与文件哈希见run.json。
+- default：[China官方价格](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)；北京时间工作日9-12及14-18为高峰；周末及中国法定节假日空闲。未校验节假日日历时，高峰窗口给出区间，不宣称精确计费。
+- qwen_plus：[华北2（北京）官方价格](https://help.aliyun.com/zh/model-studio/qwen-plus)；非思考、输入不超过128K、隐式缓存；缓存用量未返回时报告估算区间。其他地域或业务空间地址不得自动套用北京价格。
+
+调试费用在独立smoke目录报告，未混入正式主实验或规划诊断。
+重试全部计入请求日志；HTTP失败用量缺失、中断和缓存用量缺失均使成本不完整。
+未完成批次的区间与比例仅为进度诊断，不可用作选型证据。
+
+## UI重放截图
+
+截图任务见 screenshot_tasks.json。需在现有Agent UI中选择同一模型并以规则规划重放，截取查询、模型选择、意图和结果；图片注明“重放，非冻结批次原始输出”。重放调用另计费。
+本报告生成器不调用模型、不伪造UI截图；正式截图完成前交付状态仍为待完成。</pre>

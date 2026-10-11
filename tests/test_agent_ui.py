@@ -24,4 +24,5 @@ class UserInterfaceTests(unittest.TestCase):
         with patch('backend.agent_search.run_planned_pipeline',return_value=s) as run:
             asyncio.run(request('/agent/search',{'query':' 奶锅 '}))
         self.assertEqual(run.call_args.args,('奶锅',None,'llm',10))
-        self.assertEqual(run.call_args.kwargs,{'planner_mode':'llm'})
+        self.assertEqual(run.call_args.kwargs['planner_mode'],'llm')
+        self.assertIs(run.call_args.kwargs['client'],run.call_args.kwargs['planner_client'])

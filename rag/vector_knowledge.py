@@ -17,7 +17,7 @@ def digest(path):
         for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
     return h.hexdigest()
 
-def build(products,path=DB,encoder=None,tokenizer=None,size=256):
+def build(products,path=DB,encoder=None,tokenizer=None,size=256,*,catalog_path=PRODUCTS,document_factory=documents,generation_version=VERSION,synthetic=True):
     if not products or len({p['product_id'] for p in products})!=len(products):raise ValueError('Unique nonempty products required')
     encoder=encoder or TextEncoder();tokenizer=tokenizer or load_tokenizer()
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
@@ -33,7 +33,7 @@ def build(products,path=DB,encoder=None,tokenizer=None,size=256):
         con.executescript('CREATE TABLE content(id TEXT PRIMARY KEY,text TEXT NOT NULL,vector BLOB); CREATE TABLE chunks(source_id TEXT PRIMARY KEY,product_id TEXT,field TEXT,content_id TEXT,start INTEGER,end INTEGER,tokens INTEGER); CREATE INDEX product_chunks ON chunks(product_id); CREATE TABLE meta(key TEXT PRIMARY KEY,value TEXT);')
         count=0
         for p in products:
-            for doc in documents(p):
+            for doc in document_factory(p):
                 for i,c in enumerate(chunk_document(dict(doc,doc_id=p['product_id']+':'+doc['field']),tokenizer,size)):
                     cid=hashlib.sha256(c['text'].encode()).hexdigest()
                     con.execute('INSERT OR IGNORE INTO content VALUES(?,?,?)',(cid,c['text'],cached.get(cid)))
@@ -48,7 +48,7 @@ def build(products,path=DB,encoder=None,tokenizer=None,size=256):
             vectors=normalized(encoder.encode_documents(texts),len(batch));dimension=vectors.shape[1]
             con.executemany('UPDATE content SET vector=? WHERE id=?',[(v.tobytes(),r[0]) for v,r in zip(vectors,batch)])
             if start%1024==0:print(json.dumps({'encoded':min(start+128,len(rows)),'total':len(rows)}),flush=True)
-        meta=dict(format_version=1,generation_version=VERSION,products=len(products),chunks=count,unique_texts=con.execute('SELECT count(*) FROM content').fetchone()[0],dimension=dimension,chunk_size=size,overlap=0,embedding_model=MODEL_ID,embedding_revision=MODEL_REVISION,catalog_fingerprint=fingerprint(products),catalog_file_sha256=digest(PRODUCTS),synthetic=True)
+        meta=dict(format_version=1,generation_version=generation_version,products=len(products),chunks=count,unique_texts=con.execute('SELECT count(*) FROM content').fetchone()[0],dimension=dimension,chunk_size=size,overlap=0,embedding_model=MODEL_ID,embedding_revision=MODEL_REVISION,catalog_fingerprint=fingerprint(products) if synthetic else digest(catalog_path),catalog_file_sha256=digest(catalog_path),synthetic=synthetic)
         con.execute('INSERT INTO meta VALUES(?,?)',('manifest',json.dumps(meta)));con.commit();con.close();os.replace(tmp,path)
         return meta
     finally:
@@ -60,14 +60,15 @@ def encoder():return TextEncoder()
 @lru_cache(maxsize=2)
 def catalog_hash(stamp):return digest(PRODUCTS)
 
-def retrieve(product_id,question,candidate_k=20,top_k=4,use_rerank=True,path=DB,query_encoder=None,scorer=None):
+def retrieve(product_id,question,candidate_k=20,top_k=4,use_rerank=True,path=DB,query_encoder=None,scorer=None,*,catalog_path=PRODUCTS,generation_version=VERSION,synthetic=True):
     if not 1<=top_k<=8 or not top_k<=candidate_k<=50:raise ValueError('Require top_k <= candidate_k <= 50')
     path=Path(path)
     if not path.exists():raise VectorUnavailable('Run python -m tools.prepare_product_knowledge')
     with closing(sqlite3.connect(path.as_uri()+'?mode=ro',uri=True)) as con:
         meta=json.loads(con.execute('SELECT value FROM meta WHERE key="manifest"').fetchone()[0])
-        stamp=PRODUCTS.stat()
-        if meta['embedding_model']!=MODEL_ID or meta['embedding_revision']!=MODEL_REVISION or meta['generation_version']!=VERSION or meta['catalog_file_sha256']!=catalog_hash((stamp.st_mtime_ns,stamp.st_size)):
+        stamp=Path(catalog_path).stat()
+        catalog_digest=catalog_hash((stamp.st_mtime_ns,stamp.st_size)) if Path(catalog_path)==PRODUCTS else digest(catalog_path)
+        if meta['embedding_model']!=MODEL_ID or meta['embedding_revision']!=MODEL_REVISION or meta['generation_version']!=generation_version or meta['catalog_file_sha256']!=catalog_digest or meta.get('synthetic',True)!=synthetic:
             raise VectorUnavailable('Stale knowledge index; rebuild required')
         rows=con.execute('SELECT c.source_id,c.product_id,c.field,c.start,c.end,c.tokens,t.id,t.text,t.vector FROM chunks c JOIN content t ON c.content_id=t.id WHERE c.product_id=? ORDER BY c.source_id',(product_id,)).fetchall()
     if not rows:raise KeyError(product_id)
@@ -79,7 +80,7 @@ def retrieve(product_id,question,candidate_k=20,top_k=4,use_rerank=True,path=DB,
     ordered=sorted(zip(ids[0].tolist(),scores[0].tolist()),key=lambda x:(-x[1],rows[x[0]][0]))[:candidate_k]
     candidates=[]
     for rank,(i,score) in enumerate(ordered,1):
-        r=rows[i];candidates.append(dict(source_id=r[0],product_id=r[1],field=r[2],start=r[3],end=r[4],tokens=r[5],content_sha256=r[6],text=r[7],source_path='data/rag/knowledge.sqlite3',source_type='deterministic_synthetic',synthetic=True,retrieval_score=float(score),retrieval_rank=rank))
+        r=rows[i];candidates.append(dict(source_id=r[0],product_id=r[1],field=r[2],start=r[3],end=r[4],tokens=r[5],content_sha256=r[6],text=r[7],source_path=str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path),source_type='deterministic_synthetic' if synthetic else 'provided_product_document',synthetic=synthetic,retrieval_score=float(score),retrieval_rank=rank))
     result=candidates[:top_k]
     if use_rerank:
         values=(scorer or get_reranker()).score_texts(question,[c['text'] for c in candidates],strict=True)

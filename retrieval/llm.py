@@ -17,6 +17,12 @@ class LLMUnavailable(RuntimeError):
 class LLMResponseError(RuntimeError):
     pass
 
+def observe_validation(client, stage, valid, error=None):
+    """Keep duck-typed/mock clients compatible with the optional observation hook."""
+    hook = getattr(client, 'observe_validation', None)
+    if hook is not None:
+        hook(stage, valid, error)
+
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
@@ -29,7 +35,7 @@ def sample_candidates(ranked, size, seed):
     return leading + remaining
 
 class LLMRecall:
-    def __init__(self, endpoint=None, model=None, api_key=None, transport=None, provider=None):
+    def __init__(self, endpoint=None, model=None, api_key=None, transport=None, provider=None, observer=None):
         self.configuration_error = ""
         try:
             config = load_config()
@@ -42,6 +48,12 @@ class LLMRecall:
         self.model = model if model is not None else config.get("RECALL_LLM_MODEL", DEEPSEEK_MODEL if defaults else "")
         self.api_key = api_key if api_key is not None else config.get("RECALL_LLM_API_KEY", "")
         self.transport = transport
+        self.observer = observer
+
+    def observe_validation(self, stage, valid, error=None):
+        """Optional evaluation hook. Never includes credentials or HTTP headers."""
+        if self.observer is not None:
+            self.observer({'event': 'validation', 'stage': stage, 'valid': valid, 'error': error})
 
     @property
     def is_deepseek(self):
@@ -88,17 +100,29 @@ class LLMRecall:
             headers["Authorization"] = "Bearer " + self.api_key
         request = urllib.request.Request(self.endpoint, data=json.dumps(payload).encode(), headers=headers, method="POST")
         for attempt in range(2):
+            if attempt:
+                time.sleep(1)
+            started = time.perf_counter()
+            event = {'event': 'request', 'attempt': attempt + 1, 'requested_model': self.model,
+                     'started_at': time.time(), 'http_status': None, 'error': None,
+                     'response': None, 'retry_scheduled': False}
             try:
                 with urllib.request.build_opener(NoRedirect()).open(request, timeout=30) as response:
+                    event['http_status'] = getattr(response, 'status', 200)
                     body = response.read(2_000_001)
                     if len(body) > 2_000_000:
+                        event['error'] = 'response_too_large'
                         raise LLMResponseError("LLM response too large.")
-                    return json.loads(body)
+                    result = json.loads(body)
+                    event['response'] = result
+                    return result
             except urllib.error.HTTPError as exc:
                 code = exc.code
                 exc.close()
+                event['http_status'] = code
+                event['error'] = 'http_' + str(code)
                 if code in {429, 500, 502, 503, 504} and attempt == 0:
-                    time.sleep(1)
+                    event['retry_scheduled'] = True
                     continue
                 messages = {400: "LLM request rejected (400); check model name and supported parameters.",
                             401: "LLM authentication failed (401); replace the local API key.",
@@ -108,8 +132,13 @@ class LLMRecall:
                             429: "LLM rate limited (429); try again later."}
                 raise LLMResponseError(messages.get(code, f"LLM service failed (HTTP {code}); try again later.")) from None
             except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+                event['error'] = 'network_or_invalid_json'
                 # Do not retry timeouts: the server may already have billed the request.
                 raise LLMResponseError("LLM network timeout/failure or invalid JSON; check connectivity and retry explicitly.") from None
+            finally:
+                if self.observer is not None:
+                    event['latency_ms'] = (time.perf_counter() - started) * 1000
+                    self.observer(event)
 
     def recall(self, query, candidates, top_k):
         if self.transport is None:

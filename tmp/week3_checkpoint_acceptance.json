@@ -1,0 +1,738 @@
+{
+  "real_local_models": true,
+  "external_llm_calls": 0,
+  "cases": [
+    {
+      "case": "normal",
+      "task_id": "419c16edeb674c7585c13e223234e4e9",
+      "interruption": "worker process exited after successful search checkpoint",
+      "previous_progress": {
+        "task_id": "419c16edeb674c7585c13e223234e4e9",
+        "execution_status": "interrupted",
+        "resumable": true,
+        "steps": [
+          {
+            "action": "understand",
+            "name": "Understand user intent",
+            "status": "completed",
+            "latency_ms": 7.84,
+            "summary": {
+              "intent_status": "ready",
+              "parser": "rules-v1"
+            }
+          },
+          {
+            "action": "load_profile",
+            "name": "Load user preference",
+            "status": "skipped",
+            "latency_ms": 0.0,
+            "summary": {
+              "reason": "no_user_id"
+            }
+          },
+          {
+            "action": "search",
+            "name": "Search candidates",
+            "status": "running",
+            "latency_ms": 0.0,
+            "summary": {}
+          },
+          {
+            "action": "filter",
+            "name": "Filter products",
+            "status": "pending",
+            "latency_ms": 0.0,
+            "summary": {}
+          },
+          {
+            "action": "rerank",
+            "name": "Rerank",
+            "status": "pending",
+            "latency_ms": 0.0,
+            "summary": {}
+          },
+          {
+            "action": "validate",
+            "name": "Validate result",
+            "status": "pending",
+            "latency_ms": 0.0,
+            "summary": {}
+          }
+        ],
+        "saved_operations": 3,
+        "retry_count": 0
+      },
+      "status": "completed",
+      "retry_count": 0,
+      "returned_count": 10,
+      "validation_passed": true,
+      "resumed_actual_calls": [
+        {
+          "tool": "search_products",
+          "query": "不锈钢 无涂层 辅食奶锅",
+          "depth": 150
+        },
+        {
+          "tool": "search_products",
+          "query": "不锈钢 无涂层 宝宝奶锅",
+          "depth": 150
+        },
+        {
+          "tool": "search_products",
+          "query": "不锈钢 无涂层 婴儿辅食锅",
+          "depth": 150
+        },
+        {
+          "tool": "filter_products",
+          "query": null,
+          "depth": null
+        },
+        {
+          "tool": "rerank_products",
+          "query": "100元以内的无涂层不锈钢奶锅",
+          "depth": 10
+        }
+      ],
+      "completed_operations_repeated": false,
+      "routing_history": [
+        {
+          "round": 0,
+          "action": "rerank",
+          "reason": "enough_candidates",
+          "qualified_count": 68,
+          "threshold": 5
+        }
+      ],
+      "results": [
+        {
+          "product_id": "SIM0017873",
+          "title": "九阳 304不锈钢 18cm 辅食奶锅 1包装 学习款0017873 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 54.15,
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017873",
+            "synthetic": true
+          },
+          "score": -1.1301251649856567,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 5,
+          "ctr": "0.022505",
+          "cvr": "0.040323",
+          "rating": 3.4,
+          "impressions": "5510",
+          "clicks": "124",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01234568,
+            "q1": 0.01234568,
+            "q2": 0.01234568,
+            "q3": 0.01234568
+          },
+          "route_ranks": {
+            "q0": 42,
+            "q1": 41,
+            "q2": 41,
+            "q3": 41
+          },
+          "recall_rank": 15,
+          "recall_score": 0.03950689,
+          "rerank_score": -1.1301251649856567,
+          "rerank_rank": 1
+        },
+        {
+          "product_id": "SIM0017761",
+          "title": "苏泊尔 304不锈钢 18cm 辅食奶锅 1包装 学习款0017761 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 65.4,
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017761",
+            "synthetic": true
+          },
+          "score": -1.1413495540618896,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 1187,
+          "ctr": "0.031033",
+          "cvr": "0.026864",
+          "rating": 3.5,
+          "impressions": "1423854",
+          "clicks": "44186",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1"
+          ],
+          "route_scores": {
+            "q0": 0.00825168,
+            "q1": 0.01108136
+          },
+          "route_ranks": {
+            "q0": 125,
+            "q1": 61
+          },
+          "recall_rank": 45,
+          "recall_score": 0.01366987,
+          "rerank_score": -1.1413495540618896,
+          "rerank_rank": 2
+        },
+        {
+          "product_id": "SIM0018333",
+          "title": "九阳 304不锈钢 18cm 辅食奶锅 1包装 学习款0018333 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 58.75,
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018333",
+            "synthetic": true
+          },
+          "score": -1.1577266454696655,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 4,
+          "ctr": "0.082531",
+          "cvr": "0.066667",
+          "rating": 4.1,
+          "impressions": "727",
+          "clicks": "60",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.00787402,
+            "q1": 0.00787402,
+            "q2": 0.00787402,
+            "q3": 0.00787402
+          },
+          "route_ranks": {
+            "q0": 138,
+            "q1": 149,
+            "q2": 134,
+            "q3": 135
+          },
+          "recall_rank": 38,
+          "recall_score": 0.02011804,
+          "rerank_score": -1.1577266454696655,
+          "rerank_rank": 3
+        },
+        {
+          "product_id": "SIM0017970",
+          "title": "九阳 304不锈钢 18cm 辅食奶锅 1包装 学习款0017970 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 76.24,
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0017970",
+            "synthetic": true
+          },
+          "score": -1.1580392122268677,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 174,
+          "ctr": "0.106567",
+          "cvr": "0.072742",
+          "rating": 4.6,
+          "impressions": "22446",
+          "clicks": "2392",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01052632,
+            "q1": 0.01052632,
+            "q2": 0.01052632,
+            "q3": 0.01052632
+          },
+          "route_ranks": {
+            "q0": 70,
+            "q1": 72,
+            "q2": 69,
+            "q3": 70
+          },
+          "recall_rank": 25,
+          "recall_score": 0.03071231,
+          "rerank_score": -1.1580392122268677,
+          "rerank_rank": 4
+        },
+        {
+          "product_id": "SIM0018053",
+          "title": "九阳 304不锈钢 14cm 辅食奶锅 1包装 学习款0018053 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 59.17,
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "14cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018053",
+            "synthetic": true
+          },
+          "score": -1.2130800485610962,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、14cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 948,
+          "ctr": "0.071158",
+          "cvr": "0.053934",
+          "rating": 3.9,
+          "impressions": "247015",
+          "clicks": "17577",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.00952381,
+            "q1": 0.00952381,
+            "q2": 0.00952381,
+            "q3": 0.00952381
+          },
+          "route_ranks": {
+            "q0": 89,
+            "q1": 94,
+            "q2": 90,
+            "q3": 89
+          },
+          "recall_rank": 30,
+          "recall_score": 0.02658299,
+          "rerank_score": -1.2130800485610962,
+          "rerank_rank": 5
+        },
+        {
+          "product_id": "SIM0017878",
+          "title": "九阳 304不锈钢 18cm 辅食奶锅 1包装 学习款0017878 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 51.46,
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017878",
+            "synthetic": true
+          },
+          "score": -1.217955470085144,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 6,
+          "ctr": "0.045898",
+          "cvr": "0.031088",
+          "rating": 3.5,
+          "impressions": "4205",
+          "clicks": "193",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.01219512,
+            "q1": 0.01219512,
+            "q2": 0.01219512,
+            "q3": 0.01219512
+          },
+          "route_ranks": {
+            "q0": 43,
+            "q1": 43,
+            "q2": 43,
+            "q3": 43
+          },
+          "recall_rank": 17,
+          "recall_score": 0.03883495,
+          "rerank_score": -1.217955470085144,
+          "rerank_rank": 6
+        },
+        {
+          "product_id": "SIM0018266",
+          "title": "九阳 304不锈钢 16cm 辅食奶锅 1包装 学习款0018266 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 94.96,
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "16cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018266",
+            "synthetic": true
+          },
+          "score": -1.2355164289474487,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、16cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 5,
+          "ctr": "0.096774",
+          "cvr": "0.079365",
+          "rating": 4.5,
+          "impressions": "651",
+          "clicks": "63",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.00806452,
+            "q1": 0.00806452,
+            "q2": 0.00806452,
+            "q3": 0.00806452
+          },
+          "route_ranks": {
+            "q0": 132,
+            "q1": 142,
+            "q2": 128,
+            "q3": 129
+          },
+          "recall_rank": 36,
+          "recall_score": 0.02076898,
+          "rerank_score": -1.2355164289474487,
+          "rerank_rank": 7
+        },
+        {
+          "product_id": "SIM0018246",
+          "title": "九阳 304不锈钢 18cm 辅食奶锅 1包装 学习款0018246 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "九阳",
+          "price": 76.49,
+          "attributes": {
+            "material": "304不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": true,
+            "pack_count": 1,
+            "model": "学习款0018246",
+            "synthetic": true
+          },
+          "score": -1.2506235837936401,
+          "description": "学习用模拟辅食奶锅，品牌名为九阳。规格：304不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 91,
+          "ctr": "0.054921",
+          "cvr": "0.055185",
+          "rating": 4.2,
+          "impressions": "30025",
+          "clicks": "1649",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "route_scores": {
+            "q0": 0.00826446,
+            "q1": 0.00826446,
+            "q2": 0.00826446,
+            "q3": 0.00826446
+          },
+          "route_ranks": {
+            "q0": 124,
+            "q1": 134,
+            "q2": 121,
+            "q3": 121
+          },
+          "recall_rank": 35,
+          "recall_score": 0.02163915,
+          "rerank_score": -1.2506235837936401,
+          "rerank_rank": 8
+        },
+        {
+          "product_id": "SIM0017800",
+          "title": "爱仕达 316L不锈钢 18cm 辅食奶锅 1包装 学习款0017800 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "爱仕达",
+          "price": 90.18,
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0017800",
+            "synthetic": true
+          },
+          "score": -1.2522541284561157,
+          "description": "学习用模拟辅食奶锅，品牌名为爱仕达。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 5825,
+          "ctr": "0.073811",
+          "cvr": "0.045629",
+          "rating": 4.1,
+          "impressions": "1729563",
+          "clicks": "127660",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0"
+          ],
+          "route_scores": {
+            "q0": 0.01351351
+          },
+          "route_ranks": {
+            "q0": 27
+          },
+          "recall_rank": 50,
+          "recall_score": 0.01149425,
+          "rerank_score": -1.2522541284561157,
+          "rerank_rank": 9
+        },
+        {
+          "product_id": "SIM0018415",
+          "title": "苏泊尔 316L不锈钢 18cm 辅食奶锅 1包装 学习款0018415 [模拟]",
+          "category": "辅食奶锅",
+          "brand": "苏泊尔",
+          "price": 51.06,
+          "attributes": {
+            "material": "316L不锈钢",
+            "coating": false,
+            "size": "18cm",
+            "lid_included": false,
+            "pack_count": 1,
+            "model": "学习款0018415",
+            "synthetic": true
+          },
+          "score": -1.2579609155654907,
+          "description": "学习用模拟辅食奶锅，品牌名为苏泊尔。规格：316L不锈钢、18cm；每件商品含1包装。适用于母婴商品检索、属性筛选和排序实验；不代表真实在售型号或产品承诺。",
+          "sales": 1890,
+          "ctr": "0.093894",
+          "cvr": "0.064131",
+          "rating": 4.4,
+          "impressions": "313874",
+          "clicks": "29471",
+          "currency": "CNY",
+          "is_synthetic": "true",
+          "sources": [
+            "q0",
+            "q1",
+            "q2"
+          ],
+          "route_scores": {
+            "q0": 0.008,
+            "q1": 0.008,
+            "q2": 0.00763359
+          },
+          "route_ranks": {
+            "q0": 134,
+            "q1": 144,
+            "q2": 143
+          },
+          "recall_rank": 42,
+          "recall_score": 0.01498271,
+          "rerank_score": -1.2579609155654907,
+          "rerank_rank": 10
+        }
+      ]
+    },
+    {
+      "case": "insufficient",
+      "task_id": "ff7f0364356440d29c11ffe09a542544",
+      "interruption": "worker process exited after successful search checkpoint",
+      "previous_progress": {
+        "task_id": "ff7f0364356440d29c11ffe09a542544",
+        "execution_status": "interrupted",
+        "resumable": true,
+        "steps": [
+          {
+            "action": "understand",
+            "name": "Understand user intent",
+            "status": "completed",
+            "latency_ms": 7.86,
+            "summary": {
+              "intent_status": "ready",
+              "parser": "rules-v1"
+            }
+          },
+          {
+            "action": "load_profile",
+            "name": "Load user preference",
+            "status": "skipped",
+            "latency_ms": 0.0,
+            "summary": {
+              "reason": "no_user_id"
+            }
+          },
+          {
+            "action": "search",
+            "name": "Search candidates",
+            "status": "completed",
+            "latency_ms": 4995.58,
+            "summary": {
+              "method": "hybrid",
+              "query_count": 4,
+              "candidate_count": 251
+            }
+          },
+          {
+            "action": "filter",
+            "name": "Filter products",
+            "status": "running",
+            "latency_ms": 0.0,
+            "summary": {
+              "before": 251,
+              "after": 0
+            }
+          },
+          {
+            "action": "rerank",
+            "name": "Rerank",
+            "status": "pending",
+            "latency_ms": 0.0,
+            "summary": {}
+          },
+          {
+            "action": "validate",
+            "name": "Validate result",
+            "status": "pending",
+            "latency_ms": 0.0,
+            "summary": {}
+          }
+        ],
+        "saved_operations": 8,
+        "retry_count": 1
+      },
+      "status": "completed",
+      "retry_count": 2,
+      "returned_count": 0,
+      "validation_passed": true,
+      "resumed_actual_calls": [
+        {
+          "tool": "search_products",
+          "query": "宝宝奶锅",
+          "depth": 150
+        },
+        {
+          "tool": "search_products",
+          "query": "婴儿辅食锅",
+          "depth": 150
+        },
+        {
+          "tool": "search_products",
+          "query": "不锈钢 辅食奶锅",
+          "depth": 150
+        },
+        {
+          "tool": "search_products",
+          "query": "不锈钢 宝宝奶锅",
+          "depth": 150
+        },
+        {
+          "tool": "filter_products",
+          "query": null,
+          "depth": null
+        },
+        {
+          "tool": "search_products",
+          "query": "5元以内的无涂层不锈钢奶锅",
+          "depth": 300
+        },
+        {
+          "tool": "search_products",
+          "query": "不锈钢 无涂层 辅食奶锅",
+          "depth": 300
+        },
+        {
+          "tool": "search_products",
+          "query": "不锈钢 无涂层 宝宝奶锅",
+          "depth": 300
+        },
+        {
+          "tool": "search_products",
+          "query": "不锈钢 无涂层 婴儿辅食锅",
+          "depth": 300
+        },
+        {
+          "tool": "search_products",
+          "query": "辅食奶锅",
+          "depth": 300
+        },
+        {
+          "tool": "filter_products",
+          "query": null,
+          "depth": null
+        }
+      ],
+      "completed_operations_repeated": false,
+      "routing_history": [
+        {
+          "round": 0,
+          "action": "retry_search",
+          "reason": "insufficient_candidates",
+          "qualified_count": 0,
+          "threshold": 5
+        },
+        {
+          "round": 1,
+          "action": "retry_search",
+          "reason": "insufficient_candidates",
+          "qualified_count": 0,
+          "threshold": 5
+        },
+        {
+          "round": 2,
+          "action": "finish_empty",
+          "reason": "retry_limit",
+          "qualified_count": 0,
+          "threshold": 5
+        }
+      ],
+      "results": []
+    }
+  ],
+  "verification": {
+    "python_regression": {
+      "passed": 282,
+      "failed": 0
+    },
+    "javascript_regression": {
+      "passed": 15,
+      "failed": 0
+    },
+    "localhost_health": "ok",
+    "localhost_page_has_recovery_controls": true
+  }
+}
