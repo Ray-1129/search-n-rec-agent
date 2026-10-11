@@ -36,8 +36,13 @@ def dependencies(client=None):
         if not p.is_file() or p.suffix not in {'.npz','.safetensors','.bin','.json'}:continue
         st = p.stat()
         files[str(p.relative_to(ROOT))] = [st.st_size, st.st_mtime_ns]
-    return {'version': VERSION, 'files': files, 'llm': None if client is None else
-            [client.provider, client.model, client.endpoint, getattr(client, 'request_options', {})]}
+    result = {'version': VERSION, 'files': files, 'llm': None if client is None else
+              [client.provider, client.model, client.endpoint, getattr(client, 'request_options', {})]}
+    from agent.accounts import CURRENT_USER
+    if CURRENT_USER.get():
+        from agent.user_memory import account_memory
+        result['account_profile'] = digest(account_memory(CURRENT_USER.get()))
+    return result
 
 def alive(pid):
     if not pid: return False
@@ -173,6 +178,25 @@ class Checkpoint:
         return CachedRegistry()
 
 def run_task(store, task_id, client=None, registry=None, after_commit=None, current_catalog=None, executor=None, on_plan=None):
+    from agent.dynamic_memory import MemoryStore, PROFILE_SNAPSHOT
+    from agent.accounts import CURRENT_USER, get_store
+    item = store.get(task_id)
+    snapshot = item['request'].get('memory_snapshot')
+    if CURRENT_USER.get() and item['request'].get('user_id') != CURRENT_USER.get():
+        raise TaskConflict('资源不存在。')
+    if snapshot is not None:
+        try:
+            MemoryStore(get_store()).validate_snapshot(item['request']['user_id'], snapshot)
+        except ValueError as exc:
+            raise TaskConflict(str(exc)) from None
+    binding = PROFILE_SNAPSHOT.set(snapshot)
+    try:
+        return _run_task(store, task_id, client, registry, after_commit, current_catalog, executor, on_plan)
+    finally:
+        PROFILE_SNAPSHOT.reset(binding)
+
+
+def _run_task(store, task_id, client=None, registry=None, after_commit=None, current_catalog=None, executor=None, on_plan=None):
     from agent.planned_pipeline import run_planned_pipeline
     from agent.state import ToolCall
     item = store.claim(task_id, dependencies(client))

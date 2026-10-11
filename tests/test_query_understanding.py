@@ -3,6 +3,8 @@ import csv
 from pathlib import Path
 import json
 import unittest
+import tempfile
+from unittest.mock import patch
 
 from agent.query_understanding import BRANDS, CATEGORIES, QueryRequest, understand_query
 from main import app
@@ -109,6 +111,21 @@ class QueryTests(unittest.TestCase):
         self.assertEqual(r.categories, ["奶瓶"])
         self.assertNotIn("密钥", r.rewritten_query)
 
+_account_fixture = None
+
+
+def test_account_fixture():
+    global _account_fixture
+    if _account_fixture is None:
+        from agent.accounts import AccountStore
+        folder = tempfile.TemporaryDirectory()
+        store = AccountStore(Path(folder.name) / 'accounts.sqlite3')
+        user = store.register('api-test-user', 'test-password')
+        token, csrf = store.new_session(user['id'])
+        _account_fixture = folder, store, user, token, csrf
+    return _account_fixture
+
+
 async def request(path, payload=None, method="POST"):
     body = json.dumps(payload).encode()
     sent = []
@@ -116,9 +133,18 @@ async def request(path, payload=None, method="POST"):
         return {"type": "http.request", "body": body, "more_body": False}
     async def send(message):
         sent.append(message)
-    await app({"type": "http", "asgi": {"version": "3.0"}, "http_version": "1.1",
+    headers = [(b'content-type', b'application/json')]
+    private = path.startswith('/agent/') or path.startswith('/account/') or path == '/recall'
+    from contextlib import ExitStack
+    with ExitStack() as patches:
+        if private:
+            _, store, user, token, csrf = test_account_fixture()
+            headers.extend([(b'cookie', ('agent_session=' + token).encode()), (b'x-csrf-token', csrf.encode())])
+            for target in ('backend.auth.get_store', 'backend.agent_search.get_store', 'agent.accounts.get_store'):
+                patches.enter_context(patch(target, return_value=store))
+        await app({"type": "http", "asgi": {"version": "3.0"}, "http_version": "1.1",
                "method": method, "scheme": "http", "path": path, "raw_path": path.encode(),
-               "query_string": b"", "headers": [(b"content-type", b"application/json")],
+               "query_string": b"", "headers": headers,
                "client": ("127.0.0.1", 1), "server": ("test", 80), "root_path": ""}, receive, send)
     status = next(m["status"] for m in sent if m["type"] == "http.response.start")
     data = b"".join(m.get("body", b"") for m in sent if m["type"] == "http.response.body")

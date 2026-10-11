@@ -173,6 +173,16 @@ def rerank_products(args):
     return {'results': results, 'input_count': len(args.products), 'returned_count': len(results)}
 
 def get_user_profile(args):
+    from agent.accounts import CURRENT_USER, get_store
+    account_id = CURRENT_USER.get()
+    if account_id:
+        if args.user_id != account_id:
+            raise KeyError(args.user_id)
+        from agent.dynamic_memory import PROFILE_SNAPSHOT
+        if PROFILE_SNAPSHOT.get() is not None:
+            return {'user_profile': deepcopy(PROFILE_SNAPSHOT.get())}
+        from agent.user_memory import account_memory
+        return {'user_profile': account_memory(account_id)}
     from agent.user_memory import load_memories
     memories=load_memories()
     if args.user_id in memories:
@@ -298,7 +308,7 @@ class ToolRegistry:
                     else:
                         data[key] = [ProductRecord.model_validate(p).model_dump() for p in data[key]]
                 warnings = list(data.pop('warnings', []))
-                if name in {'get_product_detail', 'get_user_profile', 'search_product_knowledge'} and not (name=='search_product_knowledge' and args.product_id.startswith('REAL_')):
+                if name in {'get_product_detail', 'get_user_profile', 'search_product_knowledge'} and not (name=='search_product_knowledge' and args.product_id.startswith('REAL_')) and not (name=='get_user_profile' and not data['user_profile'].get('is_synthetic', True)):
                     warnings.append('数据为模拟学习资料，不代表真实商品或用户。')
                 result = ToolResult(status='success', data=data, warnings=warnings)
         except ValidationError:

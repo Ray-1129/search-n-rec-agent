@@ -14,6 +14,8 @@ def material_matches(preferred, actual):
     return str(preferred).strip().casefold()==str(actual).strip().casefold()
 
 def preference_features(product, profile):
+    if profile.get('dynamic_memory_enabled'):
+        return dynamic_features(product, profile)
     values={};reasons=[]
     interval=profile.get('preferred_price')
     if interval:
@@ -31,6 +33,48 @@ def preference_features(product, profile):
         values['category']=float(product['category'] in categories)
         if values['category']:reasons.append('品类符合历史偏好')
     return (sum(values.values())/len(values) if values else 0.),values,reasons
+
+def dimension_match(product, dimension, value):
+    if dimension == 'price':
+        lo, hi = value; price = float(product['price'])
+        return max(0.,1-max(lo-price,price-hi,0)/max(hi-lo,1.))
+    if dimension == 'material':
+        return float(material_matches(value,product.get('attributes',{}).get('material','')))
+    if dimension == 'brand':
+        return float(str(value).casefold() == str(product.get('brand','')).casefold())
+    return float(value == product['category'])
+
+
+def dynamic_features(product, profile):
+    """Fixed four-dimensional neutral baseline; decay never divides itself out."""
+    fields = {'price':'preferred_price','material':'preferred_material','brand':'preferred_brands','category':'recent_categories'}
+    names = {'price':'价格','material':'材质','brand':'品牌','category':'品类'}
+    applicable = [p for p in profile.get('dynamic_preferences',[]) if p['category'] == product['category']]
+    values = {}; reasons = []
+    for dimension, field in fields.items():
+        records = [p for p in applicable if p['dimension'] == dimension]
+        confirmed = [p for p in records if p['kind'] == 'manual']
+        manual = profile.get(field)
+        if confirmed:
+            contributions = [p['polarity'] * dimension_match(product,dimension,p['value']) for p in confirmed]
+            values[dimension] = sum(contributions)/max(1,len(contributions))
+            if any(contributions): reasons.append(names[dimension]+'匹配已确认的偏好')
+        elif manual:
+            options = [manual] if dimension == 'price' else manual
+            matched = max(dimension_match(product,dimension,v) for v in options)
+            values[dimension] = 2 * matched - 1
+            if matched: reasons.append(names[dimension]+'符合手动偏好')
+        else:
+            total = sum(p['polarity']*dimension_match(product,dimension,p['value'])*p['reliability']*p['time_weight'] for p in records)
+            denominator = max(1.,sum(p['reliability'] for p in records))
+            values[dimension] = max(-1.,min(1.,total/denominator))
+            for p in records:
+                if dimension_match(product,dimension,p['value']):
+                    reasons.append(names[dimension]+('匹配偏好' if p['polarity'] > 0 else '匹配不喜欢的偏好，降低排序')+
+                                   f"（{p['kind']}，时间权重{p['time_weight']:.2f}）")
+    contribution = max(-1.,min(1.,sum(values.values())/4))
+    return .5 + .5 * contribution, values, reasons
+
 
 def rate(value):
     try:

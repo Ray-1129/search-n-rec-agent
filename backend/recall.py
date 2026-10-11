@@ -1,13 +1,20 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Request
+from backend.auth import current_user
+from agent.user_memory import account_memory
 from retrieval.llm import LLMResponseError, LLMUnavailable
 from retrieval.service import RecallRequest, get_engine
 
 router = APIRouter(tags=["基础召回"])
 
 @router.post("/recall")
-def recall(request: RecallRequest):
+def recall(request: RecallRequest, http: Request):
     try:
-        return get_engine().recall(request)
+        user_id = current_user(http)['id']
+        profile = account_memory(user_id)
+        interval = profile['preferred_price']
+        user = dict(preferred_categories=profile['recent_categories'], preferred_brands=[],
+                    budget_target=sum(interval) / 2 if interval else 0)
+        return get_engine().recall(request.model_copy(update={'user_id': user_id}), user_override=user)
     except KeyError as exc:
         raise HTTPException(status_code=404, detail="Unknown user_id") from exc
     except LLMUnavailable as exc:

@@ -55,7 +55,7 @@ class RecallEngine:
         self.strategy = Strategy(self.products)
         self.llm = llm or LLMRecall()
 
-    def recall(self, request):
+    def recall(self, request, user_override=None):
         parsed = understand_query(request.query) if request.query is not None else None
         base = {"method": request.method, "requested_k": request.top_k,
                 "parsed_query": parsed.model_dump() if parsed else None,
@@ -63,7 +63,7 @@ class RecallEngine:
                 "returned_count": 0, "results": [], "route_counts": {}, "warnings": []}
         if parsed and parsed.status != "ready":
             return dict(base, status=parsed.status, message=parsed.message)
-        user = self.users.get(request.user_id) if request.user_id else None
+        user = user_override if user_override is not None else (self.users.get(request.user_id) if request.user_id else None)
         if request.user_id and user is None:
             raise KeyError("Unknown user_id")
         pool = subset_indices(self.products, request.product_limit)

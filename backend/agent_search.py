@@ -1,10 +1,13 @@
 """Local user-facing agent API backed by the validated Task 3 executor."""
 from threading import Lock
 from typing import Literal
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Request
+from backend.auth import current_user
+from agent.accounts import get_store
+from uuid import uuid4
 from fastapi.responses import FileResponse
 from pathlib import Path
-from pydantic import Field, field_validator
+from pydantic import Field, field_validator, PrivateAttr
 from time import monotonic
 from agent.conversation import Conversation, ConversationStore, merge_reply, MAX_ROUNDS
 from agent.clarification import clarification
@@ -21,11 +24,13 @@ _execution_lock = Lock()
 _conversations = ConversationStore()
 
 class AgentSearchRequest(PipelineInput):
+    _submission: str = PrivateAttr(default='')
     mode: Literal['rules','llm'] = 'llm'
     llm_model: Literal['default','qwen_plus'] = 'default'
     planner_mode: Literal['rules','llm'] | None = None
     request_id: str | None = Field(default=None,min_length=32,max_length=32,pattern=r'^[0-9a-f]{32}$')
     conversation_id: str | None = Field(default=None,min_length=32,max_length=32,pattern=r'^[0-9a-f]{32}$')
+    session_id: str | None = Field(default=None,min_length=32,max_length=32,pattern=r'^[0-9a-f]{32}$')
     @field_validator('query','user_id')
     @classmethod
     def nonblank(cls,value):
@@ -47,11 +52,14 @@ def comparison_replay_script():
     return FileResponse(Path(__file__).parent/'static/comparison_replay.js',media_type='text/javascript')
 
 @router.post('/agent/search')
-def agent_search(request: AgentSearchRequest):
+def agent_search(request: AgentSearchRequest, http: Request):
+    request = request.model_copy(update={'user_id': current_user(http)['id']})
+    request._submission = digest(request.model_dump(exclude={'request_id'}))
     if request.request_id:
         try:
             previous=_tasks.get(request.request_id)
-            if previous['request'].get('_submission') != digest(request.model_dump(exclude={'request_id'})):
+            require_owner(previous, request.user_id)
+            if previous['request'].get('_submission') != request._submission:
                 raise HTTPException(409,'同一请求标识不能用于不同需求。')
             if previous.get('response') and previous['execution_status'] not in {'running','interrupted'}:return previous['response']
             return task_response(previous)
@@ -61,7 +69,8 @@ def agent_search(request: AgentSearchRequest):
         if request.request_id:
             try:
                 previous=_tasks.get(request.request_id)
-                if previous['request'].get('_submission')!=digest(request.model_dump(exclude={'request_id'})):raise HTTPException(409,'同一请求标识不能用于不同需求。')
+                require_owner(previous, request.user_id)
+                if previous['request'].get('_submission')!=request._submission:raise HTTPException(409,'同一请求标识不能用于不同需求。')
                 return previous.get('response') or task_response(previous)
             except KeyError:pass
         session=None
@@ -76,6 +85,11 @@ def agent_search(request: AgentSearchRequest):
         if request.conversation_id:
             try:session=_conversations.get(request.conversation_id)
             except KeyError:raise HTTPException(410,'追问会话已过期或结束，请开始新需求。') from None
+            if session.user_id != request.user_id:
+                raise HTTPException(404, '资源不存在。')
+            if request.session_id and request.session_id != session.session_id:
+                raise HTTPException(409, '追问期间请保持购物会话不变。')
+            request = request.model_copy(update={'session_id':session.session_id})
             if (request.user_id,request.mode,request.top_k,request.llm_model,signature)!=(session.user_id,session.mode,session.top_k,session.llm_model,session.model_signature):
                 raise HTTPException(409,'追问期间请保持用户编号、模式、模型和Top K不变，或开始新需求。')
         if client:
@@ -99,6 +113,7 @@ def agent_search(request: AgentSearchRequest):
             if session is None:
                 session=Conversation(request.query,request.mode,request.user_id,request.top_k,
                     llm_model=request.llm_model,model_signature=signature)
+                session.session_id = _tasks.get(task_id)['request']['session_id']
                 session.history.append({'role':'user','content':request.query})
                 try:_conversations.add(session)
                 except OverflowError:raise HTTPException(503,'当前追问会话较多，请稍后再试。') from None
@@ -121,7 +136,11 @@ def agent_search(request: AgentSearchRequest):
         clarification=followup,conversation_history=session.history if session else [],
         clarification_count=session.rounds if session else 0)
     response.update(progress(_tasks.get(task_id)))
-    item=_tasks.get(task_id);item['response']=response;_tasks.save(item)
+    item=_tasks.get(task_id)
+    response['session_id'] = item['request'].get('session_id')
+    response['message_id'] = item['request'].get('message_id')
+    item['response']=response;_tasks.save(item)
+    save_chat(item, response)
     return response
 
 def state_response(state):
@@ -134,31 +153,71 @@ def state_response(state):
             'violations':state.validation_report.violations} if state.validation_report else None,
         'message':state.error.message if state.error else (state.intent.message if state.intent and state.status in {'clarify','out_of_scope'} else ''),
         'user_profile':state.user_profile,'ranking_history':state.ranking_history,
+        'memory_explanation': {'snapshot_time':state.user_profile.get('memory_time'),
+            'preferences':state.user_profile.get('dynamic_preferences',[]),
+            'retrieved':state.user_profile.get('retrieved_memories',[])},
         'answer':state.answer,'quality_history':state.quality_history,
         'retry_count':state.retry_count,'routing_history':state.routing_history,'search_rounds':state.search_rounds,
         'warnings':state.warnings,'error':state.error.model_dump() if state.error else None}
 
 
 def execute_persisted(request, query, planner_mode, client, conversation=None):
+    from agent.dynamic_memory import MemoryStore, snapshot
+    memories = MemoryStore(get_store())
+    try:
+        memories.check_session(request.user_id, request.session_id)
+    except KeyError:
+        raise HTTPException(404,'资源不存在。') from None
+    except ValueError as exc:
+        raise HTTPException(410,str(exc)) from None
+    profile_snapshot = snapshot(get_store(),request.user_id,query)
+    task_id = request.request_id or uuid4().hex
+    message = memories.record_message(request.user_id,task_id,request.query,request.session_id,conversation)
     values=dict(query=query,user_id=request.user_id,mode=request.mode,top_k=request.top_k,
                 planner_mode=planner_mode,llm_model=request.llm_model,conversation=conversation,
-                _submission=digest(request.model_dump(exclude={'request_id'})))
-    item,created=_tasks.create(values,dependencies(client),request.request_id)
+                session_id=message['session_id'],message_id=message['id'],
+                memory_snapshot=profile_snapshot,
+                _submission=request._submission)
+    try:
+        item,created=_tasks.create(values,dependencies(client),task_id)
+    except TaskConflict:
+        require_owner(_tasks.get(task_id), request.user_id)
+        raise HTTPException(409, '同一请求标识不能用于不同需求。') from None
     if not created:
         raise HTTPException(409,'任务已存在，请查询进度或继续执行。')
+    get_store().save_chat(request.user_id, item['task_id'], {
+        'query': request.query, 'status': 'pending',
+        'messages': list(conversation or [{'role': 'user', 'content': request.query}])})
     return run_task(_tasks,item['task_id'],client,executor=run_planned_pipeline),item['task_id']
+
+
+def require_owner(item, user_id):
+    if item['request'].get('user_id') != user_id:
+        raise HTTPException(404, '资源不存在。')
+
+
+def save_chat(item, response):
+    messages = response.get('conversation_history') or item['request'].get('conversation') or [
+        {'role': 'user', 'content': item['request']['query']}]
+    messages = list(messages)
+    if messages[-1]['role'] == 'user':
+        messages.append({'role': 'assistant', 'content': response.get('answer') or response.get('message') or '执行未完成。'})
+    get_store().save_chat(item['request']['user_id'], item['task_id'], {
+        'query': item['request']['query'], 'status': response['status'], 'messages': messages})
 
 def task_response(item):
     state=AgentState.model_validate(item['state']) if item.get('state') else AgentState(query=item['request']['query'],user_id=item['request'].get('user_id'))
     response=state_response(state)
     response.update(progress(item))
+    response.update(session_id=item['request'].get('session_id'),message_id=item['request'].get('message_id'))
     response['results']=[] if item['execution_status'] not in {'completed'} else response['results']
     return response
 
 @router.get('/agent/tasks/{task_id}')
-def task_progress(task_id: str):
+def task_progress(task_id: str, http: Request):
     try:item=_tasks.get(task_id)
     except KeyError:raise HTTPException(404,'任务不存在。') from None
+    require_owner(item, current_user(http)['id'])
     response=(item.get('response') if item['execution_status'] not in {'running','interrupted'} else None) or task_response(item)
     response={**response,**progress(item)}
     if response.get('conversation_id') and item['execution_status']=='clarify':
@@ -170,9 +229,10 @@ def task_progress(task_id: str):
     return response
 
 @router.post('/agent/tasks/{task_id}/resume')
-def resume_task(task_id: str):
+def resume_task(task_id: str, http: Request):
     try:item=_tasks.get(task_id)
     except KeyError:raise HTTPException(404,'任务不存在。') from None
+    require_owner(item, current_user(http)['id'])
     if item['execution_status']=='completed':return item.get('response') or task_response(item)
     if not _execution_lock.acquire(blocking=False):raise HTTPException(409,'本地 Agent 正在执行任务，请稍后恢复。')
     try:
@@ -185,13 +245,16 @@ def resume_task(task_id: str):
             signature=(client.provider,client.model,client.endpoint) if client else ()
             if client and request['planner_mode']!=request['mode']:signature+=(request['planner_mode'],)
             session=Conversation(state.query,request['mode'],state.user_id,request['top_k'],llm_model=request.get('llm_model','default'),model_signature=signature)
+            session.session_id = request.get('session_id')
             followup=clarification(state.intent);followup['can_reply']=True
             session.reason=followup['reason'];session.history=[{'role':'user','content':state.query},{'role':'assistant','content':followup['question']}]
             _conversations.add(session)
             response.update(conversation_id=session.conversation_id,clarification=followup,conversation_history=session.history,clarification_count=0,message=followup['question'])
         response['llm']=model_info(request.get('llm_model','default'),client) if client else {'mode':'rules'}
         response.update(progress(_tasks.get(task_id)))
+        response.update(session_id=request.get('session_id'),message_id=request.get('message_id'))
         item=_tasks.get(task_id);item['response']=response;_tasks.save(item)
+        save_chat(item, response)
         return response
     except TaskConflict as exc:raise HTTPException(409,str(exc)) from None
     except LLMUnavailable:raise HTTPException(503,'模型配置不可用，请修复后继续执行。') from None

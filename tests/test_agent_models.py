@@ -10,7 +10,7 @@ from agent.state import AgentState
 from agent.conversation import Conversation
 from backend.agent_search import _conversations
 from retrieval.llm import LLMUnavailable
-from test_query_understanding import request
+from test_query_understanding import request, test_account_fixture
 
 class ModelTests(unittest.TestCase):
     def test_updating_deepseek_preserves_qwen(self):
@@ -71,7 +71,7 @@ class ModelTests(unittest.TestCase):
         self.assertNotIn('endpoint',body['llm'])
 
     def test_session_model_change_rejected(self):
-        session=Conversation('想买点东西','rules',None,10,llm_model='default')
+        session=Conversation('想买点东西','rules',test_account_fixture()[2]['id'],10,llm_model='default')
         _conversations.add(session)
         status,body=asyncio.run(request('/agent/search',{'query':'奶锅','mode':'rules','llm_model':'qwen_plus','conversation_id':session.conversation_id}))
         self.assertEqual(status,409)

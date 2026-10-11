@@ -1,6 +1,6 @@
 import asyncio,json,unittest
 from unittest.mock import patch
-from test_query_understanding import request
+from test_query_understanding import request, test_account_fixture
 from agent.state import AgentState
 from tools.agent_tools import ToolError
 class UserInterfaceTests(unittest.TestCase):
@@ -23,6 +23,6 @@ class UserInterfaceTests(unittest.TestCase):
         s=AgentState(query='奶锅',status='completed')
         with patch('backend.agent_search.run_planned_pipeline',return_value=s) as run:
             asyncio.run(request('/agent/search',{'query':' 奶锅 '}))
-        self.assertEqual(run.call_args.args,('奶锅',None,'llm',10))
+        self.assertEqual(run.call_args.args,('奶锅',test_account_fixture()[2]['id'],'llm',10))
         self.assertEqual(run.call_args.kwargs['planner_mode'],'llm')
         self.assertIs(run.call_args.kwargs['client'],run.call_args.kwargs['planner_client'])

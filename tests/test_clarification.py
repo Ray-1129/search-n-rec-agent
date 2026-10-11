@@ -46,7 +46,8 @@ class ClarificationTests(unittest.TestCase):
         _,ended=self.post('笔记本电脑',a['conversation_id'])
         self.assertEqual(ended['status'],'out_of_scope');self.assertEqual(ended['results'],[])
         self.assertEqual(_conversations.get(b['conversation_id']).query,'50元以内想买点东西')
-        self.assertEqual(self.post('奶锅',b['conversation_id'],user_id='user_001')[0],409)
+        # Client-supplied user IDs cannot switch the authenticated owner.
+        self.assertEqual(self.post('100元以内',b['conversation_id'],user_id='user_001')[0],200)
     def test_expiry_and_limit(self):
         _,a=self.post('想买点东西');cid=a['conversation_id']
         _conversations.get(cid).updated-=TTL_SECONDS+1

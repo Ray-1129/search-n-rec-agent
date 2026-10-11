@@ -118,9 +118,14 @@ async def upload(raw,field='file',extra=False,headers=None):
     body+=b'--'+boundary+b'--\r\n'; sent=[]
     async def receive():return {'type':'http.request','body':body,'more_body':False}
     async def send(message):sent.append(message)
-    await app({'type':'http','asgi':{'version':'3.0'},'http_version':'1.1','method':'POST','scheme':'http',
+    from test_query_understanding import test_account_fixture
+    _, store, user, token, csrf = test_account_fixture()
+    auth_headers = list(headers or [(b'content-type',b'multipart/form-data; boundary='+boundary)])
+    auth_headers.extend([(b'cookie',('agent_session='+token).encode()),(b'x-csrf-token',csrf.encode())])
+    with patch('backend.auth.get_store',return_value=store):
+        await app({'type':'http','asgi':{'version':'3.0'},'http_version':'1.1','method':'POST','scheme':'http',
         'path':'/agent/image/recognize','raw_path':b'/agent/image/recognize','query_string':b'',
-        'headers':headers or [(b'content-type',b'multipart/form-data; boundary='+boundary)],
+        'headers':auth_headers,
         'client':('127.0.0.1',1),'server':('test',80),'root_path':''},receive,send)
     status=next(m['status'] for m in sent if m['type']=='http.response.start')
     return status,json.loads(b''.join(m.get('body',b'') for m in sent if m['type']=='http.response.body'))

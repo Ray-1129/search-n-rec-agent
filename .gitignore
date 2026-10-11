@@ -27,3 +27,4 @@ data/real_products/photos/
 
 # Private durable Agent tasks
 data/agent_tasks/
+data/accounts/

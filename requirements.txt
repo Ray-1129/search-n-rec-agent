@@ -14,3 +14,4 @@ uvicorn==0.53.0
 numpy==2.2.6
 Pillow==12.3.0
 python-multipart==0.0.32
+argon2-cffi==25.1.0

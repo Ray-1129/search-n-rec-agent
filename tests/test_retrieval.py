@@ -258,7 +258,8 @@ class RecallApiTests(unittest.TestCase):
 
     def test_api_errors(self):
         self.assertEqual(asyncio.run(request("/recall", {}))[0], 422)
-        self.assertEqual(asyncio.run(request("/recall", {"user_id": "missing"}))[0], 404)
+        # HTTP identity comes from the session; supplied demo IDs are ignored.
+        self.assertEqual(asyncio.run(request("/recall", {"user_id": "missing"}))[0], 200)
         engine = get_engine()
         with patch.object(engine, "llm", LLMRecall(endpoint="", model="")):
             self.assertEqual(asyncio.run(request("/recall", {"query": "奶瓶", "method": "llm"}))[0], 503)

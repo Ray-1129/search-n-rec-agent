@@ -11,12 +11,26 @@ from backend.recall import router as recall_router
 from backend.vector import router as vector_router
 from backend.search import router as search_router
 from backend.compare import router as compare_router
+from backend.auth import router as auth_router, AuthMiddleware
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
 
 app = FastAPI(
     title="Search & Recommendation Optimization Agent",
     description="电商搜索推荐项目：需求理解、Query 改写与基础召回。",
     version="0.1.0",
 )
+
+app.add_middleware(AuthMiddleware)
+app.include_router(auth_router)
+
+
+@app.exception_handler(RequestValidationError)
+async def safe_validation_error(request, exc):
+    # Pydantic's default error includes raw inputs, including passwords.
+    return JSONResponse(status_code=422, content={'detail': [
+        {'loc': list(error['loc']), 'msg': error['msg'], 'type': error['type']}
+        for error in exc.errors()]})
 
 
 app.include_router(agent_router)
