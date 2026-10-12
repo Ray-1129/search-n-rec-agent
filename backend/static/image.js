@@ -2,12 +2,18 @@
 window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
   const $ = id => document.getElementById(id);
   const keys = ['capacity_ml','size_cm','material','pack_count','net_weight_g','color'];
-  const labels = {capacity_ml:'容量（ml）',size_cm:'尺寸（cm）',material:'材质',pack_count:'包装数量',net_weight_g:'净重（g）',color:'颜色'};
+  const labels = {brand:'品牌',model:'型号',barcode:'条码',capacity_ml:'容量（ml）',size_cm:'尺寸（cm）',material:'材质',pack_count:'包装数量',net_weight_g:'净重（g）',color:'颜色'};
   let previewURL = null;
   let selected = null;
   let hasConfirmed = false;
   let imageStatus = "manual";
   function node(tag, text) { const n=document.createElement(tag); n.textContent=text; return n; }
+  function formatSpecs(specs={}) {
+    const names={capacity_ml:'容量',size_cm:'尺寸',material:'材质',pack_count:'包装数量',net_weight_g:'净重',color:'颜色'};
+    const units={capacity_ml:' ml',size_cm:' cm',pack_count:' 个装',net_weight_g:' g'};
+    const entries=Object.entries(specs).filter(([,v])=>v!=null&&String(v).trim());
+    return entries.length?entries.map(([k,v])=>(names[k]||k)+'：'+v+(units[k]||'')).join(' · '):'规格暂未提供';
+  }
   function say(text, error=false) { $('imageNotice').hidden=false; $('imageNotice').textContent=text; $('imageNotice').className='notice'+(error?' error':''); }
   function clearResult() { $('imageResults').replaceChildren(); $('imageSimilar').hidden=true; hasConfirmed=false; }
   keys.forEach(key=>{
@@ -71,8 +77,8 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
     const data=await run('/agent/image/match',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
     if(!data)return;hasConfirmed=true;say(data.message,data.knowledge?.status==='failed');
     if(data.missing_fields?.length)$('imageResults').append(node('p','还需补充：'+data.missing_fields.map(k=>labels[k]||{brand:'品牌',model:'型号',barcode:'条码'}[k]||k).join('、')));
-    (data.candidates||[]).forEach(p=>$('imageResults').append(node('p','待确认候选：'+p.title+' · '+JSON.stringify(p.specs))));
-    if(data.product){const p=data.product;const card=node('article','');card.className='card';card.append(node('h3','已确认同款：'+p.title),node('p','商品ID：'+p.product_id+'；品牌：'+p.brand+'；型号：'+p.model),node('p','规格：'+JSON.stringify(p.specs)),node('small',p.price==null?'未提供价格。':'资料中记录的价格：¥'+p.price+'（非实时售价）')); $('imageResults').append(card);}
+    (data.candidates||[]).forEach(p=>$('imageResults').append(node('p','待确认候选：'+p.title+' · '+formatSpecs(p.specs))));
+    if(data.product){const p=data.product;const card=node('article','');card.className='card';card.append(node('h3','已确认同款：'+p.title),node('p','商品ID：'+p.product_id+'；品牌：'+p.brand+'；型号：'+p.model),node('p','规格：'+formatSpecs(p.specs)),node('small',p.price==null?'未提供价格。':'资料中记录的价格：¥'+p.price+'（非实时售价）')); $('imageResults').append(card);}
     const knowledge=data.knowledge;
     if(knowledge?.status==='success'){
       $('imageResults').append(node('h3','对应商品的知识证据'));
@@ -85,7 +91,7 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
   });
   function renderSelected(data) {
     clearResult(); say(data.message,data.knowledge?.status==='failed');
-    const p=data.product; if(p)$('imageResults').append(node('h3','用户选定商品：'+p.title),node('p','型号：'+p.model+'；规格：'+JSON.stringify(p.specs)));
+    const p=data.product; if(p)$('imageResults').append(node('h3','用户选定商品：'+p.title),node('p','型号：'+p.model+'；规格：'+formatSpecs(p.specs)));
     (data.knowledge?.data?.sources||[]).forEach(e=>{
       const card=node('article','');card.className='card';card.append(node('p',e.text),node('small',e.source_label||e.title||''));
       if(e.source_url?.startsWith('https://')){const a=node('a','查看官方来源');a.href=e.source_url;a.target='_blank';a.rel='noopener noreferrer';card.append(a);}
@@ -103,10 +109,13 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
     const data=await run('/agent/image/candidates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
     if(!data)return;say(data.message);
     (data.candidates||[]).forEach(c=>{
-      const p=c.product,card=node('article','');card.className='card';
-      card.append(node('h3',c.match_label+'：'+p.title),node('p','型号：'+p.model+'；规格：'+JSON.stringify(p.specs)),node('p','尚需核对：'+c.missing_fields.map(k=>labels[k]||k).join('、')));
-      c.evidence.forEach(e=>{card.append(node('p',e.text),node('small',e.source_label||e.title||''));
-        if(e.source_url?.startsWith('https://')){const a=node('a','查看资料来源');a.href=e.source_url;a.target='_blank';a.rel='noopener noreferrer';card.append(a);}});
+      const p=c.product,card=node('article','');card.className='card image-candidate';
+      card.append(node('small',c.match_label||'相似候选（未经同款验证）'),node('h3',p.title),node('p','型号：'+p.model),node('p',formatSpecs(p.specs)),node('p',c.missing_fields.length?'尚需核对：'+c.missing_fields.map(k=>labels[k]||k).join('、'):'请选择前再次核对商品信息'));
+      c.evidence.forEach(e=>{const evidence=node('div','');evidence.className='image-evidence';
+        if(e.text)evidence.append(node('p',e.text));
+        evidence.append(node('small',e.source_label||e.title||'资料依据'));
+        if(e.source_url?.startsWith('https://')){const a=node('a','查看资料来源 ↗');a.href=e.source_url;a.target='_blank';a.rel='noopener noreferrer';evidence.append(a);}
+        card.append(evidence);});
       const choose=node('button','选择这款查看资料');choose.type='button';choose.addEventListener('click',async()=>{
         const selected=await run('/agent/image/select',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({product_id:p.product_id})});
         if(selected)renderSelected(selected);

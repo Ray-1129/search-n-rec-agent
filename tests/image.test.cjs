@@ -58,9 +58,10 @@ test('choosing another photo clears previous identity evidence',()=>{
 
 test('appearance candidates are explicit and selection is not exact identity',async()=>{
  const s=setup();s.elements.image_description.value='白色瓶环透明高瓶';s.elements.image_category.value='奶瓶';
- s.responses.push({status:'candidates',message:'相似候选',candidates:[{product:{product_id:'REAL_TEST',title:'测试',model:'ABC',specs:{}},match_label:'相似候选',missing_fields:['model'],evidence:[{text:'外观观察',source_label:'用户参考照片'}]}]});
+ s.responses.push({status:'candidates',message:'相似候选',candidates:[{product:{product_id:'REAL_TEST',title:'测试',model:'ABC',specs:{capacity_ml:'240',pack_count:'1',material:'玻璃'}},match_label:'相似候选',missing_fields:['model'],evidence:[{text:'外观观察',source_label:'用户参考照片'}]}]});
  await s.click('imageCandidates');assert.equal(s.calls[0].url,'/agent/image/candidates');
  const card=s.elements.imageResults.children[0];const choose=card.children.at(-1);
+ const text=card.children.map(n=>n.textContent).join(' ');assert.match(text,/容量：240 ml/);assert.match(text,/包装数量：1 个装/);assert.match(text,/材质：玻璃/);assert.match(text,/尚需核对：型号/);assert.doesNotMatch(text,/capacity_ml|pack_count|\{\"/);
  s.responses.push({status:'user_selected',message:'用户选定；未经同款验证',product:{title:'测试',model:'ABC',specs:{}},knowledge:{status:'success',data:{sources:[]}}});
  await choose.handlers.click();assert.equal(s.calls[1].url,'/agent/image/select');assert.match(s.elements.imageNotice.textContent,/未经同款验证/);
 });
