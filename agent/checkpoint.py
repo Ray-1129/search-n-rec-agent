@@ -109,7 +109,7 @@ class TaskStore:
             if item['fingerprint'] != fingerprint: raise TaskConflict('目录、索引、画像、排序配置或模型配置已变化，请重新开始。')
             if item['execution_status'] == 'running' and alive(item.get('owner')):
                 raise TaskConflict('任务正在执行，请勿重复恢复。')
-            if item['execution_status'] in {'completed', 'clarify', 'out_of_scope', 'blocked'}:
+            if item['execution_status'] in {'completed', 'clarify', 'out_of_scope', 'blocked', 'responded'}:
                 raise TaskConflict('任务已结束或不支持恢复，请重新开始。')
             item.update(execution_status='running', owner=os.getpid())
             db.execute('UPDATE tasks SET payload=?,updated=? WHERE id=?',

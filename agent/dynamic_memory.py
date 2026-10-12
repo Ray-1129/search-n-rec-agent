@@ -218,7 +218,7 @@ class MemoryStore:
         if now - row['updated'] >= 1800:
             raise ValueError('会话已过期，请开始新需求。')
 
-    def record_message(self, user_id, message_id, content, session_id=None, context=None, now=None):
+    def record_message(self, user_id, message_id, content, session_id=None, context=None, now=None, *, learn=True):
         now = time() if now is None else now
         self.check_session(user_id, session_id, now)
         from agent.query_understanding import understand_query
@@ -249,7 +249,7 @@ class MemoryStore:
             # Only the small actual dialogue is context, never unrelated user histories.
             db.execute('INSERT INTO user_messages VALUES (?,?,?,?,?,?,?)',
                        (message_id, user_id, session_id, content, packed(context), now, settings['epoch']))
-            if settings['enabled']:
+            if settings['enabled'] and learn:
                 self.enqueue(db, user_id, 'extract', message_id, EXTRACT_VERSION, settings['epoch'], now)
             return dict(db.execute('SELECT * FROM user_messages WHERE id=?', (message_id,)).fetchone())
 

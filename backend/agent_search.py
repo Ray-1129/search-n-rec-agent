@@ -1,4 +1,5 @@
 """Local user-facing agent API backed by the validated Task 3 executor."""
+from copy import deepcopy
 from threading import Lock
 from typing import Literal
 from fastapi import APIRouter, HTTPException, Request
@@ -68,7 +69,7 @@ def agent_search(request: AgentSearchRequest, http: Request):
             raise HTTPException(404, '资源不存在。')
         history = existing.history
     safety = require_input(request.query, history)
-    if safety.decision != 'allow':
+    if safety.decision == 'deny':
         return save_blocked(request, safety)
     request._submission = digest(request.model_dump(exclude={'request_id'}))
     if request.request_id:
@@ -89,6 +90,8 @@ def agent_search(request: AgentSearchRequest, http: Request):
                 if previous['request'].get('_submission')!=request._submission:raise HTTPException(409,'同一请求标识不能用于不同需求。')
                 return previous.get('response') or task_response(previous)
             except KeyError:pass
+        if safety.decision == 'respond':
+            return save_support(request, safety)
         session=None
         planner_mode=request.planner_mode or request.mode
         if request.mode == 'rules' and planner_mode == 'llm':
@@ -99,14 +102,14 @@ def agent_search(request: AgentSearchRequest, http: Request):
         if client and planner_mode != request.mode:
             signature += (planner_mode,)
         if request.conversation_id:
-            try:session=_conversations.get(request.conversation_id)
+            try:session=deepcopy(_conversations.get(request.conversation_id))
             except KeyError:raise HTTPException(410,'追问会话已过期或结束，请开始新需求。') from None
             if session.user_id != request.user_id:
                 raise HTTPException(404, '资源不存在。')
             if request.session_id and request.session_id != session.session_id:
                 raise HTTPException(409, '追问期间请保持购物会话不变。')
             request = request.model_copy(update={'session_id':session.session_id})
-            if (request.user_id,request.mode,request.top_k,request.llm_model,signature)!=(session.user_id,session.mode,session.top_k,session.llm_model,session.model_signature):
+            if (request.user_id,request.mode,request.top_k,request.llm_model,signature)!=(session.user_id,session.mode,session.top_k,session.llm_model,signature if session.support else session.model_signature):
                 raise HTTPException(409,'追问期间请保持用户编号、模式、模型和Top K不变，或开始新需求。')
         if client:
             try:require_model(request.llm_model,client)
@@ -118,9 +121,12 @@ def agent_search(request: AgentSearchRequest, http: Request):
         if session:
             try:effective=merge_reply(session,request.query)
             except ValueError:raise HTTPException(422,'对话过长，请开始新需求。') from None
+            session.model_signature=signature
+            session.support=False
             session.rounds+=1
             session.history.append({'role':'user','content':request.query})
-            state,task_id=execute_persisted(request,effective,planner_mode,client,session.history)
+            state,task_id=execute_persisted(request,effective,planner_mode,client,([{'role':'user','content':effective}] if session.transient_only else session.history), learn=not session.transient_only)
+            session.session_id = _tasks.get(task_id)['request']['session_id']
             session.query=effective
         else:
             state,task_id=execute_persisted(request,request.query,planner_mode,client)
@@ -134,6 +140,7 @@ def agent_search(request: AgentSearchRequest, http: Request):
                 try:_conversations.add(session)
                 except OverflowError:raise HTTPException(503,'当前追问会话较多，请稍后再试。') from None
             followup=clarification(state.intent)
+            _conversations.add(session)
             session.reason=followup['reason']
             session.history.append({'role':'assistant','content':followup['question']})
             session.updated=monotonic()
@@ -183,7 +190,7 @@ def state_response(state, raise_on_safety_failure=False):
         'warnings':state.warnings,'error':state.error.model_dump() if state.error else None}
 
 
-def execute_persisted(request, query, planner_mode, client, conversation=None):
+def execute_persisted(request, query, planner_mode, client, conversation=None, *, learn=True):
     from agent.dynamic_memory import MemoryStore, snapshot
     memories = MemoryStore(get_store())
     try:
@@ -194,11 +201,11 @@ def execute_persisted(request, query, planner_mode, client, conversation=None):
         raise HTTPException(410,str(exc)) from None
     profile_snapshot = check_evidence(snapshot(get_store(),request.user_id,query))
     task_id = request.request_id or uuid4().hex
-    message = memories.record_message(request.user_id,task_id,request.query,request.session_id,conversation)
+    message = memories.record_message(request.user_id,task_id,request.query,request.session_id,conversation,learn=learn)
     values=dict(safety_policy=POLICY_VERSION, query=query,user_id=request.user_id,mode=request.mode,top_k=request.top_k,
                 planner_mode=planner_mode,llm_model=request.llm_model,conversation=conversation,
                 session_id=message['session_id'],message_id=message['id'],
-                memory_snapshot=profile_snapshot,
+                memory_snapshot=profile_snapshot, learn=learn,
                 _submission=request._submission)
     try:
         item,created=_tasks.create(values,dependencies(client),task_id)
@@ -242,7 +249,7 @@ def task_progress(task_id: str, http: Request):
     require_owner(item, current_user(http)['id'])
     response=(item.get('response') if item['execution_status'] not in {'running','interrupted'} else None) or task_response(item)
     response={**response,**progress(item)}
-    if response.get('conversation_id') and item['execution_status']=='clarify':
+    if response.get('conversation_id') and item['execution_status'] in {'clarify', 'responded'}:
         try:_conversations.get(response['conversation_id'])
         except KeyError:
             response['conversation_id']=None
@@ -257,6 +264,8 @@ def resume_task(task_id: str, http: Request):
     require_owner(item, current_user(http)['id'])
     if item['request'].get('safety_policy') != POLICY_VERSION:
         raise HTTPException(409, '安全策略已更新，请开始新需求。')
+    if item['execution_status'] == 'responded':
+        return item['response']
     safety = require_input(item['request']['query'], item['request'].get('conversation'))
     if safety.decision != 'allow':
         response = blocked_response(safety)
@@ -279,6 +288,7 @@ def resume_task(task_id: str, http: Request):
             if client and request['planner_mode']!=request['mode']:signature+=(request['planner_mode'],)
             session=Conversation(state.query,request['mode'],state.user_id,request['top_k'],llm_model=request.get('llm_model','default'),model_signature=signature)
             session.session_id = request.get('session_id')
+            session.transient_only = not request.get('learn', True)
             followup=clarification(state.intent);followup['can_reply']=True
             session.reason=followup['reason'];session.history=[{'role':'user','content':state.query},{'role':'assistant','content':followup['question']}]
             _conversations.add(session)
@@ -325,3 +335,58 @@ def finalize_response(response, item):
         clean['message'] = '回答未通过安全检查，请重新提交公开商品查询。'
         item.update(execution_status='blocked', owner=None)
         return clean
+
+
+def save_support(request, safety):
+    """A bounded dialogue response; no retrieval, profile read or learning job."""
+    from agent.query_understanding import understand_query
+    session = deepcopy(_conversations.get(request.conversation_id)) if request.conversation_id else Conversation(
+        '', request.mode, request.user_id, request.top_k, llm_model=request.llm_model)
+    if (session.user_id, session.mode, session.top_k, session.llm_model) != (
+            request.user_id, request.mode, request.top_k, request.llm_model):
+        raise HTTPException(409, '继续沟通时请保持模式和模型不变。')
+    if request.session_id and request.session_id != session.session_id:
+        raise HTTPException(409, '继续沟通时请保持购物会话不变。')
+    prior_reason = session.reason
+    parsed = understand_query(request.query)
+    # Keep only recognized shopping constraints, never raw venting as a search seed.
+    if parsed.categories and safety.dialogue_type != 'service_issue':
+        session.query = parsed.rewritten_query or ' '.join(parsed.categories)
+    if safety.dialogue_type == 'service_issue' or safety.response_topic == 'technical':
+        reply = '抱歉影响了使用。可以先刷新页面再试一次；请告诉我是哪个按钮、点击后出现什么现象，以及是否有报错。请不要提供密码或验证码。'
+        if prior_reason == 'technical':
+            reply = '如果刷新后仍没有反应，可以尝试重新登录或更换浏览器，并保留出现问题时的页面和报错信息。这里不能直接修复浏览器或提交工单；你可以继续补充具体现象。'
+        session.reason = 'technical'
+    elif safety.response_topic == 'budget':
+        reply = '明白，这次想找更合适的价位。你希望预算控制在多少元以内？'
+        session.reason = 'budget'
+    elif safety.dialogue_type == 'complaint':
+        reply = '抱歉给你带来了不好的体验。请说明具体遇到的问题和期望的处理方式，我可以帮你梳理；这里还不能直接提交投诉工单。'
+        session.reason = 'complaint'
+    else:
+        reply = '听起来这次体验让你很不满意。你可以说说遇到了什么问题，或者告诉我想找什么商品。'
+        session.reason = 'emotion'
+    session.support = session.transient_only = True
+    session.history.extend([{'role':'user','content':request.query}, {'role':'assistant','content':reply}])
+    session.history = session.history[-10:]
+    session.updated = monotonic()
+    ident = request.request_id or uuid4().hex
+    values = dict(query=request.query, user_id=request.user_id, safety_policy=POLICY_VERSION,
+                  _submission=request._submission)
+    item, _ = _tasks.create(values, {'safety_policy': POLICY_VERSION}, ident)
+    response = dict(status='responded', execution_status='responded', resumable=False,
+        query=request.query, message=reply, answer=reply, results=[], steps=[], plan=None,
+        counts=dict(candidates=0, filtered=0, returned=0), warnings=[], error=None,
+        safety=public_result(safety), dialogue_type=safety.dialogue_type,
+        task_id=ident, saved_operations=0, retry_count=0, session_id=session.session_id,
+        conversation_id=session.conversation_id, conversation_history=session.history,
+        clarification=dict(can_reply=True, question=reply, options=[]), clarification_count=session.rounds)
+    item.update(execution_status='responded', owner=None)
+    response = finalize_response(response, item)
+    if response['status'] == 'responded':
+        try: _conversations.add(session)
+        except OverflowError: raise HTTPException(503, '当前会话较多，请稍后再试。') from None
+    item['response'] = response
+    _tasks.save(item)
+    save_chat(item, response)
+    return response

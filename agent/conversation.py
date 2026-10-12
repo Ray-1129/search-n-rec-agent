@@ -23,6 +23,8 @@ class Conversation:
     rounds: int=0
     updated: float=field(default_factory=monotonic)
     session_id: str | None = None
+    support: bool = False
+    transient_only: bool = False
 
 class ConversationStore:
     def __init__(self):self.sessions={}

@@ -43,3 +43,13 @@ test('safety refusal is visible and cannot be resumed',async()=>{
  assert.match(s.elements.notice.textContent,/无法提供内部数据/);
  assert.equal(s.elements.notice.className,'notice error');
 });
+test('ordinary response hides search and recovery, then search restores results area',async()=>{
+ const s=setup();s.setResponse({...state,status:'responded',execution_status:'responded',resumable:false,
+ message:'你希望预算是多少？',conversation_id:'b'.repeat(32),conversation_history:[{role:'assistant',content:'你希望预算是多少？'}],clarification:{can_reply:true,question:'预算？'}});
+ await vm.runInContext("sendQuery('奶瓶太贵')",s.context);
+ assert.equal(s.elements.output.hidden,true);assert.equal(s.elements.taskPanel.hidden,true);
+ assert.equal(s.elements.clarifyForm.hidden,false);assert.notEqual(s.elements.notice.className,'notice error');
+ s.setResponse({...state,status:'completed',execution_status:'completed',resumable:false});
+ await vm.runInContext("sendQuery('150元以内',true)",s.context);
+ assert.equal(s.elements.output.hidden,false);
+});
