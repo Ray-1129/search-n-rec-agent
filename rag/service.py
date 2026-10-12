@@ -52,6 +52,12 @@ def answer_product_question(request,client=None):
         sources=trace['sources']
     else:
         sources=retrieve_evidence(request.product_id,request.question,request.top_k)
+    from agent.access import check_evidence, project, ACCESS
+    sources = check_evidence(sources)
+    if ACCESS.get():
+        trace = project(trace)
+        if trace:
+            trace['candidates'] = check_evidence(trace.get('candidates', []))
     base={'product_id':request.product_id,'question':request.question,'sources':sources,
           'synthetic':True,'warnings':['来源是模拟商品数据，不代表真实品牌产品承诺。']}
     if trace:

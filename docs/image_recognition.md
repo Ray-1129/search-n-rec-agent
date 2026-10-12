@@ -4,9 +4,16 @@
 
 ## 当前状态
 
-接口与页面已实现。已有DeepSeek密钥可复用；视觉模型独立于文字模型选择，默认deepseek-flash。真实API用生成的文字测试卡验证通过：品牌TESTCO、型号VISION-CHECK-7341、容量240ml均识别成功；这不是实际商品照片验收。
+已导入用户 Word 清单中的10款 Philips Avent 奶瓶，关联本地照片、官方规格摘要、官方URL和人工外观描述。照片与外观观察不是官方规格证据，界面分别标记来源。价格、条码未知；SCY900/01、SCY903/01的材质尚未完成官方核实，保持未知。SCY940/01为120ml，SCY940/02为125ml，按各自中国官方型号页分别记录，没有合并为同一规格。
 
-真实商品目录目前为空，等待提供约10个商品的照片、品牌、实际型号、完整规格及可核对的资料来源。没有数据时页面明确提示未导入。测试用例中的虚构商品只存在于测试，不是实际商品库。当前尚未完成“真实商品照片 → 同款 → 知识”的端到端验收。
+支持两条路径：
+
+1. **按型号查同款**：用户确认品牌、型号和必要容量/包装数量后精确匹配，或按已收录条码核对；再检索商品限定的知识。
+2. **根据图片描述找真实候选**：识别可见文字和颜色、形状、图案；用户核对后用本地BGE召回真实资料片段，BGE重排，按商品ID聚合最多5项。已确认品牌、型号、规格先做一致性筛选。点击“选择这款查看资料”后标记“用户选定商品”，不证明同款。未入库外观可能仍返回相似商品，分数不作为身份判定。
+
+识别状态新增describable：清晰商品没有可读文字时仍可提供外观描述。multiple/unrelated/unreadable不会进入候选检索；画面物体数大于1时强制要求确认单目标。两只瓶子不推断成两只装。外观中的材质或容量不能作为结构化规格。
+
+真实API验收：10张Word内照片分别测试，实际成功、候选结果、多个商品拦截与失败都保存到 `tmp/week3_image_text_acceptance.json`。资料截图的单商品区域另外做OCR测试，成功精确匹配SCY940/01并返回知识来源，记录在 `tmp/week3_image_ocr_acceptance.json`。本轮10张原始照片：6张完成识别及候选检索，预期型号均在Top 5；3张双瓶照片被multiple拦截；1张视觉输出证据无效，明确失败。此小样本结果不是泛化识别准确率。另有人工核对外观后的候选选择与知识检索记录。这些是实际照片/资料截图，纯照片测试没有借用旁边的型号文字。模型偶尔输出无效证据会明确失败，允许重试或手动核对；不能承诺仅凭外观区分所有容量和包装。
 
 官方图片接口说明：https://api-docs.deepseek.com/guides/vision/
 
@@ -84,3 +91,16 @@ specs只支持capacity_ml、size_cm、material、pack_count、net_weight_g、col
 - 临时测试文档使用实际BAAI/bge-small-zh-v1.5和bge-reranker-base完成独立知识索引检索，来源链接正确返回。此为测试文档，不是真实商品验收，也未填入正式目录。
 - 本地证据位于tmp/image_api_probe.json、tmp/image_local_models.json、tmp/image_client_preview.jpg；临时文件不自动提交。
 - 待完成：提供真实商品资料、导入约10个SKU、重建知识索引、使用实际商品照片验收同款与不同规格。
+
+## 新增接口和本地操作
+
+`POST /agent/image/candidates`：description、category、brand/model/barcode/specs、image_status；返回相似候选、匹配资料片段、来源和缺失字段。`POST /agent/image/select`：有效真实product_id和可选question，返回user_selected商品与商品范围内知识。沿用账户认证及POST CSRF保护；密钥不发到浏览器，图片不默认存盘。
+
+```powershell
+.venv\Scripts\python.exe -m tools.prepare_real_product_knowledge --validate-only
+.venv\Scripts\python.exe -m tools.prepare_real_product_knowledge
+```
+
+登录 http://localhost:8000/，在“用图片找商品”选单商品照片 → 点击识别 → 检查品牌、外观描述，未知规格留空 → “根据图片描述找真实候选” → 核对候选型号、规格和依据 → “选择这款查看资料”。也可点手动填写，输入“淡蓝色瓶环、矮胖瓶身、蓝粉色不规则图案”，品类填奶瓶来验证候选路径。精确路径可填品牌Philips Avent、型号SCY940/01、容量120、包装数量1，然后点“按型号查同款”。
+
+真实目录与文字索引独立于旧模拟商品库。照片在 `data/real_products/photos/`，索引在同目录knowledge.sqlite3，两者Git忽略。公开商品响应不返回本地照片路径。目录更改后必须重建索引，过期索引明确失败。

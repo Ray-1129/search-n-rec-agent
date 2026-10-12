@@ -1,0 +1,12 @@
+[
+  {
+    "path": "data\\rag\\knowledge.sqlite3",
+    "text_rows": 19805,
+    "internal_value_patterns": 0
+  },
+  {
+    "path": "data\\real_products\\knowledge.sqlite3",
+    "text_rows": 20,
+    "internal_value_patterns": 0
+  }
+]

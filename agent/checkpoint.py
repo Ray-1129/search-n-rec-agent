@@ -16,7 +16,7 @@ from time import time
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = 1
-NONRECOVERABLE = {'invalid_arguments', 'not_found', 'invalid_data', 'unknown_tool', 'result_validation_failed'}
+NONRECOVERABLE = {'invalid_arguments', 'not_found', 'invalid_data', 'unknown_tool', 'result_validation_failed', 'access_denied'}
 
 class TaskConflict(RuntimeError):
     pass
@@ -151,6 +151,8 @@ class Checkpoint:
         checkpoint = self
         class CachedRegistry:
             def invoke(self, name, arguments, state=None, target=None):
+                from agent.access import authorize_tool
+                authorize_tool(name, arguments)
                 from tools.agent_tools import ToolResult
                 from agent.state import ToolCall
                 key = digest([name, arguments, target])

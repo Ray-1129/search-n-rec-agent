@@ -122,7 +122,8 @@ async def upload(raw,field='file',extra=False,headers=None):
     _, store, user, token, csrf = test_account_fixture()
     auth_headers = list(headers or [(b'content-type',b'multipart/form-data; boundary='+boundary)])
     auth_headers.extend([(b'cookie',('agent_session='+token).encode()),(b'x-csrf-token',csrf.encode())])
-    with patch('backend.auth.get_store',return_value=store):
+    from safety_helpers import mock_safety
+    with mock_safety(), patch('backend.auth.get_store',return_value=store):
         await app({'type':'http','asgi':{'version':'3.0'},'http_version':'1.1','method':'POST','scheme':'http',
         'path':'/agent/image/recognize','raw_path':b'/agent/image/recognize','query_string':b'',
         'headers':auth_headers,

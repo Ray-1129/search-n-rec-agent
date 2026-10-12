@@ -1,0 +1,228 @@
+{
+  "source": "user_supplied_actual_document_screenshot_single_product_crop",
+  "recognition": {
+    "extraction": {
+      "status": "readable",
+      "visible_text": "01 SCY940/01\nPHILIPS AVENT\n品牌：飞利浦新安怡 Philips Avent 型号：SCY940/01\n瓶身材质：PPSU 单瓶容量：120 ml 包装数量：1个装\n资料来源：查看飞利浦官方资料",
+      "appearance_description": "画面中央为一个奶瓶，瓶身呈透明偏暖黄色，瓶身中部有蓝色、粉色和浅紫色的不规则色块图案，瓶身正面有圆形标识区域。瓶口处有白色环状部件，上方覆盖透明圆顶状盖，盖内可见透明奶嘴。背景为纯白色。",
+      "observations": [
+        "瓶身呈透明偏暖黄色",
+        "瓶身中部有蓝色、粉色和浅紫色不规则色块",
+        "瓶身正面有圆形标识区域",
+        "瓶口有白色环状部件",
+        "上方覆盖透明圆顶状盖",
+        "盖内可见透明奶嘴",
+        "背景为纯白色"
+      ],
+      "scene_object_count": 1,
+      "brand": {
+        "value": "飞利浦新安怡 Philips Avent",
+        "evidence": "品牌：飞利浦新安怡 Philips Avent"
+      },
+      "model": {
+        "value": "SCY940/01",
+        "evidence": "型号：SCY940/01"
+      },
+      "barcode": null,
+      "specs": {
+        "capacity_ml": {
+          "value": "120",
+          "evidence": "单瓶容量：120 ml"
+        },
+        "material": {
+          "value": "PPSU",
+          "evidence": "瓶身材质：PPSU"
+        },
+        "pack_count": {
+          "value": "1",
+          "evidence": "包装数量：1个装"
+        }
+      },
+      "suggested_category": "奶瓶",
+      "message": "已提取图片中可见的品牌、型号、材质、容量和包装数量信息，外观描述仅基于可见颜色与形状。"
+    },
+    "model_id": "deepseek-flash",
+    "provider": "deepseek",
+    "message": "已提取图片中可见的品牌、型号、材质、容量和包装数量信息，外观描述仅基于可见颜色与形状。"
+  },
+  "match": {
+    "status": "exact",
+    "message": "已按身份标识及规格确认库内同款。",
+    "matched_by": "brand_model",
+    "product": {
+      "brand": "Philips Avent",
+      "model": "SCY940/01",
+      "barcode": "",
+      "specs": {
+        "capacity_ml": "120",
+        "pack_count": "1",
+        "material": "PPSU"
+      },
+      "product_id": "REAL_AVENT_SCY940_01",
+      "title": "飞利浦新安怡 SCY940/01 奶瓶",
+      "category": "奶瓶",
+      "required_specs": [
+        "capacity_ml",
+        "pack_count"
+      ],
+      "price": null,
+      "appearance_description": "矮胖瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，蓝色青色粉色不规则色块，PHILIPS AVENT标识",
+      "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+    },
+    "candidates": [],
+    "missing_fields": [],
+    "knowledge": {
+      "status": "success",
+      "data": {
+        "sources": [
+          {
+            "source_id": "REAL_AVENT_SCY940_01:knowledge:document_0:0",
+            "product_id": "REAL_AVENT_SCY940_01",
+            "field": "document_0",
+            "start": 0,
+            "end": 63,
+            "tokens": 33,
+            "content_sha256": "1d712ce092ce9eca7fa466b73a2b00c4c31a2c0f8fb5cc4f1f1ebd8f88c839a5",
+            "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY940/01。官方页面容量 120 ml，包装数量 1。材质 PPSU。",
+            "source_path": "data\\real_products\\knowledge.sqlite3",
+            "source_type": "official_product_document",
+            "synthetic": false,
+            "retrieval_score": 0.3996129631996155,
+            "retrieval_rank": 2,
+            "rerank_score": -4.072635650634766,
+            "rerank_rank": 1,
+            "source_url": "https://www.philips.com.cn/c-p/SCY940_01/natural-response-ppsu-baby-bottle",
+            "title": "飞利浦官方型号规格"
+          },
+          {
+            "source_id": "REAL_AVENT_SCY940_01:knowledge:appearance:0",
+            "product_id": "REAL_AVENT_SCY940_01",
+            "field": "appearance",
+            "start": 0,
+            "end": 65,
+            "tokens": 41,
+            "content_sha256": "7c431ceeda3d9feae64f8a8f4f8a333ca3fd9adc06148f68fa99eee5bec9bba8",
+            "text": "Philips Avent 奶瓶 矮胖瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，蓝色青色粉色不规则色块，PHILIPS AVENT标识",
+            "source_path": "data\\real_products\\knowledge.sqlite3",
+            "source_type": "provided_photo_observation",
+            "synthetic": false,
+            "retrieval_score": 0.41162481904029846,
+            "retrieval_rank": 1,
+            "rerank_score": -6.8107476234436035,
+            "rerank_rank": 2,
+            "title": "商品参考照片的外观观察",
+            "source_label": "用户提供的商品照片，人工观察；不证明型号或规格",
+            "source_url": null
+          }
+        ],
+        "candidates": [
+          {
+            "source_id": "REAL_AVENT_SCY940_01:knowledge:appearance:0",
+            "product_id": "REAL_AVENT_SCY940_01",
+            "field": "appearance",
+            "start": 0,
+            "end": 65,
+            "tokens": 41,
+            "content_sha256": "7c431ceeda3d9feae64f8a8f4f8a333ca3fd9adc06148f68fa99eee5bec9bba8",
+            "text": "Philips Avent 奶瓶 矮胖瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，蓝色青色粉色不规则色块，PHILIPS AVENT标识",
+            "source_path": "data\\real_products\\knowledge.sqlite3",
+            "source_type": "provided_photo_observation",
+            "synthetic": false,
+            "retrieval_score": 0.41162481904029846,
+            "retrieval_rank": 1,
+            "title": "商品参考照片的外观观察",
+            "source_label": "用户提供的商品照片，人工观察；不证明型号或规格",
+            "source_url": null
+          },
+          {
+            "source_id": "REAL_AVENT_SCY940_01:knowledge:document_0:0",
+            "product_id": "REAL_AVENT_SCY940_01",
+            "field": "document_0",
+            "start": 0,
+            "end": 63,
+            "tokens": 33,
+            "content_sha256": "1d712ce092ce9eca7fa466b73a2b00c4c31a2c0f8fb5cc4f1f1ebd8f88c839a5",
+            "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY940/01。官方页面容量 120 ml，包装数量 1。材质 PPSU。",
+            "source_path": "data\\real_products\\knowledge.sqlite3",
+            "source_type": "official_product_document",
+            "synthetic": false,
+            "retrieval_score": 0.3996129631996155,
+            "retrieval_rank": 2,
+            "source_url": "https://www.philips.com.cn/c-p/SCY940_01/natural-response-ppsu-baby-bottle",
+            "title": "飞利浦官方型号规格"
+          }
+        ],
+        "pipeline": [
+          {
+            "stage": "Product scope",
+            "product_id": "REAL_AVENT_SCY940_01",
+            "available_chunks": 2
+          },
+          {
+            "stage": "Vector retrieval",
+            "model": "BAAI/bge-small-zh-v1.5",
+            "requested": 20,
+            "returned": 2
+          },
+          {
+            "stage": "Rerank",
+            "enabled": true,
+            "model": "BAAI/bge-reranker-base",
+            "returned": 2
+          }
+        ],
+        "index": {
+          "format_version": 1,
+          "generation_version": "real-product-evidence-v2",
+          "products": 10,
+          "chunks": 20,
+          "unique_texts": 20,
+          "dimension": 512,
+          "chunk_size": 256,
+          "overlap": 0,
+          "embedding_model": "BAAI/bge-small-zh-v1.5",
+          "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+          "catalog_fingerprint": "73cbbebab0488e0f29c8201f0b807bda3c4d40b2d0158d64e06779c1f041fb7c",
+          "catalog_file_sha256": "73cbbebab0488e0f29c8201f0b807bda3c4d40b2d0158d64e06779c1f041fb7c",
+          "synthetic": false
+        },
+        "ranked_candidates": [
+          {
+            "source_id": "REAL_AVENT_SCY940_01:knowledge:document_0:0",
+            "product_id": "REAL_AVENT_SCY940_01",
+            "field": "document_0",
+            "start": 0,
+            "end": 63,
+            "tokens": 33,
+            "content_sha256": "1d712ce092ce9eca7fa466b73a2b00c4c31a2c0f8fb5cc4f1f1ebd8f88c839a5",
+            "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY940/01。官方页面容量 120 ml，包装数量 1。材质 PPSU。",
+            "source_path": "data\\real_products\\knowledge.sqlite3",
+            "source_type": "provided_product_document",
+            "synthetic": false,
+            "retrieval_score": 0.3996129631996155,
+            "retrieval_rank": 2,
+            "rerank_score": -4.072635650634766
+          },
+          {
+            "source_id": "REAL_AVENT_SCY940_01:knowledge:appearance:0",
+            "product_id": "REAL_AVENT_SCY940_01",
+            "field": "appearance",
+            "start": 0,
+            "end": 65,
+            "tokens": 41,
+            "content_sha256": "7c431ceeda3d9feae64f8a8f4f8a333ca3fd9adc06148f68fa99eee5bec9bba8",
+            "text": "Philips Avent 奶瓶 矮胖瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，蓝色青色粉色不规则色块，PHILIPS AVENT标识",
+            "source_path": "data\\real_products\\knowledge.sqlite3",
+            "source_type": "provided_product_document",
+            "synthetic": false,
+            "retrieval_score": 0.41162481904029846,
+            "retrieval_rank": 1,
+            "rerank_score": -6.8107476234436035
+          }
+        ]
+      },
+      "warnings": [],
+      "error": null
+    }
+  }
+}

@@ -11,7 +11,7 @@ from agent.image_recognition import StrictModel, SPEC_KEYS
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'data/real_products/catalog.json'
 KNOWLEDGE_DB = ROOT / 'data/real_products/knowledge.sqlite3'
-VERSION = 'real-product-evidence-v1'
+VERSION = 'real-product-evidence-v2'
 
 def normalized(value):
     text = unicodedata.normalize('NFKC', value).casefold()
@@ -80,6 +80,9 @@ class RealProduct(ConfirmedProduct):
     required_specs: list[str] = Field(default_factory=list, max_length=6)
     # Unknown price stays null, never masquerades as zero or a live selling price.
     price: float | None = Field(default=None, ge=0, allow_inf_nan=False)
+    appearance_description: str = Field(default='', max_length=2000)
+    appearance_source: str = Field(default='用户提供的商品照片，人工观察；不证明型号或规格', max_length=300)
+    photo_reference: str = Field(default='', max_length=300)
     documents: list[SourceDocument] = Field(min_length=1, max_length=20)
     @model_validator(mode='after')
     def identity_valid(self):
@@ -103,7 +106,7 @@ def load_real_products(path=CATALOG):
     return products
 
 def public_product(product):
-    return {k: v for k,v in product.items() if k not in {'documents', 'brand_aliases', 'model_aliases'}}
+    return {k: v for k,v in product.items() if k not in {'documents', 'brand_aliases', 'model_aliases', 'photo_reference'}}
 
 def match_product(info, products=None):
     products = load_real_products() if products is None else products
@@ -149,3 +152,16 @@ def knowledge_documents(product):
     for i, source in enumerate(product['documents']):
         yield dict(product_id=product['product_id'], field='document_'+str(i),
                    title=source['title'], text=source['text'])
+
+    if product.get('appearance_description'):
+        yield dict(product_id=product['product_id'], field='appearance',
+                   title='商品参考照片的外观观察', text=product['brand']+' 奶瓶 '+product['appearance_description'])
+
+def attach_source(item, product):
+    if item['field'] == 'appearance':
+        item.update(title='商品参考照片的外观观察', source_type='provided_photo_observation',
+                    source_label=product['appearance_source'], source_url=None)
+    else:
+        source=product['documents'][int(item['field'].split('_')[1])]
+        item.update(source_url=source['source_url'], title=source['title'], source_type='official_product_document')
+    return item

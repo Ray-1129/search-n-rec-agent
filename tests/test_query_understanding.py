@@ -134,9 +134,13 @@ async def request(path, payload=None, method="POST"):
     async def send(message):
         sent.append(message)
     headers = [(b'content-type', b'application/json')]
-    private = path.startswith('/agent/') or path.startswith('/account/') or path == '/recall'
+    private = path.startswith(('/agent/', '/account/')) or path in {'/recall', '/search', '/product/ask', '/rag/ask'}
     from contextlib import ExitStack
     with ExitStack() as patches:
+        from safety_helpers import mock_safety
+        patches.enter_context(mock_safety())
+        # Exercise legacy handlers offline; production boundary closure has separate tests.
+        patches.enter_context(patch('backend.safety.DEV_PREFIXES', ()))
         if private:
             _, store, user, token, csrf = test_account_fixture()
             headers.extend([(b'cookie', ('agent_session=' + token).encode()), (b'x-csrf-token', csrf.encode())])

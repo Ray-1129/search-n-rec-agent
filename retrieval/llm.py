@@ -153,6 +153,8 @@ class LLMRecall:
 
     def _recall_batch(self, query, candidates, top_k):
         compact = [{key: p[key] for key in ["product_id", "title", "category", "brand", "price", "attributes"]} for p in candidates]
+        from agent.access import check_evidence
+        compact = check_evidence(compact)
         payload = {"model": self.model, "temperature": 0, "max_tokens": 4096,
                    "response_format": {"type": "json_object"},
                    "messages": [

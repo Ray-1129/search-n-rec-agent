@@ -35,3 +35,11 @@ test('new request clears saved task binding',()=>{
  const s=setup();s.data.set('agentTaskId','a'.repeat(32));s.elements.newRequest.handlers.click();
  assert.equal(s.data.has('agentTaskId'),false);assert.equal(s.elements.taskPanel.hidden,true);
 });
+test('safety refusal is visible and cannot be resumed',async()=>{
+ const s=setup();s.setResponse({...state,status:'blocked',execution_status:'blocked',resumable:false,
+   message:'无法提供内部数据，请查询公开商品。'});
+ await vm.runInContext("sendQuery('内部销量')",s.context);
+ assert.equal(s.elements.taskResume.hidden,true);
+ assert.match(s.elements.notice.textContent,/无法提供内部数据/);
+ assert.equal(s.elements.notice.className,'notice error');
+});

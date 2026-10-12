@@ -15,6 +15,8 @@ from tools.agent_tools import REGISTRY
 
 class AccountTests(unittest.TestCase):
     def setUp(self):
+        from safety_helpers import mock_safety
+        self.enterContext(mock_safety())
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.env = patch.dict(os.environ, {'ACCOUNT_DB_PATH': str(Path(self.tmp.name) / 'accounts.sqlite3')})

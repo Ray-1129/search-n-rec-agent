@@ -44,7 +44,7 @@ class AuthMiddleware:
         request = Request(scope)
         path = request.url.path
         personal = ((path.startswith('/agent/') and path not in PUBLIC_SCRIPTS) or
-                    path.startswith('/account/') or path in {'/auth/me', '/auth/logout', '/recall'})
+                    path.startswith('/account/') or path in {'/auth/me', '/auth/logout', '/recall', '/search', '/product/ask', '/rag/ask'})
         user = None
         if personal or path in {'/', '/login', '/auth/csrf', '/auth/login', '/auth/register'}:
             user = await run_in_threadpool(get_store().session, request.cookies.get(COOKIE))

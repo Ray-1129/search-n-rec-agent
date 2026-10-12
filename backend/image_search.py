@@ -1,4 +1,5 @@
 """Image recognition and confirmed exact matching; independent of text sessions."""
+import sqlite3
 from threading import Lock
 from pathlib import Path
 from fastapi import APIRouter, HTTPException, Request
@@ -62,7 +63,14 @@ async def image_recognize(request: Request):
     from starlette.concurrency import run_in_threadpool
     def execute():
         with _vision_lock:
-            return recognize(raw)
+            import json
+            from agent.access import require_input
+            from agent.safety import message
+            result = recognize(raw)
+            safety = require_input(json.dumps(result['extraction'], ensure_ascii=False), stage='evidence')
+            if safety.decision != 'allow':
+                raise HTTPException(403, message(safety))
+            return result
     try:
         return await run_in_threadpool(execute)
     except ValueError as exc:
@@ -86,3 +94,32 @@ def image_match(request: ImageMatchRequest):
         if knowledge.status == 'failed':
             result['message'] += ' 商品身份已匹配，但知识索引未就绪或检索失败；请查看错误并准备真实商品索引。'
     return result
+
+from agent.image_retrieval import CandidateRequest, search_candidates
+from agent.image_recognition import StrictModel
+from agent.image_catalog import public_product
+from retrieval.vector_search import VectorUnavailable
+from ranking.reranker import RerankerUnavailable
+
+class ImageSelectionRequest(StrictModel):
+    product_id: str = Field(pattern=r'^REAL_[A-Za-z0-9_-]{1,70}$')
+    question: str = Field(default='商品的型号、规格和资料来源是什么？', min_length=1,max_length=1000)
+
+@router.post('/agent/image/candidates')
+def image_candidates(request: CandidateRequest):
+    try:
+        return search_candidates(request)
+    except (VectorUnavailable,RerankerUnavailable,ValueError,OSError,sqlite3.Error,KeyError) as exc:
+        raise HTTPException(503,'真实资料检索不可用，请检查目录和索引。'+str(exc)) from None
+
+@router.post('/agent/image/select')
+def image_select(request: ImageSelectionRequest):
+    try:
+        product=next((p for p in load_real_products() if p['product_id']==request.product_id),None)
+    except (ValueError,OSError):
+        raise HTTPException(503,'真实目录不可用。') from None
+    if product is None:raise HTTPException(404,'真实商品ID不存在。')
+    knowledge=REGISTRY.invoke('search_product_knowledge',{'product_id':request.product_id,
+        'question':request.question,'candidate_k':20,'top_k':4,'rerank':True})
+    return dict(status='user_selected',message='用户选定商品；尚未验证图片与此商品为同款。',
+        product=public_product(product),knowledge=knowledge.model_dump())

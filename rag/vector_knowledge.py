@@ -60,7 +60,7 @@ def encoder():return TextEncoder()
 @lru_cache(maxsize=2)
 def catalog_hash(stamp):return digest(PRODUCTS)
 
-def retrieve(product_id,question,candidate_k=20,top_k=4,use_rerank=True,path=DB,query_encoder=None,scorer=None,*,catalog_path=PRODUCTS,generation_version=VERSION,synthetic=True):
+def retrieve(product_id,question,candidate_k=20,top_k=4,use_rerank=True,path=DB,query_encoder=None,scorer=None,*,catalog_path=PRODUCTS,generation_version=VERSION,synthetic=True,eligible_ids=None):
     if not 1<=top_k<=8 or not top_k<=candidate_k<=50:raise ValueError('Require top_k <= candidate_k <= 50')
     path=Path(path)
     if not path.exists():raise VectorUnavailable('Run python -m tools.prepare_product_knowledge')
@@ -71,6 +71,9 @@ def retrieve(product_id,question,candidate_k=20,top_k=4,use_rerank=True,path=DB,
         if meta['embedding_model']!=MODEL_ID or meta['embedding_revision']!=MODEL_REVISION or meta['generation_version']!=generation_version or meta['catalog_file_sha256']!=catalog_digest or meta.get('synthetic',True)!=synthetic:
             raise VectorUnavailable('Stale knowledge index; rebuild required')
         rows=con.execute('SELECT c.source_id,c.product_id,c.field,c.start,c.end,c.tokens,t.id,t.text,t.vector FROM chunks c JOIN content t ON c.content_id=t.id WHERE c.product_id=? ORDER BY c.source_id',(product_id,)).fetchall()
+        if eligible_ids is not None:
+            rows=con.execute('SELECT c.source_id,c.product_id,c.field,c.start,c.end,c.tokens,t.id,t.text,t.vector FROM chunks c JOIN content t ON c.content_id=t.id ORDER BY c.source_id').fetchall()
+            rows=[r for r in rows if r[1] in eligible_ids]
     if not rows:raise KeyError(product_id)
     enc=query_encoder or encoder()
     if len(enc.model.tokenizer(QUERY_INSTRUCTION+question,truncation=False)['input_ids'])>enc.model.max_seq_length:raise VectorUnavailable('Question exceeds embedding token limit; shorten it')
@@ -86,4 +89,8 @@ def retrieve(product_id,question,candidate_k=20,top_k=4,use_rerank=True,path=DB,
         values=(scorer or get_reranker()).score_texts(question,[c['text'] for c in candidates],strict=True)
         if len(values)!=len(candidates) or any(not math.isfinite(float(x)) for x in values):raise RerankerUnavailable('Invalid chunk rerank scores')
         result=[dict(candidates[i],rerank_score=float(values[i]),rerank_rank=j+1) for j,i in enumerate(sorted(range(len(values)),key=lambda i:(-float(values[i]),i))[:top_k])]
-    return dict(sources=result,candidates=candidates,pipeline=[dict(stage='Product scope',product_id=product_id,available_chunks=len(rows)),dict(stage='Vector retrieval',model=MODEL_ID,requested=candidate_k,returned=len(candidates)),dict(stage='Rerank',enabled=use_rerank,model='BAAI/bge-reranker-base' if use_rerank else None,returned=len(result))],index=meta)
+    ranked_candidates=sorted([dict(c,rerank_score=float(v)) for c,v in zip(candidates,values)],key=lambda c:(-c['rerank_score'],c['source_id'])) if use_rerank else candidates
+    response=dict(sources=result,candidates=candidates,pipeline=[dict(stage='Product scope',product_id=product_id,available_chunks=len(rows)),dict(stage='Vector retrieval',model=MODEL_ID,requested=candidate_k,returned=len(candidates)),dict(stage='Rerank',enabled=use_rerank,model='BAAI/bge-reranker-base' if use_rerank else None,returned=len(result))],index=meta)
+
+    if eligible_ids is not None:response['ranked_candidates']=ranked_candidates
+    return response

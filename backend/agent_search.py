@@ -17,6 +17,9 @@ from agent.pipeline import PipelineInput
 from agent.planned_pipeline import run_planned_pipeline
 from agent.checkpoint import TaskStore, TaskConflict, dependencies, run_task, progress, digest
 from agent.state import AgentState
+from agent.access import ACCESS, require_input, check_evidence, project
+from agent.safety import POLICY_VERSION, SafetyResult, public_result
+from backend.safety import blocked_response, output_check
 _tasks = TaskStore()
 
 router = APIRouter(tags=['Agent 用户端'])
@@ -54,6 +57,19 @@ def comparison_replay_script():
 @router.post('/agent/search')
 def agent_search(request: AgentSearchRequest, http: Request):
     request = request.model_copy(update={'user_id': current_user(http)['id']})
+    # Check before cached replay, planning, or memory writes.
+    history = None
+    if request.conversation_id:
+        try:
+            existing = _conversations.get(request.conversation_id)
+        except KeyError:
+            raise HTTPException(410, '追问会话已过期，请开始新需求。') from None
+        if existing.user_id != request.user_id:
+            raise HTTPException(404, '资源不存在。')
+        history = existing.history
+    safety = require_input(request.query, history)
+    if safety.decision != 'allow':
+        return save_blocked(request, safety)
     request._submission = digest(request.model_dump(exclude={'request_id'}))
     if request.request_id:
         try:
@@ -129,8 +145,9 @@ def agent_search(request: AgentSearchRequest, http: Request):
         elif session:
             session.history.append({'role':'assistant','content':state.answer or (state.intent.message if state.intent else '执行未完成。')})
             _conversations.sessions.pop(session.conversation_id,None)
-    response=state_response(state)
-    response['llm']=model_info(request.llm_model,client) if client else {'id':None,'provider':None,'model_id':None,'mode':'rules','message':'规则模式未调用LLM。'}
+    state.safety = public_result(safety)
+    response=state_response(state, raise_on_safety_failure=True)
+    response['llm']=model_info(request.llm_model,client) if client else {'id':None,'provider':None,'model_id':None,'mode':'rules','message':'商品理解使用规则；安全检查仍调用模型。'}
     if followup:response['message']=followup['question']
     response.update(conversation_id=session.conversation_id if session and followup and followup['can_reply'] else None,
         clarification=followup,conversation_history=session.history if session else [],
@@ -139,11 +156,16 @@ def agent_search(request: AgentSearchRequest, http: Request):
     item=_tasks.get(task_id)
     response['session_id'] = item['request'].get('session_id')
     response['message_id'] = item['request'].get('message_id')
+    response = finalize_response(response, item)
     item['response']=response;_tasks.save(item)
     save_chat(item, response)
     return response
 
-def state_response(state):
+def state_response(state, raise_on_safety_failure=False):
+    if raise_on_safety_failure and state.error and state.error.code == 'safety_unavailable':
+        raise HTTPException(503, '安全检查暂不可用，请稍后重试。')
+    if state.error and state.error.code == 'access_denied':
+        state.status = 'blocked'
     return {'status':state.status,'query':state.query,'intent':state.intent.model_dump() if state.intent else None,
         'plan':state.plan.model_dump() if state.plan else None,
         'steps':[s.model_dump() for s in state.step_history],
@@ -156,7 +178,7 @@ def state_response(state):
         'memory_explanation': {'snapshot_time':state.user_profile.get('memory_time'),
             'preferences':state.user_profile.get('dynamic_preferences',[]),
             'retrieved':state.user_profile.get('retrieved_memories',[])},
-        'answer':state.answer,'quality_history':state.quality_history,
+        'safety':state.safety,'answer':state.answer,'quality_history':state.quality_history,
         'retry_count':state.retry_count,'routing_history':state.routing_history,'search_rounds':state.search_rounds,
         'warnings':state.warnings,'error':state.error.model_dump() if state.error else None}
 
@@ -170,10 +192,10 @@ def execute_persisted(request, query, planner_mode, client, conversation=None):
         raise HTTPException(404,'资源不存在。') from None
     except ValueError as exc:
         raise HTTPException(410,str(exc)) from None
-    profile_snapshot = snapshot(get_store(),request.user_id,query)
+    profile_snapshot = check_evidence(snapshot(get_store(),request.user_id,query))
     task_id = request.request_id or uuid4().hex
     message = memories.record_message(request.user_id,task_id,request.query,request.session_id,conversation)
-    values=dict(query=query,user_id=request.user_id,mode=request.mode,top_k=request.top_k,
+    values=dict(safety_policy=POLICY_VERSION, query=query,user_id=request.user_id,mode=request.mode,top_k=request.top_k,
                 planner_mode=planner_mode,llm_model=request.llm_model,conversation=conversation,
                 session_id=message['session_id'],message_id=message['id'],
                 memory_snapshot=profile_snapshot,
@@ -233,6 +255,16 @@ def resume_task(task_id: str, http: Request):
     try:item=_tasks.get(task_id)
     except KeyError:raise HTTPException(404,'任务不存在。') from None
     require_owner(item, current_user(http)['id'])
+    if item['request'].get('safety_policy') != POLICY_VERSION:
+        raise HTTPException(409, '安全策略已更新，请开始新需求。')
+    safety = require_input(item['request']['query'], item['request'].get('conversation'))
+    if safety.decision != 'allow':
+        response = blocked_response(safety)
+        item.update(execution_status='blocked', response=response, owner=None)
+        _tasks.save(item)
+        return response
+    if item['execution_status']=='blocked':
+        return item.get('response') or task_response(item)
     if item['execution_status']=='completed':return item.get('response') or task_response(item)
     if not _execution_lock.acquire(blocking=False):raise HTTPException(409,'本地 Agent 正在执行任务，请稍后恢复。')
     try:
@@ -240,7 +272,8 @@ def resume_task(task_id: str, http: Request):
         client=model_client(request.get('llm_model','default')) if request['mode']=='llm' else None
         if client:require_model(request.get('llm_model','default'),client)
         state=run_task(_tasks,task_id,client)
-        response=state_response(state)
+        state.safety = public_result(safety)
+        response=state_response(state, raise_on_safety_failure=True)
         if state.status=='clarify':
             signature=(client.provider,client.model,client.endpoint) if client else ()
             if client and request['planner_mode']!=request['mode']:signature+=(request['planner_mode'],)
@@ -253,9 +286,42 @@ def resume_task(task_id: str, http: Request):
         response['llm']=model_info(request.get('llm_model','default'),client) if client else {'mode':'rules'}
         response.update(progress(_tasks.get(task_id)))
         response.update(session_id=request.get('session_id'),message_id=request.get('message_id'))
-        item=_tasks.get(task_id);item['response']=response;_tasks.save(item)
+        item=_tasks.get(task_id)
+        response = finalize_response(response, item)
+        item['response']=response;_tasks.save(item)
         save_chat(item, response)
         return response
     except TaskConflict as exc:raise HTTPException(409,str(exc)) from None
     except LLMUnavailable:raise HTTPException(503,'模型配置不可用，请修复后继续执行。') from None
     finally:_execution_lock.release()
+
+
+def save_blocked(request, safety):
+    """Persist only a terminal refusal; never enqueue business memory extraction."""
+    ident = request.request_id or uuid4().hex
+    response = blocked_response(safety, request.query)
+    values = dict(query=request.query, user_id=request.user_id, safety_policy=POLICY_VERSION,
+                  _submission=digest(request.model_dump(exclude={'request_id'})))
+    try:
+        item, created = _tasks.create(values, {'safety_policy': POLICY_VERSION}, ident)
+    except TaskConflict:
+        require_owner(_tasks.get(ident), request.user_id)
+        raise HTTPException(409, '同一请求标识不能用于不同需求。') from None
+    response.update(task_id=ident, saved_operations=0, retry_count=0)
+    item.update(execution_status='blocked', response=response, owner=None)
+    _tasks.save(item)
+    return response
+
+
+def finalize_response(response, item):
+    """Review before storing customer-visible replies; middleware also covers old caches."""
+    try:
+        return output_check(response)
+    except PermissionError:
+        result = SafetyResult(intent='restricted', emotion='neutral', risk_flags=['internal_data'],
+                              decision='deny', reason_code='restricted')
+        clean = blocked_response(result)
+        clean.update(task_id=item['task_id'], saved_operations=len(item['operations']), retry_count=0)
+        clean['message'] = '回答未通过安全检查，请重新提交公开商品查询。'
+        item.update(execution_status='blocked', owner=None)
+        return clean

@@ -165,7 +165,13 @@ def filter_products(args):
 
 def rerank_products(args):
     from ranking.reranker import rerank_products as rank
-    results = rank(args.query, [p.model_dump() for p in args.products],
+    products = [p.model_dump() for p in args.products]
+    from agent.access import ACCESS
+    if ACCESS.get():
+        for product in products:
+            original = catalog().get(product['product_id'], {})
+            product.update({k: original[k] for k in ('ctr', 'cvr') if k in original})
+    results = rank(args.query, products,
                    len(args.products) if args.user_profile and args.products else args.top_k)
     if args.user_profile:
         from ranking.personalization import personalize
@@ -195,7 +201,7 @@ def get_user_profile(args):
 def search_product_knowledge(args):
     from rag.vector_knowledge import retrieve
     if args.product_id.startswith('REAL_'):
-        from agent.image_catalog import load_real_products, CATALOG, KNOWLEDGE_DB, VERSION
+        from agent.image_catalog import load_real_products, CATALOG, KNOWLEDGE_DB, VERSION, attach_source
         product = next((p for p in load_real_products() if p['product_id'] == args.product_id), None)
         if product is None:
             raise KeyError(args.product_id)
@@ -203,8 +209,7 @@ def search_product_knowledge(args):
                           path=KNOWLEDGE_DB, catalog_path=CATALOG, generation_version=VERSION, synthetic=False)
         # document_N is a stable source locator inside this catalog generation.
         for item in result['sources'] + result['candidates']:
-            source = product['documents'][int(item['field'].split('_')[1])]
-            item.update(source_url=source['source_url'], title=source['title'])
+            attach_source(item, product)
         return result
     # Resolve ID before index availability, giving unknown IDs a deterministic error.
     if args.product_id not in catalog():
@@ -280,7 +285,7 @@ class ToolRegistry:
         targets = {'candidates', 'filtered_candidates', 'results', 'user_profile'}
         if target is not None and (state is None or target not in targets):
             raise ValueError('Unsupported state target')
-        if state is not None and state.status in {'completed', 'clarify', 'out_of_scope', 'failed'}:
+        if state is not None and state.status in {'completed', 'clarify', 'out_of_scope', 'failed', 'blocked'}:
             raise ValueError('Cannot execute a tool on a terminal state')
         started = perf_counter()
         args = None
@@ -291,9 +296,13 @@ class ToolRegistry:
             if spec is None:
                 result = fail('unknown_tool', '工具未注册。')
             else:
+                from agent.access import authorize_tool, ACCESS, project, check_evidence
+                authorize_tool(name, arguments)
                 args = spec.input_model.model_validate(arguments)
                 # Isolate state and caller-owned inputs from tool handlers.
                 raw = deepcopy(spec.handler(args.model_copy(deep=True)))
+                if ACCESS.get():
+                    raw = check_evidence(raw) if name in {'search_product_knowledge', 'get_user_profile'} else project(raw)
                 try:
                     data = spec.output_model.model_validate(raw).model_dump()
                 except ValidationError as exc:
@@ -311,6 +320,8 @@ class ToolRegistry:
                 if name in {'get_product_detail', 'get_user_profile', 'search_product_knowledge'} and not (name=='search_product_knowledge' and args.product_id.startswith('REAL_')) and not (name=='get_user_profile' and not data['user_profile'].get('is_synthetic', True)):
                     warnings.append('数据为模拟学习资料，不代表真实商品或用户。')
                 result = ToolResult(status='success', data=data, warnings=warnings)
+        except PermissionError:
+            result = fail('access_denied', '操作或资料未通过权限与安全检查。')
         except ValidationError:
             result = fail('invalid_arguments', '工具参数不符合输入 Schema。')
         except KeyError:
@@ -321,8 +332,12 @@ class ToolRegistry:
             result = fail('data_unavailable', '本地数据无法读取。')
         except ValueError:
             result = fail('invalid_data', '工具数据或参数不满足执行要求。')
-        except Exception:
-            result = fail('execution_failed', '工具执行失败，请检查本地服务。')
+        except Exception as exc:
+            from agent.safety import SafetyUnavailable
+            if isinstance(exc, SafetyUnavailable):
+                result = fail('safety_unavailable', '安全检查暂不可用，请稍后重试。')
+            else:
+                result = fail('execution_failed', '工具执行失败，请检查本地服务。')
         if state is not None:
             # Record only validated, allowlisted fields; never raw invalid input.
             summary = {}

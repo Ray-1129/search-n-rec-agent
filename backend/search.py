@@ -12,7 +12,7 @@ router = APIRouter(tags=["基础商品搜索"])
 
 class SearchRequest(BaseModel):
     query: str = Field(min_length=1, max_length=2000, strict=True)
-    top_k: int = Field(default=10, ge=1, le=1000, strict=True)
+    top_k: int = Field(default=10, ge=1, le=50, strict=True)
     method: Literal["bm25", "vector", "hybrid"] = "hybrid"
 
     @field_validator("query")

@@ -25,7 +25,7 @@ class AgentState(BaseModel):
     results: list[ProductRecord] = Field(default_factory=list)
     tool_history: list[ToolCall] = Field(default_factory=list)
     retry_count: int = Field(default=0, ge=0, le=2, strict=True)
-    status: Literal['initialized', 'running', 'completed', 'clarify', 'out_of_scope', 'failed'] = 'initialized'
+    status: Literal['initialized', 'running', 'completed', 'clarify', 'out_of_scope', 'failed', 'blocked'] = 'initialized'
     warnings: list[str] = Field(default_factory=list)
     error: ToolError | None = None
     plan: TaskPlan | None = None
@@ -34,6 +34,7 @@ class AgentState(BaseModel):
     routing_history: list[dict[str, Any]] = Field(default_factory=list)
     search_rounds: list[dict[str, Any]] = Field(default_factory=list)
     quality_history: list[dict[str, Any]] = Field(default_factory=list)
+    safety: dict[str, Any] = Field(default_factory=dict)
     answer: str = ''
     ranking_history: list[dict[str, Any]] = Field(default_factory=list)
 

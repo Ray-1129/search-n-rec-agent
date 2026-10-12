@@ -21,6 +21,8 @@ app = FastAPI(
     version="0.1.0",
 )
 
+from backend.safety import SafetyMiddleware
+app.add_middleware(SafetyMiddleware)
 app.add_middleware(AuthMiddleware)
 app.include_router(auth_router)
 

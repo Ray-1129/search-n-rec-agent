@@ -6,6 +6,7 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
   let previewURL = null;
   let selected = null;
   let hasConfirmed = false;
+  let imageStatus = "manual";
   function node(tag, text) { const n=document.createElement(tag); n.textContent=text; return n; }
   function say(text, error=false) { $('imageNotice').hidden=false; $('imageNotice').textContent=text; $('imageNotice').className='notice'+(error?' error':''); }
   function clearResult() { $('imageResults').replaceChildren(); $('imageSimilar').hidden=true; hasConfirmed=false; }
@@ -19,6 +20,7 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
     previewURL=null; selected=$('imageFile').files[0]||null;
     $('imagePreview').hidden=true; clearResult(); $('imageConfirm').hidden=true;
     ['brand','model','barcode','category',...keys].forEach(k=>$('image_'+k).value='');
+    imageStatus='manual'; if($('image_description'))$('image_description').value=''; if($('imageObservations'))$('imageObservations').textContent='';
     $('imageText').textContent='';$('imageEvidence').replaceChildren();
     if(!selected)return;
     if(selected.size>5*1024*1024 || !['image/jpeg','image/png','image/webp'].includes(selected.type)){
@@ -30,14 +32,14 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
   async function run(url, options) {
     if(isBusy()) { say('请等待当前请求完成，或先停止语音输入。'); return null; }
     setBusy(true);
-    ['imageRecognize','imageMatch','imageFile'].forEach(id=>$(id).disabled=true);
-    $('imageConfirm').querySelectorAll('input').forEach(input=>input.disabled=true);
+    ['imageRecognize','imageMatch','imageFile','imageCandidates'].forEach(id=>{if($(id))$(id).disabled=true;});
+    $('imageConfirm').querySelectorAll('input,textarea').forEach(input=>input.disabled=true);
     try {
       const response=await fetch(url, options); const data=await response.json();
       if(!response.ok)throw new Error(typeof data.detail==='string'?data.detail:'输入格式有误，请核对识别字段。');
       return data;
     } catch(error) { say(error.message||'无法连接图片服务。',true); return null; }
-    finally {setBusy(false); ['imageRecognize','imageMatch','imageFile'].forEach(id=>$(id).disabled=false); $('imageConfirm').querySelectorAll('input').forEach(input=>input.disabled=false);}
+    finally {setBusy(false); ['imageRecognize','imageMatch','imageFile','imageCandidates'].forEach(id=>{if($(id))$(id).disabled=false;}); $('imageConfirm').querySelectorAll('input,textarea').forEach(input=>input.disabled=false);}
   }
   $('imageRecognize').addEventListener('click',async()=>{
     if(!selected) {say('请先选择商品或包装照片。',true);return;}
@@ -45,7 +47,9 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
     clearResult(); say('正在识别图片文字，请稍候…');
     const form=new FormData();form.append('file',selected);
     const data=await run('/agent/image/recognize',{method:'POST',body:form}); if(!data)return;
-    const e=data.extraction;
+    const e=data.extraction; imageStatus=e.status;
+    if($('image_description'))$('image_description').value=e.appearance_description||'';
+    if($('imageObservations'))$('imageObservations').textContent='外观观察：'+(e.observations||[]).join('；')+(e.scene_object_count?'。画面可见 '+e.scene_object_count+' 个物体，不代表包装数量。':'');
     ['brand','model','barcode'].forEach(k=>$('image_'+k).value=e[k]?.value||'');
     keys.forEach(k=>$('image_'+k).value=e.specs[k]?.value||'');
     $('image_category').value=e.suggested_category||'';
@@ -55,9 +59,9 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
       if(v)$('imageEvidence').append(node('div',(labels[k]||{brand:'品牌',model:'型号',barcode:'条码'}[k])+ '：'+v.value+'；图片文字证据：'+v.evidence));
     });
     $('imageConfirm').hidden=false;
-    say('模型：'+data.provider+' / '+data.model_id+'。'+(e.status==='readable'?'请核对下方信息，再查找同款。':e.status==='multiple'?'图片包含多个商品，请更换单商品照片，或手动填写一个目标商品。':e.status==='unrelated'?'未识别为商品图片，请更换图片。':'图片信息不足，请换清晰包装图，或手动填写品牌、型号及规格。'));
+    say('模型：'+data.provider+' / '+data.model_id+'。'+(['readable','describable'].includes(e.status)?'请核对下方信息。没有型号时可根据外观描述找候选。':e.status==='multiple'?'图片包含多个商品，请更换单商品照片，或手动填写一个目标商品。':e.status==='unrelated'?'未识别为商品图片，请更换图片。':'图片信息不足，请换清晰包装图，或手动填写品牌、型号及规格。'));
   });
-  $('imageManual').addEventListener('click',()=>{if(isBusy())return; $('imageConfirm').hidden=false; say('可以手动填写包装信息；型号与规格必须来自你确认的商品。');});
+  $('imageManual').addEventListener('click',()=>{if(isBusy())return; imageStatus='manual'; $('imageConfirm').hidden=false; say('可以手动填写包装信息；型号与规格必须来自你确认的商品。');});
   $('imageConfirm').addEventListener('input',clearResult);
   $('imageMatch').addEventListener('click',async()=>{
     if(isBusy()) {say('请等待当前请求完成，或先停止语音输入。');return;}
@@ -78,6 +82,36 @@ window.setupImageSearch = function ({isBusy, setBusy, searchSimilar}) {
       });
     }else if(knowledge?.error)$('imageResults').append(node('p','知识检索未完成：'+knowledge.error.message));
     $('imageSimilar').hidden=data.status!=='not_found';
+  });
+  function renderSelected(data) {
+    clearResult(); say(data.message,data.knowledge?.status==='failed');
+    const p=data.product; if(p)$('imageResults').append(node('h3','用户选定商品：'+p.title),node('p','型号：'+p.model+'；规格：'+JSON.stringify(p.specs)));
+    (data.knowledge?.data?.sources||[]).forEach(e=>{
+      const card=node('article','');card.className='card';card.append(node('p',e.text),node('small',e.source_label||e.title||''));
+      if(e.source_url?.startsWith('https://')){const a=node('a','查看官方来源');a.href=e.source_url;a.target='_blank';a.rel='noopener noreferrer';card.append(a);}
+      $('imageResults').append(card);
+    });
+    if(data.knowledge?.error)$('imageResults').append(node('p','知识检索失败：'+data.knowledge.error.message));
+  }
+  if($('imageCandidates'))$('imageCandidates').addEventListener('click',async()=>{
+    if(isBusy())return;
+    const body={description:$('image_description').value.trim(),category:$('image_category').value.trim(),
+      brand:$('image_brand').value.trim(),model:$('image_model').value.trim(),barcode:$('image_barcode').value.trim(),specs:{},image_status:imageStatus};
+    keys.forEach(k=>{const v=$('image_'+k).value.trim();if(v)body.specs[k]=v;});
+    if(!body.description){say('请先核对或填写可见外观描述。',true);return;}
+    clearResult();say('正在检索真实商品文字资料…');
+    const data=await run('/agent/image/candidates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    if(!data)return;say(data.message);
+    (data.candidates||[]).forEach(c=>{
+      const p=c.product,card=node('article','');card.className='card';
+      card.append(node('h3',c.match_label+'：'+p.title),node('p','型号：'+p.model+'；规格：'+JSON.stringify(p.specs)),node('p','尚需核对：'+c.missing_fields.map(k=>labels[k]||k).join('、')));
+      c.evidence.forEach(e=>{card.append(node('p',e.text),node('small',e.source_label||e.title||''));
+        if(e.source_url?.startsWith('https://')){const a=node('a','查看资料来源');a.href=e.source_url;a.target='_blank';a.rel='noopener noreferrer';card.append(a);}});
+      const choose=node('button','选择这款查看资料');choose.type='button';choose.addEventListener('click',async()=>{
+        const selected=await run('/agent/image/select',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({product_id:p.product_id})});
+        if(selected)renderSelected(selected);
+      });card.append(choose);$('imageResults').append(card);
+    });
   });
   $('imageSimilar').addEventListener('click',()=>{
     if(!hasConfirmed||isBusy())return;

@@ -64,6 +64,6 @@ class MemoryTests(unittest.TestCase):
             status,body=asyncio.run(request('/agent/search',{'query':QUERY,'user_id':'user_001','mode':'rules'}))
         self.assertEqual(status,200)
         self.assertEqual(body['user_profile']['user_id'],'user_001')
-        self.assertIn('ranking_history',body)
+        self.assertNotIn('ranking_history',body)  # Internal ranking metrics are not customer data.
 
 if __name__=='__main__':unittest.main()

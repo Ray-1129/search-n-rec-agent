@@ -11,7 +11,7 @@ function setup(){
     replaceChildren(...nodes){this.children=nodes},querySelectorAll(){return Object.values(elements).filter(e=>e.dataset.spec)}};}
   for(const id of ['imageFile','imagePreview','imageResults','imageSimilar','imageConfirm','imageNotice',
     'imageSpecs','imageRecognize','imageMatch','image_brand','image_model','image_barcode','image_category',
-    'imageText','imageEvidence','imageManual','imageConfig']){const e=element();e.id=id;}
+    'imageText','imageEvidence','imageManual','imageConfig','imageCandidates','image_description','imageObservations']){const e=element();e.id=id;}
   const responses=[];const calls=[];let busy=false;const searches=[];
   const fetch=async (url,options)=>{
     if(url.endsWith('/status'))return {ok:true,json:async()=>({configured:true,model_id:'test',real_products:0})};
@@ -54,4 +54,17 @@ test('busy requests and oversize images cannot start recognition',async()=>{
 test('choosing another photo clears previous identity evidence',()=>{
   const s=setup();s.elements.image_model.value='OLD-MODEL';s.elements.imageText.textContent='OLD-TEXT';
   s.select();assert.equal(s.elements.image_model.value,'');assert.equal(s.elements.imageText.textContent,'');
+});
+
+test('appearance candidates are explicit and selection is not exact identity',async()=>{
+ const s=setup();s.elements.image_description.value='白色瓶环透明高瓶';s.elements.image_category.value='奶瓶';
+ s.responses.push({status:'candidates',message:'相似候选',candidates:[{product:{product_id:'REAL_TEST',title:'测试',model:'ABC',specs:{}},match_label:'相似候选',missing_fields:['model'],evidence:[{text:'外观观察',source_label:'用户参考照片'}]}]});
+ await s.click('imageCandidates');assert.equal(s.calls[0].url,'/agent/image/candidates');
+ const card=s.elements.imageResults.children[0];const choose=card.children.at(-1);
+ s.responses.push({status:'user_selected',message:'用户选定；未经同款验证',product:{title:'测试',model:'ABC',specs:{}},knowledge:{status:'success',data:{sources:[]}}});
+ await choose.handlers.click();assert.equal(s.calls[1].url,'/agent/image/select');assert.match(s.elements.imageNotice.textContent,/未经同款验证/);
+});
+test('candidate network error retains description',async()=>{
+ const s=setup();s.elements.image_description.value='蓝色瓶环';s.responses.push(new Error('network'));
+ await s.click('imageCandidates');assert.equal(s.elements.image_description.value,'蓝色瓶环');assert.equal(s.elements.imageCandidates.disabled,false);
 });

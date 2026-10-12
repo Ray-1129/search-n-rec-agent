@@ -1,1 +1,350 @@
-[]
+[
+  {
+    "product_id": "REAL_AVENT_SCY940_01",
+    "title": "飞利浦新安怡 SCY940/01 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY940/01",
+    "specs": {
+      "capacity_ml": "120",
+      "pack_count": "1",
+      "material": "PPSU"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.cn/c-p/SCY940_01/natural-response-ppsu-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY940/01。官方页面容量 120 ml，包装数量 1。材质 PPSU。"
+      }
+    ],
+    "appearance_description": "矮胖瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，蓝色青色粉色不规则色块，PHILIPS AVENT标识",
+    "photo_reference": "photos/SCY940_01.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY940_02",
+    "title": "飞利浦新安怡 SCY940/02 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY940/02",
+    "specs": {
+      "capacity_ml": "125",
+      "pack_count": "2",
+      "material": "PPSU"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.cn/c-p/SCY940_02/natural-response-ppsu-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY940/02。官方页面容量 125 ml，包装数量 2。材质 PPSU。"
+      }
+    ],
+    "appearance_description": "两只重叠的矮胖瓶子，淡蓝色瓶环，蓝色青色粉色色块，一只露出奶嘴；画面数量不代表包装数量",
+    "photo_reference": "photos/SCY940_02.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY943_01",
+    "title": "飞利浦新安怡 SCY943/01 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY943/01",
+    "specs": {
+      "capacity_ml": "260",
+      "pack_count": "1",
+      "material": "PPSU"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.cn/c-p/SCY943_01/natural-response-ppsu-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY943/01。官方页面容量 260 ml，包装数量 1。材质 PPSU。"
+      }
+    ],
+    "appearance_description": "较高细长瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，底部粉色蓝色弧形图案，肩部青色小图形",
+    "photo_reference": "photos/SCY943_01.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY943_02",
+    "title": "飞利浦新安怡 SCY943/02 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY943/02",
+    "specs": {
+      "capacity_ml": "260",
+      "pack_count": "2",
+      "material": "PPSU"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.cn/c-p/SCY943_02/natural-response-ppsu-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY943/02。官方页面容量 260 ml，包装数量 2。材质 PPSU。"
+      }
+    ],
+    "appearance_description": "两只重叠的高瓶，淡蓝色瓶环，粉色蓝色图案，一只露出奶嘴；画面数量不代表包装数量",
+    "photo_reference": "photos/SCY943_02.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY946_01",
+    "title": "飞利浦新安怡 SCY946/01 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY946/01",
+    "specs": {
+      "capacity_ml": "330",
+      "pack_count": "1",
+      "material": "PPSU"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.cn/c-p/SCY946_01/natural-response-ppsu-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY946/01。官方页面容量 330 ml，包装数量 1。材质 PPSU。"
+      }
+    ],
+    "appearance_description": "高而细长瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，蓝青色动物形图案，粉色植物形图案与黄色小点",
+    "photo_reference": "photos/SCY946_01.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY930_01",
+    "title": "飞利浦新安怡 SCY930/01 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY930/01",
+    "specs": {
+      "capacity_ml": "120",
+      "pack_count": "1",
+      "material": "玻璃"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.cn/c-p/SCY930_01/natural-response-glass-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY930/01。官方页面容量 120 ml，包装数量 1。材质 玻璃。"
+      }
+    ],
+    "appearance_description": "矮胖透明瓶身，白色瓶环，露出奶嘴，无彩色图案，灰色PHILIPS AVENT标识",
+    "photo_reference": "photos/SCY930_01.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY933_01",
+    "title": "飞利浦新安怡 SCY933/01 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY933/01",
+    "specs": {
+      "capacity_ml": "240",
+      "pack_count": "1",
+      "material": "玻璃"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY933/01。官方页面容量 240 ml，包装数量 1。材质 玻璃。"
+      }
+    ],
+    "appearance_description": "高透明瓶身，中部稍收腰，白色瓶环，露出奶嘴，无彩色图案",
+    "photo_reference": "photos/SCY933_01.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY933_02",
+    "title": "飞利浦新安怡 SCY933/02 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY933/02",
+    "specs": {
+      "capacity_ml": "240",
+      "pack_count": "2",
+      "material": "玻璃"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.cn/c-p/SCY933_02/natural-response-glass-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY933/02。官方页面容量 240 ml，包装数量 2。材质 玻璃。"
+      }
+    ],
+    "appearance_description": "两只重叠的高透明瓶子，白色瓶环，无彩色图案；画面数量不代表包装数量",
+    "photo_reference": "photos/SCY933_02.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY900_01",
+    "title": "飞利浦新安怡 SCY900/01 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY900/01",
+    "specs": {
+      "capacity_ml": "125",
+      "pack_count": "1"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.au/c-p/SCY900_01/natural-response-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY900/01。官方页面容量 125 ml，包装数量 1。材质暂未完成官方核实，保留未知。"
+      }
+    ],
+    "appearance_description": "矮胖瓶身，白色瓶环，露出奶嘴，无彩色图案，照片内有浅乳黄色液体，不代表瓶身材质",
+    "photo_reference": "photos/SCY900_01.png"
+  },
+  {
+    "product_id": "REAL_AVENT_SCY903_01",
+    "title": "飞利浦新安怡 SCY903/01 奶瓶",
+    "category": "奶瓶",
+    "brand": "Philips Avent",
+    "brand_aliases": [
+      "飞利浦新安怡",
+      "新安怡",
+      "飞利浦",
+      "PHILIPS AVENT",
+      "PHILIPS",
+      "AVENT",
+      "飞利浦新安怡 Philips Avent",
+      "新安怡 Philips Avent"
+    ],
+    "model": "SCY903/01",
+    "specs": {
+      "capacity_ml": "260",
+      "pack_count": "1"
+    },
+    "required_specs": [
+      "capacity_ml",
+      "pack_count"
+    ],
+    "documents": [
+      {
+        "title": "飞利浦官方型号规格",
+        "source_url": "https://www.philips.com.au/c-p/SCY903_01/natural-response-baby-bottle",
+        "text": "飞利浦新安怡 Philips Avent 奶瓶 SCY903/01。官方页面容量 260 ml，包装数量 1。材质暂未完成官方核实，保留未知。"
+      }
+    ],
+    "appearance_description": "高瓶身，白色瓶环，露出奶嘴，无彩色图案，照片内有浅乳黄色液体，不代表瓶身材质",
+    "photo_reference": "photos/SCY903_01.png"
+  }
+]
