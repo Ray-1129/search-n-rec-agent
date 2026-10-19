@@ -1,0 +1,371 @@
+{
+  "query_id": "SQ040",
+  "query_sha256": "73db43473673f8b4036b725770fcb511874ccd72a7f87dd5c1902067713f9857",
+  "candidates": [
+    {
+      "product_id": "SIM0017621",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 1,
+          "score": 27.172091
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0017673",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 2,
+          "score": 27.172091
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0017732",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 3,
+          "score": 27.172091
+        },
+        {
+          "route": "vector",
+          "rank": 8,
+          "score": 0.721285
+        },
+        {
+          "route": "hybrid",
+          "rank": 2,
+          "score": 0.0305789
+        },
+        {
+          "route": "hybrid_rerank",
+          "rank": 2,
+          "score": 5.238734722137451
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0017861",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 4,
+          "score": 27.172091
+        },
+        {
+          "route": "vector",
+          "rank": 9,
+          "score": 0.72113
+        },
+        {
+          "route": "hybrid",
+          "rank": 4,
+          "score": 0.03011775
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0017895",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 5,
+          "score": 27.172091
+        },
+        {
+          "route": "vector",
+          "rank": 1,
+          "score": 0.723767
+        },
+        {
+          "route": "hybrid",
+          "rank": 1,
+          "score": 0.03177806
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0017920",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 6,
+          "score": 27.172091
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0017924",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 7,
+          "score": 27.172091
+        },
+        {
+          "route": "hybrid",
+          "rank": 9,
+          "score": 0.02825871
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0017988",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 8,
+          "score": 27.172091
+        },
+        {
+          "route": "hybrid_rerank",
+          "rank": 5,
+          "score": 5.219972133636475
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018025",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 9,
+          "score": 27.172091
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018026",
+      "sources": [
+        {
+          "route": "bm25",
+          "rank": 10,
+          "score": 27.172091
+        },
+        {
+          "route": "vector",
+          "rank": 2,
+          "score": 0.723149
+        },
+        {
+          "route": "hybrid",
+          "rank": 3,
+          "score": 0.03041475
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018109",
+      "sources": [
+        {
+          "route": "hybrid",
+          "rank": 10,
+          "score": 0.0274024
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018122",
+      "sources": [
+        {
+          "route": "vector",
+          "rank": 5,
+          "score": 0.721515
+        },
+        {
+          "route": "hybrid",
+          "rank": 5,
+          "score": 0.02871795
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018202",
+      "sources": [
+        {
+          "route": "vector",
+          "rank": 6,
+          "score": 0.7214
+        },
+        {
+          "route": "hybrid",
+          "rank": 8,
+          "score": 0.02830941
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018203",
+      "sources": [
+        {
+          "route": "vector",
+          "rank": 4,
+          "score": 0.721772
+        },
+        {
+          "route": "hybrid",
+          "rank": 6,
+          "score": 0.02861201
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018222",
+      "sources": [
+        {
+          "route": "vector",
+          "rank": 10,
+          "score": 0.721103
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018224",
+      "sources": [
+        {
+          "route": "vector",
+          "rank": 3,
+          "score": 0.721846
+        },
+        {
+          "route": "hybrid",
+          "rank": 7,
+          "score": 0.02853124
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018262",
+      "sources": [
+        {
+          "route": "catalog_supplement"
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018267",
+      "sources": [
+        {
+          "route": "hybrid_rerank",
+          "rank": 3,
+          "score": 5.231384754180908
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018277",
+      "sources": [
+        {
+          "route": "hybrid_rerank",
+          "rank": 7,
+          "score": 5.216614246368408
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018302",
+      "sources": [
+        {
+          "route": "hybrid_rerank",
+          "rank": 8,
+          "score": 5.211191654205322
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018441",
+      "sources": [
+        {
+          "route": "hybrid_rerank",
+          "rank": 4,
+          "score": 5.221922397613525
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018442",
+      "sources": [
+        {
+          "route": "hybrid_rerank",
+          "rank": 1,
+          "score": 5.28331995010376
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018505",
+      "sources": [
+        {
+          "route": "hybrid_rerank",
+          "rank": 10,
+          "score": 5.202155590057373
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018524",
+      "sources": [
+        {
+          "route": "vector",
+          "rank": 7,
+          "score": 0.721309
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018525",
+      "sources": [
+        {
+          "route": "catalog_supplement"
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018631",
+      "sources": [
+        {
+          "route": "catalog_supplement"
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018652",
+      "sources": [
+        {
+          "route": "hybrid_rerank",
+          "rank": 6,
+          "score": 5.217274188995361
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018665",
+      "sources": [
+        {
+          "route": "hybrid_rerank",
+          "rank": 9,
+          "score": 5.203972816467285
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018685",
+      "sources": [
+        {
+          "route": "catalog_supplement"
+        }
+      ]
+    },
+    {
+      "product_id": "SIM0018688",
+      "sources": [
+        {
+          "route": "catalog_supplement"
+        }
+      ]
+    }
+  ]
+}

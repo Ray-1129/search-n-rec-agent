@@ -1,0 +1,37 @@
+{
+  "status": "PUBLISHED",
+  "query_count": 100,
+  "target_query_count": 100,
+  "type_counts": {
+    "精确": 15,
+    "模糊": 15,
+    "长": 10,
+    "属性": 20,
+    "价格": 15,
+    "场景": 15,
+    "长尾": 10
+  },
+  "category_counts": {
+    "辅食奶锅": 33,
+    "奶粉": 12,
+    "奶瓶清洗剂": 8,
+    "奶瓶": 12,
+    "奶瓶刷": 5,
+    "纸尿裤": 10,
+    "拉拉裤": 5,
+    "婴儿湿巾": 5,
+    "儿童餐具": 5,
+    "儿童水杯": 5
+  },
+  "pooled_query_count": 100,
+  "judgment_count": 3208,
+  "human_reviewed_judgments": 3208,
+  "human_reviewed_queries": 100,
+  "queries_without_reviewed_positive": [],
+  "audit_pending": 0,
+  "calibration_ready": false,
+  "expansion_ready": false,
+  "publish_ready": true,
+  "scope": "pooled_judgments_not_exhaustive_catalog_recall",
+  "draft_integrity_valid": true
+}

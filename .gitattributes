@@ -5,3 +5,6 @@
 *.docx binary
 
 *.npz binary
+
+# Preserve published evaluation artifact byte hashes.
+data/evaluation/search_v1/** -text

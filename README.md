@@ -270,6 +270,10 @@ Task 5 已实现模拟用户画像与综合排序，默认权重为相关性0.50
 六阶段 Agent 已新增 SQLite 检查点与手动断点恢复：完成阶段自动保存，补搜中的成功子调用也保存；按任务 ID 查询和恢复，跳过已完成阶段并复用成功调用。客户端显示“读取进度／继续执行”，目录、索引、画像或关键配置变化时提示重新开始。追问会话仍为内存保存。接口、CLI、限制及真实进程恢复验收见 [检查点与恢复说明](docs/checkpoint_resume.md)。
 
 
+## Week 4 Task 1：商品搜索评测数据集
+
+已实现独立的 `python -m tools.search_dataset` 工具（prepare / pool / export-review / validate / publish）。冻结20,000条模拟商品，100条查询覆盖七类查询和十个品类，共3,208个相关性标签。2026-10-18全部AI建议等级获用户分两批确认，321个抽查项按用户指示登记通过（不声称执行过独立复核），已完成本地 **PUBLISHED** 版本冻结。见 [质量报告](data/evaluation/search_v1/quality_report.json)、[实施说明](docs/week4_search_dataset.md) 和 [标注汇总](data/evaluation/search_v1/ai_review_summary.md)。
+
 ## Agent 安全模块（2026-10-12）
 
 已接入独立安全分类、工具权限和公开字段投影，覆盖追问、恢复、RAG、图片识别及历史结果。正常投诉不会仅因语气被拒绝；默认模型不可用时暂停搜索，包括规则模式。主搜索结果最多50条，销量与内部排序指标不再返回；部分早期实验HTTP接口仅保留离线Python入口。详见 [设计、接口变化与验证说明](docs/agent_safety.md)。
