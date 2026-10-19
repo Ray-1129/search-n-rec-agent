@@ -1,0 +1,268 @@
+{
+  "id": "39",
+  "group": "poor_quality",
+  "image": "assets/pexels18286117.jpg",
+  "sha256": "3acd428f4b501c95d5005238e04498323db2b87deb1a2dbd9f0ac7c019f5804b",
+  "text": "找厨房里被人挡住的锅",
+  "expected_next_action": "retake",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/kitchen-neon-at-bar-18286117/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "人像运动模糊并遮挡厨房，指定锅不可见，不能搜索。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "accepted_actions": [
+    "retake",
+    "resolve_conflict"
+  ],
+  "started_at": "2026-10-18T09:42:27.536781+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "画面整体偏暗且人物走动造成模糊，货架瓶装商品标签文字无法辨认，仅霓虹灯牌文字清晰可读。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中上部红色霓虹灯牌",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "KITCHEN",
+              "appearance_description": "红色底板上发光的白色霓虹字母",
+              "observations": [
+                "为厨房区域标识灯牌",
+                "字母边缘有光晕"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中部偏右货架上的深色瓶装商品",
+            "extraction": {
+              "status": "unreadable",
+              "visible_text": "",
+              "appearance_description": "深色瓶身，带浅色标签，排列在货架上",
+              "observations": [
+                "标签文字因距离和光线无法辨认",
+                "多瓶并排摆放"
+              ],
+              "scene_object_count": 6,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面中部偏右货架最右侧的浅色瓶装商品",
+            "extraction": {
+              "status": "unreadable",
+              "visible_text": "",
+              "appearance_description": "浅色透明瓶身，带标签",
+              "observations": [
+                "标签文字模糊不可读"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面下部偏右餐桌上的透明杯",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "透明杯身，内有深色液体和吸管",
+              "observations": [
+                "杯身反光",
+                "位于餐桌前景"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur",
+            "dark",
+            "small_subject",
+            "occluded"
+          ],
+          "advice": "拍摄时请稳定设备并提高环境亮度，靠近货架上的瓶装商品以清晰呈现标签文字，避免人物遮挡。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户想找厨房里被遮挡的锅，但图中可识别的目标只有厨房灯牌、货架上的瓶装商品和餐桌上的透明杯，没有任何可辨认的锅具，无法确定所指目标。",
+        "intent": {
+          "relation": "uncertain",
+          "target_id": "",
+          "category": "锅",
+          "description": "找厨房里被人挡住的锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户想找厨房里被遮挡的锅，但图中可识别的目标只有厨房灯牌、货架上的瓶装商品和餐桌上的透明杯，没有任何可辨认的锅具，无法确定所指目标。",
+          "needs_clarification": true
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "a5d8f96bc9d84d59803c3ebe14c38344"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316551.3501325,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "72c21066-28a8-4288-aa60-bc14ae6a0ddd",
+        "object": "chat.completion",
+        "created": 1792316553,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"blur\",\"dark\",\"small_subject\",\"occluded\"],\"advice\":\"拍摄时请稳定设备并提高环境亮度，靠近货架上的瓶装商品以清晰呈现标签文字，避免人物遮挡。\"},\"targets\":[{\"position\":\"画面中上部红色霓虹灯牌\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"KITCHEN\",\"appearance_description\":\"红色底板上发光的白色霓虹字母\",\"observations\":[\"为厨房区域标识灯牌\",\"字母边缘有光晕\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"\"}},{\"position\":\"画面中部偏右货架上的深色瓶装商品\",\"extraction\":{\"status\":\"unreadable\",\"visible_text\":\"\",\"appearance_description\":\"深色瓶身，带浅色标签，排列在货架上\",\"observations\":[\"标签文字因距离和光线无法辨认\",\"多瓶并排摆放\"],\"scene_object_count\":6,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"\"}},{\"position\":\"画面中部偏右货架最右侧的浅色瓶装商品\",\"extraction\":{\"status\":\"unreadable\",\"visible_text\":\"\",\"appearance_description\":\"浅色透明瓶身，带标签\",\"observations\":[\"标签文字模糊不可读\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"\"}},{\"position\":\"画面下部偏右餐桌上的透明杯\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"透明杯身，内有深色液体和吸管\",\"observations\":[\"杯身反光\",\"位于餐桌前景\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"\"}}],\"message\":\"画面整体偏暗且人物走动造成模糊，货架瓶装商品标签文字无法辨认，仅霓虹灯牌文字清晰可读。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2379,
+          "completion_tokens": 461,
+          "total_tokens": 2840,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1227
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5205.149499999607
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316558.5822968,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "6284ec58-8c8c-4214-91e1-04fc9d38c0ed",
+        "object": "chat.completion",
+        "created": 1792316559,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"uncertain\", \"reason\": \"用户想找厨房里被遮挡的锅，但图中可识别的目标只有厨房灯牌、货架上的瓶装商品和餐桌上的透明杯，没有任何可辨认的锅具，无法确定所指目标。\", \"category\": \"锅\", \"description\": \"找厨房里被人挡住的锅\", \"requirements\": {\"brand\": \"\", \"model\": \"\", \"barcode\": \"\", \"specs\": {}}, \"excluded_materials\": [], \"needs_clarification\": true}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1369,
+          "completion_tokens": 113,
+          "total_tokens": 1482,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 729
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2026.897799998551
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "finished_at": "2026-10-18T09:42:48.390722+00:00"
+}

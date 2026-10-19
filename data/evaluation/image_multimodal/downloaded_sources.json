@@ -1,0 +1,142 @@
+[
+  {
+    "name": "dragon_2",
+    "path": "data/evaluation/image_multimodal/assets/dragon_2.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwc8dfbfcb/images/large/750052217.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_3",
+    "path": "data/evaluation/image_multimodal/assets/dragon_3.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw627e31d4/images/large/750053995.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_4",
+    "path": "data/evaluation/image_multimodal/assets/dragon_4.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwff97fc04/images/large/750052225.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_5",
+    "path": "data/evaluation/image_multimodal/assets/dragon_5.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwfbd61ee6/images/large/750052218.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_6",
+    "path": "data/evaluation/image_multimodal/assets/dragon_6.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw52331c14/images/large/750052224.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_7",
+    "path": "data/evaluation/image_multimodal/assets/dragon_7.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwdff73d11/images/large/750052219.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_8",
+    "path": "data/evaluation/image_multimodal/assets/dragon_8.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw28aab108/images/large/750052223.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_9",
+    "path": "data/evaluation/image_multimodal/assets/dragon_9.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw21e369d4/images/large/750052220.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_10",
+    "path": "data/evaluation/image_multimodal/assets/dragon_10.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwd61edf65/images/large/DSC03709.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_11",
+    "path": "data/evaluation/image_multimodal/assets/dragon_11.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwd9315d58/images/large/DSC03706.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_12",
+    "path": "data/evaluation/image_multimodal/assets/dragon_12.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw4ad4c13d/images/large/DSC03638.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_13",
+    "path": "data/evaluation/image_multimodal/assets/dragon_13.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw50e06f26/images/large/DSC03643.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "dragon_14",
+    "path": "data/evaluation/image_multimodal/assets/dragon_14.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwc0d014a4/images/large/750052222.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_2",
+    "path": "data/evaluation/image_multimodal/assets/pro_2.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw3cc69c51/images/large/65125-160-0_000000314.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_3",
+    "path": "data/evaluation/image_multimodal/assets/pro_3.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw56d4004b/images/large/65125-160-0_000000315.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_4",
+    "path": "data/evaluation/image_multimodal/assets/pro_4.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwf2015042/images/large/65125-160-0_000000317.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_5",
+    "path": "data/evaluation/image_multimodal/assets/pro_5.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwfef550a0/images/large/65125-160-0_000000318.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_6",
+    "path": "data/evaluation/image_multimodal/assets/pro_6.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw9de33dd5/images/large/65125-160-0_000000316.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_7",
+    "path": "data/evaluation/image_multimodal/assets/pro_7.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw5c89f9db/images/large/65125-160-0_000000319.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_8",
+    "path": "data/evaluation/image_multimodal/assets/pro_8.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw8bfe0c55/images/large/65125-160-0_000000320.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_9",
+    "path": "data/evaluation/image_multimodal/assets/pro_9.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwd914fb6c/images/large/424420578.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_10",
+    "path": "data/evaluation/image_multimodal/assets/pro_10.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw5c59feaa/images/large/424420574.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_11",
+    "path": "data/evaluation/image_multimodal/assets/pro_11.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwd407c680/images/large/424420573.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "pro_12",
+    "path": "data/evaluation/image_multimodal/assets/pro_12.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw5fa2a71a/images/large/424415423.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "vitality_2",
+    "path": "data/evaluation/image_multimodal/assets/vitality_2.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw7d62f794/images/large/66465-160-0_1.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "vitality_3",
+    "path": "data/evaluation/image_multimodal/assets/vitality_3.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwa840c79b/images/large/66465-161-0_5.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "vitality_4",
+    "path": "data/evaluation/image_multimodal/assets/vitality_4.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwd37be704/images/large/000007992.jpg?sw=651&sh=651&sm=fit"
+  },
+  {
+    "name": "vitality_5",
+    "path": "data/evaluation/image_multimodal/assets/vitality_5.jpg",
+    "url": "https://www.zwilling.com/dw/image/v2/BCGV_PRD/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwdeb9f262/images/large/000019144.jpg?sw=651&sh=651&sm=fit"
+  }
+]

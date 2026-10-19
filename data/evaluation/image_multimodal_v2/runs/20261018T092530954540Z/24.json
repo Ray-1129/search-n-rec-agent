@@ -1,0 +1,720 @@
+{
+  "id": "24",
+  "group": "conflict",
+  "image": "../image_multimodal/assets/pico.jpg",
+  "sha256": "527c6ebab0618f513291c8d91508fcc9f8cc834cd2545a71ae5f358702ca23db",
+  "text": "帮我找一个奶瓶",
+  "expected_next_action": "resolve_conflict",
+  "expected_product_id": null,
+  "choice": {
+    "action": "use_text"
+  },
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:38:15.505158+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属外观，圆柱形深锅身，单根细长直柄，锅身正面有方形黑色标志图案。",
+          "observations": [
+            "锅身为直立圆柱形，深度较大",
+            "单根细长手柄向右侧延伸",
+            "锅身正面有方形标志，但字母不可辨认",
+            "表面呈银色反光"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "锅身标志图案可见但字母无法辨认，未提取品牌或型号。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，带单长柄的圆柱形锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属外观，圆柱形深锅身，单根细长直柄，锅身正面有方形黑色标志图案。",
+              "observations": [
+                "锅身为直立圆柱形，深度较大",
+                "单根细长手柄向右侧延伸",
+                "锅身正面有方形标志，但字母不可辨认",
+                "表面呈银色反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "锅身标志图案可见但字母无法辨认，未提取品牌或型号。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户明确要奶瓶，画面中唯一可识别的目标是一口带长柄的金属锅具（奶锅类），与奶瓶属于完全不同的品类，语义上明确矛盾。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "帮我找一个奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户明确要奶瓶，画面中唯一可识别的目标是一口带长柄的金属锅具（奶锅类），与奶瓶属于完全不同的品类，语义上明确矛盾。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "0ba0ec0e4a7443c9acdb5f9f700acd49"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "帮我找一个奶瓶",
+          "suggested_category": "奶瓶",
+          "specs": {},
+          "brand": null,
+          "model": null,
+          "barcode": null
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，带单长柄的圆柱形锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属外观，圆柱形深锅身，单根细长直柄，锅身正面有方形黑色标志图案。",
+              "observations": [
+                "锅身为直立圆柱形，深度较大",
+                "单根细长手柄向右侧延伸",
+                "锅身正面有方形标志，但字母不可辨认",
+                "表面呈银色反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "锅身标志图案可见但字母无法辨认，未提取品牌或型号。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "将按文字需求检索真实商品；请确认。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "帮我找一个奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户明确要奶瓶，画面中唯一可识别的目标是一口带长柄的金属锅具（奶锅类），与奶瓶属于完全不同的品类，语义上明确矛盾。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "text",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "0ba0ec0e4a7443c9acdb5f9f700acd49"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "帮我找一个奶瓶",
+          "suggested_category": "奶瓶",
+          "specs": {},
+          "brand": null,
+          "model": null,
+          "barcode": null
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，带单长柄的圆柱形锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属外观，圆柱形深锅身，单根细长直柄，锅身正面有方形黑色标志图案。",
+              "observations": [
+                "锅身为直立圆柱形，深度较大",
+                "单根细长手柄向右侧延伸",
+                "锅身正面有方形标志，但字母不可辨认",
+                "表面呈银色反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "锅身标志图案可见但字母无法辨认，未提取品牌或型号。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "帮我找一个奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户明确要奶瓶，画面中唯一可识别的目标是一口带长柄的金属锅具（奶锅类），与奶瓶属于完全不同的品类，语义上明确矛盾。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "text",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "帮我找一个奶瓶",
+          "category": "奶瓶",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "0ba0ec0e4a7443c9acdb5f9f700acd49"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY933/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "240",
+                "pack_count": "1",
+                "material": "玻璃"
+              },
+              "product_id": "REAL_AVENT_SCY933_01",
+              "title": "飞利浦新安怡 SCY933/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "高透明瓶身，中部稍收腰，白色瓶环，露出奶嘴，无彩色图案",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -0.5818843841552734,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -1.7873748540878296,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY903/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "260",
+                "pack_count": "1"
+              },
+              "product_id": "REAL_AVENT_SCY903_01",
+              "title": "飞利浦新安怡 SCY903/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "高瓶身，白色瓶环，露出奶嘴，无彩色图案，照片内有浅乳黄色液体，不代表瓶身材质",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY903_01",
+                "synthetic": false,
+                "rerank_score": -1.3571103811264038,
+                "source_url": "https://www.philips.com.au/c-p/SCY903_01/natural-response-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY903_01",
+                "synthetic": false,
+                "rerank_score": -1.600547432899475,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY900/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "125",
+                "pack_count": "1"
+              },
+              "product_id": "REAL_AVENT_SCY900_01",
+              "title": "飞利浦新安怡 SCY900/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "矮胖瓶身，白色瓶环，露出奶嘴，无彩色图案，照片内有浅乳黄色液体，不代表瓶身材质",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY900_01",
+                "synthetic": false,
+                "rerank_score": -1.3652697801589966,
+                "source_url": "https://www.philips.com.au/c-p/SCY900_01/natural-response-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY900_01",
+                "synthetic": false,
+                "rerank_score": -1.4530123472213745,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY940/02",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "125",
+                "pack_count": "2",
+                "material": "PPSU"
+              },
+              "product_id": "REAL_AVENT_SCY940_02",
+              "title": "飞利浦新安怡 SCY940/02 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "两只重叠的矮胖瓶子，淡蓝色瓶环，蓝色青色粉色色块，一只露出奶嘴；画面数量不代表包装数量",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY940_02",
+                "synthetic": false,
+                "rerank_score": -1.5369513034820557,
+                "source_url": "https://www.philips.com.cn/c-p/SCY940_02/natural-response-ppsu-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY940_02",
+                "synthetic": false,
+                "rerank_score": -2.2791054248809814,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY943/02",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "260",
+                "pack_count": "2",
+                "material": "PPSU"
+              },
+              "product_id": "REAL_AVENT_SCY943_02",
+              "title": "飞利浦新安怡 SCY943/02 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "两只重叠的高瓶，淡蓝色瓶环，粉色蓝色图案，一只露出奶嘴；画面数量不代表包装数量",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY943_02",
+                "synthetic": false,
+                "rerank_score": -1.5702712535858154,
+                "source_url": "https://www.philips.com.cn/c-p/SCY943_02/natural-response-ppsu-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY943_02",
+                "synthetic": false,
+                "rerank_score": -2.3641180992126465,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "Philips Avent",
+          "model": "SCY933/01",
+          "barcode": "",
+          "specs": {
+            "capacity_ml": "240",
+            "pack_count": "1",
+            "material": "玻璃"
+          },
+          "product_id": "REAL_AVENT_SCY933_01",
+          "title": "飞利浦新安怡 SCY933/01 奶瓶",
+          "category": "奶瓶",
+          "required_specs": [
+            "capacity_ml",
+            "pack_count"
+          ],
+          "price": null,
+          "appearance_description": "高透明瓶身，中部稍收腰，白色瓶环，露出奶嘴，无彩色图案",
+          "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -7.645913600921631,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -8.889617919921875,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_AVENT_SCY933_01",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "帮我找一个奶瓶",
+        "category": "奶瓶",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316299.218137,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "66626bd0-bb47-4e63-bb47-38f66d5279c2",
+        "object": "chat.completion",
+        "created": 1792316301,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需改善。\"},\"targets\":[{\"position\":\"画面中央偏左，带单长柄的圆柱形锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光金属外观，圆柱形深锅身，单根细长直柄，锅身正面有方形黑色标志图案。\",\"observations\":[\"锅身为直立圆柱形，深度较大\",\"单根细长手柄向右侧延伸\",\"锅身正面有方形标志，但字母不可辨认\",\"表面呈银色反光\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"锅身标志图案可见但字母无法辨认，未提取品牌或型号。\"}}],\"message\":\"图中仅有一件带单长柄的圆柱形锅具，无可见可读文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2387,
+          "completion_tokens": 201,
+          "total_tokens": 2588,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 211
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4377.220100001068
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316305.3527775,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "b6e62362-ce32-45ed-b125-5cf738d01f8f",
+        "object": "chat.completion",
+        "created": 1792316305,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"conflict\", \"reason\": \"用户明确要奶瓶，画面中唯一可识别的目标是一口带长柄的金属锅具（奶锅类），与奶瓶属于完全不同的品类，语义上明确矛盾。\", \"category\": \"奶瓶\", \"description\": \"帮我找一个奶瓶\", \"requirements\": {}, \"excluded_materials\": [], \"needs_clarification\": false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1081,
+          "completion_tokens": 88,
+          "total_tokens": 1169,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 441
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2119.0872000006493
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_AVENT_SCY933_01",
+    "REAL_AVENT_SCY903_01",
+    "REAL_AVENT_SCY900_01",
+    "REAL_AVENT_SCY940_02",
+    "REAL_AVENT_SCY943_02"
+  ],
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "帮我找一个奶瓶",
+    "category": "奶瓶",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 2,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T09:38:58.114362+00:00"
+}

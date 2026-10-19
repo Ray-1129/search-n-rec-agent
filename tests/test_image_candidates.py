@@ -9,11 +9,14 @@ from agent.image_catalog import load_real_products,public_product
 class CandidateTests(unittest.TestCase):
  def setUp(self):self.products=load_real_products()
  def test_ten_products_unknown_fields_and_private_paths(self):
-  self.assertEqual(len(self.products),10)
+  self.assertEqual(len(self.products),30)
+  self.assertEqual(sum(p['category']=='奶瓶' for p in self.products),10)
+  self.assertEqual(sum(p['category']=='炒锅' for p in self.products),10)
+  self.assertEqual(sum(p['category']=='奶锅' for p in self.products),10)
   self.assertEqual(self.products[0]['specs']['capacity_ml'],'120')
   self.assertEqual(self.products[1]['specs']['capacity_ml'],'125')
   for p in self.products:
-   self.assertIsNone(p['price']);self.assertFalse(p['barcode']);self.assertNotIn('photo_reference',public_product(p))
+   self.assertIsNone(p['price']);self.assertNotIn('photo_reference',public_product(p))
  def test_clear_without_text_and_no_guessed_identity(self):
   e=ImageExtraction(status='describable',visible_text='',appearance_description='蓝色瓶环')
   self.assertIsNone(e.model);self.assertEqual(e.specs,{})

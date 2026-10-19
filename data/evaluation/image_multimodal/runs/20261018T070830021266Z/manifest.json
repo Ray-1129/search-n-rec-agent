@@ -1,0 +1,17 @@
+{
+  "files": {
+    "data\\evaluation\\image_multimodal\\cases.json": "e87cd43d716535bc055a86c9ac3f886bb541af71a86e1dd9bb1e7891830e9d5f",
+    "agent\\image_recognition.py": "624818a9d8a09173920194b0b14edabd7569260d99a87de250c4e16bfc3df5c2",
+    "agent\\image_flow.py": "c50211892f357449431b6fb826f95eebe1fce1cd49e860c807cf295f3f4425b3",
+    "backend\\image_search.py": "72c5134da75f9deba5b84d0db3c34c35ecba3a2194bced5356545d2ba03df286",
+    "data\\real_products\\catalog.json": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd"
+  },
+  "model": "deepseek-flash",
+  "case_ids": [
+    "02",
+    "07",
+    "08",
+    "09"
+  ],
+  "human_review_status": "pending"
+}

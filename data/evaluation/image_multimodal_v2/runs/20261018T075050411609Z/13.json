@@ -1,0 +1,831 @@
+{
+  "id": "13",
+  "group": "multiple_specified",
+  "image": "../image_multimodal/assets/vitality_4.jpg",
+  "sha256": "40da97fcdfbebe7360ef5c9d1ee8a5d3fe7b41254f851269ed0e7b68c64c86a9",
+  "text": "找左前方那个没有盖子的单柄奶锅",
+  "expected_next_action": "confirm",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T07:57:42.784365+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光锅身，圆柱形，单长柄，无盖。",
+          "observations": [
+            "锅身有方形小标识",
+            "位于黑色炉架上"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "标识过小无法辨认品牌。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "左后方炉灶上的带盖双耳锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光锅身，圆柱形，带双耳和拱形盖，盖顶有提手。",
+              "observations": [
+                "锅身有方形小标识",
+                "置于黑色炉架上"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "标识过小无法辨认品牌。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "左前方炉灶上的单柄小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光锅身，圆柱形，单长柄，无盖。",
+              "observations": [
+                "锅身有方形小标识",
+                "位于黑色炉架上"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "标识过小无法辨认品牌。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "中央偏后的带盖双耳高锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光高身圆柱锅，带双耳和拱形盖，盖顶有提手。",
+              "observations": [
+                "锅身有方形小标识",
+                "锅体较高"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "标识过小无法辨认品牌。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "右前方盛有黄色食物的双耳锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光宽口锅，带双耳，锅内可见黄色块状食物。",
+              "observations": [
+                "锅身有方形小标识",
+                "锅内有黄色食物"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "标识过小无法辨认品牌。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "右下角仅露出局部的带盖锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光锅盖局部，带拱形盖和提手。",
+              "observations": [
+                "仅见锅盖部分",
+                "位于画面右下角"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "仅局部可见，无法确认整体。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "small_subject"
+          ],
+          "advice": "可放大拍摄各锅具，使品牌标识与锅身文字更清晰。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_2",
+          "category": "奶锅",
+          "description": "找左前方那个没有盖子的单柄奶锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户指定左前方、无盖、单柄的奶锅，与左前方炉灶上的单柄无盖小锅（target_2）完全对应；其余目标均为带盖双耳锅或仅局部可见，不符合。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_2",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "0be9a32085d841bfb3a663bf332e4a80"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光锅身，圆柱形，单长柄，无盖。",
+          "observations": [
+            "锅身有方形小标识",
+            "位于黑色炉架上"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "标识过小无法辨认品牌。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "左后方炉灶上的带盖双耳锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光锅身，圆柱形，带双耳和拱形盖，盖顶有提手。",
+              "observations": [
+                "锅身有方形小标识",
+                "置于黑色炉架上"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "标识过小无法辨认品牌。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "左前方炉灶上的单柄小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光锅身，圆柱形，单长柄，无盖。",
+              "observations": [
+                "锅身有方形小标识",
+                "位于黑色炉架上"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "标识过小无法辨认品牌。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "中央偏后的带盖双耳高锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光高身圆柱锅，带双耳和拱形盖，盖顶有提手。",
+              "observations": [
+                "锅身有方形小标识",
+                "锅体较高"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "标识过小无法辨认品牌。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "右前方盛有黄色食物的双耳锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光宽口锅，带双耳，锅内可见黄色块状食物。",
+              "observations": [
+                "锅身有方形小标识",
+                "锅内有黄色食物"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "标识过小无法辨认品牌。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "右下角仅露出局部的带盖锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光锅盖局部，带拱形盖和提手。",
+              "observations": [
+                "仅见锅盖部分",
+                "位于画面右下角"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "仅局部可见，无法确认整体。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "small_subject"
+          ],
+          "advice": "可放大拍摄各锅具，使品牌标识与锅身文字更清晰。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_2",
+          "category": "奶锅",
+          "description": "找左前方那个没有盖子的单柄奶锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户指定左前方、无盖、单柄的奶锅，与左前方炉灶上的单柄无盖小锅（target_2）完全对应；其余目标均为带盖双耳锅或仅局部可见，不符合。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_2",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色反光锅身，圆柱形，单长柄，无盖。",
+          "category": "奶锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "0be9a32085d841bfb3a663bf332e4a80"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "1029682",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2200",
+                "net_weight_g": "1640",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_1029682",
+              "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，平面银色盖配桥形提手，分叉连接的扁长柄。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": 2.3960952758789062,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -0.062116652727127075,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-200-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "20",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3100",
+                "net_weight_g": "1780",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_65125_200_0",
+              "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色镂空长柄，透明圆盖带银色桥形提手，内壁有刻度。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_200_0",
+                "synthetic": false,
+                "rerank_score": 1.9167579412460327,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-20-cm-18%2F10-stainless-steel-saucepan-silver-65125-200-0/65125-200-0.html",
+                "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_200_0",
+                "synthetic": false,
+                "rerank_score": 0.3303387463092804,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1034503",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500",
+                "net_weight_g": "1250",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_1034503",
+              "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "亮银色圆筒锅身，内壁密集点状纹理，镂空长柄，银色平盖单独摆在左侧。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": 1.890682578086853,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": 0.21787910163402557,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40915-140-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000",
+                "net_weight_g": "620",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_40915_140_0",
+              "title": "ZWILLING TWIN Classic 14 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色扁长柄带挂孔，银色平盖配弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40915_140_0",
+                "synthetic": false,
+                "rerank_score": 1.4690605401992798,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_40915_140_0",
+                "synthetic": false,
+                "rerank_score": 0.035673826932907104,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-14-cm-18%2F10-stainless-steel-saucepan-silver-40915-140-0/40915-140-0.html",
+                "title": "ZWILLING TWIN Classic 14 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40915-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500",
+                "net_weight_g": "750",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_40915_160_0",
+              "title": "ZWILLING TWIN Classic 16 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色扁长柄带挂孔，银色平盖配弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40915_160_0",
+                "synthetic": false,
+                "rerank_score": 1.4690605401992798,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_40915_160_0",
+                "synthetic": false,
+                "rerank_score": 0.2694106101989746,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-16-cm-18%2F10-stainless-steel-saucepan-silver-40915-160-0/40915-160-0.html",
+                "title": "ZWILLING TWIN Classic 16 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "DEMEYERE",
+          "model": "1029682",
+          "barcode": "",
+          "specs": {
+            "size_cm": "18",
+            "material": "18/10不锈钢",
+            "capacity_ml": "2200",
+            "net_weight_g": "1640",
+            "color": "银色"
+          },
+          "product_id": "REAL_DEMEYERE_1029682",
+          "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver",
+          "category": "奶锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "银色圆筒锅身，平面银色盖配桥形提手，分叉连接的扁长柄。",
+          "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -3.07661771774292,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -5.070798397064209,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -9.805150985717773,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_DEMEYERE_1029682",
+                "available_chunks": 3
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 3
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 3
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色反光锅身，圆柱形，单长柄，无盖。",
+        "category": "奶锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 7
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310266.7817512,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "fb24003c-4804-4671-b72f-ba06789fdb92",
+        "object": "chat.completion",
+        "created": 1792310268,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"small_subject\"],\"advice\":\"可放大拍摄各锅具，使品牌标识与锅身文字更清晰。\"},\"targets\":[{\"position\":\"左后方炉灶上的带盖双耳锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光锅身，圆柱形，带双耳和拱形盖，盖顶有提手。\",\"observations\":[\"锅身有方形小标识\",\"置于黑色炉架上\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"标识过小无法辨认品牌。\"}},{\"position\":\"左前方炉灶上的单柄小锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光锅身，圆柱形，单长柄，无盖。\",\"observations\":[\"锅身有方形小标识\",\"位于黑色炉架上\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"标识过小无法辨认品牌。\"}},{\"position\":\"中央偏后的带盖双耳高锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光高身圆柱锅，带双耳和拱形盖，盖顶有提手。\",\"observations\":[\"锅身有方形小标识\",\"锅体较高\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"标识过小无法辨认品牌。\"}},{\"position\":\"右前方盛有黄色食物的双耳锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光宽口锅，带双耳，锅内可见黄色块状食物。\",\"observations\":[\"锅身有方形小标识\",\"锅内有黄色食物\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"标识过小无法辨认品牌。\"}},{\"position\":\"右下角仅露出局部的带盖锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光锅盖局部，带拱形盖和提手。\",\"observations\":[\"仅见锅盖部分\",\"位于画面右下角\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"仅局部可见，无法确认整体。\"}}],\"message\":\"画面为厨房场景中的多口银色锅具，品牌标识过小无法读取。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1551,
+          "completion_tokens": 602,
+          "total_tokens": 2153,
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "prompt_cache_hit_tokens": 1408,
+          "prompt_cache_miss_tokens": 143
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5035.962799999652
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310273.8215103,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "232daf16-cddd-4ab0-b646-d98644bdb7fd",
+        "object": "chat.completion",
+        "created": 1792310274,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"consistent\", \"target_id\": \"target_2\", \"category\": \"奶锅\", \"description\": \"找左前方那个没有盖子的单柄奶锅\", \"requirements\": {\"brand\": \"\", \"model\": \"\", \"barcode\": \"\", \"specs\": {}}, \"excluded_materials\": [], \"reason\": \"用户指定左前方、无盖、单柄的奶锅，与左前方炉灶上的单柄无盖小锅（target_2）完全对应；其余目标均为带盖双耳锅或仅局部可见，不符合。\", \"needs_clarification\": false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1475,
+          "completion_tokens": 130,
+          "total_tokens": 1605,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 835
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2278.301199999987
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_DEMEYERE_1029682",
+    "REAL_ZWILLING_65125_200_0",
+    "REAL_ZWILLING_1034503",
+    "REAL_ZWILLING_40915_140_0",
+    "REAL_ZWILLING_40915_160_0"
+  ],
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "银色反光锅身，圆柱形，单长柄，无盖。",
+    "category": "奶锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 1,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T07:58:23.590819+00:00"
+}

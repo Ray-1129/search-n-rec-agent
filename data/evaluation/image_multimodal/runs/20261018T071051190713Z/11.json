@@ -1,0 +1,824 @@
+{
+  "id": "11",
+  "group": "multiple_unspecified",
+  "image": "assets/pro_12.jpg",
+  "sha256": "eb2c042dac18927dc1c7d618e52151e273bbad5b7e64afdfbba142927288cdd5",
+  "text": "",
+  "expected_next_action": "select_target",
+  "expected_product_id": null,
+  "choice": {
+    "position_contains": "中",
+    "category": "奶锅"
+  },
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "started_at": "2026-10-18T07:16:24.286155+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "图中可见多个锅具和餐具，均无清晰可读的文字标识。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面左侧偏上，带双耳和玻璃盖的大锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，双耳把手，配透明玻璃盖，盖上有金属提手，锅内可见浅色食材。",
+              "observations": [
+                "锅身呈银色反光",
+                "双耳设计",
+                "玻璃盖带金属提手"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中央偏下，带长柄和玻璃盖的小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，单长柄，配透明玻璃盖，锅内盛有红色汤汁和食材。",
+              "observations": [
+                "锅身呈银色反光",
+                "单长柄设计",
+                "玻璃盖带金属提手"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧，带单柄的小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，单侧短柄，锅内盛有白色液体。",
+              "observations": [
+                "锅身呈银色反光",
+                "单侧短柄"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面左下角，白色小碗",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "白色圆形小碗，内盛红色食材。",
+              "observations": [
+                "白色碗身",
+                "圆形"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "碗",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面左下角，白色小碗旁的金属勺",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属长柄勺，勺头呈椭圆形。",
+              "observations": [
+                "银色反光",
+                "长柄"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "勺子",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需重拍。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "画面中有多个商品，请选择你想搜索的目标。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "select_target",
+        "analysis_id": "ca89ee4c0886457ea391a6630f00b189"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色金属锅身，单长柄，配透明玻璃盖，锅内盛有红色汤汁和食材。",
+          "observations": [
+            "锅身呈银色反光",
+            "单长柄设计",
+            "玻璃盖带金属提手"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "外观可辨，但无可见文字信息。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面左侧偏上，带双耳和玻璃盖的大锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，双耳把手，配透明玻璃盖，盖上有金属提手，锅内可见浅色食材。",
+              "observations": [
+                "锅身呈银色反光",
+                "双耳设计",
+                "玻璃盖带金属提手"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中央偏下，带长柄和玻璃盖的小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，单长柄，配透明玻璃盖，锅内盛有红色汤汁和食材。",
+              "observations": [
+                "锅身呈银色反光",
+                "单长柄设计",
+                "玻璃盖带金属提手"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧，带单柄的小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，单侧短柄，锅内盛有白色液体。",
+              "observations": [
+                "锅身呈银色反光",
+                "单侧短柄"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面左下角，白色小碗",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "白色圆形小碗，内盛红色食材。",
+              "observations": [
+                "白色碗身",
+                "圆形"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "碗",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面左下角，白色小碗旁的金属勺",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属长柄勺，勺头呈椭圆形。",
+              "observations": [
+                "银色反光",
+                "长柄"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "勺子",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需重拍。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_2",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "ca89ee4c0886457ea391a6630f00b189"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色金属锅身，单长柄，配透明玻璃盖，锅内盛有红色汤汁和食材。",
+          "observations": [
+            "锅身呈银色反光",
+            "单长柄设计",
+            "玻璃盖带金属提手"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "外观可辨，但无可见文字信息。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面左侧偏上，带双耳和玻璃盖的大锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，双耳把手，配透明玻璃盖，盖上有金属提手，锅内可见浅色食材。",
+              "observations": [
+                "锅身呈银色反光",
+                "双耳设计",
+                "玻璃盖带金属提手"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中央偏下，带长柄和玻璃盖的小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，单长柄，配透明玻璃盖，锅内盛有红色汤汁和食材。",
+              "observations": [
+                "锅身呈银色反光",
+                "单长柄设计",
+                "玻璃盖带金属提手"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧，带单柄的小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，单侧短柄，锅内盛有白色液体。",
+              "observations": [
+                "锅身呈银色反光",
+                "单侧短柄"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面左下角，白色小碗",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "白色圆形小碗，内盛红色食材。",
+              "observations": [
+                "白色碗身",
+                "圆形"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "碗",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面左下角，白色小碗旁的金属勺",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属长柄勺，勺头呈椭圆形。",
+              "observations": [
+                "银色反光",
+                "长柄"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "勺子",
+              "message": "外观可辨，但无可见文字信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需重拍。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_2",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色金属锅身，单长柄，配透明玻璃盖，锅内盛有红色汤汁和食材。",
+          "category": "奶锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "ca89ee4c0886457ea391a6630f00b189"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_65125_160_0",
+              "title": "ZWILLING Pro 65125-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与拱形细杆盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -0.3740971088409424,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -3.751669406890869,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+                "title": "ZWILLING Pro 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66465-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_66465_160_0",
+              "title": "ZWILLING Vitality 66465-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与宽扁矩形盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": -0.5099254846572876,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": -1.6840437650680542,
+                "source_url": "https://www.zwilling.com/uk/zwilling-vitality-16-cm-18%2F10-stainless-steel-saucepan-silver-66465-160-0/66465-160-0.html",
+                "title": "ZWILLING Vitality 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66655-140-0",
+              "barcode": "4009839420726",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000"
+              },
+              "product_id": "REAL_ZWILLING_66655_140_0",
+              "title": "ZWILLING Pico 66655-140-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，无盖，细长带孔银色手柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -1.8626025915145874,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -3.653848648071289,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "ZWILLING",
+          "model": "65125-160-0",
+          "barcode": "",
+          "specs": {
+            "size_cm": "16",
+            "material": "18/10不锈钢",
+            "capacity_ml": "1500"
+          },
+          "product_id": "REAL_ZWILLING_65125_160_0",
+          "title": "ZWILLING Pro 65125-160-0 奶锅",
+          "category": "奶锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与拱形细杆盖柄，锅身有双人图形标识",
+          "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -6.5117645263671875,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -6.940099239349365,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+                "title": "ZWILLING Pro 官方型号规格"
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+                "title": "ZWILLING Pro 官方型号规格"
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v3",
+              "products": 16,
+              "chunks": 32,
+              "unique_texts": 32,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd",
+              "catalog_file_sha256": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色金属锅身，单长柄，配透明玻璃盖，锅内盛有红色汤汁和食材。",
+        "category": "奶锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307786.4036324,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "bda2ca3a-84ec-474f-86d1-5fcdb43a6010",
+        "object": "chat.completion",
+        "created": 1792307787,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需重拍。\"},\"targets\":[{\"position\":\"画面左侧偏上，带双耳和玻璃盖的大锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属锅身，双耳把手，配透明玻璃盖，盖上有金属提手，锅内可见浅色食材。\",\"observations\":[\"锅身呈银色反光\",\"双耳设计\",\"玻璃盖带金属提手\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"外观可辨，但无可见文字信息。\"}},{\"position\":\"画面中央偏下，带长柄和玻璃盖的小锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属锅身，单长柄，配透明玻璃盖，锅内盛有红色汤汁和食材。\",\"observations\":[\"锅身呈银色反光\",\"单长柄设计\",\"玻璃盖带金属提手\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"外观可辨，但无可见文字信息。\"}},{\"position\":\"画面右侧，带单柄的小锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属锅身，单侧短柄，锅内盛有白色液体。\",\"observations\":[\"锅身呈银色反光\",\"单侧短柄\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"外观可辨，但无可见文字信息。\"}},{\"position\":\"画面左下角，白色小碗\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"白色圆形小碗，内盛红色食材。\",\"observations\":[\"白色碗身\",\"圆形\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"碗\",\"message\":\"外观可辨，但无可见文字信息。\"}},{\"position\":\"画面左下角，白色小碗旁的金属勺\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属长柄勺，勺头呈椭圆形。\",\"observations\":[\"银色反光\",\"长柄\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"勺子\",\"message\":\"外观可辨，但无可见文字信息。\"}}],\"message\":\"图中可见多个锅具和餐具，均无清晰可读的文字标识。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1551,
+          "completion_tokens": 598,
+          "total_tokens": 2149,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 527
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4482.203800000207
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "select_target",
+  "preconfirmation_retrieval_count": 0,
+  "simulated_user_choice": "target_2",
+  "candidate_ids": [
+    "REAL_ZWILLING_65125_160_0",
+    "REAL_ZWILLING_66465_160_0",
+    "REAL_ZWILLING_66655_140_0"
+  ],
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T07:17:00.291414+00:00"
+}

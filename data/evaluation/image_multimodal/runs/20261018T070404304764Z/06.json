@@ -1,0 +1,275 @@
+{
+  "id": "06",
+  "group": "no_model_text",
+  "image": "assets/pro_8.jpg",
+  "sha256": "d043cad31b1e0f78d38bb59462f87bfda3f9ccc91689e867c8fdbea540df8dff",
+  "text": "",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_ZWILLING_65125_160_0",
+  "choice": null,
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "started_at": "2026-10-18T07:06:24.097870+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色金属小锅，圆形锅体，内壁可见放射状拉丝纹理，右侧连接细长直柄，柄端有椭圆形挂孔。",
+          "observations": [
+            "锅体与手柄为一体式金属外观",
+            "锅内底部有放射状纹理",
+            "手柄末端带挂孔"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "厨房锅具",
+          "message": "无可见文字，无法确认品牌、型号或容量。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，带长柄的金属小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属小锅，圆形锅体，内壁可见放射状拉丝纹理，右侧连接细长直柄，柄端有椭圆形挂孔。",
+              "observations": [
+                "锅体与手柄为一体式金属外观",
+                "锅内底部有放射状纹理",
+                "手柄末端带挂孔"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "厨房锅具",
+              "message": "无可见文字，无法确认品牌、型号或容量。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "如需确认品牌或容量，请补充拍摄锅底或包装标签。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "7db637c12a404105a2bc846a90962905"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色金属小锅，圆形锅体，内壁可见放射状拉丝纹理，右侧连接细长直柄，柄端有椭圆形挂孔。",
+          "observations": [
+            "锅体与手柄为一体式金属外观",
+            "锅内底部有放射状纹理",
+            "手柄末端带挂孔"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "厨房锅具",
+          "message": "无可见文字，无法确认品牌、型号或容量。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，带长柄的金属小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属小锅，圆形锅体，内壁可见放射状拉丝纹理，右侧连接细长直柄，柄端有椭圆形挂孔。",
+              "observations": [
+                "锅体与手柄为一体式金属外观",
+                "锅内底部有放射状纹理",
+                "手柄末端带挂孔"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "厨房锅具",
+              "message": "无可见文字，无法确认品牌、型号或容量。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "如需确认品牌或容量，请补充拍摄锅底或包装标签。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色金属小锅，圆形锅体，内壁可见放射状拉丝纹理，右侧连接细长直柄，柄端有椭圆形挂孔。",
+          "category": "厨房锅具",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "7db637c12a404105a2bc846a90962905"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "unsupported_category",
+        "message": "真实目录目前覆盖奶瓶、炒锅和奶锅；该品类暂未收录。",
+        "candidates": []
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色金属小锅，圆形锅体，内壁可见放射状拉丝纹理，右侧连接细长直柄，柄端有椭圆形挂孔。",
+        "category": "厨房锅具",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307186.1403973,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "091dc91b-ae6b-48c2-9cf7-ddb63d4a5faf",
+        "object": "chat.completion",
+        "created": 1792307186,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"targets\":[{\"position\":\"画面中央偏左，带长柄的金属小锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属小锅，圆形锅体，内壁可见放射状拉丝纹理，右侧连接细长直柄，柄端有椭圆形挂孔。\",\"observations\":[\"锅体与手柄为一体式金属外观\",\"锅内底部有放射状纹理\",\"手柄末端带挂孔\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"厨房锅具\",\"message\":\"无可见文字，无法确认品牌、型号或容量。\"}}],\"quality\":{\"issues\":[],\"advice\":\"如需确认品牌或容量，请补充拍摄锅底或包装标签。\"},\"message\":\"图中仅见一件金属带柄小锅，无可见文字信息。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1435,
+          "completion_tokens": 190,
+          "total_tokens": 1625,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 411
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 3057.9094999998233
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [],
+  "top5_hit": false,
+  "completed": true,
+  "finished_at": "2026-10-18T07:06:44.548475+00:00"
+}

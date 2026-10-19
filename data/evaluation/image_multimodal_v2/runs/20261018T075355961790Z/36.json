@@ -1,0 +1,697 @@
+{
+  "id": "36",
+  "group": "occluded_recognizable",
+  "image": "assets/pexels6287472.jpg",
+  "sha256": "b9f10a6086ac02a89cc510413d4a53951189789bfaa39384332268cde14249b8",
+  "text": "找照片中装着肉酱的双耳汤锅",
+  "expected_next_action": "confirm",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/saucepan-with-delicious-bolognese-sauce-on-stove-6287472/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "食物遮挡内壁但双耳锅轮廓可辨；目录不覆盖汤锅时应说明。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T08:01:53.047542+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色金属锅身，带双耳把手，锅内盛有红色番茄肉酱，锅沿有酱汁痕迹",
+          "observations": [
+            "锅体为银色反光表面",
+            "两侧有弧形把手",
+            "锅内为红色酱状食物"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "锅具无可见文字，无法确认品牌型号"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏下，盛有番茄肉酱的锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，带双耳把手，锅内盛有红色番茄肉酱，锅沿有酱汁痕迹",
+              "observations": [
+                "锅体为银色反光表面",
+                "两侧有弧形把手",
+                "锅内为红色酱状食物"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "锅具无可见文字，无法确认品牌型号"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中央，伸入锅中的勺子",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色长柄勺子，勺头盛有番茄肉酱",
+              "observations": [
+                "勺柄细长",
+                "表面沾有红色酱汁"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "勺子",
+              "message": "勺子无可见文字"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur",
+            "occluded"
+          ],
+          "advice": "背景虚化且锅体被食物遮挡，建议拍摄锅具整体及标签区域以确认品牌和规格。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "奶锅",
+          "description": "找照片中装着肉酱的双耳汤锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户描述的双耳汤锅与画面中央偏下盛有番茄肉酱的银色双耳锅具一致，勺子为辅助物品，不影响匹配。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "f93e53eca1644d6681fe649a37751f1d"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色金属锅身，带双耳把手，锅内盛有红色番茄肉酱，锅沿有酱汁痕迹",
+          "observations": [
+            "锅体为银色反光表面",
+            "两侧有弧形把手",
+            "锅内为红色酱状食物"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "锅具无可见文字，无法确认品牌型号"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏下，盛有番茄肉酱的锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属锅身，带双耳把手，锅内盛有红色番茄肉酱，锅沿有酱汁痕迹",
+              "observations": [
+                "锅体为银色反光表面",
+                "两侧有弧形把手",
+                "锅内为红色酱状食物"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "锅具无可见文字，无法确认品牌型号"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中央，伸入锅中的勺子",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色长柄勺子，勺头盛有番茄肉酱",
+              "observations": [
+                "勺柄细长",
+                "表面沾有红色酱汁"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "勺子",
+              "message": "勺子无可见文字"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur",
+            "occluded"
+          ],
+          "advice": "背景虚化且锅体被食物遮挡，建议拍摄锅具整体及标签区域以确认品牌和规格。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "奶锅",
+          "description": "找照片中装着肉酱的双耳汤锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户描述的双耳汤锅与画面中央偏下盛有番茄肉酱的银色双耳锅具一致，勺子为辅助物品，不影响匹配。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色金属锅身，带双耳把手，锅内盛有红色番茄肉酱，锅沿有酱汁痕迹",
+          "category": "奶锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "f93e53eca1644d6681fe649a37751f1d"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66655-140-0",
+              "barcode": "4009839420726",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000"
+              },
+              "product_id": "REAL_ZWILLING_66655_140_0",
+              "title": "ZWILLING Pico 66655-140-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，无盖，细长带孔银色手柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -0.10109330713748932,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -3.7662453651428223,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_65125_160_0",
+              "title": "ZWILLING Pro 65125-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与拱形细杆盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -0.3816054165363312,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -3.674654006958008,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+                "title": "ZWILLING Pro 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66465-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_66465_160_0",
+              "title": "ZWILLING Vitality 66465-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与宽扁矩形盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": -0.5258669853210449,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": -3.624830961227417,
+                "source_url": "https://www.zwilling.com/uk/zwilling-vitality-16-cm-18%2F10-stainless-steel-saucepan-silver-66465-160-0/66465-160-0.html",
+                "title": "ZWILLING Vitality 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "1029682",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2200",
+                "net_weight_g": "1640",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_1029682",
+              "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，平面银色盖配桥形提手，分叉连接的扁长柄。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -1.0481040477752686,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -3.3475615978240967,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-200-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "20",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3100",
+                "net_weight_g": "1780",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_65125_200_0",
+              "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色镂空长柄，透明圆盖带银色桥形提手，内壁有刻度。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_200_0",
+                "synthetic": false,
+                "rerank_score": -1.5378068685531616,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_200_0",
+                "synthetic": false,
+                "rerank_score": -4.13663911819458,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-20-cm-18%2F10-stainless-steel-saucepan-silver-65125-200-0/65125-200-0.html",
+                "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "ZWILLING",
+          "model": "66655-140-0",
+          "barcode": "4009839420726",
+          "specs": {
+            "size_cm": "14",
+            "material": "18/10不锈钢",
+            "capacity_ml": "1000"
+          },
+          "product_id": "REAL_ZWILLING_66655_140_0",
+          "title": "ZWILLING Pico 66655-140-0 奶锅",
+          "category": "奶锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "银色直筒小锅，无盖，细长带孔银色手柄，锅身有双人图形标识",
+          "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -5.952547550201416,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -7.485724925994873,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色金属锅身，带双耳把手，锅内盛有红色番茄肉酱，锅沿有酱汁痕迹",
+        "category": "奶锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 7
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310517.276427,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "5ef521be-3138-4c12-8fc3-e399c85cc093",
+        "object": "chat.completion",
+        "created": 1792310519,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"blur\",\"occluded\"],\"advice\":\"背景虚化且锅体被食物遮挡，建议拍摄锅具整体及标签区域以确认品牌和规格。\"},\"targets\":[{\"position\":\"画面中央偏下，盛有番茄肉酱的锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属锅身，带双耳把手，锅内盛有红色番茄肉酱，锅沿有酱汁痕迹\",\"observations\":[\"锅体为银色反光表面\",\"两侧有弧形把手\",\"锅内为红色酱状食物\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"锅具无可见文字，无法确认品牌型号\"}},{\"position\":\"画面中央，伸入锅中的勺子\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色长柄勺子，勺头盛有番茄肉酱\",\"observations\":[\"勺柄细长\",\"表面沾有红色酱汁\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"勺子\",\"message\":\"勺子无可见文字\"}}],\"message\":\"图中锅具和勺子均无可见文字，仅能描述外观。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2267,
+          "completion_tokens": 292,
+          "total_tokens": 2559,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 1243
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5077.191200000016
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310524.501824,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "29a4640b-844a-4e1f-8235-67bbde9bae8a",
+        "object": "chat.completion",
+        "created": 1792310525,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"consistent\", \"target_id\": \"target_1\", \"category\": \"奶锅\", \"description\": \"找照片中装着肉酱的双耳汤锅\", \"requirements\": {\"brand\": \"\", \"model\": \"\", \"barcode\": \"\", \"specs\": {}}, \"excluded_materials\": [], \"reason\": \"用户描述的双耳汤锅与画面中央偏下盛有番茄肉酱的银色双耳锅具一致，勺子为辅助物品，不影响匹配。\", \"needs_clarification\": false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1081,
+          "completion_tokens": 112,
+          "total_tokens": 1193,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 441
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2313.959799999793
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_ZWILLING_66655_140_0",
+    "REAL_ZWILLING_65125_160_0",
+    "REAL_ZWILLING_66465_160_0",
+    "REAL_DEMEYERE_1029682",
+    "REAL_ZWILLING_65125_200_0"
+  ],
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "银色金属锅身，带双耳把手，锅内盛有红色番茄肉酱，锅沿有酱汁痕迹",
+    "category": "奶锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 1,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T08:02:51.522709+00:00"
+}

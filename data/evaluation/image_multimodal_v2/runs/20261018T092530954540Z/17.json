@@ -1,0 +1,143 @@
+{
+  "id": "17",
+  "group": "poor_quality",
+  "image": "../image_multimodal/assets/dark.png",
+  "sha256": "5e203ea1067672a86b25f65926bfe850f652fc2f5e817ad57cbf4e9fcf5ee371",
+  "text": "",
+  "expected_next_action": "retake",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "Built-in imagegen; prompts in generation_prompts.json",
+  "transformation": "imagegen generated robustness fixture; not a real photo",
+  "synthetic": true,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:34:41.202671+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "unrelated",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "未发现可识别的商品或可见文字。"
+        },
+        "targets": [],
+        "quality": {
+          "issues": [
+            "dark",
+            "blur"
+          ],
+          "advice": "画面过暗且模糊，无法辨认商品；请在明亮均匀光线下靠近拍摄，并保持对焦清晰。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "图片中的商品无法准确辨认，请近拍、补光或重新上传清晰照片。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "retake",
+        "analysis_id": "0f20b352a1bb48afa1dd040bbca0a154"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316082.9804406,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "73c46004-d629-4c64-9cdd-1d9f92fa2252",
+        "object": "chat.completion",
+        "created": 1792316084,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"dark\",\"blur\"],\"advice\":\"画面过暗且模糊，无法辨认商品；请在明亮均匀光线下靠近拍摄，并保持对焦清晰。\"},\"targets\":[],\"message\":\"未发现可识别的商品或可见文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2331,
+          "completion_tokens": 59,
+          "total_tokens": 2390,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1179
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 3013.9589000009437
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "retake",
+  "preconfirmation_retrieval_count": 0,
+  "finished_at": "2026-10-18T09:34:53.199817+00:00"
+}

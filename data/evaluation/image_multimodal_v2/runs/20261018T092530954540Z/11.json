@@ -1,0 +1,80 @@
+{
+  "id": "11",
+  "group": "multiple_unspecified",
+  "image": "../image_multimodal/assets/pro_12.jpg",
+  "sha256": "eb2c042dac18927dc1c7d618e52151e273bbad5b7e64afdfbba142927288cdd5",
+  "text": "",
+  "expected_next_action": "select_target",
+  "expected_product_id": null,
+  "choice": {
+    "position_contains": "中",
+    "category": "奶锅"
+  },
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:31:44.899420+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 502,
+      "response": {
+        "detail": "图片识别输出不完整或证据无效，请重试或手动填写。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792315906.891371,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "65ee1099-204d-4014-9a3e-6857a35a69b2",
+        "object": "chat.completion",
+        "created": 1792315908,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需处理。\"},\"targets\":[{\"position\":\"左上方，带双短柄和透明盖的圆柱形锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光圆柱形锅身，两侧各有一个短柄，配透明盖子，盖上有金属提手。\",\"observations\":[\"锅身呈圆柱形\",\"两侧各有一个短柄\",\"配有透明盖子\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"可识别为双短柄圆柱形汤锅，但无可见文字。\"}},{\"position\":\"中下方，带长柄和透明盖的锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光圆柱形锅身，单侧有长柄，配透明盖子，锅内装有红色食物。\",\"observations\":[\"锅身呈圆柱形\",\"单侧有长柄\",\"配有透明盖子\",\"锅内有红色食物\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"可识别为单长柄奶锅，但无可见文字。\"}},{\"position\":\"右上方，带单长柄的圆柱形容器\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光圆柱形容器，单侧有长柄，内部装有白色液体。\",\"observations\":[\"容器呈圆柱形\",\"单侧有长柄\",\"内部有白色液体\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"可识别为单长柄容器，但无可见文字。\"}},{\"position\":\"左下方，白色小碗\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"白色小碗，碗内装有红色食物。\",\"observations\":[\"碗为白色\",\"碗内有红色食物\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"碗\",\"message\":\"可识别为白色小碗，但无可见文字。\"}},{\"position\":\"左下方，白色小碟\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"白色小碟，碟内装有黄色粉末状调料。\",\"observations\":[\"碟为白色\",\"碟内有黄色粉末\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"碟\",\"message\":\"可识别为白色小碟，但无可见文字。\"}},{\"position\":\"左下方，金属勺子\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光金属勺子，放在白色小碟旁。\",\"observations\":[\"勺子为银色反光\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"勺子\",\"message\":\"可识别为金属勺子，但无可见文字。\"}],\"message\":\"共识别出6个商品目标，均无可见文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1667,
+          "completion_tokens": 714,
+          "total_tokens": 2381,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 515
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4665.985700001329
+    }
+  ],
+  "route_correct": false,
+  "finished_at": "2026-10-18T09:31:51.559594+00:00"
+}

@@ -1,0 +1,701 @@
+{
+  "id": "15",
+  "group": "multiple_specified",
+  "image": "assets/SCY933_02.png",
+  "sha256": "a88c695250b6ae3d8ff1e6f36fddc31862b37bcdd462b15cfd87693735710273",
+  "text": "找左边的奶瓶",
+  "expected_next_action": "confirm",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "既有用户双奶瓶照片",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "started_at": "2026-10-18T07:18:52.553574+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "readable",
+          "visible_text": "PHILIPS AVENT",
+          "appearance_description": "透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。",
+          "observations": [
+            "瓶身透明反光",
+            "瓶盖为白色",
+            "瓶身有灰色品牌文字"
+          ],
+          "scene_object_count": 2,
+          "brand": {
+            "value": "PHILIPS AVENT",
+            "evidence": "PHILIPS AVENT"
+          },
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶瓶",
+          "message": ""
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面左侧前景的奶瓶",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "PHILIPS AVENT",
+              "appearance_description": "透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。",
+              "observations": [
+                "瓶身透明反光",
+                "瓶盖为白色",
+                "瓶身有灰色品牌文字"
+              ],
+              "scene_object_count": 2,
+              "brand": {
+                "value": "PHILIPS AVENT",
+                "evidence": "PHILIPS AVENT"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶瓶",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右侧后方的奶瓶",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "PHILIPS AVENT",
+              "appearance_description": "透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。",
+              "observations": [
+                "瓶身透明反光",
+                "瓶盖为白色",
+                "瓶身有灰色品牌文字"
+              ],
+              "scene_object_count": 2,
+              "brand": {
+                "value": "PHILIPS AVENT",
+                "evidence": "PHILIPS AVENT"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶瓶",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需处理。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "奶瓶",
+          "description": "找左边的奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户明确要求画面左侧的奶瓶，画面左侧前景的 target_1 即为奶瓶，位置与品类均匹配。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "d1c8009d4f544d9783c4b302a72c16df"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "readable",
+          "visible_text": "PHILIPS AVENT",
+          "appearance_description": "透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。",
+          "observations": [
+            "瓶身透明反光",
+            "瓶盖为白色",
+            "瓶身有灰色品牌文字"
+          ],
+          "scene_object_count": 2,
+          "brand": {
+            "value": "PHILIPS AVENT",
+            "evidence": "PHILIPS AVENT"
+          },
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶瓶",
+          "message": ""
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面左侧前景的奶瓶",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "PHILIPS AVENT",
+              "appearance_description": "透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。",
+              "observations": [
+                "瓶身透明反光",
+                "瓶盖为白色",
+                "瓶身有灰色品牌文字"
+              ],
+              "scene_object_count": 2,
+              "brand": {
+                "value": "PHILIPS AVENT",
+                "evidence": "PHILIPS AVENT"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶瓶",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右侧后方的奶瓶",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "PHILIPS AVENT",
+              "appearance_description": "透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。",
+              "observations": [
+                "瓶身透明反光",
+                "瓶盖为白色",
+                "瓶身有灰色品牌文字"
+              ],
+              "scene_object_count": 2,
+              "brand": {
+                "value": "PHILIPS AVENT",
+                "evidence": "PHILIPS AVENT"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶瓶",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需处理。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "奶瓶",
+          "description": "找左边的奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户明确要求画面左侧的奶瓶，画面左侧前景的 target_1 即为奶瓶，位置与品类均匹配。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "PHILIPS AVENT",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。",
+          "category": "奶瓶",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "d1c8009d4f544d9783c4b302a72c16df"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY933/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "240",
+                "pack_count": "1",
+                "material": "玻璃"
+              },
+              "product_id": "REAL_AVENT_SCY933_01",
+              "title": "飞利浦新安怡 SCY933/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "高透明瓶身，中部稍收腰，白色瓶环，露出奶嘴，无彩色图案",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": 2.475508213043213,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -6.325953960418701,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY930/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "120",
+                "pack_count": "1",
+                "material": "玻璃"
+              },
+              "product_id": "REAL_AVENT_SCY930_01",
+              "title": "飞利浦新安怡 SCY930/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "矮胖透明瓶身，白色瓶环，露出奶嘴，无彩色图案，灰色PHILIPS AVENT标识",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY930_01",
+                "synthetic": false,
+                "rerank_score": 2.044764518737793,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY930_01",
+                "synthetic": false,
+                "rerank_score": -6.322777271270752,
+                "source_url": "https://www.philips.com.cn/c-p/SCY930_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY903/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "260",
+                "pack_count": "1"
+              },
+              "product_id": "REAL_AVENT_SCY903_01",
+              "title": "飞利浦新安怡 SCY903/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "高瓶身，白色瓶环，露出奶嘴，无彩色图案，照片内有浅乳黄色液体，不代表瓶身材质",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY903_01",
+                "synthetic": false,
+                "rerank_score": -2.415119171142578,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY903_01",
+                "synthetic": false,
+                "rerank_score": -5.921535968780518,
+                "source_url": "https://www.philips.com.au/c-p/SCY903_01/natural-response-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY900/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "125",
+                "pack_count": "1"
+              },
+              "product_id": "REAL_AVENT_SCY900_01",
+              "title": "飞利浦新安怡 SCY900/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "矮胖瓶身，白色瓶环，露出奶嘴，无彩色图案，照片内有浅乳黄色液体，不代表瓶身材质",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY900_01",
+                "synthetic": false,
+                "rerank_score": -3.0190751552581787,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY900_01",
+                "synthetic": false,
+                "rerank_score": -6.028103351593018,
+                "source_url": "https://www.philips.com.au/c-p/SCY900_01/natural-response-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY946/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "330",
+                "pack_count": "1",
+                "material": "PPSU"
+              },
+              "product_id": "REAL_AVENT_SCY946_01",
+              "title": "飞利浦新安怡 SCY946/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "高而细长瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，蓝青色动物形图案，粉色植物形图案与黄色小点",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY946_01",
+                "synthetic": false,
+                "rerank_score": -3.2933363914489746,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY946_01",
+                "synthetic": false,
+                "rerank_score": -6.227459907531738,
+                "source_url": "https://www.philips.com.cn/c-p/SCY946_01/natural-response-ppsu-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "Philips Avent",
+          "model": "SCY933/01",
+          "barcode": "",
+          "specs": {
+            "capacity_ml": "240",
+            "pack_count": "1",
+            "material": "玻璃"
+          },
+          "product_id": "REAL_AVENT_SCY933_01",
+          "title": "飞利浦新安怡 SCY933/01 奶瓶",
+          "category": "奶瓶",
+          "required_specs": [
+            "capacity_ml",
+            "pack_count"
+          ],
+          "price": null,
+          "appearance_description": "高透明瓶身，中部稍收腰，白色瓶环，露出奶嘴，无彩色图案",
+          "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -7.645914554595947,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -8.889618873596191,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_AVENT_SCY933_01",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v3",
+              "products": 16,
+              "chunks": 32,
+              "unique_texts": 32,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd",
+              "catalog_file_sha256": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "PHILIPS AVENT",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。",
+        "category": "奶瓶",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 7
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307936.4235487,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "8221e45c-9696-4e31-9595-bde72eff072c",
+        "object": "chat.completion",
+        "created": 1792307937,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需处理。\"},\"targets\":[{\"position\":\"画面左侧前景的奶瓶\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"PHILIPS AVENT\",\"appearance_description\":\"透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。\",\"observations\":[\"瓶身透明反光\",\"瓶盖为白色\",\"瓶身有灰色品牌文字\"],\"scene_object_count\":2,\"brand\":{\"value\":\"PHILIPS AVENT\",\"evidence\":\"PHILIPS AVENT\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶瓶\",\"message\":\"\"}},{\"position\":\"画面右侧后方的奶瓶\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"PHILIPS AVENT\",\"appearance_description\":\"透明瓶身，腰部内收，配白色奶嘴和透明/白色旋盖，瓶身印有灰色文字。\",\"observations\":[\"瓶身透明反光\",\"瓶盖为白色\",\"瓶身有灰色品牌文字\"],\"scene_object_count\":2,\"brand\":{\"value\":\"PHILIPS AVENT\",\"evidence\":\"PHILIPS AVENT\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶瓶\",\"message\":\"\"}}],\"message\":\"识别到两个同款奶瓶，品牌文字清晰可见。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1474,
+          "completion_tokens": 302,
+          "total_tokens": 1776,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 194
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 3327.7656999998726
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307941.6339166,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "de504588-2398-4e2b-aa77-e35e967ad199",
+        "object": "chat.completion",
+        "created": 1792307942,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\":\"consistent\",\"target_id\":\"target_1\",\"category\":\"奶瓶\",\"description\":\"找左边的奶瓶\",\"requirements\":{\"brand\":\"\",\"model\":\"\",\"barcode\":\"\",\"specs\":{}},\"excluded_materials\":[],\"reason\":\"用户明确要求画面左侧的奶瓶，画面左侧前景的 target_1 即为奶瓶，位置与品类均匹配。\",\"needs_clarification\":false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1118,
+          "completion_tokens": 87,
+          "total_tokens": 1205,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 478
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 1970.3614999998535
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_AVENT_SCY933_01",
+    "REAL_AVENT_SCY930_01",
+    "REAL_AVENT_SCY903_01",
+    "REAL_AVENT_SCY900_01",
+    "REAL_AVENT_SCY946_01"
+  ],
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T07:19:27.075785+00:00"
+}

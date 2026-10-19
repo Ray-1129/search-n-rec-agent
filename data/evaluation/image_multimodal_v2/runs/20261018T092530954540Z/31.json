@@ -1,0 +1,417 @@
+{
+  "id": "31",
+  "group": "dark_recognizable",
+  "image": "assets/pexels8680488.jpg",
+  "sha256": "d31e3bb5fa452635388670e260ff436217202957211af8feed8c1adae14749bc",
+  "text": "找前景正在煮意面的平底锅",
+  "expected_next_action": "confirm",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/a-cooking-pan-on-a-stove-8680488/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "前景锅身及长柄清楚，暗背景不能导致整图拒绝。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:38:58.119629+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "黑色圆形浅口煎锅，带细长金属手柄，锅内盛有黄色食物，锅面有反光。",
+          "observations": [
+            "锅体为黑色",
+            "锅内有黄色食物",
+            "手柄为细长金属色"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "平底煎锅",
+          "message": "锅具可辨认，但无可见品牌或规格文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央前景，灶台上的黑色煎锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形浅口煎锅，带细长金属手柄，锅内盛有黄色食物，锅面有反光。",
+              "observations": [
+                "锅体为黑色",
+                "锅内有黄色食物",
+                "手柄为细长金属色"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "平底煎锅",
+              "message": "锅具可辨认，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧背景，灶台后方的金属锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色圆柱形锅具，带短柄，位于暗处。",
+              "observations": [
+                "银色反光",
+                "圆柱形",
+                "带短柄"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧背景，灶台后方的金属锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色圆柱形锅具，位于暗处，部分被蒸汽遮挡。",
+              "observations": [
+                "银色反光",
+                "圆柱形",
+                "被蒸汽遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "occluded"
+          ],
+          "advice": "画面偏暗且蒸汽遮挡，建议增加侧向补光并靠近拍摄锅具标签，以获取清晰文字。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "平底煎锅",
+          "description": "找前景正在煮意面的平底锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户要找前景中正在煮意面的平底锅，画面中央前景的黑色煎锅内有黄色食物，与描述相符；左侧和右侧背景的锅具不符合前景条件。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "ca6218f6956740818b696f2867b340ef"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "黑色圆形浅口煎锅，带细长金属手柄，锅内盛有黄色食物，锅面有反光。",
+          "observations": [
+            "锅体为黑色",
+            "锅内有黄色食物",
+            "手柄为细长金属色"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "平底煎锅",
+          "message": "锅具可辨认，但无可见品牌或规格文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央前景，灶台上的黑色煎锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形浅口煎锅，带细长金属手柄，锅内盛有黄色食物，锅面有反光。",
+              "observations": [
+                "锅体为黑色",
+                "锅内有黄色食物",
+                "手柄为细长金属色"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "平底煎锅",
+              "message": "锅具可辨认，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧背景，灶台后方的金属锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色圆柱形锅具，带短柄，位于暗处。",
+              "observations": [
+                "银色反光",
+                "圆柱形",
+                "带短柄"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧背景，灶台后方的金属锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色圆柱形锅具，位于暗处，部分被蒸汽遮挡。",
+              "observations": [
+                "银色反光",
+                "圆柱形",
+                "被蒸汽遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "occluded"
+          ],
+          "advice": "画面偏暗且蒸汽遮挡，建议增加侧向补光并靠近拍摄锅具标签，以获取清晰文字。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "平底煎锅",
+          "description": "找前景正在煮意面的平底锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户要找前景中正在煮意面的平底锅，画面中央前景的黑色煎锅内有黄色食物，与描述相符；左侧和右侧背景的锅具不符合前景条件。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "黑色圆形浅口煎锅，带细长金属手柄，锅内盛有黄色食物，锅面有反光。",
+          "category": "平底煎锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "ca6218f6956740818b696f2867b340ef"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "unsupported_category",
+        "message": "真实目录目前覆盖奶瓶、炒锅和奶锅；该品类暂未收录。",
+        "candidates": []
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "黑色圆形浅口煎锅，带细长金属手柄，锅内盛有黄色食物，锅面有反光。",
+        "category": "平底煎锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316342.7475517,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "1975324b-ba61-4c34-8cac-562774859b8b",
+        "object": "chat.completion",
+        "created": 1792316344,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"dark\",\"occluded\"],\"advice\":\"画面偏暗且蒸汽遮挡，建议增加侧向补光并靠近拍摄锅具标签，以获取清晰文字。\"},\"targets\":[{\"position\":\"画面中央前景，灶台上的黑色煎锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色圆形浅口煎锅，带细长金属手柄，锅内盛有黄色食物，锅面有反光。\",\"observations\":[\"锅体为黑色\",\"锅内有黄色食物\",\"手柄为细长金属色\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"平底煎锅\",\"message\":\"锅具可辨认，但无可见品牌或规格文字。\"}},{\"position\":\"画面左侧背景，灶台后方的金属锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色圆柱形锅具，带短柄，位于暗处。\",\"observations\":[\"银色反光\",\"圆柱形\",\"带短柄\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"背景锅具可辨认，但无可见文字。\"}},{\"position\":\"画面右侧背景，灶台后方的金属锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色圆柱形锅具，位于暗处，部分被蒸汽遮挡。\",\"observations\":[\"银色反光\",\"圆柱形\",\"被蒸汽遮挡\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"背景锅具可辨认，但无可见文字。\"}}],\"message\":\"画面为厨房烹饪场景，可见煎锅和背景锅具，但无清晰商品文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2383,
+          "completion_tokens": 414,
+          "total_tokens": 2797,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1231
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5471.929999999702
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316350.1639948,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "acd22b0c-5f42-4926-a1a5-ddde883500f0",
+        "object": "chat.completion",
+        "created": 1792316351,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"consistent\", \"target_id\": \"target_1\", \"category\": \"平底煎锅\", \"description\": \"找前景正在煮意面的平底锅\", \"requirements\": {\"brand\": \"\", \"model\": \"\", \"barcode\": \"\", \"specs\": {}}, \"excluded_materials\": [], \"reason\": \"用户要找前景中正在煮意面的平底锅，画面中央前景的黑色煎锅内有黄色食物，与描述相符；左侧和右侧背景的锅具不符合前景条件。\", \"needs_clarification\": false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1328,
+          "completion_tokens": 119,
+          "total_tokens": 1447,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 688
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2624.8148000013316
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [],
+  "candidate_http_status": 200,
+  "candidate_count": 0,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "黑色圆形浅口煎锅，带细长金属手柄，锅内盛有黄色食物，锅面有反光。",
+    "category": "平底煎锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 1,
+  "completed": true,
+  "finished_at": "2026-10-18T09:39:25.272004+00:00"
+}

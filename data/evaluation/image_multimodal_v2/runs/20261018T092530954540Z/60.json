@@ -1,0 +1,771 @@
+{
+  "id": "60",
+  "group": "catalog_expansion",
+  "image": "assets/1034503.jpg",
+  "sha256": "b2b4de78cc8428978a9d3c312ca0920e606a2a7dc7899dc6cddb5a95b3de342a",
+  "text": "",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_ZWILLING_1034503",
+  "choice": null,
+  "source": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "主体清楚；外观近似或缺少型号时只能找候选，不能证明同款。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:49:18.115277+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "图中为一件带盖长柄锅具，品牌刻字清晰。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏右的带长柄锅具",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "ZWILLING",
+              "appearance_description": "银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。",
+              "observations": [
+                "锅身外侧反光明显",
+                "内壁呈灰黑色点状纹理",
+                "长柄末端有椭圆凹槽",
+                "未采用缺少可见文字证据的字段：brand；原观察：ZWILLING"
+              ],
+              "scene_object_count": 2,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "可识别为带长柄的深锅，品牌刻字清晰。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧的圆形锅盖",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "ZWILLING",
+              "appearance_description": "银色反光圆形盖，中央有拱形提手，盖面光滑。",
+              "observations": [
+                "提手呈拱形",
+                "盖面有反光",
+                "未采用缺少可见文字证据的字段：brand；原观察：ZWILLING"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅盖",
+              "message": "可识别为配套锅盖，提手处有品牌刻字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "画面中有多个商品，请选择你想搜索的目标。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "select_target",
+        "analysis_id": "52c8d54fa1ad4369a1707ad2d7593c63"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "readable",
+          "visible_text": "ZWILLING",
+          "appearance_description": "银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。",
+          "observations": [
+            "锅身外侧反光明显",
+            "内壁呈灰黑色点状纹理",
+            "长柄末端有椭圆凹槽",
+            "未采用缺少可见文字证据的字段：brand；原观察：ZWILLING"
+          ],
+          "scene_object_count": 2,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "可识别为带长柄的深锅，品牌刻字清晰。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏右的带长柄锅具",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "ZWILLING",
+              "appearance_description": "银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。",
+              "observations": [
+                "锅身外侧反光明显",
+                "内壁呈灰黑色点状纹理",
+                "长柄末端有椭圆凹槽",
+                "未采用缺少可见文字证据的字段：brand；原观察：ZWILLING"
+              ],
+              "scene_object_count": 2,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "可识别为带长柄的深锅，品牌刻字清晰。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧的圆形锅盖",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "ZWILLING",
+              "appearance_description": "银色反光圆形盖，中央有拱形提手，盖面光滑。",
+              "observations": [
+                "提手呈拱形",
+                "盖面有反光",
+                "未采用缺少可见文字证据的字段：brand；原观察：ZWILLING"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅盖",
+              "message": "可识别为配套锅盖，提手处有品牌刻字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "52c8d54fa1ad4369a1707ad2d7593c63"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "readable",
+          "visible_text": "ZWILLING",
+          "appearance_description": "银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。",
+          "observations": [
+            "锅身外侧反光明显",
+            "内壁呈灰黑色点状纹理",
+            "长柄末端有椭圆凹槽",
+            "未采用缺少可见文字证据的字段：brand；原观察：ZWILLING"
+          ],
+          "scene_object_count": 2,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "可识别为带长柄的深锅，品牌刻字清晰。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏右的带长柄锅具",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "ZWILLING",
+              "appearance_description": "银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。",
+              "observations": [
+                "锅身外侧反光明显",
+                "内壁呈灰黑色点状纹理",
+                "长柄末端有椭圆凹槽",
+                "未采用缺少可见文字证据的字段：brand；原观察：ZWILLING"
+              ],
+              "scene_object_count": 2,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "可识别为带长柄的深锅，品牌刻字清晰。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧的圆形锅盖",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "ZWILLING",
+              "appearance_description": "银色反光圆形盖，中央有拱形提手，盖面光滑。",
+              "observations": [
+                "提手呈拱形",
+                "盖面有反光",
+                "未采用缺少可见文字证据的字段：brand；原观察：ZWILLING"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅盖",
+              "message": "可识别为配套锅盖，提手处有品牌刻字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。",
+          "category": "奶锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "52c8d54fa1ad4369a1707ad2d7593c63"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1034503",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500",
+                "net_weight_g": "1250",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_1034503",
+              "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "亮银色圆筒锅身，内壁密集点状纹理，镂空长柄，银色平盖单独摆在左侧。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": 1.6006076335906982,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": -2.4271626472473145,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-200-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "20",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3100",
+                "net_weight_g": "1780",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_65125_200_0",
+              "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色镂空长柄，透明圆盖带银色桥形提手，内壁有刻度。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_200_0",
+                "synthetic": false,
+                "rerank_score": -0.25998058915138245,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_200_0",
+                "synthetic": false,
+                "rerank_score": -2.870218515396118,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-20-cm-18%2F10-stainless-steel-saucepan-silver-65125-200-0/65125-200-0.html",
+                "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "1029682",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2200",
+                "net_weight_g": "1640",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_1029682",
+              "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，平面银色盖配桥形提手，分叉连接的扁长柄。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -0.9771815538406372,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -2.5072779655456543,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66655-140-0",
+              "barcode": "4009839420726",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000"
+              },
+              "product_id": "REAL_ZWILLING_66655_140_0",
+              "title": "ZWILLING Pico 66655-140-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，无盖，细长带孔银色手柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -1.117151141166687,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -5.117547512054443,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_65125_160_0",
+              "title": "ZWILLING Pro 65125-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与拱形细杆盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -1.4202924966812134,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -5.125880718231201,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+                "title": "ZWILLING Pro 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "ZWILLING",
+          "model": "1034503",
+          "barcode": "",
+          "specs": {
+            "size_cm": "16",
+            "material": "18/10不锈钢",
+            "capacity_ml": "1500",
+            "net_weight_g": "1250",
+            "color": "银色"
+          },
+          "product_id": "REAL_ZWILLING_1034503",
+          "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver",
+          "category": "奶锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "亮银色圆筒锅身，内壁密集点状纹理，镂空长柄，银色平盖单独摆在左侧。",
+          "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": -2.8005552291870117,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": -4.690668106079102,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": -6.744988918304443,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_ZWILLING_1034503",
+                "available_chunks": 3
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 3
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 3
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。",
+        "category": "奶锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316960.8103426,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "c89e9f9f-2b43-45e4-b110-046a99966b2b",
+        "object": "chat.completion",
+        "created": 1792316962,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需改善。\"},\"targets\":[{\"position\":\"画面中央偏右的带长柄锅具\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"ZWILLING\",\"appearance_description\":\"银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。\",\"observations\":[\"锅身外侧反光明显\",\"内壁呈灰黑色点状纹理\",\"长柄末端有椭圆凹槽\"],\"scene_object_count\":2,\"brand\":{\"value\":\"ZWILLING\",\"evidence\":\"长柄连接处可见刻字“ZWILLING”\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"可识别为带长柄的深锅，品牌刻字清晰。\"}},{\"position\":\"画面左侧的圆形锅盖\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"ZWILLING\",\"appearance_description\":\"银色反光圆形盖，中央有拱形提手，盖面光滑。\",\"observations\":[\"提手呈拱形\",\"盖面有反光\"],\"scene_object_count\":1,\"brand\":{\"value\":\"ZWILLING\",\"evidence\":\"提手上可见刻字“ZWILLING”\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅盖\",\"message\":\"可识别为配套锅盖，提手处有品牌刻字。\"}}],\"message\":\"图中为一件带盖长柄锅具，品牌刻字清晰。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2387,
+          "completion_tokens": 335,
+          "total_tokens": 2722,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1235
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4782.2830000004615
+    }
+  ],
+  "route_correct": false,
+  "initial_action": "select_target",
+  "preconfirmation_retrieval_count": 0,
+  "simulated_user_choice": "target_1",
+  "candidate_ids": [
+    "REAL_ZWILLING_1034503",
+    "REAL_ZWILLING_65125_200_0",
+    "REAL_DEMEYERE_1029682",
+    "REAL_ZWILLING_66655_140_0",
+    "REAL_ZWILLING_65125_160_0"
+  ],
+  "top1_hit": true,
+  "top3_hit": true,
+  "top5_hit": true,
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "银色反光金属锅身，圆柱形深锅，单根长柄，内壁有密集点状纹理，锅沿外翻。",
+    "category": "奶锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 2,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T09:49:59.100958+00:00"
+}

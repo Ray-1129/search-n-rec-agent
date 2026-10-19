@@ -1,0 +1,32 @@
+{
+  "plus": {
+    "page": "https://www.zwilling.com/be-nl/zwilling-plus-wok-32-cm-40998-032-0/40998-032-0.html",
+    "image": "https://www.zwilling.com/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw0f864ec6/images/large/40998-032-0_1.jpg",
+    "collected_at": "2026-10-18"
+  },
+  "dragon": {
+    "page": "https://www.zwilling.com/us/zwilling-dragon-12-inch-carbon-steel-wok-with-lid-1010712/66048-300-0.html",
+    "image": "https://www.zwilling.com/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwc8dfbfcb/images/large/750052217.jpg",
+    "collected_at": "2026-10-18"
+  },
+  "pro": {
+    "page": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+    "image": "https://www.zwilling.com/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw3cc69c51/images/large/65125-160-0_000000314.jpg",
+    "collected_at": "2026-10-18"
+  },
+  "vitality": {
+    "page": "https://www.zwilling.com/uk/zwilling-vitality-16-cm-18%2F10-stainless-steel-saucepan-silver-66465-160-0/66465-160-0.html",
+    "image": "https://www.zwilling.com/on/demandware.static/-/Sites-zwilling-master-catalog/default/dw7d62f794/images/large/66465-160-0_1.jpg",
+    "collected_at": "2026-10-18"
+  },
+  "pico": {
+    "page": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+    "image": "https://www.zwilling.com/on/demandware.static/-/Sites-zwilling-master-catalog/default/dwf25b200e/images/large/66655-140-0_1.jpg",
+    "collected_at": "2026-10-18"
+  },
+  "wmf": {
+    "page": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+    "image": "https://www.wmf.com/media/catalog/product/d/2/d2c77d48-6edb-4c79-8e70b54f7b29b3ce-396476f2-7115006064-20260115-210054.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+    "collected_at": "2026-10-18"
+  }
+}

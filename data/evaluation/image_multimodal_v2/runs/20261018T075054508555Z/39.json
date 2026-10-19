@@ -1,0 +1,285 @@
+{
+  "id": "39",
+  "group": "poor_quality",
+  "image": "assets/pexels18286117.jpg",
+  "sha256": "3acd428f4b501c95d5005238e04498323db2b87deb1a2dbd9f0ac7c019f5804b",
+  "text": "找厨房里被人挡住的锅",
+  "expected_next_action": "retake",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/kitchen-neon-at-bar-18286117/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "人像运动模糊并遮挡厨房，指定锅不可见，不能搜索。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "accepted_actions": [
+    "retake",
+    "resolve_conflict"
+  ],
+  "started_at": "2026-10-18T07:50:54.583152+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "画面为餐厅厨房场景，可见商品主要为货架上的瓶装饮品，因距离远、光线暗且人物走动模糊，文字均无法辨认。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中部偏右货架上的深色瓶装商品",
+            "extraction": {
+              "status": "unreadable",
+              "visible_text": "",
+              "appearance_description": "深色瓶身，细长颈，带浅色瓶盖，排列在货架上",
+              "observations": [
+                "瓶身标签文字因距离和光线无法辨认",
+                "多瓶并排摆放"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "距离较远且光线昏暗，无法识别瓶身文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中部偏右货架上的棕色瓶装商品",
+            "extraction": {
+              "status": "unreadable",
+              "visible_text": "",
+              "appearance_description": "棕色瓶身，带浅色标签和瓶盖",
+              "observations": [
+                "标签文字模糊不可读"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "标签文字模糊，无法识别。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面中部偏右货架上的另一棕色瓶装商品",
+            "extraction": {
+              "status": "unreadable",
+              "visible_text": "",
+              "appearance_description": "棕色瓶身，带浅色标签和瓶盖",
+              "observations": [
+                "标签文字模糊不可读"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "标签文字模糊，无法识别。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面中部偏右货架上的浅色瓶装商品",
+            "extraction": {
+              "status": "unreadable",
+              "visible_text": "",
+              "appearance_description": "浅色瓶身，带瓶盖，位于货架右侧",
+              "observations": [
+                "瓶身文字无法辨认"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "光线不足，无法识别瓶身文字。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面右下角桌面上的透明杯",
+            "extraction": {
+              "status": "unreadable",
+              "visible_text": "",
+              "appearance_description": "透明杯身，内有深色液体和吸管",
+              "observations": [
+                "杯身无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "杯身无可见文字，无法识别商品信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur",
+            "dark",
+            "small_subject",
+            "occluded"
+          ],
+          "advice": "画面整体偏暗且人物走动造成模糊，建议靠近货架上的瓶装商品并稳定手机、提高亮度后重新拍摄，以清晰呈现瓶身标签文字。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "图片中的商品无法准确辨认，请近拍、补光或重新上传清晰照片。",
+        "intent": {
+          "relation": "uncertain",
+          "target_id": "",
+          "category": "炒锅",
+          "description": "找厨房里被人挡住的锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户想找厨房里被遮挡的锅，但图中可识别的目标均为瓶装商品和透明杯，没有可确认的锅具；被遮挡物体无法从图像判断，因此无法确定是否匹配。",
+          "needs_clarification": true
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "retake",
+        "analysis_id": "d964b52cec3c4382b2f550e1fd03973e"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792309859.0024679,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "34ddb12a-e895-4baf-a4b0-ba5dd642cf6f",
+        "object": "chat.completion",
+        "created": 1792309861,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"blur\",\"dark\",\"small_subject\",\"occluded\"],\"advice\":\"画面整体偏暗且人物走动造成模糊，建议靠近货架上的瓶装商品并稳定手机、提高亮度后重新拍摄，以清晰呈现瓶身标签文字。\"},\"targets\":[{\"position\":\"画面中部偏右货架上的深色瓶装商品\",\"extraction\":{\"status\":\"unreadable\",\"visible_text\":\"\",\"appearance_description\":\"深色瓶身，细长颈，带浅色瓶盖，排列在货架上\",\"observations\":[\"瓶身标签文字因距离和光线无法辨认\",\"多瓶并排摆放\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"距离较远且光线昏暗，无法识别瓶身文字。\"}},{\"position\":\"画面中部偏右货架上的棕色瓶装商品\",\"extraction\":{\"status\":\"unreadable\",\"visible_text\":\"\",\"appearance_description\":\"棕色瓶身，带浅色标签和瓶盖\",\"observations\":[\"标签文字模糊不可读\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"标签文字模糊，无法识别。\"}},{\"position\":\"画面中部偏右货架上的另一棕色瓶装商品\",\"extraction\":{\"status\":\"unreadable\",\"visible_text\":\"\",\"appearance_description\":\"棕色瓶身，带浅色标签和瓶盖\",\"observations\":[\"标签文字模糊不可读\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"标签文字模糊，无法识别。\"}},{\"position\":\"画面中部偏右货架上的浅色瓶装商品\",\"extraction\":{\"status\":\"unreadable\",\"visible_text\":\"\",\"appearance_description\":\"浅色瓶身，带瓶盖，位于货架右侧\",\"observations\":[\"瓶身文字无法辨认\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"光线不足，无法识别瓶身文字。\"}},{\"position\":\"画面右下角桌面上的透明杯\",\"extraction\":{\"status\":\"unreadable\",\"visible_text\":\"\",\"appearance_description\":\"透明杯身，内有深色液体和吸管\",\"observations\":[\"杯身无可见文字\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"杯身无可见文字，无法识别商品信息。\"}}],\"message\":\"画面为餐厅厨房场景，可见商品主要为货架上的瓶装饮品，因距离远、光线暗且人物走动模糊，文字均无法辨认。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2263,
+          "completion_tokens": 606,
+          "total_tokens": 2869,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 1239
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 6016.626499999802
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792309867.048831,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "ba12f5e4-9384-477a-b593-c8e1a9dd3cfd",
+        "object": "chat.completion",
+        "created": 1792309867,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"uncertain\", \"reason\": \"用户想找厨房里被遮挡的锅，但图中可识别的目标均为瓶装商品和透明杯，没有可确认的锅具；被遮挡物体无法从图像判断，因此无法确定是否匹配。\", \"category\": \"炒锅\", \"description\": \"找厨房里被人挡住的锅\", \"requirements\": {\"brand\": \"\", \"model\": \"\", \"barcode\": \"\", \"specs\": {}}, \"excluded_materials\": [], \"needs_clarification\": true}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1425,
+          "completion_tokens": 114,
+          "total_tokens": 1539,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 785
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2386.4941000001636
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "retake",
+  "preconfirmation_retrieval_count": 0,
+  "finished_at": "2026-10-18T07:51:17.310382+00:00"
+}

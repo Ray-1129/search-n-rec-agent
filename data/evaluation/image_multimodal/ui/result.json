@@ -1,0 +1,10 @@
+{
+  "kind": "browser_ui_replay_not_live_model",
+  "passed": true,
+  "candidateCalls": 1,
+  "pageErrors": [],
+  "viewports": [
+    "1280x960",
+    "390x844"
+  ]
+}

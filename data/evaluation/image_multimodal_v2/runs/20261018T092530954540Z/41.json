@@ -1,0 +1,273 @@
+{
+  "id": "41",
+  "group": "conflict",
+  "image": "assets/pexels24205169.jpg",
+  "sha256": "45d3f1cd7ca82e84f44d01bbed8eddb17c2f3ec9aeee6ca82f4da7a9d01143d7",
+  "text": "推荐一个婴儿奶瓶",
+  "expected_next_action": "resolve_conflict",
+  "expected_product_id": null,
+  "choice": {
+    "action": "use_text"
+  },
+  "source": "https://www.pexels.com/photo/two-people-working-in-a-kitchen-24205169/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "可见炒锅，与奶瓶语义冲突。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:43:28.801894+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "画面为夜市摊位场景，光线偏暗，部分商品文字不可读。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面左侧悬挂的圆形灯笼",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "圆形浅色灯笼，表面有深色手写笔画，透出暖光",
+              "observations": [
+                "悬挂于摊位上方",
+                "表面文字模糊不可辨"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "灯笼文字模糊，无法识别具体内容。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右侧悬挂的圆形灯笼",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "圆形浅色灯笼，表面有深色粗笔画，透出暖光",
+              "observations": [
+                "悬挂于摊位上方",
+                "部分被人物头部遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "灯笼文字被遮挡且模糊，无法识别。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面下方中央的炒锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色宽口弧形锅具，置于明火上，锅内有食材",
+              "observations": [
+                "锅下有明火",
+                "人物正用工具翻炒"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可辨认为炒锅，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面右下角前景的瓶状容器",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "浅色瓶身，带盖，局部有图案，处于暗处",
+              "observations": [
+                "位于台面边缘",
+                "标签文字模糊不可读"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "瓶身标签文字模糊，无法识别品牌或规格。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "blur",
+            "occluded"
+          ],
+          "advice": "环境偏暗且前景有遮挡，建议靠近主体、提高曝光并避开遮挡物后重新拍摄。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户想找婴儿奶瓶，但画面中可辨认的物体为灯笼、炒锅和标签模糊的瓶状容器，无法确认其中是否有婴儿奶瓶，也无法唯一匹配目标。",
+        "intent": {
+          "relation": "uncertain",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "推荐一个婴儿奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户想找婴儿奶瓶，但画面中可辨认的物体为灯笼、炒锅和标签模糊的瓶状容器，无法确认其中是否有婴儿奶瓶，也无法唯一匹配目标。",
+          "needs_clarification": true
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "fd9b2378f8634ffd9335faef8c210414"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 409,
+      "response": {
+        "detail": "当前目录无法验证部分要求，请修改需求后重新识别。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316612.6846776,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "6f0cae9c-3068-4bc8-a237-b8d5386051ad",
+        "object": "chat.completion",
+        "created": 1792316614,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"dark\",\"blur\",\"occluded\"],\"advice\":\"环境偏暗且前景有遮挡，建议靠近主体、提高曝光并避开遮挡物后重新拍摄。\"},\"targets\":[{\"position\":\"画面左侧悬挂的圆形灯笼\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"圆形浅色灯笼，表面有深色手写笔画，透出暖光\",\"observations\":[\"悬挂于摊位上方\",\"表面文字模糊不可辨\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"灯笼文字模糊，无法识别具体内容。\"}},{\"position\":\"画面右侧悬挂的圆形灯笼\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"圆形浅色灯笼，表面有深色粗笔画，透出暖光\",\"observations\":[\"悬挂于摊位上方\",\"部分被人物头部遮挡\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"灯笼文字被遮挡且模糊，无法识别。\"}},{\"position\":\"画面下方中央的炒锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深色宽口弧形锅具，置于明火上，锅内有食材\",\"observations\":[\"锅下有明火\",\"人物正用工具翻炒\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"可辨认为炒锅，但无可见品牌或规格文字。\"}},{\"position\":\"画面右下角前景的瓶状容器\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"浅色瓶身，带盖，局部有图案，处于暗处\",\"observations\":[\"位于台面边缘\",\"标签文字模糊不可读\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"瓶身标签文字模糊，无法识别品牌或规格。\"}}],\"message\":\"画面为夜市摊位场景，光线偏暗，部分商品文字不可读。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2409,
+          "completion_tokens": 485,
+          "total_tokens": 2894,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 233
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5363.717800000813
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316619.9565916,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "dc5f0ad7-ccb6-4e9d-9173-c1b9824c970b",
+        "object": "chat.completion",
+        "created": 1792316620,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"uncertain\", \"reason\": \"用户想找婴儿奶瓶，但画面中可辨认的物体为灯笼、炒锅和标签模糊的瓶状容器，无法确认其中是否有婴儿奶瓶，也无法唯一匹配目标。\", \"category\": \"奶瓶\", \"description\": \"推荐一个婴儿奶瓶\", \"requirements\": {\"brand\": \"\", \"model\": \"\", \"barcode\": \"\", \"specs\": {}}, \"excluded_materials\": [], \"needs_clarification\": true}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1419,
+          "completion_tokens": 107,
+          "total_tokens": 1526,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 779
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2124.2498999999953
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "finished_at": "2026-10-18T09:43:51.656313+00:00"
+}

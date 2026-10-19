@@ -1,0 +1,4 @@
+{
+  "status": "interrupted_resource_exhaustion",
+  "reason": "Concurrent local model loads exhausted virtual memory; partial records preserved. Re-run full assigned IDs with bounded BLAS/OpenMP threads."
+}

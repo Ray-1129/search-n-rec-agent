@@ -1,0 +1,187 @@
+{
+  "id": "38",
+  "group": "poor_quality",
+  "image": "assets/pexels29887876.jpg",
+  "sha256": "4436ad150c3fa3b1390f95f2fa1deeb4576d72b57c89ff334f13b7928a5a5cb8",
+  "text": "找右侧暗处的锅",
+  "expected_next_action": "retake",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/moody-sunlit-kitchen-in-delhi-india-29887876/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "逆光和小主体导致指定锅形态无法可靠确认。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "accepted_actions": [
+    "retake",
+    "resolve_conflict"
+  ],
+  "started_at": "2026-10-18T08:03:15.483262+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "unrelated",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "画面为昏暗厨房场景，可见物品轮廓但无法辨认具体商品文字与身份，未提取到可搜索商品。"
+        },
+        "targets": [],
+        "quality": {
+          "issues": [
+            "dark",
+            "blur",
+            "occluded"
+          ],
+          "advice": "环境过暗且逆光，建议靠近目标并补光，避免强光直射镜头，必要时分开拍摄各商品。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "图片中的商品无法准确辨认，请近拍、补光或重新上传清晰照片。",
+        "intent": {
+          "relation": "uncertain",
+          "target_id": "",
+          "category": "炒锅",
+          "description": "找右侧暗处的锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供任何可识别的图像目标，无法确认右侧暗处的锅是否存在或其类别。",
+          "needs_clarification": true
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "retake",
+        "analysis_id": "9e7d8ff19cb345c295bbc58ada860902"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310599.751349,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "50da5f4e-b2f5-4cb6-90d7-65ab43494782",
+        "object": "chat.completion",
+        "created": 1792310601,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"dark\",\"blur\",\"occluded\"],\"advice\":\"环境过暗且逆光，建议靠近目标并补光，避免强光直射镜头，必要时分开拍摄各商品。\"},\"targets\":[],\"message\":\"画面为昏暗厨房场景，可见物品轮廓但无法辨认具体商品文字与身份，未提取到可搜索商品。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2263,
+          "completion_tokens": 80,
+          "total_tokens": 2343,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 1239
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 3780.4351000004317
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310605.196461,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "028f7b1d-5bbf-4176-915b-5f63f9350b68",
+        "object": "chat.completion",
+        "created": 1792310605,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\":\"uncertain\",\"target_id\":\"\",\"category\":\"炒锅\",\"description\":\"找右侧暗处的锅\",\"requirements\":{\"brand\":\"\",\"model\":\"\",\"barcode\":\"\",\"specs\":{}},\"excluded_materials\":[],\"reason\":\"未提供任何可识别的图像目标，无法确认右侧暗处的锅是否存在或其类别。\",\"needs_clarification\":true}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 795,
+          "completion_tokens": 78,
+          "total_tokens": 873,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 155
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2030.0382999994326
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "retake",
+  "preconfirmation_retrieval_count": 0,
+  "finished_at": "2026-10-18T08:03:34.927921+00:00"
+}

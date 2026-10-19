@@ -1,0 +1,748 @@
+{
+  "id": "22",
+  "group": "conflict",
+  "image": "../image_multimodal/assets/SCY930_01.png",
+  "sha256": "97c62c72a91ac3aef2e61b3adea9e978c2068f4a5656c02ade58d22d474ce9c7",
+  "text": "帮我推荐一款不锈钢炒锅",
+  "expected_next_action": "resolve_conflict",
+  "expected_product_id": null,
+  "choice": {
+    "action": "use_text"
+  },
+  "source": "既有用户商品照片",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T07:56:21.795239+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "readable",
+          "visible_text": "PHILIPS AVENT",
+          "appearance_description": "透明瓶身，瓶身中部略收窄，配白色宽口瓶盖与透明奶嘴，瓶身正面印有灰色文字。",
+          "observations": [
+            "瓶身透明",
+            "瓶盖为白色",
+            "奶嘴透明",
+            "瓶身印有灰色品牌文字"
+          ],
+          "scene_object_count": 1,
+          "brand": {
+            "value": "PHILIPS AVENT",
+            "evidence": "PHILIPS AVENT"
+          },
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶瓶",
+          "message": ""
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "PHILIPS AVENT",
+              "appearance_description": "透明瓶身，瓶身中部略收窄，配白色宽口瓶盖与透明奶嘴，瓶身正面印有灰色文字。",
+              "observations": [
+                "瓶身透明",
+                "瓶盖为白色",
+                "奶嘴透明",
+                "瓶身印有灰色品牌文字"
+              ],
+              "scene_object_count": 1,
+              "brand": {
+                "value": "PHILIPS AVENT",
+                "evidence": "PHILIPS AVENT"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶瓶",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需处理。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户想要不锈钢炒锅，但图中唯一可识别的物品是飞利浦新安怡奶瓶，两者类别完全不同，无法满足需求。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "炒锅",
+          "description": "推荐一款不锈钢炒锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {
+              "material": "不锈钢"
+            }
+          },
+          "excluded_materials": [],
+          "reason": "用户想要不锈钢炒锅，但图中唯一可识别的物品是飞利浦新安怡奶瓶，两者类别完全不同，无法满足需求。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "87ce93e92b6d4b7ab6be4c516ff640b5"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "推荐一款不锈钢炒锅",
+          "suggested_category": "炒锅",
+          "specs": {
+            "material": {
+              "value": "不锈钢",
+              "evidence": "用户文字需求"
+            }
+          },
+          "brand": null,
+          "model": null,
+          "barcode": null
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "PHILIPS AVENT",
+              "appearance_description": "透明瓶身，瓶身中部略收窄，配白色宽口瓶盖与透明奶嘴，瓶身正面印有灰色文字。",
+              "observations": [
+                "瓶身透明",
+                "瓶盖为白色",
+                "奶嘴透明",
+                "瓶身印有灰色品牌文字"
+              ],
+              "scene_object_count": 1,
+              "brand": {
+                "value": "PHILIPS AVENT",
+                "evidence": "PHILIPS AVENT"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶瓶",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需处理。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "将按文字需求检索真实商品；请确认。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "炒锅",
+          "description": "推荐一款不锈钢炒锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {
+              "material": "不锈钢"
+            }
+          },
+          "excluded_materials": [],
+          "reason": "用户想要不锈钢炒锅，但图中唯一可识别的物品是飞利浦新安怡奶瓶，两者类别完全不同，无法满足需求。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "text",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "87ce93e92b6d4b7ab6be4c516ff640b5"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "推荐一款不锈钢炒锅",
+          "suggested_category": "炒锅",
+          "specs": {
+            "material": {
+              "value": "不锈钢",
+              "evidence": "用户文字需求"
+            }
+          },
+          "brand": null,
+          "model": null,
+          "barcode": null
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "PHILIPS AVENT",
+              "appearance_description": "透明瓶身，瓶身中部略收窄，配白色宽口瓶盖与透明奶嘴，瓶身正面印有灰色文字。",
+              "observations": [
+                "瓶身透明",
+                "瓶盖为白色",
+                "奶嘴透明",
+                "瓶身印有灰色品牌文字"
+              ],
+              "scene_object_count": 1,
+              "brand": {
+                "value": "PHILIPS AVENT",
+                "evidence": "PHILIPS AVENT"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶瓶",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需处理。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "炒锅",
+          "description": "推荐一款不锈钢炒锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {
+              "material": "不锈钢"
+            }
+          },
+          "excluded_materials": [],
+          "reason": "用户想要不锈钢炒锅，但图中唯一可识别的物品是飞利浦新安怡奶瓶，两者类别完全不同，无法满足需求。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "text",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {
+            "material": "不锈钢"
+          },
+          "description": "推荐一款不锈钢炒锅",
+          "category": "炒锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "87ce93e92b6d4b7ab6be4c516ff640b5"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "WMF",
+              "model": "7115006064",
+              "barcode": "4000530735584",
+              "specs": {
+                "size_cm": "28",
+                "material": "不锈钢"
+              },
+              "product_id": "REAL_WMF_7115006064",
+              "title": "WMF Durado 7115006064 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": 4.215610504150391,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": 2.5581350326538086,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40998-032-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500"
+              },
+              "product_id": "REAL_ZWILLING_40998_032_0",
+              "title": "ZWILLING Plus 40998-032-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "宽口银色圆弧锅身，细长银色手柄，对侧有短辅助柄，透明圆顶盖和圆形银色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": 4.130799770355225,
+                "source_url": "https://www.zwilling.com/be-nl/zwilling-plus-wok-32-cm-40998-032-0/40998-032-0.html",
+                "title": "ZWILLING Plus 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": 2.1346216201782227,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-206-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "26",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2000",
+                "net_weight_g": "1200",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_206_0",
+              "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": 2.654276132583618,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": 2.3209307193756104,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-604-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3000",
+                "net_weight_g": "1410",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_604_0",
+              "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": 2.654276132583618,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": 2.57244610786438,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-30-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-604-0/40850-604-0.html",
+                "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65121-300-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "net_weight_g": "1920",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_65121_300_0",
+              "title": "ZWILLING Pro 30 cm 18/10 Stainless Steel Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色宽口深圆锅身，左右两侧弧形短耳柄，无盖，内壁光滑。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65121_300_0",
+                "synthetic": false,
+                "rerank_score": 2.6299490928649902,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-30-cm-18%2F10-stainless-steel-wok-65121-300-0/65121-300-0.html",
+                "title": "ZWILLING Pro 30 cm 18/10 Stainless Steel Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_65121_300_0",
+                "synthetic": false,
+                "rerank_score": 2.598766565322876,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "WMF",
+          "model": "7115006064",
+          "barcode": "4000530735584",
+          "specs": {
+            "size_cm": "28",
+            "material": "不锈钢"
+          },
+          "product_id": "REAL_WMF_7115006064",
+          "title": "WMF Durado 7115006064 炒锅",
+          "category": "炒锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+          "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -6.3675103187561035,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -6.679493427276611,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_WMF_7115006064",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {
+          "material": "不锈钢"
+        },
+        "analysis_id": null,
+        "description": "推荐一款不锈钢炒锅",
+        "category": "炒锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310185.4595942,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "2bf002d3-f622-4b14-966b-50fd2cbd8afa",
+        "object": "chat.completion",
+        "created": 1792310186,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需处理。\"},\"targets\":[{\"position\":\"画面中央\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"PHILIPS AVENT\",\"appearance_description\":\"透明瓶身，瓶身中部略收窄，配白色宽口瓶盖与透明奶嘴，瓶身正面印有灰色文字。\",\"observations\":[\"瓶身透明\",\"瓶盖为白色\",\"奶嘴透明\",\"瓶身印有灰色品牌文字\"],\"scene_object_count\":1,\"brand\":{\"value\":\"PHILIPS AVENT\",\"evidence\":\"PHILIPS AVENT\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶瓶\",\"message\":\"\"}}],\"message\":\"识别到1个奶瓶，品牌文字清晰可读。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1551,
+          "completion_tokens": 173,
+          "total_tokens": 1724,
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "prompt_cache_hit_tokens": 1408,
+          "prompt_cache_miss_tokens": 143
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2894.569500000216
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310190.2977126,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "f3094084-cda9-454e-8001-01e8997e0770",
+        "object": "chat.completion",
+        "created": 1792310190,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"conflict\", \"reason\": \"用户想要不锈钢炒锅，但图中唯一可识别的物品是飞利浦新安怡奶瓶，两者类别完全不同，无法满足需求。\", \"category\": \"炒锅\", \"description\": \"推荐一款不锈钢炒锅\", \"requirements\": {\"specs\": {\"material\": \"不锈钢\"}}, \"excluded_materials\": [], \"needs_clarification\": false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 962,
+          "completion_tokens": 90,
+          "total_tokens": 1052,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 322
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2108.7250999999014
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_WMF_7115006064",
+    "REAL_ZWILLING_40998_032_0",
+    "REAL_DEMEYERE_40850_206_0",
+    "REAL_DEMEYERE_40850_604_0",
+    "REAL_ZWILLING_65121_300_0"
+  ],
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {
+      "material": "不锈钢"
+    },
+    "description": "推荐一款不锈钢炒锅",
+    "category": "炒锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 2,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T07:57:00.883838+00:00"
+}

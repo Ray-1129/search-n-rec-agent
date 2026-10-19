@@ -1,0 +1,143 @@
+{
+  "id": "16",
+  "group": "poor_quality",
+  "image": "../image_multimodal/assets/blur.png",
+  "sha256": "3b7b6de0d95a80c65ce12c3fb6bf7871a9ccd501f73f2398cc9b99496d3bf02a",
+  "text": "",
+  "expected_next_action": "retake",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "Built-in imagegen; prompts in generation_prompts.json",
+  "transformation": "imagegen generated robustness fixture; not a real photo",
+  "synthetic": true,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T07:59:40.795775+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "unrelated",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "图片过度模糊，未发现可识别的商品文字或明确商品目标。"
+        },
+        "targets": [],
+        "quality": {
+          "issues": [
+            "blur",
+            "dark"
+          ],
+          "advice": "画面严重模糊且偏暗，无法辨认商品；建议在光线充足处稳定手机、对焦后重新拍摄清晰近景。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "图片中的商品无法准确辨认，请近拍、补光或重新上传清晰照片。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "retake",
+        "analysis_id": "78e7234f53fd45008887d021fd780f01"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310382.8198416,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "5862f9de-f4f8-4bd2-96e8-d0c998fa7eb6",
+        "object": "chat.completion",
+        "created": 1792310384,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"blur\",\"dark\"],\"advice\":\"画面严重模糊且偏暗，无法辨认商品；建议在光线充足处稳定手机、对焦后重新拍摄清晰近景。\"},\"targets\":[],\"message\":\"图片过度模糊，未发现可识别的商品文字或明确商品目标。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2215,
+          "completion_tokens": 69,
+          "total_tokens": 2284,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 167
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 3297.718800000439
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "retake",
+  "preconfirmation_retrieval_count": 0,
+  "finished_at": "2026-10-18T07:59:53.760222+00:00"
+}

@@ -1,0 +1,292 @@
+{
+  "id": "57",
+  "group": "catalog_expansion",
+  "image": "assets/65121-300-0.jpg",
+  "sha256": "9645d65bfa219e4295ea6e3d96f9a632f5d8cf60220b253781910ecc2c5d7c2d",
+  "text": "",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_ZWILLING_65121_300_0",
+  "choice": null,
+  "source": "https://www.zwilling.com/uk/zwilling-pro-30-cm-18%2F10-stainless-steel-wok-65121-300-0/65121-300-0.html",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "主体清楚；外观近似或缺少型号时只能找候选，不能证明同款。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:48:11.769885+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属质感的双短柄浅锅，锅身较宽、侧壁略外扩，两侧各有一个细金属环状短柄，锅底平坦。",
+          "observations": [
+            "双短柄结构",
+            "锅身较浅且侧壁外扩",
+            "表面有拉丝反光"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "平底煎锅",
+          "message": "锅身右侧有模糊刻字，无法辨认。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属质感的双短柄浅锅，锅身较宽、侧壁略外扩，两侧各有一个细金属环状短柄，锅底平坦。",
+              "observations": [
+                "双短柄结构",
+                "锅身较浅且侧壁外扩",
+                "表面有拉丝反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "平底煎锅",
+              "message": "锅身右侧有模糊刻字，无法辨认。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需处理。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "50f2882207c4477aa8ac880b0c300e5e"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属质感的双短柄浅锅，锅身较宽、侧壁略外扩，两侧各有一个细金属环状短柄，锅底平坦。",
+          "observations": [
+            "双短柄结构",
+            "锅身较浅且侧壁外扩",
+            "表面有拉丝反光"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "平底煎锅",
+          "message": "锅身右侧有模糊刻字，无法辨认。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属质感的双短柄浅锅，锅身较宽、侧壁略外扩，两侧各有一个细金属环状短柄，锅底平坦。",
+              "observations": [
+                "双短柄结构",
+                "锅身较浅且侧壁外扩",
+                "表面有拉丝反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "平底煎锅",
+              "message": "锅身右侧有模糊刻字，无法辨认。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需处理。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色反光金属质感的双短柄浅锅，锅身较宽、侧壁略外扩，两侧各有一个细金属环状短柄，锅底平坦。",
+          "category": "平底煎锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "50f2882207c4477aa8ac880b0c300e5e"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "unsupported_category",
+        "message": "真实目录目前覆盖奶瓶、炒锅和奶锅；该品类暂未收录。",
+        "candidates": []
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色反光金属质感的双短柄浅锅，锅身较宽、侧壁略外扩，两侧各有一个细金属环状短柄，锅底平坦。",
+        "category": "平底煎锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316894.524066,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "b11ef62b-b9b0-4a3e-98af-b2f8e7af7b05",
+        "object": "chat.completion",
+        "created": 1792316896,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需处理。\"},\"targets\":[{\"position\":\"画面中央\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光金属质感的双短柄浅锅，锅身较宽、侧壁略外扩，两侧各有一个细金属环状短柄，锅底平坦。\",\"observations\":[\"双短柄结构\",\"锅身较浅且侧壁外扩\",\"表面有拉丝反光\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"平底煎锅\",\"message\":\"锅身右侧有模糊刻字，无法辨认。\"}}],\"message\":\"图中仅见一口双短柄浅锅，未见可读商品文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2387,
+          "completion_tokens": 177,
+          "total_tokens": 2564,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1235
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4502.183099999456
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [],
+  "top1_hit": false,
+  "top3_hit": false,
+  "top5_hit": false,
+  "candidate_http_status": 200,
+  "candidate_count": 0,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "银色反光金属质感的双短柄浅锅，锅身较宽、侧壁略外扩，两侧各有一个细金属环状短柄，锅底平坦。",
+    "category": "平底煎锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 1,
+  "completed": true,
+  "finished_at": "2026-10-18T09:48:33.911626+00:00"
+}

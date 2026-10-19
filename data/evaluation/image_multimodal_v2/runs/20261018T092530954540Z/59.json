@@ -1,0 +1,78 @@
+{
+  "id": "59",
+  "group": "catalog_expansion",
+  "image": "assets/1035051.jpg",
+  "sha256": "de2700e914381fcd5e1a3eff2f3f1d4fd48b9c1652287c62cbd4117481d301db",
+  "text": "",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_ZWILLING_1035051",
+  "choice": null,
+  "source": "https://www.zwilling.com/uk/zwilling-milano-18-cm-aluminium-saucepan-with-glass-lid-black/1035051.html",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "主体清楚；外观近似或缺少型号时只能找候选，不能证明同款。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:49:09.739647+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 502,
+      "response": {
+        "detail": "图片识别输出不完整或证据无效，请重试或手动填写。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316952.5615914,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "e213dd7d-b129-4abd-b25a-d5533586f505",
+        "object": "chat.completion",
+        "created": 1792316954,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需重拍。\"},\"targets\":[{\"position\":\"画面中央偏左，带盖单柄锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深灰色圆柱形锅身，配同色拱形盖把手，右侧连接一条长直柄，柄端有细小反光标记。\",\"observations\":[\"锅身较深、口沿平直\",\"单侧长柄通过铆钉固定\",\"锅盖带拱形把手\",\"整体为深灰/黑色调\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"锅具外观可辨，但无可见型号或容量文字。\"}},{\"position\":\"画面右下角红色圆形标识\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"CERAFORCE®\\nTITANIUM\\nCERAMIC\\nNONSTICK\\nUP TO\\n5x\\nMORE DURABLE*\",\"appearance_description\":\"红色圆形标识，内有多行白色英文字样。\",\"observations\":[\"标识为红底白字\",\"文字包含 CERAFORCE、TITANIUM、CERAMIC NONSTICK 等\",\"属于锅具的涂层说明标识，不是独立商品\"],\"scene_object_count\":1,\"brand\":{\"value\":\"CERAFORCE\",\"evidence\":\"CERAFORCE®\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"该标识为锅具涂层说明，非独立购物目标。\"}],\"message\":\"图中主要可见一件带盖单柄锅及右下角涂层说明标识；未发现可读的容量、型号或条码信息。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2387,
+          "completion_tokens": 383,
+          "total_tokens": 2770,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1235
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5547.135400000116
+    }
+  ],
+  "route_correct": false,
+  "finished_at": "2026-10-18T09:49:18.111050+00:00"
+}

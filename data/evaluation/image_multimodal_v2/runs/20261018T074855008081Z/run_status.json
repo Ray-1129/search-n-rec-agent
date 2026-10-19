@@ -1,0 +1,4 @@
+{
+  "status": "stopped_for_sharded_full_evaluation",
+  "reason": "First attempts retained. The complete frozen 50-case suite will execute in three disjoint process groups, without selecting best retries."
+}

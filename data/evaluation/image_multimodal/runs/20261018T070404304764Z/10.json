@@ -1,0 +1,575 @@
+{
+  "id": "10",
+  "group": "multiple_unspecified",
+  "image": "assets/vitality_4.jpg",
+  "sha256": "40da97fcdfbebe7360ef5c9d1ee8a5d3fe7b41254f851269ed0e7b68c64c86a9",
+  "text": "",
+  "expected_next_action": "select_target",
+  "expected_product_id": null,
+  "choice": {
+    "category": "奶锅"
+  },
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "started_at": "2026-10-18T07:07:15.761560+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "图中可见多个不锈钢锅具，标志文字较小，仅能辨认部分字母。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "左后方炉灶上的带盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢圆柱形锅身，配双短把手与拱形锅盖，锅身正面有小型方形标志。",
+              "observations": [
+                "锅盖与锅身为一体目标",
+                "标志文字较小"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "左前方炉灶上的无盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢圆柱形锅身，单长柄，锅身正面有小型方形标志。",
+              "observations": [
+                "长柄向右延伸"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "中后方炉灶上的带盖高锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢高身圆柱形锅，配双短把手与平顶锅盖，锅身正面有小型方形标志。",
+              "observations": [
+                "锅盖与锅身为一体目标"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "右前方炉灶上的无盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢宽口圆柱形锅，配双短把手，锅内装有黄色食物，锅身正面有小型方形标志。",
+              "observations": [
+                "锅内可见黄色块状食物"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "右下角前景的锅盖",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色不锈钢拱形锅盖，带长条形把手，边缘有金属包边。",
+              "observations": [
+                "仅部分入镜"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具配件",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "small_subject"
+          ],
+          "advice": "锅身标志较小，建议靠近拍摄或对焦标志处以确认品牌与型号。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "画面中有多个商品，请选择你想搜索的目标。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "select_target",
+        "analysis_id": "048a14ab0d2745078a2ff80239a0f2de"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "ZW",
+          "appearance_description": "银色不锈钢圆柱形锅身，配双短把手与拱形锅盖，锅身正面有小型方形标志。",
+          "observations": [
+            "锅盖与锅身为一体目标",
+            "标志文字较小"
+          ],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "锅具",
+          "message": ""
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "左后方炉灶上的带盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢圆柱形锅身，配双短把手与拱形锅盖，锅身正面有小型方形标志。",
+              "observations": [
+                "锅盖与锅身为一体目标",
+                "标志文字较小"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "左前方炉灶上的无盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢圆柱形锅身，单长柄，锅身正面有小型方形标志。",
+              "observations": [
+                "长柄向右延伸"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "中后方炉灶上的带盖高锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢高身圆柱形锅，配双短把手与平顶锅盖，锅身正面有小型方形标志。",
+              "observations": [
+                "锅盖与锅身为一体目标"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "右前方炉灶上的无盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢宽口圆柱形锅，配双短把手，锅内装有黄色食物，锅身正面有小型方形标志。",
+              "observations": [
+                "锅内可见黄色块状食物"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "右下角前景的锅盖",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色不锈钢拱形锅盖，带长条形把手，边缘有金属包边。",
+              "observations": [
+                "仅部分入镜"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具配件",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "small_subject"
+          ],
+          "advice": "锅身标志较小，建议靠近拍摄或对焦标志处以确认品牌与型号。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "048a14ab0d2745078a2ff80239a0f2de"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "ZW",
+          "appearance_description": "银色不锈钢圆柱形锅身，配双短把手与拱形锅盖，锅身正面有小型方形标志。",
+          "observations": [
+            "锅盖与锅身为一体目标",
+            "标志文字较小"
+          ],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "锅具",
+          "message": ""
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "左后方炉灶上的带盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢圆柱形锅身，配双短把手与拱形锅盖，锅身正面有小型方形标志。",
+              "observations": [
+                "锅盖与锅身为一体目标",
+                "标志文字较小"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "左前方炉灶上的无盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢圆柱形锅身，单长柄，锅身正面有小型方形标志。",
+              "observations": [
+                "长柄向右延伸"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "中后方炉灶上的带盖高锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢高身圆柱形锅，配双短把手与平顶锅盖，锅身正面有小型方形标志。",
+              "observations": [
+                "锅盖与锅身为一体目标"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "右前方炉灶上的无盖汤锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "ZW",
+              "appearance_description": "银色不锈钢宽口圆柱形锅，配双短把手，锅内装有黄色食物，锅身正面有小型方形标志。",
+              "observations": [
+                "锅内可见黄色块状食物"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": ""
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "右下角前景的锅盖",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色不锈钢拱形锅盖，带长条形把手，边缘有金属包边。",
+              "observations": [
+                "仅部分入镜"
+              ],
+              "scene_object_count": null,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具配件",
+              "message": ""
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "small_subject"
+          ],
+          "advice": "锅身标志较小，建议靠近拍摄或对焦标志处以确认品牌与型号。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色不锈钢圆柱形锅身，配双短把手与拱形锅盖，锅身正面有小型方形标志。",
+          "category": "锅具",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "048a14ab0d2745078a2ff80239a0f2de"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "unsupported_category",
+        "message": "真实目录目前覆盖奶瓶、炒锅和奶锅；该品类暂未收录。",
+        "candidates": []
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色不锈钢圆柱形锅身，配双短把手与拱形锅盖，锅身正面有小型方形标志。",
+        "category": "锅具",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307237.881793,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "a8dc5441-6afa-4ef0-bb1f-81e5fa4ecbfa",
+        "object": "chat.completion",
+        "created": 1792307239,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"targets\":[{\"position\":\"左后方炉灶上的带盖汤锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"ZW\",\"appearance_description\":\"银色不锈钢圆柱形锅身，配双短把手与拱形锅盖，锅身正面有小型方形标志。\",\"observations\":[\"锅盖与锅身为一体目标\",\"标志文字较小\"],\"scene_object_count\":null,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"\"}},{\"position\":\"左前方炉灶上的无盖汤锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"ZW\",\"appearance_description\":\"银色不锈钢圆柱形锅身，单长柄，锅身正面有小型方形标志。\",\"observations\":[\"长柄向右延伸\"],\"scene_object_count\":null,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"\"}},{\"position\":\"中后方炉灶上的带盖高锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"ZW\",\"appearance_description\":\"银色不锈钢高身圆柱形锅，配双短把手与平顶锅盖，锅身正面有小型方形标志。\",\"observations\":[\"锅盖与锅身为一体目标\"],\"scene_object_count\":null,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"\"}},{\"position\":\"右前方炉灶上的无盖汤锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"ZW\",\"appearance_description\":\"银色不锈钢宽口圆柱形锅，配双短把手，锅内装有黄色食物，锅身正面有小型方形标志。\",\"observations\":[\"锅内可见黄色块状食物\"],\"scene_object_count\":null,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"\"}},{\"position\":\"右下角前景的锅盖\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色不锈钢拱形锅盖，带长条形把手，边缘有金属包边。\",\"observations\":[\"仅部分入镜\"],\"scene_object_count\":null,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具配件\",\"message\":\"\"}}],\"quality\":{\"issues\":[\"small_subject\"],\"advice\":\"锅身标志较小，建议靠近拍摄或对焦标志处以确认品牌与型号。\"},\"message\":\"图中可见多个不锈钢锅具，标志文字较小，仅能辨认部分字母。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1435,
+          "completion_tokens": 571,
+          "total_tokens": 2006,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 411
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4914.730800000143
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "select_target",
+  "preconfirmation_retrieval_count": 0,
+  "simulated_user_choice": "target_1",
+  "candidate_ids": [],
+  "completed": true,
+  "finished_at": "2026-10-18T07:07:42.547451+00:00"
+}

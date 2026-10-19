@@ -1,0 +1,914 @@
+{
+  "id": "42",
+  "group": "conflict",
+  "image": "assets/pexels8680488.jpg",
+  "sha256": "d31e3bb5fa452635388670e260ff436217202957211af8feed8c1adae14749bc",
+  "text": "我想买一个婴儿奶瓶",
+  "expected_next_action": "resolve_conflict",
+  "expected_product_id": null,
+  "choice": {
+    "action": "use_text"
+  },
+  "source": "https://www.pexels.com/photo/a-cooking-pan-on-a-stove-8680488/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "前景锅与奶瓶需求冲突。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T08:05:48.352002+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "图中主要可见黑色炒锅及背景锅具，未发现可识别的商品品牌、型号或条码文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏下，灶台上的黑色炒锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形深边炒锅，带细长金属手柄，锅内有黄色食物，锅口上方有大量白色蒸汽。",
+              "observations": [
+                "锅体为黑色，边缘较深",
+                "左侧连接细长金属手柄",
+                "锅内有黄色块状食物",
+                "锅上方蒸汽明显"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "锅具可辨认，但无可见品牌或型号文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧中部，背景中的金属锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光的小型锅具，呈圆柱状，位于黑色炒锅左后方。",
+              "observations": [
+                "表面反光",
+                "呈圆柱形",
+                "被前景炒锅部分遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧中部，背景中的金属锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光的较高锅具，呈圆柱状，位于黑色炒锅右后方。",
+              "observations": [
+                "表面反光",
+                "呈圆柱形",
+                "被蒸汽和暗部遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面右下角，灶台前侧标签",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "LIGHTING INSTRUCTIONS (Oven)",
+              "appearance_description": "白色标签，上面有黑色印刷文字和图示，位于灶台前侧。",
+              "observations": [
+                "标签上有英文说明文字",
+                "可见部分图示",
+                "文字较小且部分被遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "标签文字可部分读取，但属于灶具说明，不是商品主体。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "occluded"
+          ],
+          "advice": "画面偏暗且烟雾遮挡，建议增加侧向补光并靠近拍摄锅具与标签，以获得更清晰的文字和外观细节。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户想买婴儿奶瓶，但画面中可识别的目标均为炒锅、奶锅等烹饪锅具，没有奶瓶，属于明确的品类冲突。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "我想买一个婴儿奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户想买婴儿奶瓶，但画面中可识别的目标均为炒锅、奶锅等烹饪锅具，没有奶瓶，属于明确的品类冲突。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "035c539b59a44dc3a8a86f7da7fcad25"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "我想买一个婴儿奶瓶",
+          "suggested_category": "奶瓶",
+          "specs": {},
+          "brand": null,
+          "model": null,
+          "barcode": null
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏下，灶台上的黑色炒锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形深边炒锅，带细长金属手柄，锅内有黄色食物，锅口上方有大量白色蒸汽。",
+              "observations": [
+                "锅体为黑色，边缘较深",
+                "左侧连接细长金属手柄",
+                "锅内有黄色块状食物",
+                "锅上方蒸汽明显"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "锅具可辨认，但无可见品牌或型号文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧中部，背景中的金属锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光的小型锅具，呈圆柱状，位于黑色炒锅左后方。",
+              "observations": [
+                "表面反光",
+                "呈圆柱形",
+                "被前景炒锅部分遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧中部，背景中的金属锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光的较高锅具，呈圆柱状，位于黑色炒锅右后方。",
+              "observations": [
+                "表面反光",
+                "呈圆柱形",
+                "被蒸汽和暗部遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面右下角，灶台前侧标签",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "LIGHTING INSTRUCTIONS (Oven)",
+              "appearance_description": "白色标签，上面有黑色印刷文字和图示，位于灶台前侧。",
+              "observations": [
+                "标签上有英文说明文字",
+                "可见部分图示",
+                "文字较小且部分被遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "标签文字可部分读取，但属于灶具说明，不是商品主体。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "occluded"
+          ],
+          "advice": "画面偏暗且烟雾遮挡，建议增加侧向补光并靠近拍摄锅具与标签，以获得更清晰的文字和外观细节。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "将按文字需求检索真实商品；请确认。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "我想买一个婴儿奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户想买婴儿奶瓶，但画面中可识别的目标均为炒锅、奶锅等烹饪锅具，没有奶瓶，属于明确的品类冲突。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "text",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "035c539b59a44dc3a8a86f7da7fcad25"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "我想买一个婴儿奶瓶",
+          "suggested_category": "奶瓶",
+          "specs": {},
+          "brand": null,
+          "model": null,
+          "barcode": null
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏下，灶台上的黑色炒锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形深边炒锅，带细长金属手柄，锅内有黄色食物，锅口上方有大量白色蒸汽。",
+              "observations": [
+                "锅体为黑色，边缘较深",
+                "左侧连接细长金属手柄",
+                "锅内有黄色块状食物",
+                "锅上方蒸汽明显"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "锅具可辨认，但无可见品牌或型号文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧中部，背景中的金属锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光的小型锅具，呈圆柱状，位于黑色炒锅左后方。",
+              "observations": [
+                "表面反光",
+                "呈圆柱形",
+                "被前景炒锅部分遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧中部，背景中的金属锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光的较高锅具，呈圆柱状，位于黑色炒锅右后方。",
+              "observations": [
+                "表面反光",
+                "呈圆柱形",
+                "被蒸汽和暗部遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "背景锅具可辨认，但无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面右下角，灶台前侧标签",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "LIGHTING INSTRUCTIONS (Oven)",
+              "appearance_description": "白色标签，上面有黑色印刷文字和图示，位于灶台前侧。",
+              "observations": [
+                "标签上有英文说明文字",
+                "可见部分图示",
+                "文字较小且部分被遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "标签文字可部分读取，但属于灶具说明，不是商品主体。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "occluded"
+          ],
+          "advice": "画面偏暗且烟雾遮挡，建议增加侧向补光并靠近拍摄锅具与标签，以获得更清晰的文字和外观细节。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "我想买一个婴儿奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户想买婴儿奶瓶，但画面中可识别的目标均为炒锅、奶锅等烹饪锅具，没有奶瓶，属于明确的品类冲突。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "text",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "我想买一个婴儿奶瓶",
+          "category": "奶瓶",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "035c539b59a44dc3a8a86f7da7fcad25"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY933/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "240",
+                "pack_count": "1",
+                "material": "玻璃"
+              },
+              "product_id": "REAL_AVENT_SCY933_01",
+              "title": "飞利浦新安怡 SCY933/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "高透明瓶身，中部稍收腰，白色瓶环，露出奶嘴，无彩色图案",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -2.0330278873443604,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -2.535566806793213,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY903/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "260",
+                "pack_count": "1"
+              },
+              "product_id": "REAL_AVENT_SCY903_01",
+              "title": "飞利浦新安怡 SCY903/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "高瓶身，白色瓶环，露出奶嘴，无彩色图案，照片内有浅乳黄色液体，不代表瓶身材质",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY903_01",
+                "synthetic": false,
+                "rerank_score": -2.046409845352173,
+                "source_url": "https://www.philips.com.au/c-p/SCY903_01/natural-response-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY903_01",
+                "synthetic": false,
+                "rerank_score": -2.849513053894043,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY900/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "125",
+                "pack_count": "1"
+              },
+              "product_id": "REAL_AVENT_SCY900_01",
+              "title": "飞利浦新安怡 SCY900/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "矮胖瓶身，白色瓶环，露出奶嘴，无彩色图案，照片内有浅乳黄色液体，不代表瓶身材质",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY900_01",
+                "synthetic": false,
+                "rerank_score": -2.0909886360168457,
+                "source_url": "https://www.philips.com.au/c-p/SCY900_01/natural-response-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY900_01",
+                "synthetic": false,
+                "rerank_score": -2.650172233581543,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY943/01",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "260",
+                "pack_count": "1",
+                "material": "PPSU"
+              },
+              "product_id": "REAL_AVENT_SCY943_01",
+              "title": "飞利浦新安怡 SCY943/01 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "较高细长瓶身，淡蓝色瓶环和透明罩，琥珀色瓶身，底部粉色蓝色弧形图案，肩部青色小图形",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY943_01",
+                "synthetic": false,
+                "rerank_score": -2.3624300956726074,
+                "source_url": "https://www.philips.com.cn/c-p/SCY943_01/natural-response-ppsu-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY943_01",
+                "synthetic": false,
+                "rerank_score": -3.8147153854370117,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          },
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY943/02",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "260",
+                "pack_count": "2",
+                "material": "PPSU"
+              },
+              "product_id": "REAL_AVENT_SCY943_02",
+              "title": "飞利浦新安怡 SCY943/02 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "两只重叠的高瓶，淡蓝色瓶环，粉色蓝色图案，一只露出奶嘴；画面数量不代表包装数量",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY943_02",
+                "synthetic": false,
+                "rerank_score": -2.3742659091949463,
+                "source_url": "https://www.philips.com.cn/c-p/SCY943_02/natural-response-ppsu-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY943_02",
+                "synthetic": false,
+                "rerank_score": -4.492618560791016,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "capacity_ml",
+              "pack_count"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "Philips Avent",
+          "model": "SCY933/01",
+          "barcode": "",
+          "specs": {
+            "capacity_ml": "240",
+            "pack_count": "1",
+            "material": "玻璃"
+          },
+          "product_id": "REAL_AVENT_SCY933_01",
+          "title": "飞利浦新安怡 SCY933/01 奶瓶",
+          "category": "奶瓶",
+          "required_specs": [
+            "capacity_ml",
+            "pack_count"
+          ],
+          "price": null,
+          "appearance_description": "高透明瓶身，中部稍收腰，白色瓶环，露出奶嘴，无彩色图案",
+          "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -7.645913600921631,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "rerank_score": -8.889617919921875,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_01",
+                "synthetic": false,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_01/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_AVENT_SCY933_01",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "我想买一个婴儿奶瓶",
+        "category": "奶瓶",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310752.7932267,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "9498b073-b641-43c3-8665-5ae0defa5d3a",
+        "object": "chat.completion",
+        "created": 1792310754,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"dark\",\"occluded\"],\"advice\":\"画面偏暗且烟雾遮挡，建议增加侧向补光并靠近拍摄锅具与标签，以获得更清晰的文字和外观细节。\"},\"targets\":[{\"position\":\"画面中央偏下，灶台上的黑色炒锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色圆形深边炒锅，带细长金属手柄，锅内有黄色食物，锅口上方有大量白色蒸汽。\",\"observations\":[\"锅体为黑色，边缘较深\",\"左侧连接细长金属手柄\",\"锅内有黄色块状食物\",\"锅上方蒸汽明显\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"锅具可辨认，但无可见品牌或型号文字。\"}},{\"position\":\"画面左侧中部，背景中的金属锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光的小型锅具，呈圆柱状，位于黑色炒锅左后方。\",\"observations\":[\"表面反光\",\"呈圆柱形\",\"被前景炒锅部分遮挡\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"背景锅具可辨认，但无可见文字。\"}},{\"position\":\"画面右侧中部，背景中的金属锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光的较高锅具，呈圆柱状，位于黑色炒锅右后方。\",\"observations\":[\"表面反光\",\"呈圆柱形\",\"被蒸汽和暗部遮挡\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"背景锅具可辨认，但无可见文字。\"}},{\"position\":\"画面右下角，灶台前侧标签\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"LIGHTING INSTRUCTIONS (Oven)\",\"appearance_description\":\"白色标签，上面有黑色印刷文字和图示，位于灶台前侧。\",\"observations\":[\"标签上有英文说明文字\",\"可见部分图示\",\"文字较小且部分被遮挡\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"标签文字可部分读取，但属于灶具说明，不是商品主体。\"}}],\"message\":\"图中主要可见黑色炒锅及背景锅具，未发现可识别的商品品牌、型号或条码文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2267,
+          "completion_tokens": 576,
+          "total_tokens": 2843,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 219
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5782.555900000261
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310760.94694,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "137fc23e-dab7-4135-b5de-cd96001bc484",
+        "object": "chat.completion",
+        "created": 1792310761,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"conflict\", \"reason\": \"用户想买婴儿奶瓶，但画面中可识别的目标均为炒锅、奶锅等烹饪锅具，没有奶瓶，属于明确的品类冲突。\", \"category\": \"奶瓶\", \"description\": \"我想买一个婴儿奶瓶\", \"requirements\": {\"brand\": \"\", \"model\": \"\", \"barcode\": \"\", \"specs\": {}}, \"excluded_materials\": [], \"needs_clarification\": false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1402,
+          "completion_tokens": 102,
+          "total_tokens": 1504,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 634
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2313.5983000001943
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_AVENT_SCY933_01",
+    "REAL_AVENT_SCY903_01",
+    "REAL_AVENT_SCY900_01",
+    "REAL_AVENT_SCY943_01",
+    "REAL_AVENT_SCY943_02"
+  ],
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "我想买一个婴儿奶瓶",
+    "category": "奶瓶",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 2,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T08:06:37.519690+00:00"
+}

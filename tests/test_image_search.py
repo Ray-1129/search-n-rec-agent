@@ -123,7 +123,7 @@ async def upload(raw,field='file',extra=False,headers=None):
     auth_headers = list(headers or [(b'content-type',b'multipart/form-data; boundary='+boundary)])
     auth_headers.extend([(b'cookie',('agent_session='+token).encode()),(b'x-csrf-token',csrf.encode())])
     from safety_helpers import mock_safety
-    with mock_safety(), patch('backend.auth.get_store',return_value=store):
+    with mock_safety(), patch('backend.auth.get_store',return_value=store), patch('agent.accounts.get_store',return_value=store):
         await app({'type':'http','asgi':{'version':'3.0'},'http_version':'1.1','method':'POST','scheme':'http',
         'path':'/agent/image/recognize','raw_path':b'/agent/image/recognize','query_string':b'',
         'headers':auth_headers,
@@ -132,6 +132,10 @@ async def upload(raw,field='file',extra=False,headers=None):
     return status,json.loads(b''.join(m.get('body',b'') for m in sent if m['type']=='http.response.body'))
 
 class ImageAPITests(unittest.TestCase):
+    def setUp(self):
+        from test_query_understanding import request
+        asyncio.run(request('/agent/image/exit', {'action':'exit_to_manual'}))
+    tearDown = setUp
     def test_upload_and_schema(self):
         with patch('backend.image_search.recognize',return_value={'extraction':extraction()}) as fn:
             status,data=asyncio.run(upload(photo()));self.assertEqual(status,200);self.assertIn('extraction',data)

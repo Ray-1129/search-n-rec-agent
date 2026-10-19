@@ -1,0 +1,1122 @@
+{
+  "id": "33",
+  "group": "multiple_unspecified",
+  "image": "assets/pexels6248785.jpg",
+  "sha256": "b3dab5f93b631a25fd7ee6f8e8f52cfe1c251574514cdcd4dd85c0e9175b5897",
+  "text": "",
+  "expected_next_action": "select_target",
+  "expected_product_id": null,
+  "choice": {
+    "category": "奶锅"
+  },
+  "source": "https://www.pexels.com/photo/food-cooking-on-the-stove-6248785/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "灶台同时有奶锅、平底锅和汤锅，应选择目标。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T07:59:32.467961+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "已识别灶台及置物架上的主要锅具与瓶罐，背景标签文字普遍模糊，无法提取品牌或规格。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，灶台上方的大号银色双耳锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属质感，圆柱形深锅身，两侧各有一个短柄把手，锅口敞开。",
+              "observations": [
+                "锅身反光明显",
+                "无可见文字或标签"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面下方偏左，灶台上的黑色单柄小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。",
+              "observations": [
+                "锅柄末端有金属件",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面下方偏右，灶台上的黑色平底煎锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形浅口煎锅，带长柄，锅内盛有肉丸和胡萝卜等食材。",
+              "observations": [
+                "锅内有食物遮挡",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "煎锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面左上角，悬挂的深色锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色圆形锅具，仅见锅底部分，悬挂于上方。",
+              "observations": [
+                "仅露出局部",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": "仅局部可见，无法确认具体品类与文字。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面中上方，置物架上的透明长颈瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "透明瓶身，内装淡黄色液体，细长瓶颈，带深色瓶盖。",
+              "observations": [
+                "标签模糊不可读",
+                "瓶身反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_6",
+            "position": "画面中上方偏右，置物架上的深色高瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色瓶身，细长瓶颈，带深色瓶盖，瓶身有浅色标签。",
+              "observations": [
+                "标签文字模糊",
+                "瓶身反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_7",
+            "position": "画面中上方最右侧，置物架上的深色瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色瓶身，细长瓶颈，带浅色瓶盖，瓶身有标签。",
+              "observations": [
+                "标签文字模糊",
+                "被前方瓶体部分遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_8",
+            "position": "画面左侧，灶台后方的调料瓶组",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "多个小号透明或深色瓶罐并排，带深色或浅色瓶盖，部分瓶身有标签。",
+              "observations": [
+                "标签文字小且模糊",
+                "瓶体密集排列"
+              ],
+              "scene_object_count": 6,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调料瓶",
+              "message": "标签文字过小且模糊，无法读取具体信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur",
+            "small_subject"
+          ],
+          "advice": "背景瓶罐与调料瓶较模糊且偏小，建议靠近拍摄并让标签正对镜头，必要时补光以提升文字清晰度。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "画面中有多个商品，请选择你想搜索的目标。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "select_target",
+        "analysis_id": "01b67abf668e4ede91480d88516ea0aa"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。",
+          "observations": [
+            "锅柄末端有金属件",
+            "无可见文字"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "外观可辨，但无可见品牌或规格文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，灶台上方的大号银色双耳锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属质感，圆柱形深锅身，两侧各有一个短柄把手，锅口敞开。",
+              "observations": [
+                "锅身反光明显",
+                "无可见文字或标签"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面下方偏左，灶台上的黑色单柄小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。",
+              "observations": [
+                "锅柄末端有金属件",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面下方偏右，灶台上的黑色平底煎锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形浅口煎锅，带长柄，锅内盛有肉丸和胡萝卜等食材。",
+              "observations": [
+                "锅内有食物遮挡",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "煎锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面左上角，悬挂的深色锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色圆形锅具，仅见锅底部分，悬挂于上方。",
+              "observations": [
+                "仅露出局部",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": "仅局部可见，无法确认具体品类与文字。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面中上方，置物架上的透明长颈瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "透明瓶身，内装淡黄色液体，细长瓶颈，带深色瓶盖。",
+              "observations": [
+                "标签模糊不可读",
+                "瓶身反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_6",
+            "position": "画面中上方偏右，置物架上的深色高瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色瓶身，细长瓶颈，带深色瓶盖，瓶身有浅色标签。",
+              "observations": [
+                "标签文字模糊",
+                "瓶身反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_7",
+            "position": "画面中上方最右侧，置物架上的深色瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色瓶身，细长瓶颈，带浅色瓶盖，瓶身有标签。",
+              "observations": [
+                "标签文字模糊",
+                "被前方瓶体部分遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_8",
+            "position": "画面左侧，灶台后方的调料瓶组",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "多个小号透明或深色瓶罐并排，带深色或浅色瓶盖，部分瓶身有标签。",
+              "observations": [
+                "标签文字小且模糊",
+                "瓶体密集排列"
+              ],
+              "scene_object_count": 6,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调料瓶",
+              "message": "标签文字过小且模糊，无法读取具体信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur",
+            "small_subject"
+          ],
+          "advice": "背景瓶罐与调料瓶较模糊且偏小，建议靠近拍摄并让标签正对镜头，必要时补光以提升文字清晰度。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_2",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "01b67abf668e4ede91480d88516ea0aa"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。",
+          "observations": [
+            "锅柄末端有金属件",
+            "无可见文字"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "外观可辨，但无可见品牌或规格文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，灶台上方的大号银色双耳锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属质感，圆柱形深锅身，两侧各有一个短柄把手，锅口敞开。",
+              "observations": [
+                "锅身反光明显",
+                "无可见文字或标签"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面下方偏左，灶台上的黑色单柄小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。",
+              "observations": [
+                "锅柄末端有金属件",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面下方偏右，灶台上的黑色平底煎锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形浅口煎锅，带长柄，锅内盛有肉丸和胡萝卜等食材。",
+              "observations": [
+                "锅内有食物遮挡",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "煎锅",
+              "message": "外观可辨，但无可见品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面左上角，悬挂的深色锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色圆形锅具，仅见锅底部分，悬挂于上方。",
+              "observations": [
+                "仅露出局部",
+                "无可见文字"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": "仅局部可见，无法确认具体品类与文字。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面中上方，置物架上的透明长颈瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "透明瓶身，内装淡黄色液体，细长瓶颈，带深色瓶盖。",
+              "observations": [
+                "标签模糊不可读",
+                "瓶身反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_6",
+            "position": "画面中上方偏右，置物架上的深色高瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色瓶身，细长瓶颈，带深色瓶盖，瓶身有浅色标签。",
+              "observations": [
+                "标签文字模糊",
+                "瓶身反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_7",
+            "position": "画面中上方最右侧，置物架上的深色瓶",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色瓶身，细长瓶颈，带浅色瓶盖，瓶身有标签。",
+              "observations": [
+                "标签文字模糊",
+                "被前方瓶体部分遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调味瓶",
+              "message": "标签文字模糊，无法读取品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_8",
+            "position": "画面左侧，灶台后方的调料瓶组",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "多个小号透明或深色瓶罐并排，带深色或浅色瓶盖，部分瓶身有标签。",
+              "observations": [
+                "标签文字小且模糊",
+                "瓶体密集排列"
+              ],
+              "scene_object_count": 6,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "调料瓶",
+              "message": "标签文字过小且模糊，无法读取具体信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur",
+            "small_subject"
+          ],
+          "advice": "背景瓶罐与调料瓶较模糊且偏小，建议靠近拍摄并让标签正对镜头，必要时补光以提升文字清晰度。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_2",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。",
+          "category": "奶锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "01b67abf668e4ede91480d88516ea0aa"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1035051",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "铝",
+                "net_weight_g": "900",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1035051",
+              "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆筒锅身，黑色扁长柄，透明盖带黑色弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "rerank_score": 1.0520976781845093,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "rerank_score": -1.8566795587539673,
+                "source_url": "https://www.zwilling.com/uk/zwilling-milano-18-cm-aluminium-saucepan-with-glass-lid-black/1035051.html",
+                "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66655-140-0",
+              "barcode": "4009839420726",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000"
+              },
+              "product_id": "REAL_ZWILLING_66655_140_0",
+              "title": "ZWILLING Pico 66655-140-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，无盖，细长带孔银色手柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -1.9253904819488525,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -4.22716760635376,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66465-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_66465_160_0",
+              "title": "ZWILLING Vitality 66465-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与宽扁矩形盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": -2.207564115524292,
+                "source_url": "https://www.zwilling.com/uk/zwilling-vitality-16-cm-18%2F10-stainless-steel-saucepan-silver-66465-160-0/66465-160-0.html",
+                "title": "ZWILLING Vitality 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": -4.219991683959961,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_65125_160_0",
+              "title": "ZWILLING Pro 65125-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与拱形细杆盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -2.3426437377929688,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+                "title": "ZWILLING Pro 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -4.122928619384766,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "1029682",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2200",
+                "net_weight_g": "1640",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_1029682",
+              "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，平面银色盖配桥形提手，分叉连接的扁长柄。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -2.5641274452209473,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": -3.0187902450561523,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "ZWILLING",
+          "model": "1035051",
+          "barcode": "",
+          "specs": {
+            "size_cm": "18",
+            "material": "铝",
+            "net_weight_g": "900",
+            "color": "黑色"
+          },
+          "product_id": "REAL_ZWILLING_1035051",
+          "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black",
+          "category": "奶锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "黑色圆筒锅身，黑色扁长柄，透明盖带黑色弧形提手。",
+          "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "rerank_score": -2.586082935333252,
+                "source_url": "https://www.zwilling.com/uk/zwilling-milano-18-cm-aluminium-saucepan-with-glass-lid-black/1035051.html",
+                "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "rerank_score": -6.231078624725342,
+                "source_url": "https://www.zwilling.com/uk/zwilling-milano-18-cm-aluminium-saucepan-with-glass-lid-black/1035051.html",
+                "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "rerank_score": -8.25809097290039,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/zwilling-milano-18-cm-aluminium-saucepan-with-glass-lid-black/1035051.html",
+                "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/zwilling-milano-18-cm-aluminium-saucepan-with-glass-lid-black/1035051.html",
+                "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_ZWILLING_1035051",
+                "available_chunks": 3
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 3
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 3
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。",
+        "category": "奶锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310374.4813948,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "49e8f14a-7b74-42e7-a6e8-fa4408f89396",
+        "object": "chat.completion",
+        "created": 1792310376,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"blur\",\"small_subject\"],\"advice\":\"背景瓶罐与调料瓶较模糊且偏小，建议靠近拍摄并让标签正对镜头，必要时补光以提升文字清晰度。\"},\"targets\":[{\"position\":\"画面中央偏左，灶台上方的大号银色双耳锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属质感，圆柱形深锅身，两侧各有一个短柄把手，锅口敞开。\",\"observations\":[\"锅身反光明显\",\"无可见文字或标签\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"外观可辨，但无可见品牌或规格文字。\"}},{\"position\":\"画面下方偏左，灶台上的黑色单柄小锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。\",\"observations\":[\"锅柄末端有金属件\",\"无可见文字\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"外观可辨，但无可见品牌或规格文字。\"}},{\"position\":\"画面下方偏右，灶台上的黑色平底煎锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色圆形浅口煎锅，带长柄，锅内盛有肉丸和胡萝卜等食材。\",\"observations\":[\"锅内有食物遮挡\",\"无可见文字\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"煎锅\",\"message\":\"外观可辨，但无可见品牌或规格文字。\"}},{\"position\":\"画面左上角，悬挂的深色锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深色圆形锅具，仅见锅底部分，悬挂于上方。\",\"observations\":[\"仅露出局部\",\"无可见文字\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"仅局部可见，无法确认具体品类与文字。\"}},{\"position\":\"画面中上方，置物架上的透明长颈瓶\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"透明瓶身，内装淡黄色液体，细长瓶颈，带深色瓶盖。\",\"observations\":[\"标签模糊不可读\",\"瓶身反光\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"调味瓶\",\"message\":\"标签文字模糊，无法读取品牌或规格。\"}},{\"position\":\"画面中上方偏右，置物架上的深色高瓶\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深色瓶身，细长瓶颈，带深色瓶盖，瓶身有浅色标签。\",\"observations\":[\"标签文字模糊\",\"瓶身反光\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"调味瓶\",\"message\":\"标签文字模糊，无法读取品牌或规格。\"}},{\"position\":\"画面中上方最右侧，置物架上的深色瓶\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深色瓶身，细长瓶颈，带浅色瓶盖，瓶身有标签。\",\"observations\":[\"标签文字模糊\",\"被前方瓶体部分遮挡\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"调味瓶\",\"message\":\"标签文字模糊，无法读取品牌或规格。\"}},{\"position\":\"画面左侧，灶台后方的调料瓶组\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"多个小号透明或深色瓶罐并排，带深色或浅色瓶盖，部分瓶身有标签。\",\"observations\":[\"标签文字小且模糊\",\"瓶体密集排列\"],\"scene_object_count\":6,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"调料瓶\",\"message\":\"标签文字过小且模糊，无法读取具体信息。\"}}],\"message\":\"已识别灶台及置物架上的主要锅具与瓶罐，背景标签文字普遍模糊，无法提取品牌或规格。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2267,
+          "completion_tokens": 1015,
+          "total_tokens": 3282,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 1243
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 7429.915799999435
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "select_target",
+  "preconfirmation_retrieval_count": 0,
+  "simulated_user_choice": "target_2",
+  "candidate_ids": [
+    "REAL_ZWILLING_1035051",
+    "REAL_ZWILLING_66655_140_0",
+    "REAL_ZWILLING_66465_160_0",
+    "REAL_ZWILLING_65125_160_0",
+    "REAL_DEMEYERE_1029682"
+  ],
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "黑色锅身，圆形深口，带一个长柄，锅内盛有红色酱汁。",
+    "category": "奶锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 2,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T08:00:19.620487+00:00"
+}

@@ -1,0 +1,1883 @@
+{
+  "index_version": "real-product-evidence-v4",
+  "catalog_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+  "kind": "explicit_structured_constraints_not_semantic_accuracy",
+  "cases": [
+    {
+      "id": "C01",
+      "request": {
+        "description": "寻找炒锅，规格要求：{\"material\": \"不锈钢\"}",
+        "category": "炒锅",
+        "specs": {
+          "material": "不锈钢"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_WMF_7115006064",
+        "REAL_ZWILLING_40998_032_0",
+        "REAL_DEMEYERE_40850_206_0",
+        "REAL_DEMEYERE_40850_604_0",
+        "REAL_DEMEYERE_40850_207_0",
+        "REAL_ZWILLING_65121_300_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65121-300-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "net_weight_g": "1920",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_65121_300_0",
+              "title": "ZWILLING Pro 30 cm 18/10 Stainless Steel Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色宽口深圆锅身，左右两侧弧形短耳柄，无盖，内壁光滑。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65121_300_0",
+                "synthetic": false,
+                "rerank_score": 4.605833530426025,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-30-cm-18%2F10-stainless-steel-wok-65121-300-0/65121-300-0.html",
+                "title": "ZWILLING Pro 30 cm 18/10 Stainless Steel Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_65121_300_0",
+                "synthetic": false,
+                "rerank_score": -0.4043872654438019,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-604-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3000",
+                "net_weight_g": "1410",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_604_0",
+              "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": 4.053727149963379,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-30-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-604-0/40850-604-0.html",
+                "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": 0.24239781498908997,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-206-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "26",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2000",
+                "net_weight_g": "1200",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_206_0",
+              "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": 3.915860414505005,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": 0.24239662289619446,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-207-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500",
+                "net_weight_g": "1680",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_207_0",
+              "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，右侧细长银色柄，左侧小环形副把手，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": 3.8568010330200195,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-32-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-207-0/40850-207-0.html",
+                "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": 0.49341192841529846,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "WMF",
+              "model": "7115006064",
+              "barcode": "4000530735584",
+              "specs": {
+                "size_cm": "28",
+                "material": "不锈钢"
+              },
+              "product_id": "REAL_WMF_7115006064",
+              "title": "WMF Durado 7115006064 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": 3.00764799118042,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -0.5292890071868896,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_ZWILLING_65121_300_0",
+        "REAL_DEMEYERE_40850_604_0",
+        "REAL_DEMEYERE_40850_206_0",
+        "REAL_DEMEYERE_40850_207_0",
+        "REAL_WMF_7115006064"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C02",
+      "request": {
+        "description": "寻找炒锅，规格要求：{\"material\": \"不锈钢\", \"size_cm\": \"30\"}",
+        "category": "炒锅",
+        "specs": {
+          "material": "不锈钢",
+          "size_cm": "30"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_DEMEYERE_40850_604_0",
+        "REAL_ZWILLING_65121_300_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65121-300-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "net_weight_g": "1920",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_65121_300_0",
+              "title": "ZWILLING Pro 30 cm 18/10 Stainless Steel Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色宽口深圆锅身，左右两侧弧形短耳柄，无盖，内壁光滑。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65121_300_0",
+                "synthetic": false,
+                "rerank_score": 4.246923923492432,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-30-cm-18%2F10-stainless-steel-wok-65121-300-0/65121-300-0.html",
+                "title": "ZWILLING Pro 30 cm 18/10 Stainless Steel Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_65121_300_0",
+                "synthetic": false,
+                "rerank_score": -0.7228237390518188,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-604-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3000",
+                "net_weight_g": "1410",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_604_0",
+              "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": 3.567378520965576,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-30-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-604-0/40850-604-0.html",
+                "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": -0.27538421750068665,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_ZWILLING_65121_300_0",
+        "REAL_DEMEYERE_40850_604_0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C03",
+      "request": {
+        "description": "寻找炒锅，规格要求：{\"material\": \"铝\", \"size_cm\": \"30\"}",
+        "category": "炒锅",
+        "specs": {
+          "material": "铝",
+          "size_cm": "30"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_ZWILLING_1037129",
+        "REAL_ZWILLING_1037133"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037133",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1470",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037133",
+              "title": "ZWILLING Lumotion 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，黑色长柄末端有挂孔及银色端片，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": 4.04489803314209,
+                "source_url": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+                "title": "ZWILLING Lumotion 30 cm Aluminium Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": -1.1230915784835815,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037129",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1140",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037129",
+              "title": "ZWILLING Elaro 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，银色弯曲长柄带椭圆挂孔，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": 3.8072049617767334,
+                "source_url": "https://www.zwilling.com/uk/zwilling-elaro-30-cm-aluminium-wok/1037129.html",
+                "title": "ZWILLING Elaro 30 cm Aluminium Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": -1.6277940273284912,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_ZWILLING_1037133",
+        "REAL_ZWILLING_1037129"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C04",
+      "request": {
+        "description": "寻找炒锅，规格要求：{\"material\": \"铸铁\"}",
+        "category": "炒锅",
+        "specs": {
+          "material": "铸铁"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_STAUB_40511_344_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "STAUB",
+              "model": "40511-344-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铸铁",
+                "capacity_ml": "4190",
+                "net_weight_g": "4270",
+                "color": "黑色"
+              },
+              "product_id": "REAL_STAUB_40511_344_0",
+              "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧锅身，左右两侧短方形耳柄，透明圆盖配银色圆钮，可见半圆网架。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": 3.9647867679595947,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -0.6781642436981201,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_STAUB_40511_344_0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C05",
+      "request": {
+        "description": "寻找炒锅，规格要求：{}",
+        "category": "炒锅",
+        "specs": {},
+        "excluded_materials": [
+          "不锈钢"
+        ],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_ZWILLING_66048_300_0",
+        "REAL_ZWILLING_1037129",
+        "REAL_ZWILLING_1037133",
+        "REAL_STAUB_40511_344_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037133",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1470",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037133",
+              "title": "ZWILLING Lumotion 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，黑色长柄末端有挂孔及银色端片，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": 0.7687563896179199,
+                "source_url": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+                "title": "ZWILLING Lumotion 30 cm Aluminium Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": -0.5937821865081787,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "STAUB",
+              "model": "40511-344-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铸铁",
+                "capacity_ml": "4190",
+                "net_weight_g": "4270",
+                "color": "黑色"
+              },
+              "product_id": "REAL_STAUB_40511_344_0",
+              "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧锅身，左右两侧短方形耳柄，透明圆盖配银色圆钮，可见半圆网架。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": 0.6815508604049683,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -1.2760376930236816,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037129",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1140",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037129",
+              "title": "ZWILLING Elaro 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，银色弯曲长柄带椭圆挂孔，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": 0.3787221908569336,
+                "source_url": "https://www.zwilling.com/uk/zwilling-elaro-30-cm-aluminium-wok/1037129.html",
+                "title": "ZWILLING Elaro 30 cm Aluminium Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": -2.2162535190582275,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66048-300-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "碳钢"
+              },
+              "product_id": "REAL_ZWILLING_66048_300_0",
+              "title": "ZWILLING Dragon 66048-300-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧深锅身，棕色长柄，透明盖和棕色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66048_300_0",
+                "synthetic": false,
+                "rerank_score": -0.8705508708953857,
+                "source_url": "https://www.zwilling.com/us/zwilling-dragon-12-inch-carbon-steel-wok-with-lid-1010712/66048-300-0.html",
+                "title": "ZWILLING Dragon 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_66048_300_0",
+                "synthetic": false,
+                "rerank_score": -2.4559502601623535,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_ZWILLING_1037133",
+        "REAL_STAUB_40511_344_0",
+        "REAL_ZWILLING_1037129",
+        "REAL_ZWILLING_66048_300_0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C06",
+      "request": {
+        "description": "寻找奶锅，规格要求：{\"material\": \"不锈钢\", \"size_cm\": \"16\"}",
+        "category": "奶锅",
+        "specs": {
+          "material": "不锈钢",
+          "size_cm": "16"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_ZWILLING_65125_160_0",
+        "REAL_ZWILLING_66465_160_0",
+        "REAL_ZWILLING_1034503",
+        "REAL_ZWILLING_40915_160_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1034503",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500",
+                "net_weight_g": "1250",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_1034503",
+              "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "亮银色圆筒锅身，内壁密集点状纹理，镂空长柄，银色平盖单独摆在左侧。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": 4.783130645751953,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": 0.987987756729126,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40915-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500",
+                "net_weight_g": "750",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_40915_160_0",
+              "title": "ZWILLING TWIN Classic 16 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色扁长柄带挂孔，银色平盖配弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40915_160_0",
+                "synthetic": false,
+                "rerank_score": 4.167395114898682,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-16-cm-18%2F10-stainless-steel-saucepan-silver-40915-160-0/40915-160-0.html",
+                "title": "ZWILLING TWIN Classic 16 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40915_160_0",
+                "synthetic": false,
+                "rerank_score": 1.8321655988693237,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-16-cm-18%2F10-stainless-steel-saucepan-silver-40915-160-0/40915-160-0.html",
+                "title": "ZWILLING TWIN Classic 16 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_65125_160_0",
+              "title": "ZWILLING Pro 65125-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与拱形细杆盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": 3.429866075515747,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+                "title": "ZWILLING Pro 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -1.010632872581482,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66465-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_66465_160_0",
+              "title": "ZWILLING Vitality 66465-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与宽扁矩形盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": 3.140892505645752,
+                "source_url": "https://www.zwilling.com/uk/zwilling-vitality-16-cm-18%2F10-stainless-steel-saucepan-silver-66465-160-0/66465-160-0.html",
+                "title": "ZWILLING Vitality 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": -0.976793646812439,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_ZWILLING_1034503",
+        "REAL_ZWILLING_40915_160_0",
+        "REAL_ZWILLING_65125_160_0",
+        "REAL_ZWILLING_66465_160_0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C07",
+      "request": {
+        "description": "寻找奶锅，规格要求：{\"material\": \"不锈钢\", \"size_cm\": \"18\"}",
+        "category": "奶锅",
+        "specs": {
+          "material": "不锈钢",
+          "size_cm": "18"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_DEMEYERE_1029682",
+        "REAL_ZWILLING_40915_180_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "1029682",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2200",
+                "net_weight_g": "1640",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_1029682",
+              "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，平面银色盖配桥形提手，分叉连接的扁长柄。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": 4.572301864624023,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": 0.873873233795166,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40915-180-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2200",
+                "net_weight_g": "1300",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_40915_180_0",
+              "title": "ZWILLING TWIN Classic 18 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色扁长柄带挂孔，银色平盖配弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40915_180_0",
+                "synthetic": false,
+                "rerank_score": 4.436079025268555,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-18-cm-18%2F10-stainless-steel-saucepan-silver-40915-180-0/40915-180-0.html",
+                "title": "ZWILLING TWIN Classic 18 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40915_180_0",
+                "synthetic": false,
+                "rerank_score": 1.2632709741592407,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-18-cm-18%2F10-stainless-steel-saucepan-silver-40915-180-0/40915-180-0.html",
+                "title": "ZWILLING TWIN Classic 18 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_DEMEYERE_1029682",
+        "REAL_ZWILLING_40915_180_0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C08",
+      "request": {
+        "description": "寻找奶锅，规格要求：{\"material\": \"铝\", \"size_cm\": \"18\"}",
+        "category": "奶锅",
+        "specs": {
+          "material": "铝",
+          "size_cm": "18"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_ZWILLING_1035051"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1035051",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "铝",
+                "net_weight_g": "900",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1035051",
+              "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆筒锅身，黑色扁长柄，透明盖带黑色弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "rerank_score": 3.798978805541992,
+                "source_url": "https://www.zwilling.com/uk/zwilling-milano-18-cm-aluminium-saucepan-with-glass-lid-black/1035051.html",
+                "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1035051",
+                "synthetic": false,
+                "rerank_score": -0.2160649597644806,
+                "source_url": "https://www.zwilling.com/uk/zwilling-milano-18-cm-aluminium-saucepan-with-glass-lid-black/1035051.html",
+                "title": "ZWILLING Milano 18 cm Aluminium Saucepan with glass lid black"
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_ZWILLING_1035051"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C09",
+      "request": {
+        "description": "寻找奶锅，规格要求：{\"size_cm\": \"14\"}",
+        "category": "奶锅",
+        "specs": {
+          "size_cm": "14"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_ZWILLING_66655_140_0",
+        "REAL_ZWILLING_40915_140_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40915-140-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000",
+                "net_weight_g": "620",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_40915_140_0",
+              "title": "ZWILLING TWIN Classic 14 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色扁长柄带挂孔，银色平盖配弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40915_140_0",
+                "synthetic": false,
+                "rerank_score": 2.9867491722106934,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-14-cm-18%2F10-stainless-steel-saucepan-silver-40915-140-0/40915-140-0.html",
+                "title": "ZWILLING TWIN Classic 14 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40915_140_0",
+                "synthetic": false,
+                "rerank_score": 0.13196760416030884,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-14-cm-18%2F10-stainless-steel-saucepan-silver-40915-140-0/40915-140-0.html",
+                "title": "ZWILLING TWIN Classic 14 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66655-140-0",
+              "barcode": "4009839420726",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000"
+              },
+              "product_id": "REAL_ZWILLING_66655_140_0",
+              "title": "ZWILLING Pico 66655-140-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，无盖，细长带孔银色手柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": 1.544225811958313,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -1.185591220855713,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_ZWILLING_40915_140_0",
+        "REAL_ZWILLING_66655_140_0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C10",
+      "request": {
+        "description": "寻找奶锅，规格要求：{\"size_cm\": \"20\"}",
+        "category": "奶锅",
+        "specs": {
+          "size_cm": "20"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_ZWILLING_65125_200_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-200-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "20",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3100",
+                "net_weight_g": "1780",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_65125_200_0",
+              "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色镂空长柄，透明圆盖带银色桥形提手，内壁有刻度。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_200_0",
+                "synthetic": false,
+                "rerank_score": 2.6782479286193848,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-20-cm-18%2F10-stainless-steel-saucepan-silver-65125-200-0/65125-200-0.html",
+                "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_200_0",
+                "synthetic": false,
+                "rerank_score": -0.160807803273201,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-20-cm-18%2F10-stainless-steel-saucepan-silver-65125-200-0/65125-200-0.html",
+                "title": "ZWILLING Pro 20 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_ZWILLING_65125_200_0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C11",
+      "request": {
+        "description": "寻找奶瓶，规格要求：{\"capacity_ml\": \"260\", \"pack_count\": \"2\", \"material\": \"PPSU\"}",
+        "category": "奶瓶",
+        "specs": {
+          "capacity_ml": "260",
+          "pack_count": "2",
+          "material": "PPSU"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_AVENT_SCY943_02"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY943/02",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "260",
+                "pack_count": "2",
+                "material": "PPSU"
+              },
+              "product_id": "REAL_AVENT_SCY943_02",
+              "title": "飞利浦新安怡 SCY943/02 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "两只重叠的高瓶，淡蓝色瓶环，粉色蓝色图案，一只露出奶嘴；画面数量不代表包装数量",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY943_02",
+                "synthetic": false,
+                "rerank_score": 6.082305431365967,
+                "source_url": "https://www.philips.com.cn/c-p/SCY943_02/natural-response-ppsu-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY943_02",
+                "synthetic": false,
+                "rerank_score": -4.086176872253418,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_AVENT_SCY943_02"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C12",
+      "request": {
+        "description": "寻找奶瓶，规格要求：{\"capacity_ml\": \"240\", \"pack_count\": \"2\", \"material\": \"玻璃\"}",
+        "category": "奶瓶",
+        "specs": {
+          "capacity_ml": "240",
+          "pack_count": "2",
+          "material": "玻璃"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_AVENT_SCY933_02"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "Philips Avent",
+              "model": "SCY933/02",
+              "barcode": "",
+              "specs": {
+                "capacity_ml": "240",
+                "pack_count": "2",
+                "material": "玻璃"
+              },
+              "product_id": "REAL_AVENT_SCY933_02",
+              "title": "飞利浦新安怡 SCY933/02 奶瓶",
+              "category": "奶瓶",
+              "required_specs": [
+                "capacity_ml",
+                "pack_count"
+              ],
+              "price": null,
+              "appearance_description": "两只重叠的高透明瓶子，白色瓶环，无彩色图案；画面数量不代表包装数量",
+              "appearance_source": "用户提供的商品照片，人工观察；不证明型号或规格"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_AVENT_SCY933_02",
+                "synthetic": false,
+                "rerank_score": 4.850651741027832,
+                "source_url": "https://www.philips.com.cn/c-p/SCY933_02/natural-response-glass-baby-bottle",
+                "title": "飞利浦官方型号规格"
+              },
+              {
+                "product_id": "REAL_AVENT_SCY933_02",
+                "synthetic": false,
+                "rerank_score": -4.5421528816223145,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_AVENT_SCY933_02"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C13",
+      "request": {
+        "description": "寻找炒锅，规格要求：{\"material\": \"铸铁\", \"size_cm\": \"26\"}",
+        "category": "炒锅",
+        "specs": {
+          "material": "铸铁",
+          "size_cm": "26"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [],
+      "http_status": 200,
+      "response": {
+        "status": "not_found",
+        "message": "确认的身份或规格与目录不一致，没有可展示的候选。",
+        "candidates": []
+      },
+      "candidate_ids": [],
+      "passed": true
+    },
+    {
+      "id": "C14",
+      "request": {
+        "description": "寻找奶锅，规格要求：{\"size_cm\": \"14\", \"material\": \"铝\"}",
+        "category": "奶锅",
+        "specs": {
+          "size_cm": "14",
+          "material": "铝"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [],
+      "http_status": 200,
+      "response": {
+        "status": "not_found",
+        "message": "确认的身份或规格与目录不一致，没有可展示的候选。",
+        "candidates": []
+      },
+      "candidate_ids": [],
+      "passed": true
+    },
+    {
+      "id": "C15",
+      "request": {
+        "description": "寻找奶锅，规格要求：{\"material\": \"不锈钢\"}",
+        "category": "奶锅",
+        "specs": {
+          "material": "不锈钢"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_ZWILLING_65125_160_0",
+        "REAL_ZWILLING_66465_160_0",
+        "REAL_ZWILLING_66655_140_0",
+        "REAL_DEMEYERE_1029682",
+        "REAL_ZWILLING_1034503",
+        "REAL_ZWILLING_65125_200_0",
+        "REAL_ZWILLING_40915_140_0",
+        "REAL_ZWILLING_40915_160_0",
+        "REAL_ZWILLING_40915_180_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "1029682",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2200",
+                "net_weight_g": "1640",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_1029682",
+              "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，平面银色盖配桥形提手，分叉连接的扁长柄。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": 5.012780666351318,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_1029682",
+                "synthetic": false,
+                "rerank_score": 0.5638823509216309,
+                "source_url": "https://www.zwilling.com/uk/demeyere-industry-5-18-cm-18%2F10-stainless-steel-saucepan-with-lid-silver/1029682.html",
+                "title": "Demeyere Industry 5 18 cm 18/10 Stainless Steel Saucepan with lid silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1034503",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500",
+                "net_weight_g": "1250",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_1034503",
+              "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "亮银色圆筒锅身，内壁密集点状纹理，镂空长柄，银色平盖单独摆在左侧。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": 4.925858974456787,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1034503",
+                "synthetic": false,
+                "rerank_score": 0.6270225048065186,
+                "source_url": "https://www.zwilling.com/uk/zwilling-peak-16-cm-18%2F10-stainless-steel-saucepan-silver/1034503.html",
+                "title": "ZWILLING Peak 16 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40915-180-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "18",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2200",
+                "net_weight_g": "1300",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_40915_180_0",
+              "title": "ZWILLING TWIN Classic 18 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色扁长柄带挂孔，银色平盖配弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40915_180_0",
+                "synthetic": false,
+                "rerank_score": 4.871804714202881,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-18-cm-18%2F10-stainless-steel-saucepan-silver-40915-180-0/40915-180-0.html",
+                "title": "ZWILLING TWIN Classic 18 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40915_180_0",
+                "synthetic": false,
+                "rerank_score": 1.4541324377059937,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-18-cm-18%2F10-stainless-steel-saucepan-silver-40915-180-0/40915-180-0.html",
+                "title": "ZWILLING TWIN Classic 18 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40915-140-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000",
+                "net_weight_g": "620",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_40915_140_0",
+              "title": "ZWILLING TWIN Classic 14 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色扁长柄带挂孔，银色平盖配弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40915_140_0",
+                "synthetic": false,
+                "rerank_score": 4.75529146194458,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-14-cm-18%2F10-stainless-steel-saucepan-silver-40915-140-0/40915-140-0.html",
+                "title": "ZWILLING TWIN Classic 14 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40915_140_0",
+                "synthetic": false,
+                "rerank_score": 1.4590210914611816,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-14-cm-18%2F10-stainless-steel-saucepan-silver-40915-140-0/40915-140-0.html",
+                "title": "ZWILLING TWIN Classic 14 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40915-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500",
+                "net_weight_g": "750",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_40915_160_0",
+              "title": "ZWILLING TWIN Classic 16 cm 18/10 Stainless Steel Saucepan silver",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆筒锅身，银色扁长柄带挂孔，银色平盖配弧形提手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40915_160_0",
+                "synthetic": false,
+                "rerank_score": 4.695043087005615,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-16-cm-18%2F10-stainless-steel-saucepan-silver-40915-160-0/40915-160-0.html",
+                "title": "ZWILLING TWIN Classic 16 cm 18/10 Stainless Steel Saucepan silver"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40915_160_0",
+                "synthetic": false,
+                "rerank_score": 1.1992703676223755,
+                "source_url": "https://www.zwilling.com/uk/zwilling-twin-classic-16-cm-18%2F10-stainless-steel-saucepan-silver-40915-160-0/40915-160-0.html",
+                "title": "ZWILLING TWIN Classic 16 cm 18/10 Stainless Steel Saucepan silver"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_DEMEYERE_1029682",
+        "REAL_ZWILLING_1034503",
+        "REAL_ZWILLING_40915_180_0",
+        "REAL_ZWILLING_40915_140_0",
+        "REAL_ZWILLING_40915_160_0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "C16",
+      "request": {
+        "description": "寻找炒锅，规格要求：{\"size_cm\": \"32\", \"capacity_ml\": \"3500\"}",
+        "category": "炒锅",
+        "specs": {
+          "size_cm": "32",
+          "capacity_ml": "3500"
+        },
+        "excluded_materials": [],
+        "image_status": "manual"
+      },
+      "expected_eligible_ids": [
+        "REAL_ZWILLING_40998_032_0",
+        "REAL_DEMEYERE_40850_207_0"
+      ],
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-207-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500",
+                "net_weight_g": "1680",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_207_0",
+              "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，右侧细长银色柄，左侧小环形副把手，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": 2.0085926055908203,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-32-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-207-0/40850-207-0.html",
+                "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": -1.046521544456482,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40998-032-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500"
+              },
+              "product_id": "REAL_ZWILLING_40998_032_0",
+              "title": "ZWILLING Plus 40998-032-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "宽口银色圆弧锅身，细长银色手柄，对侧有短辅助柄，透明圆顶盖和圆形银色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": 1.2636240720748901,
+                "source_url": "https://www.zwilling.com/be-nl/zwilling-plus-wok-32-cm-40998-032-0/40998-032-0.html",
+                "title": "ZWILLING Plus 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": -0.8675649166107178,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "missing_fields": [
+              "model"
+            ]
+          }
+        ]
+      },
+      "candidate_ids": [
+        "REAL_DEMEYERE_40850_207_0",
+        "REAL_ZWILLING_40998_032_0"
+      ],
+      "passed": true
+    }
+  ],
+  "passed": 16,
+  "executed": 16,
+  "returned": 33,
+  "violations": 0
+}

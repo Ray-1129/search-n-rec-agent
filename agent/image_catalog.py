@@ -11,7 +11,7 @@ from agent.image_recognition import StrictModel, SPEC_KEYS
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'data/real_products/catalog.json'
 KNOWLEDGE_DB = ROOT / 'data/real_products/knowledge.sqlite3'
-VERSION = 'real-product-evidence-v2'
+VERSION = 'real-product-evidence-v4'
 
 def normalized(value):
     text = unicodedata.normalize('NFKC', value).casefold()
@@ -65,11 +65,13 @@ class ConfirmedProduct(StrictModel):
         return {k: v.strip() for k,v in value.items()}
 
 class SourceDocument(StrictModel):
+    collected_at: str = Field(default='', max_length=10)
     source_url: str = Field(min_length=1, max_length=2000, pattern=r'^https://')
     title: str = Field(min_length=1, max_length=200)
     text: str = Field(min_length=1, max_length=12000)
 
 class RealProduct(ConfirmedProduct):
+    image_source_url: str = Field(default='', max_length=2000)
     product_id: str = Field(pattern=r'^REAL_[A-Za-z0-9_-]{1,70}$')
     title: str = Field(min_length=1, max_length=300)
     category: str = Field(min_length=1, max_length=80)
@@ -155,7 +157,7 @@ def knowledge_documents(product):
 
     if product.get('appearance_description'):
         yield dict(product_id=product['product_id'], field='appearance',
-                   title='商品参考照片的外观观察', text=product['brand']+' 奶瓶 '+product['appearance_description'])
+                   title='商品参考照片的外观观察', text=product['brand']+' '+product['category']+' '+product['appearance_description'])
 
 def attach_source(item, product):
     if item['field'] == 'appearance':

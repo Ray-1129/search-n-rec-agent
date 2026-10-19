@@ -1,0 +1,76 @@
+{
+  "id": "02",
+  "group": "clear",
+  "image": "assets/pico.jpg",
+  "sha256": "527c6ebab0618f513291c8d91508fcc9f8cc834cd2545a71ae5f358702ca23db",
+  "text": "",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_ZWILLING_66655_140_0",
+  "choice": null,
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "started_at": "2026-10-18T07:04:40.984787+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 502,
+      "response": {
+        "detail": "图片识别输出不完整或证据无效，请重试或手动填写。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307082.9350133,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "e9cd70dd-7a1c-4443-be37-654ac82cf366",
+        "object": "chat.completion",
+        "created": 1792307084,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需重拍。\"},\"targets\":[{\"position\":\"画面中央偏左，带长柄的不锈钢单柄锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属光泽的单柄小锅，圆柱形锅身，锅口外翻，右侧连接一根细长金属手柄，手柄末端有长条形镂空；锅身正面有黑色方形标志，内部为双人图案。\",\"observations\":[\"锅身为金属银色，表面有拉丝质感\",\"手柄细长，末端带长条形镂空\",\"锅身正面有黑色方形双人标志\",\"锅口边缘外翻\"],\"scene_object_count\":1,\"brand\":{\"value\":\"双人（Zwilling）\",\"evidence\":\"锅身正面黑色方形标志内可见双人图案\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"单柄锅/奶锅\",\"message\":\"可见品牌标志，但无文字型号或容量信息。\"}}],\"message\":\"图中仅有一件带品牌标志的不锈钢单柄锅，未见可读文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2155,
+          "completion_tokens": 243,
+          "total_tokens": 2398,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 1131
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4428.397399999994
+    }
+  ],
+  "route_correct": false,
+  "finished_at": "2026-10-18T07:04:47.364981+00:00"
+}

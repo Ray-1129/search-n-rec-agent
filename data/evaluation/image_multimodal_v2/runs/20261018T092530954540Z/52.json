@@ -1,0 +1,637 @@
+{
+  "id": "52",
+  "group": "catalog_expansion",
+  "image": "assets/40850-604-0.jpg",
+  "sha256": "2c27b7610d38683f304d02a7f0e6e6d906d0d52dc35b3aa4b7f1e9756ffe7d4b",
+  "text": "",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_DEMEYERE_40850_604_0",
+  "choice": null,
+  "source": "https://www.zwilling.com/uk/demeyere-apollo-7-30-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-604-0/40850-604-0.html",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "主体清楚；外观近似或缺少型号时只能找候选，不能证明同款。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:45:09.569550+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属外观，宽口浅弧碗形锅身，配一根细长直柄，柄端有挂孔。",
+          "observations": [
+            "锅身呈宽口浅弧碗形",
+            "表面为银色反光质感",
+            "单根细长直柄延伸至右侧",
+            "柄端可见挂孔"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "无可见文字，按外观可识别为带长柄的炒锅类锅具。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，带长柄的银色锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属外观，宽口浅弧碗形锅身，配一根细长直柄，柄端有挂孔。",
+              "observations": [
+                "锅身呈宽口浅弧碗形",
+                "表面为银色反光质感",
+                "单根细长直柄延伸至右侧",
+                "柄端可见挂孔"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "无可见文字，按外观可识别为带长柄的炒锅类锅具。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "7ee2e47f6c9e46838ebca8f0f289a0f2"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属外观，宽口浅弧碗形锅身，配一根细长直柄，柄端有挂孔。",
+          "observations": [
+            "锅身呈宽口浅弧碗形",
+            "表面为银色反光质感",
+            "单根细长直柄延伸至右侧",
+            "柄端可见挂孔"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "无可见文字，按外观可识别为带长柄的炒锅类锅具。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，带长柄的银色锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属外观，宽口浅弧碗形锅身，配一根细长直柄，柄端有挂孔。",
+              "observations": [
+                "锅身呈宽口浅弧碗形",
+                "表面为银色反光质感",
+                "单根细长直柄延伸至右侧",
+                "柄端可见挂孔"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "无可见文字，按外观可识别为带长柄的炒锅类锅具。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色反光金属外观，宽口浅弧碗形锅身，配一根细长直柄，柄端有挂孔。",
+          "category": "炒锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "7ee2e47f6c9e46838ebca8f0f289a0f2"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-206-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "26",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2000",
+                "net_weight_g": "1200",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_206_0",
+              "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": 2.089799404144287,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": -3.2259974479675293,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-604-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3000",
+                "net_weight_g": "1410",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_604_0",
+              "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": 2.089799404144287,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": -3.744887351989746,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-30-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-604-0/40850-604-0.html",
+                "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "WMF",
+              "model": "7115006064",
+              "barcode": "4000530735584",
+              "specs": {
+                "size_cm": "28",
+                "material": "不锈钢"
+              },
+              "product_id": "REAL_WMF_7115006064",
+              "title": "WMF Durado 7115006064 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": 1.3807076215744019,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -4.794952869415283,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037129",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1140",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037129",
+              "title": "ZWILLING Elaro 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，银色弯曲长柄带椭圆挂孔，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": 1.1053897142410278,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": -3.420281171798706,
+                "source_url": "https://www.zwilling.com/uk/zwilling-elaro-30-cm-aluminium-wok/1037129.html",
+                "title": "ZWILLING Elaro 30 cm Aluminium Wok"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-207-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500",
+                "net_weight_g": "1680",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_207_0",
+              "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，右侧细长银色柄，左侧小环形副把手，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": 0.8570899963378906,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": -3.2565410137176514,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-32-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-207-0/40850-207-0.html",
+                "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "DEMEYERE",
+          "model": "40850-206-0",
+          "barcode": "",
+          "specs": {
+            "size_cm": "26",
+            "material": "18/10不锈钢",
+            "capacity_ml": "2000",
+            "net_weight_g": "1200",
+            "color": "银色"
+          },
+          "product_id": "REAL_DEMEYERE_40850_206_0",
+          "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom",
+          "category": "炒锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+          "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": -3.3205602169036865,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": -5.559118747711182,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": -6.9289069175720215,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "available_chunks": 3
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 3
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 3
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色反光金属外观，宽口浅弧碗形锅身，配一根细长直柄，柄端有挂孔。",
+        "category": "炒锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 7
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316711.4830267,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "550526be-bcb6-4678-8d6b-3245e5c70796",
+        "object": "chat.completion",
+        "created": 1792316713,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需调整。\"},\"targets\":[{\"position\":\"画面中央偏左，带长柄的银色锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光金属外观，宽口浅弧碗形锅身，配一根细长直柄，柄端有挂孔。\",\"observations\":[\"锅身呈宽口浅弧碗形\",\"表面为银色反光质感\",\"单根细长直柄延伸至右侧\",\"柄端可见挂孔\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"无可见文字，按外观可识别为带长柄的炒锅类锅具。\"}}],\"message\":\"图中仅一件带长柄的银色锅具，无可见商品文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2387,
+          "completion_tokens": 195,
+          "total_tokens": 2582,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1235
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 3932.625499999631
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_DEMEYERE_40850_206_0",
+    "REAL_DEMEYERE_40850_604_0",
+    "REAL_WMF_7115006064",
+    "REAL_ZWILLING_1037129",
+    "REAL_DEMEYERE_40850_207_0"
+  ],
+  "top1_hit": false,
+  "top3_hit": true,
+  "top5_hit": true,
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "银色反光金属外观，宽口浅弧碗形锅身，配一根细长直柄，柄端有挂孔。",
+    "category": "炒锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 1,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T09:45:44.492135+00:00"
+}

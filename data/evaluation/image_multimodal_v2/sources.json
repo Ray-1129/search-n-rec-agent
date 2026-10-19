@@ -1,0 +1,72 @@
+[
+  {
+    "id": "pexels8680488",
+    "file": "pexels8680488.jpg",
+    "source_url": "https://www.pexels.com/photo/a-cooking-pan-on-a-stove-8680488/",
+    "image_url": "https://images.pexels.com/photos/8680488/pexels-photo-8680488.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "sha256": "d31e3bb5fa452635388670e260ff436217202957211af8feed8c1adae14749bc",
+    "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+    "collected_at": "2026-10-18"
+  },
+  {
+    "id": "pexels6287472",
+    "file": "pexels6287472.jpg",
+    "source_url": "https://www.pexels.com/photo/saucepan-with-delicious-bolognese-sauce-on-stove-6287472/",
+    "image_url": "https://images.pexels.com/photos/6287472/pexels-photo-6287472.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "sha256": "b9f10a6086ac02a89cc510413d4a53951189789bfaa39384332268cde14249b8",
+    "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+    "collected_at": "2026-10-18"
+  },
+  {
+    "id": "pexels6248785",
+    "file": "pexels6248785.jpg",
+    "source_url": "https://www.pexels.com/photo/food-cooking-on-the-stove-6248785/",
+    "image_url": "https://images.pexels.com/photos/6248785/pexels-photo-6248785.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "sha256": "b3dab5f93b631a25fd7ee6f8e8f52cfe1c251574514cdcd4dd85c0e9175b5897",
+    "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+    "collected_at": "2026-10-18"
+  },
+  {
+    "id": "pexels10821213",
+    "file": "pexels10821213.jpg",
+    "source_url": "https://www.pexels.com/photo/a-person-in-a-dark-kitchen-10821213/",
+    "image_url": "https://images.pexels.com/photos/10821213/pexels-photo-10821213.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "sha256": "07d54c40c08097fa77079515174a533a6facaba27705afd2db791fa78100b340",
+    "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+    "collected_at": "2026-10-18"
+  },
+  {
+    "id": "pexels29887876",
+    "file": "pexels29887876.jpg",
+    "source_url": "https://www.pexels.com/photo/moody-sunlit-kitchen-in-delhi-india-29887876/",
+    "image_url": "https://images.pexels.com/photos/29887876/pexels-photo-29887876.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "sha256": "4436ad150c3fa3b1390f95f2fa1deeb4576d72b57c89ff334f13b7928a5a5cb8",
+    "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+    "collected_at": "2026-10-18"
+  },
+  {
+    "id": "pexels24205169",
+    "file": "pexels24205169.jpg",
+    "source_url": "https://www.pexels.com/photo/two-people-working-in-a-kitchen-24205169/",
+    "image_url": "https://images.pexels.com/photos/24205169/pexels-photo-24205169.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "sha256": "45d3f1cd7ca82e84f44d01bbed8eddb17c2f3ec9aeee6ca82f4da7a9d01143d7",
+    "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+    "collected_at": "2026-10-18"
+  },
+  {
+    "id": "pexels18286117",
+    "file": "pexels18286117.jpg",
+    "source_url": "https://www.pexels.com/photo/kitchen-neon-at-bar-18286117/",
+    "image_url": "https://images.pexels.com/photos/18286117/pexels-photo-18286117.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "sha256": "3acd428f4b501c95d5005238e04498323db2b87deb1a2dbd9f0ac7c019f5804b",
+    "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+    "collected_at": "2026-10-18"
+  }
+]

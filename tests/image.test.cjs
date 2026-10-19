@@ -7,11 +7,12 @@ function setup(){
   const elements={};
   function element(){let id='';return {children:[],handlers:{},value:'',hidden:false,disabled:false,
     get id(){return id},set id(value){id=value;elements[id]=this},dataset:{},
-    addEventListener(event,fn){this.handlers[event]=fn},append(...nodes){this.children.push(...nodes)},
+    click(){return this.handlers.click?.()},addEventListener(event,fn){this.handlers[event]=fn},append(...nodes){this.children.push(...nodes)},
     replaceChildren(...nodes){this.children=nodes},querySelectorAll(){return Object.values(elements).filter(e=>e.dataset.spec)}};}
   for(const id of ['imageFile','imagePreview','imageResults','imageSimilar','imageConfirm','imageNotice',
     'imageSpecs','imageRecognize','imageMatch','image_brand','image_model','image_barcode','image_category',
-    'imageText','imageEvidence','imageManual','imageConfig','imageCandidates','image_description','imageObservations']){const e=element();e.id=id;}
+    'imageText','imageEvidence','imageManual','imageConfig','imageCandidates','image_description','imageObservations',
+    'imageRequest','imageExit','imageQuality','imageTargets','imageConflict','imageUseImage','imageUseText','imageRetake','imageApprove']){const e=element();e.id=id;}
   const responses=[];const calls=[];let busy=false;const searches=[];
   const fetch=async (url,options)=>{
     if(url.endsWith('/status'))return {ok:true,json:async()=>({configured:true,model_id:'test',real_products:0})};
@@ -43,7 +44,8 @@ test('unknown exact match offers explicit similar search only after confirmation
   const s=setup();s.elements.image_brand.value='贝亲';s.elements.image_category.value='奶瓶';
   s.elements.image_material.value='PPSU';s.responses.push({status:'not_found',message:'未找到',candidates:[],missing_fields:[]});
   await s.click('imageMatch');assert.equal(s.searches.length,0);assert.equal(s.elements.imageSimilar.hidden,false);
-  s.click('imageSimilar');assert.equal(s.searches[0],'贝亲 奶瓶 PPSU');
+  s.responses.push({status:'not_found',message:'未找到真实候选',candidates:[]});
+  await s.click('imageSimilar');assert.equal(s.searches.length,0);assert.equal(s.calls[1].url,'/agent/image/candidates');
   s.elements.imageConfirm.handlers.input();assert.equal(s.elements.imageSimilar.hidden,true);
 });
 test('busy requests and oversize images cannot start recognition',async()=>{
@@ -68,4 +70,63 @@ test('appearance candidates are explicit and selection is not exact identity',as
 test('candidate network error retains description',async()=>{
  const s=setup();s.elements.image_description.value='蓝色瓶环';s.responses.push(new Error('network'));
  await s.click('imageCandidates');assert.equal(s.elements.image_description.value,'蓝色瓶环');assert.equal(s.elements.imageCandidates.disabled,false);
+});
+
+function analysis(action='confirm',extra={}) {return {analysis_id:'analysis1',next_action:action,message:'请核对',provider:'test',model_id:'test',
+ extraction:{status:'describable',visible_text:'',appearance_description:'透明瓶身',suggested_category:'奶瓶',specs:{}},...extra};}
+
+test('image search is blocked until explicit server confirmation',async()=>{
+ const s=setup();s.select();s.responses.push(analysis());await s.click('imageRecognize');
+ await s.click('imageCandidates');assert.equal(s.calls.length,1);
+ s.responses.push(analysis('ready'),{status:'candidates',message:'ok',candidates:[]});await s.click('imageApprove');
+ assert.equal(JSON.parse(s.calls[1].options.body).action,'confirm');
+ assert.equal(JSON.parse(s.calls[2].options.body).analysis_id,'analysis1');
+ assert.equal(s.calls.length,3); // One user confirmation performs confirm then search.
+});
+test('multiple target choice does not search automatically',async()=>{
+ const s=setup();s.select();s.responses.push(analysis('select_target',{targets:[{target_id:'target_2',position:'右侧',extraction:{status:'describable',suggested_category:'奶锅',appearance_description:'银色锅'}}]}));
+ await s.click('imageRecognize');assert.equal(s.elements.imageConfirm.hidden,true);
+ s.responses.push(analysis());await s.elements.imageTargets.children[0].handlers.click();
+ assert.equal(JSON.parse(s.calls[1].options.body).target_id,'target_2');assert.equal(s.calls.length,2);
+});
+test('conflict presents explicit choices and cannot use manual bypass',async()=>{
+ const s=setup();s.select();s.responses.push(analysis('resolve_conflict'));await s.click('imageRecognize');
+ assert.equal(s.elements.imageConflict.hidden,false);await s.click('imageManual');
+ assert.equal(s.elements.imageConfirm.hidden,true);await s.click('imageCandidates');assert.equal(s.calls.length,1);
+ s.responses.push(analysis());await s.click('imageUseText');assert.equal(JSON.parse(s.calls[1].options.body).action,'use_text');
+});
+test('editing request invalidates server analysis before next recognition',async()=>{
+ const s=setup();s.select();s.responses.push(analysis('ready'));await s.click('imageRecognize');
+ s.responses.push({next_action:'invalid'});s.elements.imageRequest.value='炒锅';s.elements.imageRequest.handlers.input();
+ await Promise.resolve();await Promise.resolve();
+ await s.click('imageCandidates');assert.equal(s.calls.filter(c=>c.url.endsWith('/candidates')).length,0);
+ assert.equal(JSON.parse(s.calls[1].options.body).action,'invalidate');
+});
+test('explicit exit clears image identity and opens new manual query',async()=>{
+ const s=setup();s.select();s.responses.push(analysis());await s.click('imageRecognize');
+ s.elements.image_brand.value='OLD';s.responses.push({status:'manual',message:'已退出'});await s.click('imageExit');
+ assert.equal(s.elements.image_brand.value,'');assert.equal(s.elements.imageConfirm.hidden,false);assert.equal(s.elements.imagePreview.hidden,true);
+});
+test('correction requires a new confirmation and survives confirmed response',async()=>{
+ const s=setup();s.select();s.responses.push(analysis('ready'));await s.click('imageRecognize');
+ s.elements.image_model.value='ABC123';s.elements.imageConfirm.handlers.input();
+ await s.click('imageMatch');assert.equal(s.calls.length,1);
+ s.responses.push(analysis('ready',{confirmed:{description:'透明瓶身',category:'奶瓶',brand:'',model:'ABC123',barcode:'',specs:{}}}),{status:'candidates',message:'ok',candidates:[]});
+ await s.click('imageApprove');assert.equal(s.elements.image_model.value,'ABC123');
+});
+
+test('failed confirmation never starts candidate retrieval',async()=>{
+ const s=setup();s.select();s.responses.push(analysis());await s.click('imageRecognize');
+ s.responses.push(new Error('确认失败'));await s.click('imageApprove');
+ assert.equal(s.calls.filter(c=>c.url.endsWith('/candidates')).length,0);
+ assert.match(s.elements.imageNotice.textContent,/确认失败/);
+});
+
+test('failed candidate request can retry without repeating successful confirmation',async()=>{
+ const s=setup();s.select();s.responses.push(analysis());await s.click('imageRecognize');
+ s.responses.push(analysis('ready'),new Error('检索失败'));await s.click('imageApprove');
+ assert.equal(s.elements.imageCandidates.hidden,false);
+ s.responses.push({status:'candidates',message:'ok',candidates:[]});await s.click('imageCandidates');
+ assert.equal(s.calls.filter(c=>c.url.endsWith('/resolve')).length,1);
+ assert.equal(s.calls.filter(c=>c.url.endsWith('/candidates')).length,2);
 });

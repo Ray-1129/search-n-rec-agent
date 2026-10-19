@@ -1,0 +1,76 @@
+{
+  "id": "09",
+  "group": "complex_background",
+  "image": "assets/pro_10.jpg",
+  "sha256": "e047daf3f5ff1e7736b3ecf9e10a0aa2fd216fa0a1000a8532fe02c3e6234581",
+  "text": "找画面中间的单柄奶锅",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_ZWILLING_65125_160_0",
+  "choice": null,
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "started_at": "2026-10-18T07:07:07.171348+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 502,
+      "response": {
+        "detail": "图片识别输出不完整或证据无效，请重试或手动填写。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307231.214571,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "6e1b3496-7f69-4582-be7c-d5a9f39feecd",
+        "object": "chat.completion",
+        "created": 1792307232,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"targets\":[{\"position\":\"画面中央的带盖单柄不锈钢锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"ZW\",\"appearance_description\":\"银色不锈钢锅身，圆柱形，配玻璃锅盖与金属提手，右侧有长柄，锅身正面有方形小标志。\",\"observations\":[\"锅身正面可见小型方形标志，内有字母“ZW”\",\"锅盖为透明玻璃材质，带金属提手\",\"右侧为细长金属手柄\",\"锅体置于黑色炉面上\"],\"scene_object_count\":1,\"brand\":{\"value\":\"ZW\",\"evidence\":\"锅身正面方形标志内可见“ZW”\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"锅身标志较小，仅能辨认字母，无法确认完整品牌或型号。\"}},{\"position\":\"画面左侧的带盖不锈钢锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色不锈钢锅，圆柱形，带金属锅盖和两侧短柄，局部被画面边缘裁切。\",\"observations\":[\"锅体为银色金属\",\"带金属锅盖\",\"可见一侧短柄\",\"位于画面左侧边缘\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"左侧锅具部分出画，未见可读文字。\"}},{\"position\":\"画面右侧的大型不锈钢容器\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色不锈钢大容器，圆柱形，带金属提手，局部被画面右侧裁切。\",\"observations\":[\"容器为银色金属\",\"顶部有金属提手\",\"位于画面右侧边缘\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"厨房容器\",\"message\":\"右侧容器部分出画，未见可读文字。\"}}],\"quality\":{\"issues\":[\"small_subject\"],\"advice\":\"锅身标志较小，建议靠近拍摄标志或标签以获取清晰文字。\"},\"message\":\"仅中央锅具可见少量字母标志，其余锅具无可读文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1435,
+          "completion_tokens": 469,
+          "total_tokens": 1904,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 411
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4544.459599999755
+    }
+  ],
+  "route_correct": false,
+  "finished_at": "2026-10-18T07:07:15.748307+00:00"
+}

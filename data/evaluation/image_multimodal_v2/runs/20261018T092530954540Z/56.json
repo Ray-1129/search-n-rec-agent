@@ -1,0 +1,773 @@
+{
+  "id": "56",
+  "group": "catalog_expansion",
+  "image": "assets/1037133.jpg",
+  "sha256": "6d52705eefb4479cf3ba8a50b88041759d34e0feba7745c0023efcb1d1b5223e",
+  "text": "",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_ZWILLING_1037133",
+  "choice": null,
+  "source": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "主体清楚；外观近似或缺少型号时只能找候选，不能证明同款。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:47:30.686534+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "图中主要展示一口黑色长柄锅具及其右下角红色说明贴纸；贴纸文字可读，锅具本身无可见型号或容量标注。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左的黑色带长柄锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。",
+              "observations": [
+                "锅身呈较深的碗状，侧壁外鼓",
+                "锅口边缘为银色反光细边",
+                "长柄为黑色，末端有银色小方块"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "锅具外观可辨，但无可见型号或容量文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右下角的红色圆形标识贴纸",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "CERAFORCE®\nTITANIUM\nCERAMIC\nNONSTICK\nUP TO\n5X\nMORE DURABLE*",
+              "appearance_description": "红色圆形贴纸，白色文字，位于锅具右下方。",
+              "observations": [
+                "贴纸为红色圆形",
+                "文字为白色",
+                "属于锅具的说明标识，不是独立商品"
+              ],
+              "scene_object_count": 1,
+              "brand": {
+                "value": "CERAFORCE",
+                "evidence": "CERAFORCE®"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "该贴纸是锅具的说明标识，不作为独立购物目标。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "画面中有多个商品，请选择你想搜索的目标。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "select_target",
+        "analysis_id": "b3900fa3b6b1406cab6324a82a99b7e7"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。",
+          "observations": [
+            "锅身呈较深的碗状，侧壁外鼓",
+            "锅口边缘为银色反光细边",
+            "长柄为黑色，末端有银色小方块"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "锅具外观可辨，但无可见型号或容量文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左的黑色带长柄锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。",
+              "observations": [
+                "锅身呈较深的碗状，侧壁外鼓",
+                "锅口边缘为银色反光细边",
+                "长柄为黑色，末端有银色小方块"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "锅具外观可辨，但无可见型号或容量文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右下角的红色圆形标识贴纸",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "CERAFORCE®\nTITANIUM\nCERAMIC\nNONSTICK\nUP TO\n5X\nMORE DURABLE*",
+              "appearance_description": "红色圆形贴纸，白色文字，位于锅具右下方。",
+              "observations": [
+                "贴纸为红色圆形",
+                "文字为白色",
+                "属于锅具的说明标识，不是独立商品"
+              ],
+              "scene_object_count": 1,
+              "brand": {
+                "value": "CERAFORCE",
+                "evidence": "CERAFORCE®"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "该贴纸是锅具的说明标识，不作为独立购物目标。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "b3900fa3b6b1406cab6324a82a99b7e7"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。",
+          "observations": [
+            "锅身呈较深的碗状，侧壁外鼓",
+            "锅口边缘为银色反光细边",
+            "长柄为黑色，末端有银色小方块"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "锅具外观可辨，但无可见型号或容量文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左的黑色带长柄锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。",
+              "observations": [
+                "锅身呈较深的碗状，侧壁外鼓",
+                "锅口边缘为银色反光细边",
+                "长柄为黑色，末端有银色小方块"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "锅具外观可辨，但无可见型号或容量文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右下角的红色圆形标识贴纸",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "CERAFORCE®\nTITANIUM\nCERAMIC\nNONSTICK\nUP TO\n5X\nMORE DURABLE*",
+              "appearance_description": "红色圆形贴纸，白色文字，位于锅具右下方。",
+              "observations": [
+                "贴纸为红色圆形",
+                "文字为白色",
+                "属于锅具的说明标识，不是独立商品"
+              ],
+              "scene_object_count": 1,
+              "brand": {
+                "value": "CERAFORCE",
+                "evidence": "CERAFORCE®"
+              },
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "该贴纸是锅具的说明标识，不作为独立购物目标。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需改善。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。",
+          "category": "炒锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "b3900fa3b6b1406cab6324a82a99b7e7"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037133",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1470",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037133",
+              "title": "ZWILLING Lumotion 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，黑色长柄末端有挂孔及银色端片，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": 4.389589786529541,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": -0.5773981809616089,
+                "source_url": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+                "title": "ZWILLING Lumotion 30 cm Aluminium Wok"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037129",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1140",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037129",
+              "title": "ZWILLING Elaro 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，银色弯曲长柄带椭圆挂孔，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": 2.6002330780029297,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": -0.8117530345916748,
+                "source_url": "https://www.zwilling.com/uk/zwilling-elaro-30-cm-aluminium-wok/1037129.html",
+                "title": "ZWILLING Elaro 30 cm Aluminium Wok"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "WMF",
+              "model": "7115006064",
+              "barcode": "4000530735584",
+              "specs": {
+                "size_cm": "28",
+                "material": "不锈钢"
+              },
+              "product_id": "REAL_WMF_7115006064",
+              "title": "WMF Durado 7115006064 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": 2.3664603233337402,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -2.990476608276367,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-206-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "26",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2000",
+                "net_weight_g": "1200",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_206_0",
+              "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": 2.020406723022461,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": -2.81608510017395,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-604-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3000",
+                "net_weight_g": "1410",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_604_0",
+              "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": 2.020406723022461,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_604_0",
+                "synthetic": false,
+                "rerank_score": -2.5994346141815186,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-30-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-604-0/40850-604-0.html",
+                "title": "Demeyere Apollo 7 30 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "ZWILLING",
+          "model": "1037133",
+          "barcode": "",
+          "specs": {
+            "size_cm": "30",
+            "material": "铝",
+            "net_weight_g": "1470",
+            "color": "黑色"
+          },
+          "product_id": "REAL_ZWILLING_1037133",
+          "title": "ZWILLING Lumotion 30 cm Aluminium Wok",
+          "category": "炒锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "黑色深圆锅身，细银色锅沿，黑色长柄末端有挂孔及银色端片，无盖。",
+          "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": -2.2775778770446777,
+                "source_url": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+                "title": "ZWILLING Lumotion 30 cm Aluminium Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": -5.028624534606934,
+                "source_url": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+                "title": "ZWILLING Lumotion 30 cm Aluminium Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": -6.672179698944092,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+                "title": "ZWILLING Lumotion 30 cm Aluminium Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+                "title": "ZWILLING Lumotion 30 cm Aluminium Wok"
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_ZWILLING_1037133",
+                "available_chunks": 3
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 3
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 3
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。",
+        "category": "炒锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316852.877738,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "b6e3d338-698a-4fb4-80ef-8b7259dae69b",
+        "object": "chat.completion",
+        "created": 1792316854,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需改善。\"},\"targets\":[{\"position\":\"画面中央偏左的黑色带长柄锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。\",\"observations\":[\"锅身呈较深的碗状，侧壁外鼓\",\"锅口边缘为银色反光细边\",\"长柄为黑色，末端有银色小方块\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"锅具外观可辨，但无可见型号或容量文字。\"}},{\"position\":\"画面右下角的红色圆形标识贴纸\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"CERAFORCE®\\nTITANIUM\\nCERAMIC\\nNONSTICK\\nUP TO\\n5X\\nMORE DURABLE*\",\"appearance_description\":\"红色圆形贴纸，白色文字，位于锅具右下方。\",\"observations\":[\"贴纸为红色圆形\",\"文字为白色\",\"属于锅具的说明标识，不是独立商品\"],\"scene_object_count\":1,\"brand\":{\"value\":\"CERAFORCE\",\"evidence\":\"CERAFORCE®\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"该贴纸是锅具的说明标识，不作为独立购物目标。\"}}],\"message\":\"图中主要展示一口黑色长柄锅具及其右下角红色说明贴纸；贴纸文字可读，锅具本身无可见型号或容量标注。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2387,
+          "completion_tokens": 378,
+          "total_tokens": 2765,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1235
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4783.934600000066
+    }
+  ],
+  "route_correct": false,
+  "initial_action": "select_target",
+  "preconfirmation_retrieval_count": 0,
+  "simulated_user_choice": "target_1",
+  "candidate_ids": [
+    "REAL_ZWILLING_1037133",
+    "REAL_ZWILLING_1037129",
+    "REAL_WMF_7115006064",
+    "REAL_DEMEYERE_40850_206_0",
+    "REAL_DEMEYERE_40850_604_0"
+  ],
+  "top1_hit": true,
+  "top3_hit": true,
+  "top5_hit": true,
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "黑色锅身，内壁为黑色反光涂层，锅口边缘有一圈银色亮边，右侧连接一条黑色长柄，柄尾有银色装饰块。",
+    "category": "炒锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 2,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T09:48:11.760302+00:00"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "stopped_for_fix",
+  "reason": "First diagnostic run retained. Found unsupported visual identity evidence, redundant JSON wrapper and unsupported intent spec keys. Full suite will be rerun after fixes.",
+  "human_review_status": "pending"
+}

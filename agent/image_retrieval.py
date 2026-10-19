@@ -5,8 +5,10 @@ from agent.image_catalog import (ConfirmedProduct, load_real_products, normalize
     valid_barcode, public_product, attach_source, CATALOG, KNOWLEDGE_DB, VERSION)
 
 class CandidateRequest(ConfirmedProduct):
+    analysis_id: str | None = Field(default=None, max_length=64)
     description: str = Field(min_length=1, max_length=1500)
     category: str = Field(default='奶瓶', max_length=80)
+    excluded_materials: list[str] = Field(default_factory=list, max_length=8)
     @field_validator('description')
     @classmethod
     def meaningful_description(cls,value):
@@ -16,16 +18,22 @@ class CandidateRequest(ConfirmedProduct):
     image_status: Literal['readable','describable','manual','multiple','unrelated','unreadable'] = 'manual'
 
 def eligible_products(request, products):
+    from agent.image_categories import category, material_matches
     def agrees(p):
-        if request.category and normalized(request.category) not in {'奶瓶','婴儿奶瓶','babybottle','bottle'}:
+        if not category(request.category) or category(request.category) != category(p['category']):
             return False
         if request.brand and normalized(request.brand) not in {normalized(v) for v in [p['brand'],*p['brand_aliases']]}:return False
         if request.model and normalized(request.model) not in {normalized(v) for v in [p['model'],*p['model_aliases']]}:return False
         if request.barcode and (not valid_barcode(request.barcode) or request.barcode != p['barcode']):return False
-        return all(k in p['specs'] and spec_value(k,v)==spec_value(k,p['specs'][k]) for k,v in request.specs.items())
+        if any(material_matches(v,p['specs'].get('material','')) for v in request.excluded_materials): return False
+        return all(k in p['specs'] and (material_matches(v,p['specs'][k]) if k == 'material'
+                   else spec_value(k,v)==spec_value(k,p['specs'][k])) for k,v in request.specs.items())
     return [p for p in products if agrees(p)]
 
 def search_candidates(request, products=None, retriever=None):
+    from agent.image_categories import category
+    if not category(request.category):
+        return dict(status='unsupported_category', message='真实目录目前覆盖奶瓶、炒锅和奶锅；该品类暂未收录。', candidates=[])
     if request.image_status in {'multiple','unrelated','unreadable'}:
         return dict(status='insufficient',message='请更换清晰的单商品照片，或手动确认一个目标商品。',candidates=[])
     if not request.description.strip():raise ValueError('请填写可见外观描述。')

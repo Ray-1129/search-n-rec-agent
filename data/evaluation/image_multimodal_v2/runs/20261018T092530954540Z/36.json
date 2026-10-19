@@ -1,0 +1,371 @@
+{
+  "id": "36",
+  "group": "occluded_recognizable",
+  "image": "assets/pexels6287472.jpg",
+  "sha256": "b9f10a6086ac02a89cc510413d4a53951189789bfaa39384332268cde14249b8",
+  "text": "找照片中装着肉酱的双耳汤锅",
+  "expected_next_action": "confirm",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/saucepan-with-delicious-bolognese-sauce-on-stove-6287472/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "食物遮挡内壁但双耳锅轮廓可辨；目录不覆盖汤锅时应说明。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:41:21.509316+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属锅，圆筒形深锅，两侧各有一个短耳把手，锅内盛有红色番茄肉酱。",
+          "observations": [
+            "锅体为银色反光表面",
+            "两侧有短耳把手",
+            "锅内为红色酱汁与肉末"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "汤锅",
+          "message": "可识别为双短耳圆柱形汤锅，无可见文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏下，盛装红色酱汁的锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属锅，圆筒形深锅，两侧各有一个短耳把手，锅内盛有红色番茄肉酱。",
+              "observations": [
+                "锅体为银色反光表面",
+                "两侧有短耳把手",
+                "锅内为红色酱汁与肉末"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "可识别为双短耳圆柱形汤锅，无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中央，伸入锅中的长柄勺",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光长柄勺，勺头盛有红色酱汁与肉末。",
+              "observations": [
+                "长柄金属勺",
+                "勺头沾有红色酱汁"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤勺",
+              "message": "可识别为长柄勺，无可见文字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur"
+          ],
+          "advice": "背景虚化明显，建议对焦锅体与手柄并靠近拍摄，以确认锅具细节。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "汤锅",
+          "description": "找照片中装着肉酱的双耳汤锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户明确要找双耳汤锅，画面中央偏下的目标正是盛有红色肉酱的双短耳圆柱形汤锅，类别与形态一致；另一目标为长柄勺，非锅具。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "1ec1f87acabd46a9a4704cfd567a1616"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属锅，圆筒形深锅，两侧各有一个短耳把手，锅内盛有红色番茄肉酱。",
+          "observations": [
+            "锅体为银色反光表面",
+            "两侧有短耳把手",
+            "锅内为红色酱汁与肉末"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "汤锅",
+          "message": "可识别为双短耳圆柱形汤锅，无可见文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏下，盛装红色酱汁的锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属锅，圆筒形深锅，两侧各有一个短耳把手，锅内盛有红色番茄肉酱。",
+              "observations": [
+                "锅体为银色反光表面",
+                "两侧有短耳把手",
+                "锅内为红色酱汁与肉末"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "可识别为双短耳圆柱形汤锅，无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面中央，伸入锅中的长柄勺",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光长柄勺，勺头盛有红色酱汁与肉末。",
+              "observations": [
+                "长柄金属勺",
+                "勺头沾有红色酱汁"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤勺",
+              "message": "可识别为长柄勺，无可见文字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "blur"
+          ],
+          "advice": "背景虚化明显，建议对焦锅体与手柄并靠近拍摄，以确认锅具细节。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "汤锅",
+          "description": "找照片中装着肉酱的双耳汤锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户明确要找双耳汤锅，画面中央偏下的目标正是盛有红色肉酱的双短耳圆柱形汤锅，类别与形态一致；另一目标为长柄勺，非锅具。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色反光金属锅，圆筒形深锅，两侧各有一个短耳把手，锅内盛有红色番茄肉酱。",
+          "category": "汤锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "1ec1f87acabd46a9a4704cfd567a1616"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "unsupported_category",
+        "message": "真实目录目前覆盖奶瓶、炒锅和奶锅；该品类暂未收录。",
+        "candidates": []
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色反光金属锅，圆筒形深锅，两侧各有一个短耳把手，锅内盛有红色番茄肉酱。",
+        "category": "汤锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316485.0163898,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "971071ee-032d-4d7e-af34-fadb4d3fd547",
+        "object": "chat.completion",
+        "created": 1792316487,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"blur\"],\"advice\":\"背景虚化明显，建议对焦锅体与手柄并靠近拍摄，以确认锅具细节。\"},\"targets\":[{\"position\":\"画面中央偏下，盛装红色酱汁的锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光金属锅，圆筒形深锅，两侧各有一个短耳把手，锅内盛有红色番茄肉酱。\",\"observations\":[\"锅体为银色反光表面\",\"两侧有短耳把手\",\"锅内为红色酱汁与肉末\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"可识别为双短耳圆柱形汤锅，无可见文字。\"}},{\"position\":\"画面中央，伸入锅中的长柄勺\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光长柄勺，勺头盛有红色酱汁与肉末。\",\"observations\":[\"长柄金属勺\",\"勺头沾有红色酱汁\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤勺\",\"message\":\"可识别为长柄勺，无可见文字。\"}}],\"message\":\"图中为盛有番茄肉酱的汤锅与长柄勺，未见可读商品文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2383,
+          "completion_tokens": 319,
+          "total_tokens": 2702,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1231
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5101.292100000137
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316491.8385444,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "46e2a27d-8438-46ab-af00-f601121cb561",
+        "object": "chat.completion",
+        "created": 1792316492,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\":\"consistent\",\"target_id\":\"target_1\",\"category\":\"汤锅\",\"description\":\"找照片中装着肉酱的双耳汤锅\",\"requirements\":{\"brand\":\"\",\"model\":\"\",\"barcode\":\"\",\"specs\":{}},\"excluded_materials\":[],\"reason\":\"用户明确要找双耳汤锅，画面中央偏下的目标正是盛有红色肉酱的双短耳圆柱形汤锅，类别与形态一致；另一目标为长柄勺，非锅具。\",\"needs_clarification\":false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1210,
+          "completion_tokens": 109,
+          "total_tokens": 1319,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 570
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2552.0992999990995
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [],
+  "candidate_http_status": 200,
+  "candidate_count": 0,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "银色反光金属锅，圆筒形深锅，两侧各有一个短耳把手，锅内盛有红色番茄肉酱。",
+    "category": "汤锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 1,
+  "completed": true,
+  "finished_at": "2026-10-18T09:41:47.225442+00:00"
+}

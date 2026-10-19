@@ -1,0 +1,828 @@
+{
+  "id": "40",
+  "group": "dark_recognizable",
+  "image": "assets/pexels24205169.jpg",
+  "sha256": "45d3f1cd7ca82e84f44d01bbed8eddb17c2f3ec9aeee6ca82f4da7a9d01143d7",
+  "text": "找厨师手里正在翻炒的锅",
+  "expected_next_action": "confirm",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/two-people-working-in-a-kitchen-24205169/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "暗光、烟火及手部遮挡存在，但翻炒锅轮廓和位置可辨。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T08:03:59.328639+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "黑色圆形锅具，置于明火上，边缘有反光。",
+          "observations": [
+            "锅具被火焰包围",
+            "人物手持工具在锅边操作"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "锅具无可见文字，仅能描述外观。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面左上方悬挂的圆形灯笼",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "圆形浅色灯笼，表面有深色手写笔画图案，整体呈暖橙色反光。",
+              "observations": [
+                "灯笼表面有类似文字的笔画，但无法辨认具体内容",
+                "灯笼被暖色灯光照亮"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "灯笼",
+              "message": "灯笼上的文字模糊，无法确认具体内容。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右上方悬挂的圆形灯笼",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "圆形浅色灯笼，表面有深色笔画图案，右侧被人物头部部分遮挡。",
+              "observations": [
+                "灯笼表面有笔画图案，但无法辨认具体文字",
+                "灯笼下方有戴帽人物头部"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "灯笼",
+              "message": "灯笼文字被遮挡且模糊，无法识别。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧前景人物所穿黑色短袖上衣",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色短袖上衣，左胸位置有橙红色小字图案。",
+              "observations": [
+                "胸前有橙红色小字，但模糊无法辨认",
+                "人物手臂佩戴银色手链"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "短袖上衣",
+              "message": "胸前文字过小且模糊，无法读取。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面左下方火焰上方的黑色锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形锅具，置于明火上，边缘有反光。",
+              "observations": [
+                "锅具被火焰包围",
+                "人物手持工具在锅边操作"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "锅具无可见文字，仅能描述外观。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面右下方台面上的浅色瓶装物",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "浅色瓶身，带瓶盖，瓶身有深色图案或标签，整体模糊。",
+              "observations": [
+                "瓶身标签图案模糊",
+                "旁边还有另一只浅色瓶"
+              ],
+              "scene_object_count": 2,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "瓶装饮品",
+              "message": "瓶身文字模糊，无法识别品牌或规格。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "blur",
+            "occluded"
+          ],
+          "advice": "环境偏暗且前景有遮挡，建议靠近目标、增加照明并避开遮挡物后重新拍摄。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_4",
+          "category": "炒锅",
+          "description": "找厨师手里正在翻炒的锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户要找厨师正在翻炒的锅，画面左下方火焰上方的黑色锅具正由人物在锅边操作，符合描述，且为唯一可识别的锅具。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_4",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "6f0d9691ff564959bcf5fe8a5d395814"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "黑色圆形锅具，置于明火上，边缘有反光。",
+          "observations": [
+            "锅具被火焰包围",
+            "人物手持工具在锅边操作"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "锅具无可见文字，仅能描述外观。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面左上方悬挂的圆形灯笼",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "圆形浅色灯笼，表面有深色手写笔画图案，整体呈暖橙色反光。",
+              "observations": [
+                "灯笼表面有类似文字的笔画，但无法辨认具体内容",
+                "灯笼被暖色灯光照亮"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "灯笼",
+              "message": "灯笼上的文字模糊，无法确认具体内容。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右上方悬挂的圆形灯笼",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "圆形浅色灯笼，表面有深色笔画图案，右侧被人物头部部分遮挡。",
+              "observations": [
+                "灯笼表面有笔画图案，但无法辨认具体文字",
+                "灯笼下方有戴帽人物头部"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "灯笼",
+              "message": "灯笼文字被遮挡且模糊，无法识别。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧前景人物所穿黑色短袖上衣",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色短袖上衣，左胸位置有橙红色小字图案。",
+              "observations": [
+                "胸前有橙红色小字，但模糊无法辨认",
+                "人物手臂佩戴银色手链"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "短袖上衣",
+              "message": "胸前文字过小且模糊，无法读取。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "画面左下方火焰上方的黑色锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形锅具，置于明火上，边缘有反光。",
+              "observations": [
+                "锅具被火焰包围",
+                "人物手持工具在锅边操作"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "锅具无可见文字，仅能描述外观。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "画面右下方台面上的浅色瓶装物",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "浅色瓶身，带瓶盖，瓶身有深色图案或标签，整体模糊。",
+              "observations": [
+                "瓶身标签图案模糊",
+                "旁边还有另一只浅色瓶"
+              ],
+              "scene_object_count": 2,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "瓶装饮品",
+              "message": "瓶身文字模糊，无法识别品牌或规格。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "blur",
+            "occluded"
+          ],
+          "advice": "环境偏暗且前景有遮挡，建议靠近目标、增加照明并避开遮挡物后重新拍摄。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_4",
+          "category": "炒锅",
+          "description": "找厨师手里正在翻炒的锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户要找厨师正在翻炒的锅，画面左下方火焰上方的黑色锅具正由人物在锅边操作，符合描述，且为唯一可识别的锅具。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_4",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "黑色圆形锅具，置于明火上，边缘有反光。",
+          "category": "炒锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "6f0d9691ff564959bcf5fe8a5d395814"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "STAUB",
+              "model": "40511-344-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铸铁",
+                "capacity_ml": "4190",
+                "net_weight_g": "4270",
+                "color": "黑色"
+              },
+              "product_id": "REAL_STAUB_40511_344_0",
+              "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧锅身，左右两侧短方形耳柄，透明圆盖配银色圆钮，可见半圆网架。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": 0.23903465270996094,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -2.6750354766845703,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037133",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1470",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037133",
+              "title": "ZWILLING Lumotion 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，黑色长柄末端有挂孔及银色端片，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": -0.11041286587715149,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037133",
+                "synthetic": false,
+                "rerank_score": -4.022889614105225,
+                "source_url": "https://www.zwilling.com/uk/zwilling-lumotion-30-cm-aluminium-wok/1037133.html",
+                "title": "ZWILLING Lumotion 30 cm Aluminium Wok"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66048-300-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "碳钢"
+              },
+              "product_id": "REAL_ZWILLING_66048_300_0",
+              "title": "ZWILLING Dragon 66048-300-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧深锅身，棕色长柄，透明盖和棕色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66048_300_0",
+                "synthetic": false,
+                "rerank_score": -0.35355353355407715,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66048_300_0",
+                "synthetic": false,
+                "rerank_score": -5.562447547912598,
+                "source_url": "https://www.zwilling.com/us/zwilling-dragon-12-inch-carbon-steel-wok-with-lid-1010712/66048-300-0.html",
+                "title": "ZWILLING Dragon 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "1037129",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铝",
+                "net_weight_g": "1140",
+                "color": "黑色"
+              },
+              "product_id": "REAL_ZWILLING_1037129",
+              "title": "ZWILLING Elaro 30 cm Aluminium Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色深圆锅身，细银色锅沿，银色弯曲长柄带椭圆挂孔，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": -0.5866402387619019,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_1037129",
+                "synthetic": false,
+                "rerank_score": -4.043247222900391,
+                "source_url": "https://www.zwilling.com/uk/zwilling-elaro-30-cm-aluminium-wok/1037129.html",
+                "title": "ZWILLING Elaro 30 cm Aluminium Wok"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "WMF",
+              "model": "7115006064",
+              "barcode": "4000530735584",
+              "specs": {
+                "size_cm": "28",
+                "material": "不锈钢"
+              },
+              "product_id": "REAL_WMF_7115006064",
+              "title": "WMF Durado 7115006064 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -0.7665648460388184,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -6.236499309539795,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "STAUB",
+          "model": "40511-344-0",
+          "barcode": "",
+          "specs": {
+            "size_cm": "30",
+            "material": "铸铁",
+            "capacity_ml": "4190",
+            "net_weight_g": "4270",
+            "color": "黑色"
+          },
+          "product_id": "REAL_STAUB_40511_344_0",
+          "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black",
+          "category": "炒锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "黑色圆弧锅身，左右两侧短方形耳柄，透明圆盖配银色圆钮，可见半圆网架。",
+          "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -3.2055203914642334,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -5.0881805419921875,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -6.8527140617370605,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_STAUB_40511_344_0",
+                "available_chunks": 3
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 3
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 3
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "黑色圆形锅具，置于明火上，边缘有反光。",
+        "category": "炒锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 7
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310643.9853404,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "b1a24789-94c1-4ba7-b710-6b366e50f5e9",
+        "object": "chat.completion",
+        "created": 1792310645,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"dark\",\"blur\",\"occluded\"],\"advice\":\"环境偏暗且前景有遮挡，建议靠近目标、增加照明并避开遮挡物后重新拍摄。\"},\"targets\":[{\"position\":\"画面左上方悬挂的圆形灯笼\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"圆形浅色灯笼，表面有深色手写笔画图案，整体呈暖橙色反光。\",\"observations\":[\"灯笼表面有类似文字的笔画，但无法辨认具体内容\",\"灯笼被暖色灯光照亮\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"灯笼\",\"message\":\"灯笼上的文字模糊，无法确认具体内容。\"}},{\"position\":\"画面右上方悬挂的圆形灯笼\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"圆形浅色灯笼，表面有深色笔画图案，右侧被人物头部部分遮挡。\",\"observations\":[\"灯笼表面有笔画图案，但无法辨认具体文字\",\"灯笼下方有戴帽人物头部\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"灯笼\",\"message\":\"灯笼文字被遮挡且模糊，无法识别。\"}},{\"position\":\"画面右侧前景人物所穿黑色短袖上衣\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色短袖上衣，左胸位置有橙红色小字图案。\",\"observations\":[\"胸前有橙红色小字，但模糊无法辨认\",\"人物手臂佩戴银色手链\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"短袖上衣\",\"message\":\"胸前文字过小且模糊，无法读取。\"}},{\"position\":\"画面左下方火焰上方的黑色锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色圆形锅具，置于明火上，边缘有反光。\",\"observations\":[\"锅具被火焰包围\",\"人物手持工具在锅边操作\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"锅具无可见文字，仅能描述外观。\"}},{\"position\":\"画面右下方台面上的浅色瓶装物\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"浅色瓶身，带瓶盖，瓶身有深色图案或标签，整体模糊。\",\"observations\":[\"瓶身标签图案模糊\",\"旁边还有另一只浅色瓶\"],\"scene_object_count\":2,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"瓶装饮品\",\"message\":\"瓶身文字模糊，无法识别品牌或规格。\"}}],\"message\":\"画面整体偏暗、部分区域模糊且有遮挡，仅能描述可见外观，无法读取商品文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2293,
+          "completion_tokens": 653,
+          "total_tokens": 2946,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 245
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 5996.902799999589
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792310651.781355,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "29e3b76a-4cb6-4e85-b96d-b81634185320",
+        "object": "chat.completion",
+        "created": 1792310653,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\":\"consistent\",\"target_id\":\"target_4\",\"category\":\"炒锅\",\"description\":\"找厨师手里正在翻炒的锅\",\"requirements\":{\"brand\":\"\",\"model\":\"\",\"barcode\":\"\",\"specs\":{}},\"excluded_materials\":[],\"reason\":\"用户要找厨师正在翻炒的锅，画面左下方火焰上方的黑色锅具正由人物在锅边操作，符合描述，且为唯一可识别的锅具。\",\"needs_clarification\":false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1509,
+          "completion_tokens": 100,
+          "total_tokens": 1609,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 741
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2672.682899999927
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_STAUB_40511_344_0",
+    "REAL_ZWILLING_1037133",
+    "REAL_ZWILLING_66048_300_0",
+    "REAL_ZWILLING_1037129",
+    "REAL_WMF_7115006064"
+  ],
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "黑色圆形锅具，置于明火上，边缘有反光。",
+    "category": "炒锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 1,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T08:05:04.451808+00:00"
+}

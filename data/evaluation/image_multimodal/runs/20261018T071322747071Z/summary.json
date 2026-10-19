@@ -1,0 +1,12 @@
+{
+  "run": "data\\evaluation\\image_multimodal\\runs\\20261018T071322747071Z",
+  "cases": 6,
+  "route_correct": 6,
+  "gate_violations": 0,
+  "top5_hits": 0,
+  "top5_evaluated": 0,
+  "real_photo_cases": 3,
+  "synthetic_cases": 3,
+  "human_review_status": "pending",
+  "errors": []
+}

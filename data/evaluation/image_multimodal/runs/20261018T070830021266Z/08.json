@@ -1,0 +1,631 @@
+{
+  "id": "08",
+  "group": "complex_background",
+  "image": "assets/pro_9.jpg",
+  "sha256": "f379ba51add89240f60508ed7f9eca2ac8b850d30e0ed3fe96bfca13368bd68a",
+  "text": "找中间灶台上有长柄的奶锅",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_ZWILLING_65125_160_0",
+  "choice": null,
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "started_at": "2026-10-18T07:09:42.309615+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属小锅，圆形锅身，单长柄，柄端有挂孔；锅内盛有黄色油脂并冒泡，锅盖横放在锅上，盖钮为长条形。",
+          "observations": [
+            "锅身呈银色反光",
+            "单长柄带挂孔",
+            "锅内液体呈黄色并起泡",
+            "锅盖横置于锅口"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "锅盖遮挡锅口，未见可读文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，电磁炉上的单柄小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属小锅，圆形锅身，单长柄，柄端有挂孔；锅内盛有黄色油脂并冒泡，锅盖横放在锅上，盖钮为长条形。",
+              "observations": [
+                "锅身呈银色反光",
+                "单长柄带挂孔",
+                "锅内液体呈黄色并起泡",
+                "锅盖横置于锅口"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "锅盖遮挡锅口，未见可读文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右上角，木台面上的金属锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属锅具，呈圆弧形，部分被画面边缘裁切，旁边有金属网架。",
+              "observations": [
+                "表面银色反光",
+                "仅部分可见"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": "仅局部可见，无法确认具体品类与文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右下角，木台面边缘的金属物件",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属物件，呈弧形边缘，仅局部入镜。",
+              "observations": [
+                "表面银色反光",
+                "仅局部可见"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": "仅局部可见，无法确认具体品类与文字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "画面清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "奶锅",
+          "description": "找中间灶台上有长柄的奶锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户要找中间灶台上带长柄的奶锅，画面中央偏左电磁炉上的单柄小锅符合这一描述，且为唯一明确可辨的奶锅目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "17ddc7afd4404e579614530e5058968b"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "银色反光金属小锅，圆形锅身，单长柄，柄端有挂孔；锅内盛有黄色油脂并冒泡，锅盖横放在锅上，盖钮为长条形。",
+          "observations": [
+            "锅身呈银色反光",
+            "单长柄带挂孔",
+            "锅内液体呈黄色并起泡",
+            "锅盖横置于锅口"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "奶锅",
+          "message": "锅盖遮挡锅口，未见可读文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央偏左，电磁炉上的单柄小锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属小锅，圆形锅身，单长柄，柄端有挂孔；锅内盛有黄色油脂并冒泡，锅盖横放在锅上，盖钮为长条形。",
+              "observations": [
+                "锅身呈银色反光",
+                "单长柄带挂孔",
+                "锅内液体呈黄色并起泡",
+                "锅盖横置于锅口"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "奶锅",
+              "message": "锅盖遮挡锅口，未见可读文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面右上角，木台面上的金属锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属锅具，呈圆弧形，部分被画面边缘裁切，旁边有金属网架。",
+              "observations": [
+                "表面银色反光",
+                "仅部分可见"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": "仅局部可见，无法确认具体品类与文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右下角，木台面边缘的金属物件",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色反光金属物件，呈弧形边缘，仅局部入镜。",
+              "observations": [
+                "表面银色反光",
+                "仅局部可见"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "锅具",
+              "message": "仅局部可见，无法确认具体品类与文字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "画面清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "target_1",
+          "category": "奶锅",
+          "description": "找中间灶台上有长柄的奶锅",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户要找中间灶台上带长柄的奶锅，画面中央偏左电磁炉上的单柄小锅符合这一描述，且为唯一明确可辨的奶锅目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "银色反光金属小锅，圆形锅身，单长柄，柄端有挂孔；锅内盛有黄色油脂并冒泡，锅盖横放在锅上，盖钮为长条形。",
+          "category": "奶锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "17ddc7afd4404e579614530e5058968b"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66655-140-0",
+              "barcode": "4009839420726",
+              "specs": {
+                "size_cm": "14",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1000"
+              },
+              "product_id": "REAL_ZWILLING_66655_140_0",
+              "title": "ZWILLING Pico 66655-140-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，无盖，细长带孔银色手柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": 0.7370600700378418,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -3.4791364669799805,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65125-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_65125_160_0",
+              "title": "ZWILLING Pro 65125-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与拱形细杆盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": 0.33479830622673035,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65125_160_0",
+                "synthetic": false,
+                "rerank_score": -3.4819588661193848,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-16-cm-18%2F10-stainless-steel-saucepan-silver-65125-160-0/65125-160-0.html",
+                "title": "ZWILLING Pro 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66465-160-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "16",
+                "material": "18/10不锈钢",
+                "capacity_ml": "1500"
+              },
+              "product_id": "REAL_ZWILLING_66465_160_0",
+              "title": "ZWILLING Vitality 66465-160-0 奶锅",
+              "category": "奶锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色直筒小锅，长银色手柄，透明平盖与宽扁矩形盖柄，锅身有双人图形标识",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": 0.03574204444885254,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66465_160_0",
+                "synthetic": false,
+                "rerank_score": -3.827657699584961,
+                "source_url": "https://www.zwilling.com/uk/zwilling-vitality-16-cm-18%2F10-stainless-steel-saucepan-silver-66465-160-0/66465-160-0.html",
+                "title": "ZWILLING Vitality 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "ZWILLING",
+          "model": "66655-140-0",
+          "barcode": "4009839420726",
+          "specs": {
+            "size_cm": "14",
+            "material": "18/10不锈钢",
+            "capacity_ml": "1000"
+          },
+          "product_id": "REAL_ZWILLING_66655_140_0",
+          "title": "ZWILLING Pico 66655-140-0 奶锅",
+          "category": "奶锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "银色直筒小锅，无盖，细长带孔银色手柄，锅身有双人图形标识",
+          "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -5.952545166015625,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "rerank_score": -7.485724925994873,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/de/zwilling-pico-stieltopf-ohne-deckel-14-cm-18%2F10-edelstahl-silber-66655-140-0/66655-140-0.html",
+                "title": "ZWILLING Pico 官方型号规格"
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_ZWILLING_66655_140_0",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v3",
+              "products": 16,
+              "chunks": 32,
+              "unique_texts": 32,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd",
+              "catalog_file_sha256": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "银色反光金属小锅，圆形锅身，单长柄，柄端有挂孔；锅内盛有黄色油脂并冒泡，锅盖横放在锅上，盖钮为长条形。",
+        "category": "奶锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 7
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307386.0196059,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "8b26365f-6921-4968-9cab-48ef6c609cff",
+        "object": "chat.completion",
+        "created": 1792307387,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"画面清晰，无需调整。\"},\"targets\":[{\"position\":\"画面中央偏左，电磁炉上的单柄小锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光金属小锅，圆形锅身，单长柄，柄端有挂孔；锅内盛有黄色油脂并冒泡，锅盖横放在锅上，盖钮为长条形。\",\"observations\":[\"锅身呈银色反光\",\"单长柄带挂孔\",\"锅内液体呈黄色并起泡\",\"锅盖横置于锅口\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"锅盖遮挡锅口，未见可读文字。\"}},{\"position\":\"画面右上角，木台面上的金属锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光金属锅具，呈圆弧形，部分被画面边缘裁切，旁边有金属网架。\",\"observations\":[\"表面银色反光\",\"仅部分可见\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"仅局部可见，无法确认具体品类与文字。\"}},{\"position\":\"画面右下角，木台面边缘的金属物件\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色反光金属物件，呈弧形边缘，仅局部入镜。\",\"observations\":[\"表面银色反光\",\"仅局部可见\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"锅具\",\"message\":\"仅局部可见，无法确认具体品类与文字。\"}}],\"message\":\"可见商品主要为单柄小锅，未见清晰可读的品牌或规格文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1551,
+          "completion_tokens": 423,
+          "total_tokens": 1974,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 527
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4886.53880000038
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307392.9166305,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "157c24e8-f94e-431b-98ec-06e316472c6e",
+        "object": "chat.completion",
+        "created": 1792307393,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\":\"consistent\",\"target_id\":\"target_1\",\"category\":\"奶锅\",\"description\":\"找中间灶台上有长柄的奶锅\",\"requirements\":{\"brand\":\"\",\"model\":\"\",\"barcode\":\"\",\"specs\":{}},\"excluded_materials\":[],\"reason\":\"用户要找中间灶台上带长柄的奶锅，画面中央偏左电磁炉上的单柄小锅符合这一描述，且为唯一明确可辨的奶锅目标。\",\"needs_clarification\":false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1261,
+          "completion_tokens": 104,
+          "total_tokens": 1365,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 621
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2064.5622999995794
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_ZWILLING_66655_140_0",
+    "REAL_ZWILLING_65125_160_0",
+    "REAL_ZWILLING_66465_160_0"
+  ],
+  "top5_hit": true,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T07:10:18.445369+00:00"
+}

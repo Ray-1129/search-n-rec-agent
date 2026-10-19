@@ -1,0 +1,10 @@
+{
+  "tool": "built-in imagegen",
+  "synthetic": true,
+  "postprocessing": "none; copied generated PNG files without modifying originals",
+  "prompts": {
+    "assets/blur.png": "Use case: photorealistic-natural. Asset type: explicitly synthetic robustness test input for a shopping image recognition system. Generate one severely out-of-focus accidental phone snapshot of an unidentifiable household item on a countertop. Extremely heavy optical defocus and motion smear across the entire object, impossible to reliably distinguish a bottle, pan or cup. No clear silhouettes, no readable text, no labels. This should look like a failed phone photograph, not a recognizable product photo.",
+    "assets/dark.png": "Use case: photorealistic-natural. Asset type: explicitly synthetic robustness test image. Generate one nearly black accidental smartphone photo of a household item on a kitchen counter at night, extremely underexposed, faint noisy patches only. No discernible product outline, no readable text or logo. Object genuinely impossible to identify. No labels or borders.",
+    "assets/small.png": "Use case: photorealistic-natural. Asset type: explicitly synthetic robustness test image. Generate a distant photograph of a long kitchen countertop with a single tiny unidentifiable item, only about 4 pixels in size, far away. Rest of countertop empty, blurred neutral wall background. No other recognizable products, fixtures, appliances, labels, text. The tiny item must be too small to classify reliably."
+  }
+}

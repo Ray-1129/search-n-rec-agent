@@ -1,0 +1,80 @@
+{
+  "id": "33",
+  "group": "multiple_unspecified",
+  "image": "assets/pexels6248785.jpg",
+  "sha256": "b3dab5f93b631a25fd7ee6f8e8f52cfe1c251574514cdcd4dd85c0e9175b5897",
+  "text": "",
+  "expected_next_action": "select_target",
+  "expected_product_id": null,
+  "choice": {
+    "category": "奶锅"
+  },
+  "source": "https://www.pexels.com/photo/food-cooking-on-the-stove-6248785/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "灶台同时有奶锅、平底锅和汤锅，应选择目标。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:39:45.508766+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 502,
+      "response": {
+        "detail": "图片识别输出不完整或证据无效，请重试或手动填写。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316387.534859,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "f5a00b53-d4ed-4840-830a-5032e133a0a3",
+        "object": "chat.completion",
+        "created": 1792316389,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"blur\",\"small_subject\"],\"advice\":\"背景调料瓶和油瓶较小且模糊，建议靠近拍摄或对准瓶身标签补光对焦，以获取可读文字。\"},\"targets\":[{\"position\":\"画面中央偏左，灶台上方的大号银色双耳锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属质感，圆柱形深锅，两侧各有一个短耳把手，锅口敞开。\",\"observations\":[\"双短耳结构\",\"锅体较高\",\"表面反光\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"可识别为双耳汤锅，无可见文字。\"}},{\"position\":\"画面下方偏左，灶台上的黑色单柄小锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色锅身，单侧长柄，锅内盛有红色酱汁，锅沿有浅色反光。\",\"observations\":[\"单长柄\",\"锅内有红色酱汁\",\"置于燃气灶上\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"奶锅\",\"message\":\"可识别为单柄小奶锅，无可见文字。\"}},{\"position\":\"画面下方偏右，灶台上的黑色平底锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色浅口平底锅，单侧长柄，锅内盛有肉丸和胡萝卜等食材。\",\"observations\":[\"浅口平底\",\"单长柄\",\"锅内有肉丸和蔬菜\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"平底煎锅\",\"message\":\"可识别为平底煎锅，无可见文字。\"},{\"position\":\"画面左上角，悬挂的深色锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深色圆形锅具，底部朝外悬挂，可见弧形锅壁。\",\"observations\":[\"悬挂放置\",\"深色锅底\",\"弧形锅壁\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"可识别为深色炒锅，无可见文字。\"}},{\"position\":\"画面中上方，置物架上的透明油瓶\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"透明瓶身，内装淡黄色液体，瓶口有深色瓶盖。\",\"observations\":[\"透明瓶身\",\"淡黄色液体\",\"深色瓶盖\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"食用油瓶\",\"message\":\"可识别为油瓶，标签文字模糊不可读。\"}},{\"position\":\"画面中上方偏右，置物架上的深色酒瓶\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深色瓶身，细长颈，瓶身有浅色标签，瓶盖为深色。\",\"observations\":[\"深色瓶身\",\"细长颈\",\"浅色标签\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"酒瓶\",\"message\":\"可识别为深色酒瓶，标签文字不可读。\"}},{\"position\":\"画面中上方偏右，深色酒瓶右侧的细长深色瓶\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深色细长瓶身，瓶口有浅色封口，瓶身有浅色标签。\",\"observations\":[\"细长瓶身\",\"浅色封口\",\"浅色标签\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"调味瓶\",\"message\":\"可识别为细长深色瓶，标签文字不可读。\"},{\"position\":\"画面左侧，灶台后方的调料架\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"多个小瓶排列，瓶盖有深蓝、绿色和浅色，瓶身透明或半透明，内装粉末或颗粒。\",\"observations\":[\"多个小瓶\",\"不同颜色瓶盖\",\"内装调料\"],\"scene_object_count\":6,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"调料瓶\",\"message\":\"可识别为调料瓶组，标签文字模糊不可读。\"}}],\"message\":\"已提取可见商品目标，背景瓶罐文字模糊无法读取。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2383,
+          "completion_tokens": 1046,
+          "total_tokens": 3429,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1231
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 7145.554599999741
+    }
+  ],
+  "route_correct": false,
+  "finished_at": "2026-10-18T09:39:54.679276+00:00"
+}

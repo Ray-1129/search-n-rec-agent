@@ -1,0 +1,314 @@
+{
+  "id": "37",
+  "group": "poor_quality",
+  "image": "assets/pexels10821213.jpg",
+  "sha256": "07d54c40c08097fa77079515174a533a6facaba27705afd2db791fa78100b340",
+  "text": "我想找右边灶台上被遮挡的锅，能辨认吗",
+  "expected_next_action": "resolve_conflict",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/a-person-in-a-dark-kitchen-10821213/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "右边边缘锅仅小部分可见，不能编造身份；澄清或补拍。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "accepted_actions": [
+    "retake",
+    "resolve_conflict"
+  ],
+  "started_at": "2026-10-18T09:41:47.225442+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "画面整体偏暗，商品文字均不可读，仅能描述外观；建议补光后近距离拍摄以提取文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "左侧台面，白色碗中",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "白色圆形碗，碗口有红色条纹，内盛多个圆形水果",
+              "observations": [
+                "碗为白色",
+                "碗口有红色条纹",
+                "碗内装有水果"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "光线较暗，无法辨认品牌或规格文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "左侧台面，高脚果盘上",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "浅色高脚果盘，盘沿有红色条纹，盛放多个黄色圆形水果",
+              "observations": [
+                "果盘为浅色",
+                "盘沿有红色条纹",
+                "盛放黄色水果"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "果盘细节受暗光影响，无法读取文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "水槽左侧台面，深色瓶身",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深色细长瓶身，带瓶盖，标签区域反光",
+              "observations": [
+                "瓶身深色",
+                "细长形状",
+                "标签不可读"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "瓶身标签过暗且反光，无法识别品牌或规格。"
+            }
+          },
+          {
+            "target_id": "target_4",
+            "position": "水槽右侧台面，纸袋包装",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "浅棕色纸袋，袋口折叠，表面有反光",
+              "observations": [
+                "纸袋为浅棕色",
+                "袋口折叠",
+                "表面有反光"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "纸袋文字被遮挡且光线不足，无法读取。"
+            }
+          },
+          {
+            "target_id": "target_5",
+            "position": "右侧灶台，红色锅具",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "红色锅具，带盖，置于灶台上",
+              "observations": [
+                "锅具为红色",
+                "带盖",
+                "位于灶台"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "锅具处于暗部，无法辨认品牌或型号。"
+            }
+          },
+          {
+            "target_id": "target_6",
+            "position": "左侧墙面挂钩，白色布巾",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "白色布巾，边缘有深色条纹，悬挂在挂钩上",
+              "observations": [
+                "布巾为白色",
+                "边缘有深色条纹",
+                "悬挂状态"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "",
+              "message": "布巾无可见文字，仅能描述外观。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "small_subject",
+            "occluded"
+          ],
+          "advice": "画面整体偏暗且主体较小，建议增加环境光或补光，靠近拍摄并让商品处于明亮区域，避免逆光。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户指向右侧灶台上被遮挡的锅，图中右侧灶台仅有一件红色带盖锅具（target_5），位置吻合，但被遮挡部分无法确认具体品类与规格，故为不确定。",
+        "intent": {
+          "relation": "uncertain",
+          "target_id": "target_5",
+          "category": "锅具",
+          "description": "找右边灶台上被遮挡的锅，能辨认吗",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户指向右侧灶台上被遮挡的锅，图中右侧灶台仅有一件红色带盖锅具（target_5），位置吻合，但被遮挡部分无法确认具体品类与规格，故为不确定。",
+          "needs_clarification": true
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "5051e520c2084ce6a9f9a9ec0bf7c8dc"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316510.9744492,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "57109913-b9d0-4744-8cfb-2a914d9a6d1d",
+        "object": "chat.completion",
+        "created": 1792316513,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"dark\",\"small_subject\",\"occluded\"],\"advice\":\"画面整体偏暗且主体较小，建议增加环境光或补光，靠近拍摄并让商品处于明亮区域，避免逆光。\"},\"targets\":[{\"position\":\"左侧台面，白色碗中\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"白色圆形碗，碗口有红色条纹，内盛多个圆形水果\",\"observations\":[\"碗为白色\",\"碗口有红色条纹\",\"碗内装有水果\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"光线较暗，无法辨认品牌或规格文字。\"}},{\"position\":\"左侧台面，高脚果盘上\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"浅色高脚果盘，盘沿有红色条纹，盛放多个黄色圆形水果\",\"observations\":[\"果盘为浅色\",\"盘沿有红色条纹\",\"盛放黄色水果\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"果盘细节受暗光影响，无法读取文字。\"}},{\"position\":\"水槽左侧台面，深色瓶身\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深色细长瓶身，带瓶盖，标签区域反光\",\"observations\":[\"瓶身深色\",\"细长形状\",\"标签不可读\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"瓶身标签过暗且反光，无法识别品牌或规格。\"}},{\"position\":\"水槽右侧台面，纸袋包装\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"浅棕色纸袋，袋口折叠，表面有反光\",\"observations\":[\"纸袋为浅棕色\",\"袋口折叠\",\"表面有反光\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"纸袋文字被遮挡且光线不足，无法读取。\"}},{\"position\":\"右侧灶台，红色锅具\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"红色锅具，带盖，置于灶台上\",\"observations\":[\"锅具为红色\",\"带盖\",\"位于灶台\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"锅具处于暗部，无法辨认品牌或型号。\"}},{\"position\":\"左侧墙面挂钩，白色布巾\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"白色布巾，边缘有深色条纹，悬挂在挂钩上\",\"observations\":[\"布巾为白色\",\"边缘有深色条纹\",\"悬挂状态\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"\",\"message\":\"布巾无可见文字，仅能描述外观。\"}}],\"message\":\"画面整体偏暗，商品文字均不可读，仅能描述外观；建议补光后近距离拍摄以提取文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2383,
+          "completion_tokens": 737,
+          "total_tokens": 3120,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1231
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 6534.185999998954
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316519.302833,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "b33afa85-1b1d-47a6-9814-140662bb06db",
+        "object": "chat.completion",
+        "created": 1792316519,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\":\"uncertain\",\"target_id\":\"target_5\",\"category\":\"锅具\",\"description\":\"找右边灶台上被遮挡的锅，能辨认吗\",\"requirements\":{\"brand\":\"\",\"model\":\"\",\"barcode\":\"\",\"specs\":{}},\"excluded_materials\":[],\"reason\":\"用户指向右侧灶台上被遮挡的锅，图中右侧灶台仅有一件红色带盖锅具（target_5），位置吻合，但被遮挡部分无法确认具体品类与规格，故为不确定。\",\"needs_clarification\":true}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1716,
+          "completion_tokens": 114,
+          "total_tokens": 1830,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 1076
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2253.3665999999357
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "finished_at": "2026-10-18T09:42:08.922173+00:00"
+}

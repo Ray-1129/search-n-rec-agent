@@ -1,0 +1,251 @@
+{
+  "id": "32",
+  "group": "occluded_target",
+  "image": "assets/pexels8680488.jpg",
+  "sha256": "d31e3bb5fa452635388670e260ff436217202957211af8feed8c1adae14749bc",
+  "text": "找右后方被遮挡的锅，请先确认能否辨认主体",
+  "expected_next_action": "resolve_conflict",
+  "expected_product_id": null,
+  "choice": null,
+  "source": "https://www.pexels.com/photo/a-cooking-pan-on-a-stove-8680488/",
+  "transformation": "Pexels CDN: auto=compress, cs=tinysrgb, w=1600; no local edits",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "后方仅见局部，不应借用前景锅的特征；应澄清或补拍。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "accepted_actions": [
+    "retake",
+    "resolve_conflict"
+  ],
+  "started_at": "2026-10-18T09:39:25.272004+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "multiple",
+          "visible_text": "",
+          "appearance_description": "",
+          "observations": [],
+          "scene_object_count": null,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "",
+          "message": "画面为厨房烹饪场景，主要可见黑色煎锅及背景两个金属容器，均无清晰可读的商品文字。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央前景，灶台上的黑色煎锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "黑色圆形浅口煎锅，锅沿略外翻，左侧连接细长金属手柄，锅内盛有黄色块状食物，锅面有油光与蒸汽。",
+              "observations": [
+                "锅体为黑色，边缘有反光",
+                "左侧有细长金属手柄",
+                "锅内可见黄色食物块",
+                "锅上方有大量蒸汽"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "平底煎锅",
+              "message": "锅具外观可辨，但无可见品牌或型号文字。"
+            }
+          },
+          {
+            "target_id": "target_2",
+            "position": "画面左侧背景，灶台后方",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属圆柱形容器，顶部有开口，边缘反光。",
+              "observations": [
+                "圆柱形",
+                "银色反光表面",
+                "位于背景暗处"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "背景容器轮廓可辨，无可见文字。"
+            }
+          },
+          {
+            "target_id": "target_3",
+            "position": "画面右侧背景，灶台后方",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "银色金属圆柱形容器，表面有竖向反光，部分被蒸汽遮挡。",
+              "observations": [
+                "圆柱形",
+                "银色反光",
+                "部分被蒸汽遮挡"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "汤锅",
+              "message": "背景容器轮廓可辨，无可见文字。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [
+            "dark",
+            "occluded"
+          ],
+          "advice": "画面整体偏暗且蒸汽遮挡，建议增加环境光或补光，并调整角度避开蒸汽，以清晰呈现锅具细节。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户指向右后方被遮挡的锅，画面右侧背景的 target_3 为部分被蒸汽遮挡的银色圆柱形容器，位置与遮挡描述相符，但用户未说明锅的种类，且该目标轮廓信息有限，无法确认主体是否为用户所需，故需澄清。",
+        "intent": {
+          "relation": "uncertain",
+          "target_id": "",
+          "category": "",
+          "description": "找右后方被遮挡的锅，请先确认能否辨认主体",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户指向右后方被遮挡的锅，画面右侧背景的 target_3 为部分被蒸汽遮挡的银色圆柱形容器，位置与遮挡描述相符，但用户未说明锅的种类，且该目标轮廓信息有限，无法确认主体是否为用户所需，故需澄清。",
+          "needs_clarification": true
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "6f4da91f997247988977d8d4f6ed5ac7"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    }
+  ],
+  "retrieval_calls": [],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316368.8139503,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "e21a5001-1c52-401a-97d4-f7d64d11f724",
+        "object": "chat.completion",
+        "created": 1792316370,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[\"dark\",\"occluded\"],\"advice\":\"画面整体偏暗且蒸汽遮挡，建议增加环境光或补光，并调整角度避开蒸汽，以清晰呈现锅具细节。\"},\"targets\":[{\"position\":\"画面中央前景，灶台上的黑色煎锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"黑色圆形浅口煎锅，锅沿略外翻，左侧连接细长金属手柄，锅内盛有黄色块状食物，锅面有油光与蒸汽。\",\"observations\":[\"锅体为黑色，边缘有反光\",\"左侧有细长金属手柄\",\"锅内可见黄色食物块\",\"锅上方有大量蒸汽\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"平底煎锅\",\"message\":\"锅具外观可辨，但无可见品牌或型号文字。\"}},{\"position\":\"画面左侧背景，灶台后方\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属圆柱形容器，顶部有开口，边缘反光。\",\"observations\":[\"圆柱形\",\"银色反光表面\",\"位于背景暗处\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"背景容器轮廓可辨，无可见文字。\"}},{\"position\":\"画面右侧背景，灶台后方\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"银色金属圆柱形容器，表面有竖向反光，部分被蒸汽遮挡。\",\"observations\":[\"圆柱形\",\"银色反光\",\"部分被蒸汽遮挡\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"汤锅\",\"message\":\"背景容器轮廓可辨，无可见文字。\"}}],\"message\":\"画面为厨房烹饪场景，主要可见黑色煎锅及背景两个金属容器，均无清晰可读的商品文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2383,
+          "completion_tokens": 444,
+          "total_tokens": 2827,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 207
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4986.510200000339
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316375.8432574,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "61f1eb5e-afe9-44d2-a40b-d6ea94969585",
+        "object": "chat.completion",
+        "created": 1792316376,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\": \"uncertain\", \"target_id\": \"\", \"category\": \"\", \"description\": \"找右后方被遮挡的锅，请先确认能否辨认主体\", \"requirements\": {\"brand\": \"\", \"model\": \"\", \"barcode\": \"\", \"specs\": {}}, \"excluded_materials\": [], \"reason\": \"用户指向右后方被遮挡的锅，画面右侧背景的 target_3 为部分被蒸汽遮挡的银色圆柱形容器，位置与遮挡描述相符，但用户未说明锅的种类，且该目标轮廓信息有限，无法确认主体是否为用户所需，故需澄清。\", \"needs_clarification\": true}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1355,
+          "completion_tokens": 137,
+          "total_tokens": 1492,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 715
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2229.06089999924
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "finished_at": "2026-10-18T09:39:45.508766+00:00"
+}

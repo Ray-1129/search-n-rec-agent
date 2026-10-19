@@ -1,0 +1,604 @@
+{
+  "id": "23",
+  "group": "conflict",
+  "image": "assets/dragon.jpg",
+  "sha256": "f8167dad497a507caf2cb33f68db15fc8998f5666795c40de6ebb9b8f4f89128",
+  "text": "我想买婴儿奶瓶",
+  "expected_next_action": "resolve_conflict",
+  "expected_product_id": null,
+  "choice": {
+    "action": "use_image"
+  },
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "started_at": "2026-10-18T07:14:44.879624+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。",
+          "observations": [
+            "锅身为深灰色，表面光滑",
+            "锅盖为透明弧形，边缘有银色金属圈",
+            "锅盖顶部有棕色锥形旋钮",
+            "右侧为棕色长柄，末端露出银色金属"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "可见炒锅及锅盖，无可见文字信息。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。",
+              "observations": [
+                "锅身为深灰色，表面光滑",
+                "锅盖为透明弧形，边缘有银色金属圈",
+                "锅盖顶部有棕色锥形旋钮",
+                "右侧为棕色长柄，末端露出银色金属"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可见炒锅及锅盖，无可见文字信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户想买婴儿奶瓶，但图中唯一可识别的物品是带盖长柄炒锅，属于完全不同的商品类别，无法满足奶瓶需求。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "我想买婴儿奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户想买婴儿奶瓶，但图中唯一可识别的物品是带盖长柄炒锅，属于完全不同的商品类别，无法满足奶瓶需求。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "0beab6fc8bc44b048c9174f52ce5dc85"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。",
+          "observations": [
+            "锅身为深灰色，表面光滑",
+            "锅盖为透明弧形，边缘有银色金属圈",
+            "锅盖顶部有棕色锥形旋钮",
+            "右侧为棕色长柄，末端露出银色金属"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "可见炒锅及锅盖，无可见文字信息。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。",
+              "observations": [
+                "锅身为深灰色，表面光滑",
+                "锅盖为透明弧形，边缘有银色金属圈",
+                "锅盖顶部有棕色锥形旋钮",
+                "右侧为棕色长柄，末端露出银色金属"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可见炒锅及锅盖，无可见文字信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "requirements": {},
+          "excluded_materials": []
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "0beab6fc8bc44b048c9174f52ce5dc85"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。",
+          "observations": [
+            "锅身为深灰色，表面光滑",
+            "锅盖为透明弧形，边缘有银色金属圈",
+            "锅盖顶部有棕色锥形旋钮",
+            "右侧为棕色长柄，末端露出银色金属"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "可见炒锅及锅盖，无可见文字信息。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。",
+              "observations": [
+                "锅身为深灰色，表面光滑",
+                "锅盖为透明弧形，边缘有银色金属圈",
+                "锅盖顶部有棕色锥形旋钮",
+                "右侧为棕色长柄，末端露出银色金属"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可见炒锅及锅盖，无可见文字信息。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "requirements": {},
+          "excluded_materials": []
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。",
+          "category": "炒锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "0beab6fc8bc44b048c9174f52ce5dc85"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "WMF",
+              "model": "7115006064",
+              "barcode": "4000530735584",
+              "specs": {
+                "size_cm": "28",
+                "material": "不锈钢"
+              },
+              "product_id": "REAL_WMF_7115006064",
+              "title": "WMF Durado 7115006064 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": 2.374286413192749,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -2.309751033782959,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66048-300-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "碳钢"
+              },
+              "product_id": "REAL_ZWILLING_66048_300_0",
+              "title": "ZWILLING Dragon 66048-300-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧深锅身，棕色长柄，透明盖和棕色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66048_300_0",
+                "synthetic": false,
+                "rerank_score": 2.3726580142974854,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66048_300_0",
+                "synthetic": false,
+                "rerank_score": -2.7061030864715576,
+                "source_url": "https://www.zwilling.com/us/zwilling-dragon-12-inch-carbon-steel-wok-with-lid-1010712/66048-300-0.html",
+                "title": "ZWILLING Dragon 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40998-032-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500"
+              },
+              "product_id": "REAL_ZWILLING_40998_032_0",
+              "title": "ZWILLING Plus 40998-032-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "宽口银色圆弧锅身，细长银色手柄，对侧有短辅助柄，透明圆顶盖和圆形银色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": 2.3076958656311035,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": -2.7839818000793457,
+                "source_url": "https://www.zwilling.com/be-nl/zwilling-plus-wok-32-cm-40998-032-0/40998-032-0.html",
+                "title": "ZWILLING Plus 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "WMF",
+          "model": "7115006064",
+          "barcode": "4000530735584",
+          "specs": {
+            "size_cm": "28",
+            "material": "不锈钢"
+          },
+          "product_id": "REAL_WMF_7115006064",
+          "title": "WMF Durado 7115006064 炒锅",
+          "category": "炒锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+          "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -6.3675103187561035,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -6.679493427276611,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_WMF_7115006064",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v3",
+              "products": 16,
+              "chunks": 32,
+              "unique_texts": 32,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd",
+              "catalog_file_sha256": "a18fe05a649854bfad58c67f33f5334a47164068a81e484fe7882a6d23f515bd",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。",
+        "category": "炒锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307688.9631107,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "a638c038-8bd9-44d7-9e9c-7262a05be650",
+        "object": "chat.completion",
+        "created": 1792307690,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需调整。\"},\"targets\":[{\"position\":\"画面中央\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深灰色圆底炒锅，带透明锅盖，锅盖顶部有棕色旋钮，右侧连接棕色长柄，柄端有银色金属件。\",\"observations\":[\"锅身为深灰色，表面光滑\",\"锅盖为透明弧形，边缘有银色金属圈\",\"锅盖顶部有棕色锥形旋钮\",\"右侧为棕色长柄，末端露出银色金属\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"可见炒锅及锅盖，无可见文字信息。\"}}],\"message\":\"图中仅有一件带盖炒锅，未发现可读文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2271,
+          "completion_tokens": 190,
+          "total_tokens": 2461,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 223
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 3674.102799999673
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792307695.2693322,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "968c0a65-6ba0-4228-afbe-14dcc34fefc5",
+        "object": "chat.completion",
+        "created": 1792307695,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\":\"conflict\",\"reason\":\"用户想买婴儿奶瓶，但图中唯一可识别的物品是带盖长柄炒锅，属于完全不同的商品类别，无法满足奶瓶需求。\",\"category\":\"奶瓶\",\"description\":\"我想买婴儿奶瓶\",\"requirements\":{\"brand\":\"\",\"model\":\"\",\"barcode\":\"\",\"specs\":{}},\"excluded_materials\":[],\"needs_clarification\":false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 973,
+          "completion_tokens": 89,
+          "total_tokens": 1062,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 333
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 2081.521099999918
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_WMF_7115006064",
+    "REAL_ZWILLING_66048_300_0",
+    "REAL_ZWILLING_40998_032_0"
+  ],
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T07:15:24.812840+00:00"
+}

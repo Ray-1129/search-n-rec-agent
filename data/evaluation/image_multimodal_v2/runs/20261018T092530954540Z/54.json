@@ -1,0 +1,627 @@
+{
+  "id": "54",
+  "group": "catalog_expansion",
+  "image": "assets/40511-344-0.jpg",
+  "sha256": "4706c6d416c3282dda74680c459975a7ccc956c02b94d9245d4f93b23c3e46f0",
+  "text": "",
+  "expected_next_action": "confirm",
+  "expected_product_id": "REAL_STAUB_40511_344_0",
+  "choice": null,
+  "source": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before API run",
+  "label_reason": "主体清楚；外观近似或缺少型号时只能找候选，不能证明同款。",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:46:19.517851+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "readable",
+          "visible_text": "STAUB",
+          "appearance_description": "深灰色宽口浅锅，两侧各有一个短耳把手，配透明拱形盖，盖顶有银色圆形提钮，盖面有白色同心弧线图案。",
+          "observations": [
+            "两侧把手刻有STAUB字样",
+            "锅身为深灰色，内壁呈浅灰色",
+            "锅盖为透明拱形，带银色提钮",
+            "锅盖表面有白色同心弧线装饰",
+            "未采用缺少可见文字证据的字段：brand；原观察：STAUB"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "可见品牌文字STAUB，锅型为宽口浅锅带双短耳。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央的带盖双耳锅",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "STAUB",
+              "appearance_description": "深灰色宽口浅锅，两侧各有一个短耳把手，配透明拱形盖，盖顶有银色圆形提钮，盖面有白色同心弧线图案。",
+              "observations": [
+                "两侧把手刻有STAUB字样",
+                "锅身为深灰色，内壁呈浅灰色",
+                "锅盖为透明拱形，带银色提钮",
+                "锅盖表面有白色同心弧线装饰",
+                "未采用缺少可见文字证据的字段：brand；原观察：STAUB"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可见品牌文字STAUB，锅型为宽口浅锅带双短耳。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需重拍。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "d2df3a349d6545ce9ce58d40ecc88c11"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "readable",
+          "visible_text": "STAUB",
+          "appearance_description": "深灰色宽口浅锅，两侧各有一个短耳把手，配透明拱形盖，盖顶有银色圆形提钮，盖面有白色同心弧线图案。",
+          "observations": [
+            "两侧把手刻有STAUB字样",
+            "锅身为深灰色，内壁呈浅灰色",
+            "锅盖为透明拱形，带银色提钮",
+            "锅盖表面有白色同心弧线装饰",
+            "未采用缺少可见文字证据的字段：brand；原观察：STAUB"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "可见品牌文字STAUB，锅型为宽口浅锅带双短耳。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央的带盖双耳锅",
+            "extraction": {
+              "status": "readable",
+              "visible_text": "STAUB",
+              "appearance_description": "深灰色宽口浅锅，两侧各有一个短耳把手，配透明拱形盖，盖顶有银色圆形提钮，盖面有白色同心弧线图案。",
+              "observations": [
+                "两侧把手刻有STAUB字样",
+                "锅身为深灰色，内壁呈浅灰色",
+                "锅盖为透明拱形，带银色提钮",
+                "锅盖表面有白色同心弧线装饰",
+                "未采用缺少可见文字证据的字段：brand；原观察：STAUB"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可见品牌文字STAUB，锅型为宽口浅锅带双短耳。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需重拍。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "target_id": "",
+          "category": "",
+          "description": "",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "未提供文字需求；请核对图片目标。",
+          "needs_clarification": false
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "深灰色宽口浅锅，两侧各有一个短耳把手，配透明拱形盖，盖顶有银色圆形提钮，盖面有白色同心弧线图案。",
+          "category": "炒锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "d2df3a349d6545ce9ce58d40ecc88c11"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40998-032-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500"
+              },
+              "product_id": "REAL_ZWILLING_40998_032_0",
+              "title": "ZWILLING Plus 40998-032-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "宽口银色圆弧锅身，细长银色手柄，对侧有短辅助柄，透明圆顶盖和圆形银色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": 2.106025457382202,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": -5.630522727966309,
+                "source_url": "https://www.zwilling.com/be-nl/zwilling-plus-wok-32-cm-40998-032-0/40998-032-0.html",
+                "title": "ZWILLING Plus 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "STAUB",
+              "model": "40511-344-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铸铁",
+                "capacity_ml": "4190",
+                "net_weight_g": "4270",
+                "color": "黑色"
+              },
+              "product_id": "REAL_STAUB_40511_344_0",
+              "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧锅身，左右两侧短方形耳柄，透明圆盖配银色圆钮，可见半圆网架。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": 2.0936264991760254,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -2.6151328086853027,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "65121-300-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "18/10不锈钢",
+                "net_weight_g": "1920",
+                "color": "银色"
+              },
+              "product_id": "REAL_ZWILLING_65121_300_0",
+              "title": "ZWILLING Pro 30 cm 18/10 Stainless Steel Wok",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色宽口深圆锅身，左右两侧弧形短耳柄，无盖，内壁光滑。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_65121_300_0",
+                "synthetic": false,
+                "rerank_score": 1.7623575925827026,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_65121_300_0",
+                "synthetic": false,
+                "rerank_score": -2.505599021911621,
+                "source_url": "https://www.zwilling.com/uk/zwilling-pro-30-cm-18%2F10-stainless-steel-wok-65121-300-0/65121-300-0.html",
+                "title": "ZWILLING Pro 30 cm 18/10 Stainless Steel Wok"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-207-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500",
+                "net_weight_g": "1680",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_207_0",
+              "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，右侧细长银色柄，左侧小环形副把手，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": 1.652509331703186,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": -3.6389660835266113,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-32-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-207-0/40850-207-0.html",
+                "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-206-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "26",
+                "material": "18/10不锈钢",
+                "capacity_ml": "2000",
+                "net_weight_g": "1200",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_206_0",
+              "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，单根细长银色柄，柄尾有孔，无盖，无副把手。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": 0.9698872566223145,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_206_0",
+                "synthetic": false,
+                "rerank_score": -3.6419529914855957,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-26-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-206-0/40850-206-0.html",
+                "title": "Demeyere Apollo 7 26 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "ZWILLING",
+          "model": "40998-032-0",
+          "barcode": "",
+          "specs": {
+            "size_cm": "32",
+            "material": "18/10不锈钢",
+            "capacity_ml": "3500"
+          },
+          "product_id": "REAL_ZWILLING_40998_032_0",
+          "title": "ZWILLING Plus 40998-032-0 炒锅",
+          "category": "炒锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "宽口银色圆弧锅身，细长银色手柄，对侧有短辅助柄，透明圆顶盖和圆形银色盖钮",
+          "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": -7.075531005859375,
+                "source_url": "https://www.zwilling.com/be-nl/zwilling-plus-wok-32-cm-40998-032-0/40998-032-0.html",
+                "title": "ZWILLING Plus 官方型号规格"
+              },
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": -7.622650623321533,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/be-nl/zwilling-plus-wok-32-cm-40998-032-0/40998-032-0.html",
+                "title": "ZWILLING Plus 官方型号规格"
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "available_chunks": 2
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 2
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 2
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 6,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "深灰色宽口浅锅，两侧各有一个短耳把手，配透明拱形盖，盖顶有银色圆形提钮，盖面有白色同心弧线图案。",
+        "category": "炒锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 7
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316781.6565604,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "1abe0758-8231-4113-85ec-0957b492e1e0",
+        "object": "chat.completion",
+        "created": 1792316783,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需重拍。\"},\"targets\":[{\"position\":\"画面中央的带盖双耳锅\",\"extraction\":{\"status\":\"readable\",\"visible_text\":\"STAUB\",\"appearance_description\":\"深灰色宽口浅锅，两侧各有一个短耳把手，配透明拱形盖，盖顶有银色圆形提钮，盖面有白色同心弧线图案。\",\"observations\":[\"两侧把手刻有STAUB字样\",\"锅身为深灰色，内壁呈浅灰色\",\"锅盖为透明拱形，带银色提钮\",\"锅盖表面有白色同心弧线装饰\"],\"scene_object_count\":1,\"brand\":{\"value\":\"STAUB\",\"evidence\":\"两侧把手刻有STAUB字样\"},\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"可见品牌文字STAUB，锅型为宽口浅锅带双短耳。\"}}],\"message\":\"图中仅识别到一件带盖双耳锅，品牌文字清晰。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2387,
+          "completion_tokens": 222,
+          "total_tokens": 2609,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 1235
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4272.497300000396
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "confirm",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_ZWILLING_40998_032_0",
+    "REAL_STAUB_40511_344_0",
+    "REAL_ZWILLING_65121_300_0",
+    "REAL_DEMEYERE_40850_207_0",
+    "REAL_DEMEYERE_40850_206_0"
+  ],
+  "top1_hit": false,
+  "top3_hit": true,
+  "top5_hit": true,
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "深灰色宽口浅锅，两侧各有一个短耳把手，配透明拱形盖，盖顶有银色圆形提钮，盖面有白色同心弧线图案。",
+    "category": "炒锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 1,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T09:46:54.597983+00:00"
+}

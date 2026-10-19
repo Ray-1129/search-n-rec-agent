@@ -1,0 +1,718 @@
+{
+  "id": "23",
+  "group": "conflict",
+  "image": "../image_multimodal/assets/dragon.jpg",
+  "sha256": "f8167dad497a507caf2cb33f68db15fc8998f5666795c40de6ebb9b8f4f89128",
+  "text": "我想买婴儿奶瓶",
+  "expected_next_action": "resolve_conflict",
+  "expected_product_id": null,
+  "choice": {
+    "action": "use_image"
+  },
+  "source": "官方商品照片；来源见 downloaded_sources.json / data/real_products/kitchen_sources.json",
+  "transformation": "none",
+  "synthetic": false,
+  "label_author": "AI visual inspection before running",
+  "human_review_status": "pending",
+  "review_type": "AI visual review; user delegated judgement",
+  "started_at": "2026-10-18T09:37:32.995498+00:00",
+  "steps": [
+    {
+      "endpoint": "exit",
+      "http_status": 200,
+      "response": {
+        "status": "manual",
+        "message": "已退出图片流程，可开始独立手动查询。"
+      }
+    },
+    {
+      "endpoint": "recognize",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+          "observations": [
+            "锅身呈宽口弧形",
+            "锅盖透明且带棕色盖钮",
+            "长柄为棕色，末端有银色金属环"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "可见锅具外观，但无文字可读。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央，带盖炒锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+              "observations": [
+                "锅身呈宽口弧形",
+                "锅盖透明且带棕色盖钮",
+                "长柄为棕色，末端有银色金属环"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可见锅具外观，但无文字可读。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "用户想买婴儿奶瓶，而图中唯一可识别的物品是带盖炒锅，两者类别明显不符。",
+        "intent": {
+          "relation": "conflict",
+          "target_id": "",
+          "category": "奶瓶",
+          "description": "我想买婴儿奶瓶",
+          "requirements": {
+            "brand": "",
+            "model": "",
+            "barcode": "",
+            "specs": {}
+          },
+          "excluded_materials": [],
+          "reason": "用户想买婴儿奶瓶，而图中唯一可识别的物品是带盖炒锅，两者类别明显不符。",
+          "needs_clarification": false
+        },
+        "selected_target": "",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "resolve_conflict",
+        "analysis_id": "4b3a57799563469c961a0412ff5bf26a"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "match",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 409,
+      "response": {
+        "detail": "请先完成图片目标选择、图文确认和商品信息核对。"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+          "observations": [
+            "锅身呈宽口弧形",
+            "锅盖透明且带棕色盖钮",
+            "长柄为棕色，末端有银色金属环"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "可见锅具外观，但无文字可读。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央，带盖炒锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+              "observations": [
+                "锅身呈宽口弧形",
+                "锅盖透明且带棕色盖钮",
+                "长柄为棕色，末端有银色金属环"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可见锅具外观，但无文字可读。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "请核对目标和商品信息，再确认搜索。",
+        "intent": {
+          "relation": "consistent",
+          "requirements": {},
+          "excluded_materials": []
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": null,
+        "next_action": "confirm",
+        "analysis_id": "4b3a57799563469c961a0412ff5bf26a"
+      }
+    },
+    {
+      "endpoint": "resolve",
+      "http_status": 200,
+      "response": {
+        "extraction": {
+          "status": "describable",
+          "visible_text": "",
+          "appearance_description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+          "observations": [
+            "锅身呈宽口弧形",
+            "锅盖透明且带棕色盖钮",
+            "长柄为棕色，末端有银色金属环"
+          ],
+          "scene_object_count": 1,
+          "brand": null,
+          "model": null,
+          "barcode": null,
+          "specs": {},
+          "suggested_category": "炒锅",
+          "message": "可见锅具外观，但无文字可读。"
+        },
+        "targets": [
+          {
+            "target_id": "target_1",
+            "position": "画面中央，带盖炒锅",
+            "extraction": {
+              "status": "describable",
+              "visible_text": "",
+              "appearance_description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+              "observations": [
+                "锅身呈宽口弧形",
+                "锅盖透明且带棕色盖钮",
+                "长柄为棕色，末端有银色金属环"
+              ],
+              "scene_object_count": 1,
+              "brand": null,
+              "model": null,
+              "barcode": null,
+              "specs": {},
+              "suggested_category": "炒锅",
+              "message": "可见锅具外观，但无文字可读。"
+            }
+          }
+        ],
+        "quality": {
+          "issues": [],
+          "advice": "图片清晰，无需调整。"
+        },
+        "model_id": "deepseek-flash",
+        "provider": "deepseek",
+        "message": "信息已确认，可以检索真实商品。",
+        "intent": {
+          "relation": "consistent",
+          "requirements": {},
+          "excluded_materials": []
+        },
+        "selected_target": "target_1",
+        "mode": "image",
+        "confirmed": {
+          "brand": "",
+          "model": "",
+          "barcode": "",
+          "specs": {},
+          "description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+          "category": "炒锅",
+          "excluded_materials": [],
+          "image_status": "manual"
+        },
+        "next_action": "ready",
+        "analysis_id": "4b3a57799563469c961a0412ff5bf26a"
+      }
+    },
+    {
+      "endpoint": "candidates",
+      "http_status": 200,
+      "response": {
+        "status": "candidates",
+        "message": "文字相关性只能寻找相似候选，请核对型号和规格后选择；选择不证明同款。",
+        "candidates": [
+          {
+            "product": {
+              "brand": "STAUB",
+              "model": "40511-344-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "铸铁",
+                "capacity_ml": "4190",
+                "net_weight_g": "4270",
+                "color": "黑色"
+              },
+              "product_id": "REAL_STAUB_40511_344_0",
+              "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧锅身，左右两侧短方形耳柄，透明圆盖配银色圆钮，可见半圆网架。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": 1.2301105260849,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -3.3176565170288086,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "66048-300-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "30",
+                "material": "碳钢"
+              },
+              "product_id": "REAL_ZWILLING_66048_300_0",
+              "title": "ZWILLING Dragon 66048-300-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "黑色圆弧深锅身，棕色长柄，透明盖和棕色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_66048_300_0",
+                "synthetic": false,
+                "rerank_score": 0.8629535436630249,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_66048_300_0",
+                "synthetic": false,
+                "rerank_score": -4.339290142059326,
+                "source_url": "https://www.zwilling.com/us/zwilling-dragon-12-inch-carbon-steel-wok-with-lid-1010712/66048-300-0.html",
+                "title": "ZWILLING Dragon 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "DEMEYERE",
+              "model": "40850-207-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500",
+                "net_weight_g": "1680",
+                "color": "银色"
+              },
+              "product_id": "REAL_DEMEYERE_40850_207_0",
+              "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色圆弧深锅身，右侧细长银色柄，左侧小环形副把手，无盖。",
+              "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": 0.29975035786628723,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_DEMEYERE_40850_207_0",
+                "synthetic": false,
+                "rerank_score": -3.9563422203063965,
+                "source_url": "https://www.zwilling.com/uk/demeyere-apollo-7-32-cm-18%2F10-stainless-steel-wok-flat-bottom-40850-207-0/40850-207-0.html",
+                "title": "Demeyere Apollo 7 32 cm 18/10 Stainless Steel Wok flat bottom"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "ZWILLING",
+              "model": "40998-032-0",
+              "barcode": "",
+              "specs": {
+                "size_cm": "32",
+                "material": "18/10不锈钢",
+                "capacity_ml": "3500"
+              },
+              "product_id": "REAL_ZWILLING_40998_032_0",
+              "title": "ZWILLING Plus 40998-032-0 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "宽口银色圆弧锅身，细长银色手柄，对侧有短辅助柄，透明圆顶盖和圆形银色盖钮",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": -0.10024325549602509,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_ZWILLING_40998_032_0",
+                "synthetic": false,
+                "rerank_score": -5.7604498863220215,
+                "source_url": "https://www.zwilling.com/be-nl/zwilling-plus-wok-32-cm-40998-032-0/40998-032-0.html",
+                "title": "ZWILLING Plus 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          },
+          {
+            "product": {
+              "brand": "WMF",
+              "model": "7115006064",
+              "barcode": "4000530735584",
+              "specs": {
+                "size_cm": "28",
+                "material": "不锈钢"
+              },
+              "product_id": "REAL_WMF_7115006064",
+              "title": "WMF Durado 7115006064 炒锅",
+              "category": "炒锅",
+              "required_specs": [
+                "size_cm"
+              ],
+              "price": null,
+              "appearance_description": "银色外壁，黑色内壁，圆形深锅身，细长银色手柄，对侧有短辅助柄",
+              "appearance_source": "官方商品参考照片，AI逐张视觉核对外观；不证明型号或规格，待人工复核"
+            },
+            "match_label": "相似候选（未经同款验证）",
+            "evidence": [
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -0.1730896681547165,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              },
+              {
+                "product_id": "REAL_WMF_7115006064",
+                "synthetic": false,
+                "rerank_score": -4.900302410125732,
+                "source_url": "https://www.wmf.com/de/en/wmf-durado-wok-pan-28cm-7115006064.html",
+                "title": "WMF Durado 官方型号规格"
+              }
+            ],
+            "missing_fields": [
+              "model",
+              "size_cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "select",
+      "http_status": 200,
+      "response": {
+        "status": "user_selected",
+        "message": "用户选定商品；尚未验证图片与此商品为同款。",
+        "product": {
+          "brand": "STAUB",
+          "model": "40511-344-0",
+          "barcode": "",
+          "specs": {
+            "size_cm": "30",
+            "material": "铸铁",
+            "capacity_ml": "4190",
+            "net_weight_g": "4270",
+            "color": "黑色"
+          },
+          "product_id": "REAL_STAUB_40511_344_0",
+          "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black",
+          "category": "炒锅",
+          "required_specs": [
+            "size_cm"
+          ],
+          "price": null,
+          "appearance_description": "黑色圆弧锅身，左右两侧短方形耳柄，透明圆盖配银色圆钮，可见半圆网架。",
+          "appearance_source": "官方图片；AI逐张观察，不证明身份或规格；2026-10-18"
+        },
+        "knowledge": {
+          "status": "success",
+          "data": {
+            "sources": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -3.2055203914642334,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -5.0881805419921875,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "rerank_score": -6.8527140617370605,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "candidates": [
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "source_url": "https://www.zwilling.com/uk/staub-specialities-30-cm-cast-iron-wok-with-glass-lid-black-40511-344-0/40511-344-0.html",
+                "title": "Staub Specialities 30 cm Cast iron Wok with glass lid black"
+              },
+              {
+                "product_id": "REAL_STAUB_40511_344_0",
+                "synthetic": false,
+                "title": "商品参考照片的外观观察",
+                "source_url": null
+              }
+            ],
+            "pipeline": [
+              {
+                "stage": "Product scope",
+                "product_id": "REAL_STAUB_40511_344_0",
+                "available_chunks": 3
+              },
+              {
+                "stage": "Vector retrieval",
+                "model": "BAAI/bge-small-zh-v1.5",
+                "requested": 20,
+                "returned": 3
+              },
+              {
+                "stage": "Rerank",
+                "enabled": true,
+                "model": "BAAI/bge-reranker-base",
+                "returned": 3
+              }
+            ],
+            "index": {
+              "format_version": 1,
+              "generation_version": "real-product-evidence-v4",
+              "products": 30,
+              "chunks": 74,
+              "unique_texts": 71,
+              "dimension": 512,
+              "chunk_size": 256,
+              "overlap": 0,
+              "embedding_model": "BAAI/bge-small-zh-v1.5",
+              "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+              "catalog_fingerprint": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "catalog_file_sha256": "bae9fba0fb9d53009bbb4e4aa1a489894d754d0d7306a39c45f84368991469ce",
+              "synthetic": false
+            }
+          },
+          "warnings": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "retrieval_calls": [
+    {
+      "kind": "candidates",
+      "at_step": 7,
+      "request": {
+        "brand": "",
+        "model": "",
+        "barcode": "",
+        "specs": {},
+        "analysis_id": null,
+        "description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+        "category": "炒锅",
+        "excluded_materials": [],
+        "image_status": "manual"
+      }
+    },
+    {
+      "kind": "search_product_knowledge",
+      "at_step": 8
+    }
+  ],
+  "model_calls": [
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316256.6596289,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "fae30357-6000-4a78-bdc2-e5dbab314cf5",
+        "object": "chat.completion",
+        "created": 1792316258,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"quality\":{\"issues\":[],\"advice\":\"图片清晰，无需调整。\"},\"targets\":[{\"position\":\"画面中央，带盖炒锅\",\"extraction\":{\"status\":\"describable\",\"visible_text\":\"\",\"appearance_description\":\"深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。\",\"observations\":[\"锅身呈宽口弧形\",\"锅盖透明且带棕色盖钮\",\"长柄为棕色，末端有银色金属环\"],\"scene_object_count\":1,\"brand\":null,\"model\":null,\"barcode\":null,\"specs\":{},\"suggested_category\":\"炒锅\",\"message\":\"可见锅具外观，但无文字可读。\"}}],\"message\":\"仅识别到一件带盖炒锅，未见可读商品文字。\"}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2387,
+          "completion_tokens": 179,
+          "total_tokens": 2566,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 211
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 4448.791900000288
+    },
+    {
+      "event": "request",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "started_at": 1792316262.9433887,
+      "http_status": 200,
+      "error": null,
+      "response": {
+        "id": "9c866f4d-5a09-49be-9e9e-5e601666dcdb",
+        "object": "chat.completion",
+        "created": 1792316263,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"relation\":\"conflict\",\"reason\":\"用户想买婴儿奶瓶，而图中唯一可识别的物品是带盖炒锅，两者类别明显不符。\",\"category\":\"奶瓶\",\"description\":\"我想买婴儿奶瓶\",\"requirements\":{\"brand\":\"\",\"model\":\"\",\"barcode\":\"\",\"specs\":{}},\"excluded_materials\":[],\"needs_clarification\":false}"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1064,
+          "completion_tokens": 80,
+          "total_tokens": 1144,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 424
+        },
+        "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+      },
+      "retry_scheduled": false,
+      "latency_ms": 1922.2109999991517
+    }
+  ],
+  "route_correct": true,
+  "initial_action": "resolve_conflict",
+  "preconfirmation_retrieval_count": 0,
+  "candidate_ids": [
+    "REAL_STAUB_40511_344_0",
+    "REAL_ZWILLING_66048_300_0",
+    "REAL_DEMEYERE_40850_207_0",
+    "REAL_ZWILLING_40998_032_0",
+    "REAL_WMF_7115006064"
+  ],
+  "candidate_http_status": 200,
+  "candidate_count": 5,
+  "confirmed_request": {
+    "brand": "",
+    "model": "",
+    "barcode": "",
+    "specs": {},
+    "description": "深灰色弧形锅身，配透明弧形锅盖，盖顶有棕色圆钮；右侧连接棕色长柄，柄端有银色金属件。",
+    "category": "炒锅",
+    "excluded_materials": [],
+    "image_status": "manual"
+  },
+  "user_clicks_after_analysis": 2,
+  "selected_not_exact": true,
+  "completed": true,
+  "finished_at": "2026-10-18T09:38:15.503164+00:00"
+}
