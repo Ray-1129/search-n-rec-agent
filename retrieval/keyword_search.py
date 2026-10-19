@@ -33,4 +33,7 @@ def get_keyword_engine():
 
 def search_by_keyword(query, top_k=10):
     query = validate_search(query, top_k)
-    return get_keyword_engine().search(query, top_k)
+    engine = get_keyword_engine()
+    from retrieval.search_cache import get_search_cache
+    return get_search_cache().search('bm25', query, top_k,
+        {'catalog': engine.catalog_sha256}, lambda: engine.search(query, top_k))

@@ -47,11 +47,11 @@ class QualityTests(unittest.TestCase):
         self.assertIn('不代表全库',s.answer)
         self.assertEqual(s.routing_history[-1]['reason'],'quality_retry_exhausted')
 
-    def test_failure_no_answer(self):
+    def test_failure_has_explanation_without_results(self):
         s=self.run_case(fail=True)
         self.assertEqual(s.status,'failed')
         self.assertEqual(s.results,[])
-        self.assertEqual(s.answer,'')
+        self.assertEqual(s.answer,s.error.message)
 
     def test_negation_and_provenance_are_not_evidence(self):
         self.assertEqual(requested_features('不要防漏的水杯'),[])

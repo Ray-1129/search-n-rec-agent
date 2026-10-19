@@ -1,0 +1,44 @@
+{
+  "overall": {
+    "tasks": 8,
+    "successes": 8,
+    "task_success_rate": 1.0,
+    "tool_calling_accuracy": 1.0,
+    "tool_calls": 41,
+    "average_tool_calls": 5.125,
+    "retry_rate": 0.0,
+    "recall_retry_tasks": 0,
+    "error_retry_tasks": 0,
+    "mean_latency_ms": 8370.094762499775,
+    "p95_latency_ms": 8954.333400000905,
+    "model_requests": 16,
+    "requests_with_usage": 16,
+    "usage_coverage": 1.0,
+    "prompt_tokens": 51262,
+    "completion_tokens": 2152,
+    "total_tokens": 53414,
+    "missing_required_calls": 0
+  },
+  "groups": {
+    "regular": {
+      "tasks": 8,
+      "successes": 8,
+      "task_success_rate": 1.0,
+      "tool_calling_accuracy": 1.0,
+      "tool_calls": 41,
+      "average_tool_calls": 5.125,
+      "retry_rate": 0.0,
+      "recall_retry_tasks": 0,
+      "error_retry_tasks": 0,
+      "mean_latency_ms": 8370.094762499775,
+      "p95_latency_ms": 8954.333400000905,
+      "model_requests": 16,
+      "requests_with_usage": 16,
+      "usage_coverage": 1.0,
+      "prompt_tokens": 51262,
+      "completion_tokens": 2152,
+      "total_tokens": 53414,
+      "missing_required_calls": 0
+    }
+  }
+}

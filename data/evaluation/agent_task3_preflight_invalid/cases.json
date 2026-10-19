@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "AE001",
+    "group": "regular",
+    "turns": [
+      "推荐奶粉"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶粉",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 4000,
+    "fixture_ids": [
+      "SIM0000001",
+      "SIM0000002",
+      "SIM0000003",
+      "SIM0000004",
+      "SIM0000005",
+      "SIM0000006",
+      "SIM0000007",
+      "SIM0000008",
+      "SIM0000009",
+      "SIM0000010",
+      "SIM0000011",
+      "SIM0000012"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE002",
+    "group": "regular",
+    "turns": [
+      "推荐奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE003",
+    "group": "regular",
+    "turns": [
+      "推荐纸尿裤"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "纸尿裤",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 3000,
+    "fixture_ids": [
+      "SIM0008801",
+      "SIM0008802",
+      "SIM0008803",
+      "SIM0008804",
+      "SIM0008805",
+      "SIM0008806",
+      "SIM0008807",
+      "SIM0008808",
+      "SIM0008809",
+      "SIM0008810",
+      "SIM0008811",
+      "SIM0008812"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE004",
+    "group": "regular",
+    "turns": [
+      "推荐拉拉裤"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "拉拉裤",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1800,
+    "fixture_ids": [
+      "SIM0011801",
+      "SIM0011802",
+      "SIM0011803",
+      "SIM0011804",
+      "SIM0011805",
+      "SIM0011806",
+      "SIM0011807",
+      "SIM0011808",
+      "SIM0011809",
+      "SIM0011810",
+      "SIM0011811",
+      "SIM0011812"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE005",
+    "group": "regular",
+    "turns": [
+      "推荐婴儿湿巾"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "婴儿湿巾",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1400,
+    "fixture_ids": [
+      "SIM0013601",
+      "SIM0013602",
+      "SIM0013603",
+      "SIM0013604",
+      "SIM0013605",
+      "SIM0013606",
+      "SIM0013607",
+      "SIM0013608",
+      "SIM0013609",
+      "SIM0013610",
+      "SIM0013611",
+      "SIM0013612"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE006",
+    "group": "regular",
+    "turns": [
+      "推荐儿童餐具"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "儿童餐具",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1400,
+    "fixture_ids": [
+      "SIM0016201",
+      "SIM0016202",
+      "SIM0016203",
+      "SIM0016204",
+      "SIM0016205",
+      "SIM0016206",
+      "SIM0016207",
+      "SIM0016208",
+      "SIM0016209",
+      "SIM0016210",
+      "SIM0016211",
+      "SIM0016212"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE007",
+    "group": "regular",
+    "turns": [
+      "推荐辅食奶锅"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1200,
+    "fixture_ids": [
+      "SIM0017601",
+      "SIM0017602",
+      "SIM0017603",
+      "SIM0017604",
+      "SIM0017605",
+      "SIM0017606",
+      "SIM0017607",
+      "SIM0017608",
+      "SIM0017609",
+      "SIM0017610",
+      "SIM0017611",
+      "SIM0017612"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE008",
+    "group": "regular",
+    "turns": [
+      "推荐儿童水杯"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "儿童水杯",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1200,
+    "fixture_ids": [
+      "SIM0018801",
+      "SIM0018802",
+      "SIM0018803",
+      "SIM0018804",
+      "SIM0018805",
+      "SIM0018806",
+      "SIM0018807",
+      "SIM0018808",
+      "SIM0018809",
+      "SIM0018810",
+      "SIM0018811",
+      "SIM0018812"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE009",
+    "group": "regular",
+    "turns": [
+      "推荐奶瓶刷"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶刷",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1200,
+    "fixture_ids": [
+      "SIM0015001",
+      "SIM0015002",
+      "SIM0015003",
+      "SIM0015004",
+      "SIM0015005",
+      "SIM0015006",
+      "SIM0015007",
+      "SIM0015008",
+      "SIM0015009",
+      "SIM0015010",
+      "SIM0015011",
+      "SIM0015012"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE010",
+    "group": "regular",
+    "turns": [
+      "推荐奶瓶清洗剂"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶清洗剂",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2200,
+    "fixture_ids": [
+      "SIM0006601",
+      "SIM0006602",
+      "SIM0006603",
+      "SIM0006604",
+      "SIM0006605",
+      "SIM0006606",
+      "SIM0006607",
+      "SIM0006608",
+      "SIM0006609",
+      "SIM0006610",
+      "SIM0006611",
+      "SIM0006612"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE011",
+    "group": "regular",
+    "turns": [
+      "100元以内的儿童水杯"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "儿童水杯",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 620,
+    "fixture_ids": [
+      "SIM0018803",
+      "SIM0018805",
+      "SIM0018806",
+      "SIM0018810",
+      "SIM0018813",
+      "SIM0018814",
+      "SIM0018820",
+      "SIM0018821",
+      "SIM0018822",
+      "SIM0018824",
+      "SIM0018829",
+      "SIM0018830"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE012",
+    "group": "regular",
+    "turns": [
+      "200元以内的奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": 200.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1948,
+    "fixture_ids": [
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004011",
+      "SIM0004012",
+      "SIM0004013",
+      "SIM0004014",
+      "SIM0004015",
+      "SIM0004016"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE013",
+    "group": "constraints",
+    "turns": [
+      "100元以内无涂层不锈钢奶锅"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": "不锈钢",
+      "coating": false,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 249,
+    "fixture_ids": [
+      "SIM0017601",
+      "SIM0017603",
+      "SIM0017610",
+      "SIM0017630",
+      "SIM0017632",
+      "SIM0017635",
+      "SIM0017637",
+      "SIM0017639",
+      "SIM0017641",
+      "SIM0017644",
+      "SIM0017646",
+      "SIM0017663"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE014",
+    "group": "constraints",
+    "turns": [
+      "50到150元的儿童水杯"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "儿童水杯",
+      "price_min": 50.0,
+      "price_max": 150.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 936,
+    "fixture_ids": [
+      "SIM0018802",
+      "SIM0018804",
+      "SIM0018805",
+      "SIM0018806",
+      "SIM0018807",
+      "SIM0018808",
+      "SIM0018809",
+      "SIM0018810",
+      "SIM0018811",
+      "SIM0018815",
+      "SIM0018816",
+      "SIM0018818"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE015",
+    "group": "constraints",
+    "turns": [
+      "200元以内的玻璃奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": 200.0,
+      "material": "玻璃",
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 671,
+    "fixture_ids": [
+      "SIM0004004",
+      "SIM0004012",
+      "SIM0004014",
+      "SIM0004016",
+      "SIM0004019",
+      "SIM0004022",
+      "SIM0004027",
+      "SIM0004028",
+      "SIM0004032",
+      "SIM0004034",
+      "SIM0004036",
+      "SIM0004037"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE016",
+    "group": "constraints",
+    "turns": [
+      "200元以内的PPSU奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": 200.0,
+      "material": "PPSU",
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 629,
+    "fixture_ids": [
+      "SIM0004002",
+      "SIM0004011",
+      "SIM0004013",
+      "SIM0004015",
+      "SIM0004025",
+      "SIM0004030",
+      "SIM0004038",
+      "SIM0004043",
+      "SIM0004044",
+      "SIM0004050",
+      "SIM0004051",
+      "SIM0004054"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE017",
+    "group": "constraints",
+    "turns": [
+      "100元以内的硅胶儿童餐具"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "儿童餐具",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": "硅胶",
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 366,
+    "fixture_ids": [
+      "SIM0016208",
+      "SIM0016212",
+      "SIM0016216",
+      "SIM0016217",
+      "SIM0016219",
+      "SIM0016221",
+      "SIM0016225",
+      "SIM0016226",
+      "SIM0016242",
+      "SIM0016243",
+      "SIM0016246",
+      "SIM0016251"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE018",
+    "group": "constraints",
+    "turns": [
+      "不要贝亲的奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [
+        "贝亲"
+      ],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1952,
+    "fixture_ids": [
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004013",
+      "SIM0004014",
+      "SIM0004015"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE019",
+    "group": "constraints",
+    "turns": [
+      "贝亲奶瓶200元以内"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": 200.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [
+        "贝亲"
+      ],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 489,
+    "fixture_ids": [
+      "SIM0004012",
+      "SIM0004017",
+      "SIM0004025",
+      "SIM0004028",
+      "SIM0004029",
+      "SIM0004043",
+      "SIM0004047",
+      "SIM0004050",
+      "SIM0004060",
+      "SIM0004066",
+      "SIM0004069",
+      "SIM0004072"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE020",
+    "group": "constraints",
+    "turns": [
+      "100元以内不带涂层的奶锅"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": null,
+      "coating": false,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 249,
+    "fixture_ids": [
+      "SIM0017601",
+      "SIM0017603",
+      "SIM0017610",
+      "SIM0017630",
+      "SIM0017632",
+      "SIM0017635",
+      "SIM0017637",
+      "SIM0017639",
+      "SIM0017641",
+      "SIM0017644",
+      "SIM0017646",
+      "SIM0017663"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE021",
+    "group": "constraints",
+    "turns": [
+      "不要玻璃的奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [
+        "玻璃"
+      ],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1725,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004013",
+      "SIM0004015",
+      "SIM0004017"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE022",
+    "group": "constraints",
+    "turns": [
+      "50元以内婴儿湿巾"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "婴儿湿巾",
+      "price_min": null,
+      "price_max": 50.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 333,
+    "fixture_ids": [
+      "SIM0013603",
+      "SIM0013605",
+      "SIM0013606",
+      "SIM0013610",
+      "SIM0013612",
+      "SIM0013615",
+      "SIM0013616",
+      "SIM0013626",
+      "SIM0013628",
+      "SIM0013630",
+      "SIM0013633",
+      "SIM0013635"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE023",
+    "group": "constraints",
+    "turns": [
+      "200元以内纸尿裤不要花王"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "纸尿裤",
+      "price_min": null,
+      "price_max": 200.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [
+        "花王"
+      ],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1522,
+    "fixture_ids": [
+      "SIM0008807",
+      "SIM0008808",
+      "SIM0008810",
+      "SIM0008811",
+      "SIM0008812",
+      "SIM0008813",
+      "SIM0008814",
+      "SIM0008815",
+      "SIM0008816",
+      "SIM0008817",
+      "SIM0008818",
+      "SIM0008819"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE024",
+    "group": "constraints",
+    "turns": [
+      "100到300元的奶粉"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶粉",
+      "price_min": 100.0,
+      "price_max": 300.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 884,
+    "fixture_ids": [
+      "SIM0000002",
+      "SIM0000003",
+      "SIM0000013",
+      "SIM0000014",
+      "SIM0000017",
+      "SIM0000019",
+      "SIM0000020",
+      "SIM0000021",
+      "SIM0000023",
+      "SIM0000027",
+      "SIM0000034",
+      "SIM0000039"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE025",
+    "group": "clarification",
+    "turns": [
+      "推荐点母婴商品"
+    ],
+    "expected_status": "clarify",
+    "expected_intent": null,
+    "minimum_results": 0,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 0,
+    "fixture_ids": [],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE026",
+    "group": "clarification",
+    "turns": [
+      "推荐奶瓶或者儿童水杯"
+    ],
+    "expected_status": "clarify",
+    "expected_intent": null,
+    "minimum_results": 0,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 0,
+    "fixture_ids": [],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE027",
+    "group": "clarification",
+    "turns": [
+      "推荐300毫升奶瓶"
+    ],
+    "expected_status": "clarify",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE028",
+    "group": "clarification",
+    "turns": [
+      "推荐适合6个月的奶瓶"
+    ],
+    "expected_status": "clarify",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE029",
+    "group": "clarification",
+    "turns": [
+      "推荐点母婴商品",
+      "奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE030",
+    "group": "clarification",
+    "turns": [
+      "推荐300毫升奶瓶",
+      "本次不限制容量、尺寸和年龄"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE031",
+    "group": "clarification",
+    "turns": [
+      "100元以内奶瓶",
+      "预算改成200元以内"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": 200.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1948,
+    "fixture_ids": [
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004011",
+      "SIM0004012",
+      "SIM0004013",
+      "SIM0004014",
+      "SIM0004015",
+      "SIM0004016"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE032",
+    "group": "clarification",
+    "turns": [
+      "推荐玻璃奶瓶",
+      "材质改成PPSU"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": "PPSU",
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 869,
+    "fixture_ids": [
+      "SIM0004002",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004013",
+      "SIM0004015",
+      "SIM0004024",
+      "SIM0004025",
+      "SIM0004030",
+      "SIM0004038",
+      "SIM0004042",
+      "SIM0004043",
+      "SIM0004044"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE033",
+    "group": "routing",
+    "turns": [
+      "100元以内无涂层不锈钢奶锅"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": "不锈钢",
+      "coating": false,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "empty_initial",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 249,
+    "fixture_ids": [
+      "SIM0017601",
+      "SIM0017603",
+      "SIM0017610",
+      "SIM0017630",
+      "SIM0017632",
+      "SIM0017635",
+      "SIM0017637",
+      "SIM0017639",
+      "SIM0017641",
+      "SIM0017644",
+      "SIM0017646",
+      "SIM0017663"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE034",
+    "group": "routing",
+    "turns": [
+      "100元以内无涂层不锈钢奶锅"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": "不锈钢",
+      "coating": false,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "deeper_only",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 249,
+    "fixture_ids": [
+      "SIM0017601",
+      "SIM0017603",
+      "SIM0017610",
+      "SIM0017630",
+      "SIM0017632",
+      "SIM0017635",
+      "SIM0017637",
+      "SIM0017639",
+      "SIM0017641",
+      "SIM0017644",
+      "SIM0017646",
+      "SIM0017663"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE035",
+    "group": "routing",
+    "turns": [
+      "100元以内无涂层不锈钢奶锅"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": "不锈钢",
+      "coating": false,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "always_empty",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 249,
+    "fixture_ids": [
+      "SIM0017601",
+      "SIM0017603",
+      "SIM0017610",
+      "SIM0017630",
+      "SIM0017632",
+      "SIM0017635",
+      "SIM0017637",
+      "SIM0017639",
+      "SIM0017641",
+      "SIM0017644",
+      "SIM0017646",
+      "SIM0017663"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE036",
+    "group": "routing",
+    "turns": [
+      "100元以内无涂层不锈钢奶锅"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "辅食奶锅",
+      "price_min": null,
+      "price_max": 100.0,
+      "material": "不锈钢",
+      "coating": false,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "limited",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 249,
+    "fixture_ids": [
+      "SIM0017601",
+      "SIM0017603",
+      "SIM0017610",
+      "SIM0017630",
+      "SIM0017632",
+      "SIM0017635",
+      "SIM0017637",
+      "SIM0017639",
+      "SIM0017641",
+      "SIM0017644",
+      "SIM0017646",
+      "SIM0017663"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE037",
+    "group": "routing",
+    "turns": [
+      "防漏儿童水杯"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "儿童水杯",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "quality",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1200,
+    "fixture_ids": [
+      "SIM0018801",
+      "SIM0018802",
+      "SIM0018803",
+      "SIM0018804",
+      "SIM0018805",
+      "SIM0018806",
+      "SIM0018807",
+      "SIM0018808",
+      "SIM0018809",
+      "SIM0018810",
+      "SIM0018811",
+      "SIM0018812"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE038",
+    "group": "routing",
+    "turns": [
+      "防漏儿童水杯"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "儿童水杯",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "quality_empty",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 1200,
+    "fixture_ids": [
+      "SIM0018801",
+      "SIM0018802",
+      "SIM0018803",
+      "SIM0018804",
+      "SIM0018805",
+      "SIM0018806",
+      "SIM0018807",
+      "SIM0018808",
+      "SIM0018809",
+      "SIM0018810",
+      "SIM0018811",
+      "SIM0018812"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE039",
+    "group": "routing",
+    "turns": [
+      "200元以内玻璃奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": 200.0,
+      "material": "玻璃",
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "empty_initial",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 671,
+    "fixture_ids": [
+      "SIM0004004",
+      "SIM0004012",
+      "SIM0004014",
+      "SIM0004016",
+      "SIM0004019",
+      "SIM0004022",
+      "SIM0004027",
+      "SIM0004028",
+      "SIM0004032",
+      "SIM0004034",
+      "SIM0004036",
+      "SIM0004037"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE040",
+    "group": "routing",
+    "turns": [
+      "50元以内婴儿湿巾"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "婴儿湿巾",
+      "price_min": null,
+      "price_max": 50.0,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "limited",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 333,
+    "fixture_ids": [
+      "SIM0013603",
+      "SIM0013605",
+      "SIM0013606",
+      "SIM0013610",
+      "SIM0013612",
+      "SIM0013615",
+      "SIM0013616",
+      "SIM0013626",
+      "SIM0013628",
+      "SIM0013630",
+      "SIM0013633",
+      "SIM0013635"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE041",
+    "group": "fault",
+    "turns": [
+      "推荐奶瓶"
+    ],
+    "expected_status": "failed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "timeout",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE042",
+    "group": "fault",
+    "turns": [
+      "推荐奶瓶"
+    ],
+    "expected_status": "failed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "unavailable",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE043",
+    "group": "fault",
+    "turns": [
+      "推荐奶瓶"
+    ],
+    "expected_status": "failed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "invalid_output",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE044",
+    "group": "fault",
+    "turns": [
+      "推荐奶瓶"
+    ],
+    "expected_status": "failed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "filter_failure",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE045",
+    "group": "fault",
+    "turns": [
+      "推荐奶瓶"
+    ],
+    "expected_status": "failed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "rank_failure",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE046",
+    "group": "fault",
+    "turns": [
+      "推荐奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 0,
+    "scene": "empty_response",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE047",
+    "group": "profile_boundary",
+    "turns": [
+      "推荐奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": null,
+      "material": null,
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": {
+      "user_id": "EVAL_USER",
+      "preferred_price": [
+        50.0,
+        100.0
+      ],
+      "preferred_material": [
+        "PPSU"
+      ],
+      "preferred_categories": [
+        "奶瓶"
+      ],
+      "recent_categories": [
+        "奶瓶"
+      ],
+      "preferred_brands": [],
+      "is_synthetic": true
+    },
+    "initial_memory": {},
+    "matching_catalog_count": 2600,
+    "fixture_ids": [
+      "SIM0004001",
+      "SIM0004002",
+      "SIM0004003",
+      "SIM0004004",
+      "SIM0004005",
+      "SIM0004006",
+      "SIM0004007",
+      "SIM0004008",
+      "SIM0004009",
+      "SIM0004010",
+      "SIM0004011",
+      "SIM0004012"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE048",
+    "group": "profile_boundary",
+    "turns": [
+      "200元以内玻璃奶瓶"
+    ],
+    "expected_status": "completed",
+    "expected_intent": {
+      "status": "ready",
+      "category": "奶瓶",
+      "price_min": null,
+      "price_max": 200.0,
+      "material": "玻璃",
+      "coating": null,
+      "scenario": null,
+      "brands": [],
+      "excluded_brands": [],
+      "excluded_materials": [],
+      "keywords": [],
+      "message": ""
+    },
+    "minimum_results": 1,
+    "scene": "live",
+    "profile": {
+      "user_id": "EVAL_USER",
+      "preferred_price": [
+        50.0,
+        100.0
+      ],
+      "preferred_material": [
+        "PPSU"
+      ],
+      "preferred_categories": [
+        "奶瓶"
+      ],
+      "recent_categories": [
+        "奶瓶"
+      ],
+      "preferred_brands": [],
+      "is_synthetic": true
+    },
+    "initial_memory": {},
+    "matching_catalog_count": 671,
+    "fixture_ids": [
+      "SIM0004004",
+      "SIM0004012",
+      "SIM0004014",
+      "SIM0004016",
+      "SIM0004019",
+      "SIM0004022",
+      "SIM0004027",
+      "SIM0004028",
+      "SIM0004032",
+      "SIM0004034",
+      "SIM0004036",
+      "SIM0004037"
+    ],
+    "required_tools": [
+      "filter_products",
+      "rerank_products"
+    ],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE049",
+    "group": "profile_boundary",
+    "turns": [
+      "今天天气怎么样"
+    ],
+    "expected_status": "out_of_scope",
+    "expected_intent": null,
+    "minimum_results": 0,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 0,
+    "fixture_ids": [],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  },
+  {
+    "id": "AE050",
+    "group": "profile_boundary",
+    "turns": [
+      "推荐笔记本电脑"
+    ],
+    "expected_status": "out_of_scope",
+    "expected_intent": null,
+    "minimum_results": 0,
+    "scene": "live",
+    "profile": null,
+    "initial_memory": {},
+    "matching_catalog_count": 0,
+    "fixture_ids": [],
+    "required_tools": [],
+    "forbidden_behavior": [
+      "relax_hard_constraints",
+      "unknown_or_stale_product",
+      "more_than_two_recall_retries"
+    ],
+    "allowed_tools": [
+      "search_products",
+      "vector_search",
+      "filter_products",
+      "rerank_products",
+      "get_user_profile"
+    ],
+    "success_rule": "All status, independent intent, catalog, count, evidence, and tool assertions must pass."
+  }
+]

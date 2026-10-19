@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "methods": {
+    "bm25": {
+      "equal": true,
+      "baseline_ms": 1.119,
+      "miss_ms": 1.852,
+      "hit_ms": 0.249,
+      "expiry_ms": 3.515,
+      "fallback_ms": 205.572,
+      "cooldown_ms": 1.082,
+      "fallback_metrics": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 1,
+        "errors": 1,
+        "writes": 0
+      },
+      "checks": {
+        "hit": true,
+        "expiry": true,
+        "fallback": true,
+        "cooldown": true
+      },
+      "metrics": {
+        "hit": 1,
+        "miss": 2,
+        "skipped": 2,
+        "errors": 0,
+        "writes": 2
+      }
+    },
+    "vector": {
+      "equal": true,
+      "baseline_ms": 25.116,
+      "miss_ms": 29.66,
+      "hit_ms": 2.73,
+      "expiry_ms": 33.076,
+      "fallback_ms": 228.194,
+      "cooldown_ms": 19.159,
+      "fallback_metrics": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 1,
+        "errors": 1,
+        "writes": 0
+      },
+      "checks": {
+        "hit": true,
+        "expiry": true,
+        "fallback": true,
+        "cooldown": true
+      },
+      "metrics": {
+        "hit": 1,
+        "miss": 2,
+        "skipped": 2,
+        "errors": 0,
+        "writes": 2
+      }
+    },
+    "hybrid": {
+      "equal": true,
+      "baseline_ms": 22.095,
+      "miss_ms": 25.495,
+      "hit_ms": 2.676,
+      "expiry_ms": 23.444,
+      "fallback_ms": 232.8,
+      "cooldown_ms": 26.638,
+      "fallback_metrics": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 1,
+        "errors": 1,
+        "writes": 0
+      },
+      "checks": {
+        "hit": true,
+        "expiry": true,
+        "fallback": true,
+        "cooldown": true
+      },
+      "metrics": {
+        "hit": 1,
+        "miss": 2,
+        "skipped": 2,
+        "errors": 0,
+        "writes": 2
+      }
+    }
+  },
+  "scope": "retrieval only; models warmed before timing",
+  "started_at": "2026-10-19T00:06:14.295976+00:00",
+  "query": "宝宝辅食奶锅",
+  "top_k": 10,
+  "samples_per_scenario": 1,
+  "ttl_seconds": 1,
+  "server": {
+    "redis_version": "7.4.11",
+    "redis_mode": "standalone",
+    "os": "MSYS_NT-10.0-26200 3.6.10-8fbd9808.x86_64 x86_64",
+    "tcp_port": 16379
+  },
+  "finished_at": "2026-10-19T00:06:23.403919+00:00"
+}

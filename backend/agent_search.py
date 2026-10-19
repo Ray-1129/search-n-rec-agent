@@ -21,6 +21,7 @@ from agent.state import AgentState
 from agent.access import ACCESS, require_input, check_evidence, project
 from agent.safety import POLICY_VERSION, SafetyResult, public_result
 from backend.safety import blocked_response, output_check
+from backend.schemas import AgentResponse, ERROR_RESPONSES
 _tasks = TaskStore()
 
 router = APIRouter(tags=['Agent 用户端'])
@@ -55,8 +56,14 @@ def voice_script():
 def comparison_replay_script():
     return FileResponse(Path(__file__).parent/'static/comparison_replay.js',media_type='text/javascript')
 
-@router.post('/agent/search')
+@router.post('/agent/search', response_model=AgentResponse, response_model_exclude_unset=True,
+             summary='搜索商品并执行需求澄清', responses=ERROR_RESPONSES)
 def agent_search(request: AgentSearchRequest, http: Request):
+    return execute_search(request, http)
+
+
+def execute_search(request: AgentSearchRequest, http: Request):
+    """Shared authenticated search service for search, recommendation and chat."""
     request = request.model_copy(update={'user_id': current_user(http)['id']})
     # Check before cached replay, planning, or memory writes.
     history = None

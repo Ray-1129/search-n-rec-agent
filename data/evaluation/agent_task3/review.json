@@ -1,0 +1,162 @@
+{
+  "reviewer": "Codex agent evidence inspection; no independent human review claimed",
+  "formal_tasks": 100,
+  "changed_cases": [
+    {
+      "id": "AE032",
+      "v1_failures": [
+        "intent_excluded_materials"
+      ],
+      "v2_failures": [],
+      "v1_final_intent": {
+        "status": "ready",
+        "category": "奶瓶",
+        "price_min": null,
+        "price_max": null,
+        "material": "PPSU",
+        "coating": null,
+        "scenario": null,
+        "brands": [],
+        "excluded_brands": [],
+        "excluded_materials": [
+          "玻璃"
+        ],
+        "keywords": [
+          "奶瓶",
+          "PPSU"
+        ],
+        "message": ""
+      },
+      "v2_final_intent": {
+        "status": "ready",
+        "category": "奶瓶",
+        "price_min": null,
+        "price_max": null,
+        "material": "PPSU",
+        "coating": null,
+        "scenario": null,
+        "brands": [],
+        "excluded_brands": [],
+        "excluded_materials": [],
+        "keywords": [
+          "奶瓶"
+        ],
+        "message": ""
+      },
+      "v1_error": null,
+      "v2_error": null,
+      "v1_answer_empty": false,
+      "v2_answer_excerpt": "找到以下商品，已核对当前目录中的硬条件和支持的功能词证据：\n1. NUK PPSU 300ml 浅绿 奶瓶 2包装 学习款0004101 [模拟]，¥298.51（商品 ID：SIM0004101）\n2. NUK PPSU 160ml 浅绿"
+    },
+    {
+      "id": "AE041",
+      "v1_failures": [
+        "missing_failure_explanation"
+      ],
+      "v2_failures": [],
+      "v1_final_intent": null,
+      "v2_final_intent": null,
+      "v1_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "v2_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "v1_answer_empty": true,
+      "v2_answer_excerpt": "本地数据无法读取。"
+    },
+    {
+      "id": "AE042",
+      "v1_failures": [
+        "missing_failure_explanation"
+      ],
+      "v2_failures": [],
+      "v1_final_intent": null,
+      "v2_final_intent": null,
+      "v1_error": {
+        "code": "model_unavailable",
+        "message": "本地模型或索引未就绪、已过期或输入超限，请检查资源。"
+      },
+      "v2_error": {
+        "code": "model_unavailable",
+        "message": "本地模型或索引未就绪、已过期或输入超限，请检查资源。"
+      },
+      "v1_answer_empty": true,
+      "v2_answer_excerpt": "本地模型或索引未就绪、已过期或输入超限，请检查资源。"
+    },
+    {
+      "id": "AE043",
+      "v1_failures": [
+        "missing_failure_explanation"
+      ],
+      "v2_failures": [],
+      "v1_final_intent": null,
+      "v2_final_intent": null,
+      "v1_error": {
+        "code": "execution_failed",
+        "message": "工具执行失败，请检查本地服务。"
+      },
+      "v2_error": {
+        "code": "execution_failed",
+        "message": "工具执行失败，请检查本地服务。"
+      },
+      "v1_answer_empty": true,
+      "v2_answer_excerpt": "工具执行失败，请检查本地服务。"
+    },
+    {
+      "id": "AE044",
+      "v1_failures": [
+        "missing_failure_explanation"
+      ],
+      "v2_failures": [],
+      "v1_final_intent": null,
+      "v2_final_intent": null,
+      "v1_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "v2_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "v1_answer_empty": true,
+      "v2_answer_excerpt": "本地数据无法读取。"
+    },
+    {
+      "id": "AE045",
+      "v1_failures": [
+        "missing_failure_explanation"
+      ],
+      "v2_failures": [],
+      "v1_final_intent": null,
+      "v2_final_intent": null,
+      "v1_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "v2_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "v1_answer_empty": true,
+      "v2_answer_excerpt": "本地数据无法读取。"
+    }
+  ],
+  "regressions": [],
+  "same_dataset_and_runtime_configuration": true,
+  "tests": {
+    "evaluation": 8,
+    "quality": 4,
+    "routing": 8,
+    "planning": 10,
+    "total": 30
+  },
+  "interpretation": [
+    "AE032 removes a redundant inferred exclusion; original results already met PPSU requirement.",
+    "Five fault cases improve offline answer completeness; V1 already had structured safe errors.",
+    "Latency is observational; V1 overlapped regression checks and may have CPU contention.",
+    "One run per version; no claim of generalization or statistical significance."
+  ]
+}

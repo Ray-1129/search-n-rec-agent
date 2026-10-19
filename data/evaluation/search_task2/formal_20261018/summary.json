@@ -1,0 +1,722 @@
+[
+  {
+    "dimension": "overall",
+    "group": "all",
+    "method": "bm25",
+    "n": 100,
+    "recall_at_10": 0.24344431263904423,
+    "mrr_at_10": 0.5959563492063492,
+    "ndcg_at_10": 0.5293874031786251,
+    "mean_latency_ms": 4.649908000064897
+  },
+  {
+    "dimension": "overall",
+    "group": "all",
+    "method": "vector",
+    "n": 100,
+    "recall_at_10": 0.2966679879387984,
+    "mrr_at_10": 0.7009285714285715,
+    "ndcg_at_10": 0.6367437711726961,
+    "mean_latency_ms": 19.235049999952025
+  },
+  {
+    "dimension": "overall",
+    "group": "all",
+    "method": "hybrid",
+    "n": 100,
+    "recall_at_10": 0.29239487665953573,
+    "mrr_at_10": 0.7305277777777778,
+    "ndcg_at_10": 0.6290183031009673,
+    "mean_latency_ms": 21.003980999994383
+  },
+  {
+    "dimension": "overall",
+    "group": "all",
+    "method": "hybrid_rerank",
+    "n": 100,
+    "recall_at_10": 0.3561926386989252,
+    "mrr_at_10": 0.7693333333333333,
+    "ndcg_at_10": 0.7291801235914808,
+    "mean_latency_ms": 3767.353501999987
+  },
+  {
+    "dimension": "primary_type",
+    "group": "价格",
+    "method": "bm25",
+    "n": 15,
+    "recall_at_10": 0.27714220855397326,
+    "mrr_at_10": 0.4651851851851852,
+    "ndcg_at_10": 0.3662762957685486,
+    "mean_latency_ms": 3.063026666495716
+  },
+  {
+    "dimension": "primary_type",
+    "group": "价格",
+    "method": "vector",
+    "n": 15,
+    "recall_at_10": 0.24603659086012028,
+    "mrr_at_10": 0.5022222222222222,
+    "ndcg_at_10": 0.36066186215871165,
+    "mean_latency_ms": 18.529013333197025
+  },
+  {
+    "dimension": "primary_type",
+    "group": "价格",
+    "method": "hybrid",
+    "n": 15,
+    "recall_at_10": 0.26345389686566156,
+    "mrr_at_10": 0.6062962962962963,
+    "ndcg_at_10": 0.36438728525541964,
+    "mean_latency_ms": 19.31063333371033
+  },
+  {
+    "dimension": "primary_type",
+    "group": "价格",
+    "method": "hybrid_rerank",
+    "n": 15,
+    "recall_at_10": 0.2722750452162217,
+    "mrr_at_10": 0.49333333333333335,
+    "ndcg_at_10": 0.3698970518224955,
+    "mean_latency_ms": 3705.504206667077
+  },
+  {
+    "dimension": "primary_type",
+    "group": "场景",
+    "method": "bm25",
+    "n": 15,
+    "recall_at_10": 0.21333512430313256,
+    "mrr_at_10": 0.6361111111111111,
+    "ndcg_at_10": 0.5972258265756955,
+    "mean_latency_ms": 6.007880000106525
+  },
+  {
+    "dimension": "primary_type",
+    "group": "场景",
+    "method": "vector",
+    "n": 15,
+    "recall_at_10": 0.37642470723482074,
+    "mrr_at_10": 0.8555555555555555,
+    "ndcg_at_10": 0.8492404675049651,
+    "mean_latency_ms": 20.093406666759012
+  },
+  {
+    "dimension": "primary_type",
+    "group": "场景",
+    "method": "hybrid",
+    "n": 15,
+    "recall_at_10": 0.3081344945235554,
+    "mrr_at_10": 0.7777777777777778,
+    "ndcg_at_10": 0.7378291130829046,
+    "mean_latency_ms": 22.429426666955504
+  },
+  {
+    "dimension": "primary_type",
+    "group": "场景",
+    "method": "hybrid_rerank",
+    "n": 15,
+    "recall_at_10": 0.38610274849180937,
+    "mrr_at_10": 0.88,
+    "ndcg_at_10": 0.8691066353918006,
+    "mean_latency_ms": 3873.173866666548
+  },
+  {
+    "dimension": "primary_type",
+    "group": "属性",
+    "method": "bm25",
+    "n": 20,
+    "recall_at_10": 0.20961646124219735,
+    "mrr_at_10": 0.6433333333333333,
+    "ndcg_at_10": 0.5367784397744297,
+    "mean_latency_ms": 4.077044999939972
+  },
+  {
+    "dimension": "primary_type",
+    "group": "属性",
+    "method": "vector",
+    "n": 20,
+    "recall_at_10": 0.2314034936823738,
+    "mrr_at_10": 0.6291666666666667,
+    "ndcg_at_10": 0.563654680136009,
+    "mean_latency_ms": 18.214884999906644
+  },
+  {
+    "dimension": "primary_type",
+    "group": "属性",
+    "method": "hybrid",
+    "n": 20,
+    "recall_at_10": 0.22647287528116716,
+    "mrr_at_10": 0.6229166666666667,
+    "ndcg_at_10": 0.5781382428231755,
+    "mean_latency_ms": 20.598899999731657
+  },
+  {
+    "dimension": "primary_type",
+    "group": "属性",
+    "method": "hybrid_rerank",
+    "n": 20,
+    "recall_at_10": 0.2964898778864051,
+    "mrr_at_10": 0.75,
+    "ndcg_at_10": 0.6990036492161611,
+    "mean_latency_ms": 3692.1056599998337
+  },
+  {
+    "dimension": "primary_type",
+    "group": "模糊",
+    "method": "bm25",
+    "n": 15,
+    "recall_at_10": 0.14899176542467799,
+    "mrr_at_10": 0.41333333333333333,
+    "ndcg_at_10": 0.3932440941535501,
+    "mean_latency_ms": 2.351000000029065
+  },
+  {
+    "dimension": "primary_type",
+    "group": "模糊",
+    "method": "vector",
+    "n": 15,
+    "recall_at_10": 0.3074662509357768,
+    "mrr_at_10": 0.7761904761904762,
+    "ndcg_at_10": 0.7285825748319135,
+    "mean_latency_ms": 18.754839999989297
+  },
+  {
+    "dimension": "primary_type",
+    "group": "模糊",
+    "method": "hybrid",
+    "n": 15,
+    "recall_at_10": 0.25093029642499387,
+    "mrr_at_10": 0.7,
+    "ndcg_at_10": 0.6029943760352877,
+    "mean_latency_ms": 18.192819999846204
+  },
+  {
+    "dimension": "primary_type",
+    "group": "模糊",
+    "method": "hybrid_rerank",
+    "n": 15,
+    "recall_at_10": 0.37947913338344186,
+    "mrr_at_10": 0.8333333333333334,
+    "ndcg_at_10": 0.8250196158150919,
+    "mean_latency_ms": 3692.071126666633
+  },
+  {
+    "dimension": "primary_type",
+    "group": "精确",
+    "method": "bm25",
+    "n": 15,
+    "recall_at_10": 0.2965727100381618,
+    "mrr_at_10": 0.9666666666666667,
+    "ndcg_at_10": 0.8792267341385898,
+    "mean_latency_ms": 4.716380000172649
+  },
+  {
+    "dimension": "primary_type",
+    "group": "精确",
+    "method": "vector",
+    "n": 15,
+    "recall_at_10": 0.3066267579416721,
+    "mrr_at_10": 0.9333333333333333,
+    "ndcg_at_10": 0.904252563846015,
+    "mean_latency_ms": 19.679319999825868
+  },
+  {
+    "dimension": "primary_type",
+    "group": "精确",
+    "method": "hybrid",
+    "n": 15,
+    "recall_at_10": 0.3175551770990603,
+    "mrr_at_10": 1.0,
+    "ndcg_at_10": 0.9253334810140197,
+    "mean_latency_ms": 20.296006666467292
+  },
+  {
+    "dimension": "primary_type",
+    "group": "精确",
+    "method": "hybrid_rerank",
+    "n": 15,
+    "recall_at_10": 0.3483664645770144,
+    "mrr_at_10": 0.9555555555555556,
+    "ndcg_at_10": 0.9711787911819337,
+    "mean_latency_ms": 3632.643760000186
+  },
+  {
+    "dimension": "primary_type",
+    "group": "长",
+    "method": "bm25",
+    "n": 10,
+    "recall_at_10": 0.1556551509492686,
+    "mrr_at_10": 0.3342857142857143,
+    "ndcg_at_10": 0.25037510107013783,
+    "mean_latency_ms": 6.617020000339835
+  },
+  {
+    "dimension": "primary_type",
+    "group": "长",
+    "method": "vector",
+    "n": 10,
+    "recall_at_10": 0.17302619293331367,
+    "mrr_at_10": 0.45,
+    "ndcg_at_10": 0.30605828817626296,
+    "mean_latency_ms": 22.188419999838516
+  },
+  {
+    "dimension": "primary_type",
+    "group": "长",
+    "method": "hybrid",
+    "n": 10,
+    "recall_at_10": 0.23434255573574458,
+    "mrr_at_10": 0.48333333333333334,
+    "ndcg_at_10": 0.36933777865378753,
+    "mean_latency_ms": 24.995720000151778
+  },
+  {
+    "dimension": "primary_type",
+    "group": "长",
+    "method": "hybrid_rerank",
+    "n": 10,
+    "recall_at_10": 0.32309531999934477,
+    "mrr_at_10": 0.5,
+    "ndcg_at_10": 0.4828849517019675,
+    "mean_latency_ms": 4095.959429999857
+  },
+  {
+    "dimension": "primary_type",
+    "group": "长尾",
+    "method": "bm25",
+    "n": 10,
+    "recall_at_10": 0.4554923404768606,
+    "mrr_at_10": 0.6166666666666667,
+    "ndcg_at_10": 0.6159826252126781,
+    "mean_latency_ms": 7.520540000223264
+  },
+  {
+    "dimension": "primary_type",
+    "group": "长尾",
+    "method": "vector",
+    "n": 10,
+    "recall_at_10": 0.4760152386313377,
+    "mrr_at_10": 0.7,
+    "ndcg_at_10": 0.6699638607662726,
+    "mean_latency_ms": 18.147440000211645
+  },
+  {
+    "dimension": "primary_type",
+    "group": "长尾",
+    "method": "hybrid",
+    "n": 10,
+    "recall_at_10": 0.5265496629273719,
+    "mrr_at_10": 0.95,
+    "ndcg_at_10": 0.8187523836280869,
+    "mean_latency_ms": 23.50295999985974
+  },
+  {
+    "dimension": "primary_type",
+    "group": "长尾",
+    "method": "hybrid_rerank",
+    "n": 10,
+    "recall_at_10": 0.5665162237143662,
+    "mrr_at_10": 0.95,
+    "ndcg_at_10": 0.8581058444635358,
+    "mean_latency_ms": 3838.274829999682
+  },
+  {
+    "dimension": "category",
+    "group": "儿童水杯",
+    "method": "bm25",
+    "n": 5,
+    "recall_at_10": 0.36568627450980395,
+    "mrr_at_10": 0.6666666666666666,
+    "ndcg_at_10": 0.6352600213206858,
+    "mean_latency_ms": 3.276719999848865
+  },
+  {
+    "dimension": "category",
+    "group": "儿童水杯",
+    "method": "vector",
+    "n": 5,
+    "recall_at_10": 0.3892156862745098,
+    "mrr_at_10": 0.5666666666666667,
+    "ndcg_at_10": 0.6107984925404167,
+    "mean_latency_ms": 20.00222000060603
+  },
+  {
+    "dimension": "category",
+    "group": "儿童水杯",
+    "method": "hybrid",
+    "n": 5,
+    "recall_at_10": 0.36568627450980395,
+    "mrr_at_10": 0.8,
+    "ndcg_at_10": 0.6596980070553511,
+    "mean_latency_ms": 20.101599999907194
+  },
+  {
+    "dimension": "category",
+    "group": "儿童水杯",
+    "method": "hybrid_rerank",
+    "n": 5,
+    "recall_at_10": 0.4245098039215686,
+    "mrr_at_10": 0.8,
+    "ndcg_at_10": 0.7593522132494599,
+    "mean_latency_ms": 4218.244799999957
+  },
+  {
+    "dimension": "category",
+    "group": "儿童餐具",
+    "method": "bm25",
+    "n": 5,
+    "recall_at_10": 0.24947619047619046,
+    "mrr_at_10": 0.7333333333333333,
+    "ndcg_at_10": 0.6725695240420829,
+    "mean_latency_ms": 3.144800000518444
+  },
+  {
+    "dimension": "category",
+    "group": "儿童餐具",
+    "method": "vector",
+    "n": 5,
+    "recall_at_10": 0.3791428571428571,
+    "mrr_at_10": 1.0,
+    "ndcg_at_10": 0.9861137556126446,
+    "mean_latency_ms": 19.43736000066565
+  },
+  {
+    "dimension": "category",
+    "group": "儿童餐具",
+    "method": "hybrid",
+    "n": 5,
+    "recall_at_10": 0.2918095238095238,
+    "mrr_at_10": 1.0,
+    "ndcg_at_10": 0.8193796156161,
+    "mean_latency_ms": 19.194279999646824
+  },
+  {
+    "dimension": "category",
+    "group": "儿童餐具",
+    "method": "hybrid_rerank",
+    "n": 5,
+    "recall_at_10": 0.34714285714285714,
+    "mrr_at_10": 0.8666666666666667,
+    "ndcg_at_10": 0.8827767230018234,
+    "mean_latency_ms": 3765.7311400002072
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶",
+    "method": "bm25",
+    "n": 12,
+    "recall_at_10": 0.2650797235558081,
+    "mrr_at_10": 0.4861111111111111,
+    "ndcg_at_10": 0.4405299317585166,
+    "mean_latency_ms": 6.393850000070718
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶",
+    "method": "vector",
+    "n": 12,
+    "recall_at_10": 0.2581859210427991,
+    "mrr_at_10": 0.5444444444444444,
+    "ndcg_at_10": 0.5413095914757724,
+    "mean_latency_ms": 18.708125000102882
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶",
+    "method": "hybrid",
+    "n": 12,
+    "recall_at_10": 0.2673203011986846,
+    "mrr_at_10": 0.5861111111111111,
+    "ndcg_at_10": 0.5306218395350804,
+    "mean_latency_ms": 22.737424999832
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶",
+    "method": "hybrid_rerank",
+    "n": 12,
+    "recall_at_10": 0.3393372965490133,
+    "mrr_at_10": 0.6833333333333333,
+    "ndcg_at_10": 0.6570198634989766,
+    "mean_latency_ms": 3705.355324999952
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶刷",
+    "method": "bm25",
+    "n": 5,
+    "recall_at_10": 0.1373235294117647,
+    "mrr_at_10": 0.4666666666666667,
+    "ndcg_at_10": 0.35358890110455693,
+    "mean_latency_ms": 4.996020000180579
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶刷",
+    "method": "vector",
+    "n": 5,
+    "recall_at_10": 0.3487032085561497,
+    "mrr_at_10": 0.8666666666666667,
+    "ndcg_at_10": 0.7496754823299042,
+    "mean_latency_ms": 18.977299999824027
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶刷",
+    "method": "hybrid",
+    "n": 5,
+    "recall_at_10": 0.2670133689839572,
+    "mrr_at_10": 0.6,
+    "ndcg_at_10": 0.5740705322064806,
+    "mean_latency_ms": 20.813879999695928
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶刷",
+    "method": "hybrid_rerank",
+    "n": 5,
+    "recall_at_10": 0.3839973262032086,
+    "mrr_at_10": 0.74,
+    "ndcg_at_10": 0.7703945781788268,
+    "mean_latency_ms": 3624.674320000122
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶清洗剂",
+    "method": "bm25",
+    "n": 8,
+    "recall_at_10": 0.19036746277458352,
+    "mrr_at_10": 0.6041666666666666,
+    "ndcg_at_10": 0.429628364911511,
+    "mean_latency_ms": 7.470962499610323
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶清洗剂",
+    "method": "vector",
+    "n": 8,
+    "recall_at_10": 0.24661377708978327,
+    "mrr_at_10": 0.6145833333333334,
+    "ndcg_at_10": 0.49720409782194247,
+    "mean_latency_ms": 19.060474999832877
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶清洗剂",
+    "method": "hybrid",
+    "n": 8,
+    "recall_at_10": 0.29135568701164677,
+    "mrr_at_10": 0.7291666666666666,
+    "ndcg_at_10": 0.5859893396234338,
+    "mean_latency_ms": 23.338075000083336
+  },
+  {
+    "dimension": "category",
+    "group": "奶瓶清洗剂",
+    "method": "hybrid_rerank",
+    "n": 8,
+    "recall_at_10": 0.48009269497272594,
+    "mrr_at_10": 0.9375,
+    "ndcg_at_10": 0.9342086987772455,
+    "mean_latency_ms": 3829.00863750001
+  },
+  {
+    "dimension": "category",
+    "group": "奶粉",
+    "method": "bm25",
+    "n": 12,
+    "recall_at_10": 0.142001353074103,
+    "mrr_at_10": 0.38819444444444445,
+    "ndcg_at_10": 0.37417612740150547,
+    "mean_latency_ms": 10.219700000106968
+  },
+  {
+    "dimension": "category",
+    "group": "奶粉",
+    "method": "vector",
+    "n": 12,
+    "recall_at_10": 0.2840076340918593,
+    "mrr_at_10": 0.6994047619047619,
+    "ndcg_at_10": 0.6077630868542626,
+    "mean_latency_ms": 19.09431666626915
+  },
+  {
+    "dimension": "category",
+    "group": "奶粉",
+    "method": "hybrid",
+    "n": 12,
+    "recall_at_10": 0.23824121435922607,
+    "mrr_at_10": 0.75,
+    "ndcg_at_10": 0.5883473999550787,
+    "mean_latency_ms": 26.341650000328325
+  },
+  {
+    "dimension": "category",
+    "group": "奶粉",
+    "method": "hybrid_rerank",
+    "n": 12,
+    "recall_at_10": 0.3812944277038649,
+    "mrr_at_10": 0.8125,
+    "ndcg_at_10": 0.7889438488275701,
+    "mean_latency_ms": 3658.0819833332803
+  },
+  {
+    "dimension": "category",
+    "group": "婴儿湿巾",
+    "method": "bm25",
+    "n": 5,
+    "recall_at_10": 0.2675,
+    "mrr_at_10": 0.64,
+    "ndcg_at_10": 0.6458488726687398,
+    "mean_latency_ms": 1.689519999854383
+  },
+  {
+    "dimension": "category",
+    "group": "婴儿湿巾",
+    "method": "vector",
+    "n": 5,
+    "recall_at_10": 0.27445652173913043,
+    "mrr_at_10": 0.8,
+    "ndcg_at_10": 0.8,
+    "mean_latency_ms": 19.55872000035015
+  },
+  {
+    "dimension": "category",
+    "group": "婴儿湿巾",
+    "method": "hybrid",
+    "n": 5,
+    "recall_at_10": 0.3144565217391304,
+    "mrr_at_10": 0.8222222222222222,
+    "ndcg_at_10": 0.8204194790245823,
+    "mean_latency_ms": 17.915480000010575
+  },
+  {
+    "dimension": "category",
+    "group": "婴儿湿巾",
+    "method": "hybrid_rerank",
+    "n": 5,
+    "recall_at_10": 0.27445652173913043,
+    "mrr_at_10": 0.8,
+    "ndcg_at_10": 0.8,
+    "mean_latency_ms": 3850.360559999899
+  },
+  {
+    "dimension": "category",
+    "group": "拉拉裤",
+    "method": "bm25",
+    "n": 5,
+    "recall_at_10": 0.2315018315018315,
+    "mrr_at_10": 0.5333333333333333,
+    "ndcg_at_10": 0.5217949457254599,
+    "mean_latency_ms": 2.821639999820036
+  },
+  {
+    "dimension": "category",
+    "group": "拉拉裤",
+    "method": "vector",
+    "n": 5,
+    "recall_at_10": 0.2468864468864469,
+    "mrr_at_10": 0.7,
+    "ndcg_at_10": 0.5629108266219495,
+    "mean_latency_ms": 17.976119999366347
+  },
+  {
+    "dimension": "category",
+    "group": "拉拉裤",
+    "method": "hybrid",
+    "n": 5,
+    "recall_at_10": 0.2315018315018315,
+    "mrr_at_10": 0.6333333333333333,
+    "ndcg_at_10": 0.5385970539315069,
+    "mean_latency_ms": 18.33943999990879
+  },
+  {
+    "dimension": "category",
+    "group": "拉拉裤",
+    "method": "hybrid_rerank",
+    "n": 5,
+    "recall_at_10": 0.21611721611721613,
+    "mrr_at_10": 0.65,
+    "ndcg_at_10": 0.519865896379874,
+    "mean_latency_ms": 3471.9227200002933
+  },
+  {
+    "dimension": "category",
+    "group": "纸尿裤",
+    "method": "bm25",
+    "n": 10,
+    "recall_at_10": 0.28259980759980763,
+    "mrr_at_10": 0.6003968253968254,
+    "ndcg_at_10": 0.5390234882235899,
+    "mean_latency_ms": 6.912469999952009
+  },
+  {
+    "dimension": "category",
+    "group": "纸尿裤",
+    "method": "vector",
+    "n": 10,
+    "recall_at_10": 0.37526214526214524,
+    "mrr_at_10": 0.775,
+    "ndcg_at_10": 0.6799356582632865,
+    "mean_latency_ms": 18.77156999998988
+  },
+  {
+    "dimension": "category",
+    "group": "纸尿裤",
+    "method": "hybrid",
+    "n": 10,
+    "recall_at_10": 0.3988768638768639,
+    "mrr_at_10": 0.6833333333333333,
+    "ndcg_at_10": 0.6464897714561455,
+    "mean_latency_ms": 22.811930000170832
+  },
+  {
+    "dimension": "category",
+    "group": "纸尿裤",
+    "method": "hybrid_rerank",
+    "n": 10,
+    "recall_at_10": 0.44383357383357386,
+    "mrr_at_10": 0.7033333333333334,
+    "ndcg_at_10": 0.7068396641293716,
+    "mean_latency_ms": 3593.3693999999377
+  },
+  {
+    "dimension": "category",
+    "group": "辅食奶锅",
+    "method": "bm25",
+    "n": 33,
+    "recall_at_10": 0.2682751950500847,
+    "mrr_at_10": 0.6989898989898989,
+    "ndcg_at_10": 0.611808923700201,
+    "mean_latency_ms": 1.7300696971770693
+  },
+  {
+    "dimension": "category",
+    "group": "辅食奶锅",
+    "method": "vector",
+    "n": 33,
+    "recall_at_10": 0.2800885109069318,
+    "mrr_at_10": 0.6919191919191919,
+    "ndcg_at_10": 0.6230612977750367,
+    "mean_latency_ms": 19.69447272715501
+  },
+  {
+    "dimension": "category",
+    "group": "辅食奶锅",
+    "method": "hybrid",
+    "n": 33,
+    "recall_at_10": 0.2879029618689576,
+    "mrr_at_10": 0.7598484848484849,
+    "ndcg_at_10": 0.6442595019847208,
+    "mean_latency_ms": 18.630360606039176
+  },
+  {
+    "dimension": "category",
+    "group": "辅食奶锅",
+    "method": "hybrid_rerank",
+    "n": 33,
+    "recall_at_10": 0.31701476530668277,
+    "mrr_at_10": 0.7626262626262627,
+    "ndcg_at_10": 0.6776495310808459,
+    "mean_latency_ms": 3853.1415666666085
+  }
+]

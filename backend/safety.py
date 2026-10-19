@@ -73,7 +73,7 @@ class SafetyMiddleware:
         # Experimental handlers remain available to offline Python evaluations only.
         if any(path == p or path.startswith(p + '/') for p in DEV_PREFIXES):
             return await JSONResponse({'detail': '实验接口不对在线用户开放。'}, 404)(scope, receive, send)
-        data_api = path in DATA_PATHS or path.startswith(('/agent/', '/account/'))
+        data_api = path in DATA_PATHS or path.startswith(('/agent/', '/account/', '/product/'))
         if not data_api or path.endswith(('.js', '.css')):
             return await self.app(scope, receive, send)
         user = scope.get('state', {}).get('user')
@@ -85,7 +85,7 @@ class SafetyMiddleware:
             body = b''
             content_type = dict(scope.get('headers', [])).get(b'content-type', b'')
             json_write = scope['method'] in {'POST', 'PUT', 'PATCH'} and (
-                path in DATA_PATHS or path in {'/agent/search', '/account/profile', '/account/memories'} or
+                path in DATA_PATHS or path in {'/agent/search', '/agent/recommend', '/agent/chat', '/account/profile', '/account/memories'} or
                 (path.startswith('/agent/image/') and path != '/agent/image/recognize'))
             if json_write and b'application/json' not in content_type:
                 return await JSONResponse({'detail': '请使用application/json。'}, 415)(scope, receive, send)
@@ -135,7 +135,7 @@ class SafetyMiddleware:
             headers = dict(start.get('headers', []))
             if b'application/json' in headers.get(b'content-type', b''):
                 value = project(json.loads(b''.join(chunks)))
-                check = start['status'] < 400 and (path in DATA_PATHS or path == '/account/chats' or
+                check = start['status'] < 400 and (path in DATA_PATHS or path.startswith('/product/') or path == '/account/chats' or
                         (path.startswith('/agent/') and path not in {'/agent/models', '/agent/image/status'}))
                 if check and value.get('status') != 'blocked':
                     try:

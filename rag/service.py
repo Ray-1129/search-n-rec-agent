@@ -52,6 +52,12 @@ def answer_product_question(request,client=None):
         sources=trace['sources']
     else:
         sources=retrieve_evidence(request.product_id,request.question,request.top_k)
+    return answer_from_sources(request, sources, client, trace=trace)
+
+
+def answer_from_sources(request, sources, client=None, *, trace=None, synthetic=True):
+    """Generate and validate citations against already retrieved catalog evidence."""
+    trace = trace or {}
     from agent.access import check_evidence, project, ACCESS
     sources = check_evidence(sources)
     if ACCESS.get():
@@ -59,7 +65,7 @@ def answer_product_question(request,client=None):
         if trace:
             trace['candidates'] = check_evidence(trace.get('candidates', []))
     base={'product_id':request.product_id,'question':request.question,'sources':sources,
-          'synthetic':True,'warnings':['来源是模拟商品数据，不代表真实品牌产品承诺。']}
+          'synthetic':synthetic,'warnings':['来源是模拟商品数据，不代表真实品牌产品承诺。'] if synthetic else []}
     if trace:
         base.update(pipeline=trace['pipeline'],candidates=trace['candidates'],index=trace['index'])
         base['pipeline'].append({'stage':'Generation','mode':request.mode})
@@ -68,8 +74,9 @@ def answer_product_question(request,client=None):
     if request.mode=='extractive':
         return dict(base,status='evidence_only',answer='以下为检索到的原始资料，尚未进行 LLM 判断，不能据此推断资料未记载的功能。',claims=[],generator='extractive')
     client=client or LLMRecall()
+    prompt = PROMPT if synthetic else PROMPT.replace('All products are synthetic learning records, not real brand promises.', 'Use only the supplied real product documentation; do not generalize to other models.')
     payload={'model':client.model,'temperature':0,'max_tokens':1800,'response_format':{'type':'json_object'},
-             'messages':[{'role':'system','content':PROMPT+'\nJSON Schema:\n'+json.dumps(GroundedAnswer.model_json_schema(),ensure_ascii=False)},
+             'messages':[{'role':'system','content':prompt+'\nJSON Schema:\n'+json.dumps(GroundedAnswer.model_json_schema(),ensure_ascii=False)},
                          {'role':'user','content':json.dumps({'question':request.question,'evidence':[{k:s[k] for k in ('source_id','text')} for s in sources]},ensure_ascii=False)}]}
     if client.is_deepseek:payload['thinking']={'type':'disabled'}
     response=(client.transport or client._post)(payload)

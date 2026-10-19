@@ -86,6 +86,7 @@ def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='
     except (LLMUnavailable,LLMResponseError,ValueError):
         state.status='failed'
         state.error=ToolError(code='planning_failed',message='计划生成或校验失败，未执行商品搜索。')
+        state.answer=state.error.message
         return state
     if checkpoint:checkpoint.save(state)
     if not boundary:state.step_history=[StepRecord(action=s.action,name=s.name) for s in state.plan.steps]
@@ -257,5 +258,10 @@ def run_planned_pipeline(query,user_id=None,mode='rules',top_k=10,planner_mode='
         if len(state.results)<top_k:
             state.warnings.append('结果少于Top K，未补入不合格商品。')
         state.answer=generate_answer(state)
+    if state.status=='failed':
+        # Offline consumers use answer as the human-readable terminal response too.
+        # Keep the structured error for diagnostics and never present partial results.
+        state.results=[]
+        state.answer=state.error.message if state.error else '任务执行失败，请稍后重试。'
     if checkpoint:checkpoint.save(state)
     return state

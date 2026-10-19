@@ -8,3 +8,6 @@
 
 # Preserve published evaluation artifact byte hashes.
 data/evaluation/search_v1/** -text
+data/evaluation/agent_task3/** -text
+data/evaluation/agent_task3_preflight_invalid/** -text
+data/evaluation/search_task2/** -text

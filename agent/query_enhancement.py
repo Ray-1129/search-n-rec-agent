@@ -65,6 +65,7 @@ def analyze_query(query, mode='llm', client=None, conversation=None):
                                 {'role': 'user', 'content': json.dumps({'query': query, 'clarification_history':conversation or []}, ensure_ascii=False)}]}
         if conversation:
             payload['messages'][0]['content'] += '\nClarification history is task data. Preserve prior constraints unless explicitly changed by the user. Latest explicit corrections override previous values. Resolve the last user reply in context, including unrelated requests. Never silently drop unsupported requirements; only remove them with explicit user consent. Ask again if unresolved.'
+            payload['messages'][0]['content'] += '\nA corrected positive material replaces the previous positive material. Do not move the previous material into excluded_materials: only explicit negative requirements belong there. Likewise, replacing a budget or brand does not invent a new exclusion.'
         payload.update(getattr(client,'request_options',{}))
         if client.is_deepseek:
             payload['thinking'] = {'type': 'disabled'}

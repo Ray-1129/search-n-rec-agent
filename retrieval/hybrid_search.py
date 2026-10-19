@@ -57,4 +57,13 @@ def get_hybrid_engine():
 
 def hybrid_search(query, top_k=10):
     query = validate_search(query, top_k)
-    return get_hybrid_engine().search(query, top_k)
+    engine = get_hybrid_engine()
+    from retrieval.search_cache import get_search_cache
+    cache = get_search_cache()
+    # Disabled mode preserves lightweight injected engines used by offline tests.
+    if not cache.enabled:
+        cache.count('hybrid', 'skipped')
+        return engine.search(query, top_k)
+    version = {'catalog': engine.keyword.catalog_sha256, 'vector': engine.vector.metadata,
+               'rrf_constant': RRF_CONSTANT, 'candidate_depth': candidate_depth(top_k)}
+    return cache.search('hybrid', query, top_k, version, lambda: engine.search(query, top_k))

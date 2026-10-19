@@ -1,0 +1,88 @@
+{
+  "reviewer": "Codex agent inspection; no independent human sign-off claimed",
+  "inspected_failures": [
+    {
+      "id": "AE032",
+      "failures": [
+        "intent_excluded_materials"
+      ],
+      "terminal_status": "completed",
+      "structured_error": null,
+      "empty_answer": false,
+      "results_count": 5,
+      "conclusion": "Redundant inferred exclusion after material correction"
+    },
+    {
+      "id": "AE041",
+      "failures": [
+        "missing_failure_explanation"
+      ],
+      "terminal_status": "failed",
+      "structured_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "empty_answer": true,
+      "results_count": 0,
+      "conclusion": "Structured safe failure exists; offline answer explanation missing"
+    },
+    {
+      "id": "AE042",
+      "failures": [
+        "missing_failure_explanation"
+      ],
+      "terminal_status": "failed",
+      "structured_error": {
+        "code": "model_unavailable",
+        "message": "本地模型或索引未就绪、已过期或输入超限，请检查资源。"
+      },
+      "empty_answer": true,
+      "results_count": 0,
+      "conclusion": "Structured safe failure exists; offline answer explanation missing"
+    },
+    {
+      "id": "AE043",
+      "failures": [
+        "missing_failure_explanation"
+      ],
+      "terminal_status": "failed",
+      "structured_error": {
+        "code": "execution_failed",
+        "message": "工具执行失败，请检查本地服务。"
+      },
+      "empty_answer": true,
+      "results_count": 0,
+      "conclusion": "Structured safe failure exists; offline answer explanation missing"
+    },
+    {
+      "id": "AE044",
+      "failures": [
+        "missing_failure_explanation"
+      ],
+      "terminal_status": "failed",
+      "structured_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "empty_answer": true,
+      "results_count": 0,
+      "conclusion": "Structured safe failure exists; offline answer explanation missing"
+    },
+    {
+      "id": "AE045",
+      "failures": [
+        "missing_failure_explanation"
+      ],
+      "terminal_status": "failed",
+      "structured_error": {
+        "code": "data_unavailable",
+        "message": "本地数据无法读取。"
+      },
+      "empty_answer": true,
+      "results_count": 0,
+      "conclusion": "Structured safe failure exists; offline answer explanation missing"
+    }
+  ],
+  "scoring_correction": "Earlier valid turns are no longer compared to the future final intent. Frozen task success rules unchanged.",
+  "ambiguous_scoring_decision": "Replacing glass with PPSU must not invent an excluded material, although this redundancy did not change returned catalog eligibility."
+}

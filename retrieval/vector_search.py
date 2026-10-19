@@ -161,4 +161,9 @@ def get_vector_engine():
 
 def vector_search(query, top_k=10):
     """Return semantic top-k products; this primitive does not apply hard filters."""
-    return get_vector_engine().search(query, top_k)
+    from retrieval.keyword_search import validate_search
+    from retrieval.search_cache import get_search_cache
+    query = validate_search(query, top_k)
+    engine = get_vector_engine()
+    return get_search_cache().search('vector', query, top_k, engine.metadata,
+        lambda: engine.search(query, top_k))
