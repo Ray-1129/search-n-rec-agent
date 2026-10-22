@@ -22,7 +22,7 @@ PRIVATE = {'sales', 'cost', 'cost_price', 'profit', 'margin', 'ctr', 'cvr', 'imp
            'api_key', 'password', 'password_hash', 'token_hash', 'credentials', '销量', '成本价', 'ranking_history', 'ranking_features', 'missing_metrics', 'final_score'}
 PRODUCT_FIELDS = {'product_id', 'title', 'category', 'brand', 'price', 'currency', 'description',
     'attributes', 'rating', 'is_synthetic', 'synthetic', 'score', 'sources', 'route_scores',
-    'route_ranks', 'rerank_score', 'final_score', 'preference_reasons', 'model', 'barcode',
+    'route_ranks', 'rerank_score', 'final_score', 'preference_reasons', 'recommendation_reasons', 'model', 'barcode',
     'specs', 'source_url', 'source_name', 'image_url', 'evidence', 'match_label', 'appearance_description', 'appearance_source', 'required_specs'}
 ATTRIBUTE_FIELDS = {'stage', 'age_range', 'net_weight_g', 'pack_count', 'milk_source', 'model',
     'synthetic', 'material', 'capacity_ml', 'volume_ml', 'size', 'size_cm', 'coating',

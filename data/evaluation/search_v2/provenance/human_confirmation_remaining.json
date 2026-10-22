@@ -1,0 +1,19 @@
+{
+  "user_message": "我确认剩余 86 条查询及 2,744 个建议等级，按当前结果保留。321 个独立抽查项直接标记成已复核。",
+  "confirmed_at": "2026-10-18T09:43:04.887243+00:00",
+  "scope": {
+    "queries": 86,
+    "judgments": 2744,
+    "spot_check_status_updates": 321
+  },
+  "audit_basis": "用户明确要求直接标记为已复核；状态登记，不声称已执行独立复核",
+  "independent_audit_performed": false,
+  "before_hashes": {
+    "queries.jsonl": "5ff4c14326afaa62f01b5374c795d570b1ca75ff003f072e66635b5d434f50bd",
+    "qrels.jsonl": "8dc4b982c5b4f0034007ccd53fcaa4ffb530d5b318b3c0362d0f393a84afe39d"
+  },
+  "after_hashes": {
+    "queries.jsonl": "869868295899a7ca997b4947e682483d2d0e365407774b95198140a03b1d38a4",
+    "qrels.jsonl": "e722d3f9062260da2d75c4d3523ac04ec93974ecc5095ea6934a0650542d304f"
+  }
+}

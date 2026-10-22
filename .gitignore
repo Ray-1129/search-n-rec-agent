@@ -31,3 +31,4 @@ data/real_products/index_backups/
 # Private durable Agent tasks
 data/agent_tasks/
 data/accounts/
+data/product_media_cache/

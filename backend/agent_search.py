@@ -23,6 +23,7 @@ from agent.access import ACCESS, require_input, check_evidence, project
 from agent.safety import POLICY_VERSION, SafetyResult, public_result
 from backend.safety import blocked_response, output_check
 from backend.schemas import AgentResponse, ERROR_RESPONSES
+from agent.recommendation_content import enrich_response
 _tasks = TaskStore()
 
 router = APIRouter(tags=['Agent 用户端'])
@@ -86,7 +87,7 @@ def execute_search(request: AgentSearchRequest, http: Request):
             require_owner(previous, request.user_id)
             if previous['request'].get('_submission') != request._submission:
                 raise HTTPException(409,'同一请求标识不能用于不同需求。')
-            if previous.get('response') and previous['execution_status'] not in {'running','interrupted'}:return previous['response']
+            if previous.get('response') and previous['execution_status'] not in {'running','interrupted'}:return enrich_response(previous['response'])
             return task_response(previous)
         except KeyError:pass
     # Local CPU models are shared; serialize execution to bound memory/CPU load.
@@ -96,7 +97,7 @@ def execute_search(request: AgentSearchRequest, http: Request):
                 previous=_tasks.get(request.request_id)
                 require_owner(previous, request.user_id)
                 if previous['request'].get('_submission')!=request._submission:raise HTTPException(409,'同一请求标识不能用于不同需求。')
-                return previous.get('response') or task_response(previous)
+                return enrich_response(previous.get('response') or task_response(previous))
             except KeyError:pass
         if safety.decision == 'respond':
             return save_support(request, safety)
@@ -263,7 +264,7 @@ def task_progress(task_id: str, http: Request):
             response['conversation_id']=None
             response['clarification']={**(response.get('clarification') or {}),'can_reply':False}
             response['message']='追问会话已失效，请开始新需求。'
-    return response
+    return enrich_response(response)
 
 @router.post('/agent/tasks/{task_id}/resume')
 def resume_task(task_id: str, http: Request):
@@ -282,7 +283,7 @@ def resume_task(task_id: str, http: Request):
         return response
     if item['execution_status']=='blocked':
         return item.get('response') or task_response(item)
-    if item['execution_status']=='completed':return item.get('response') or task_response(item)
+    if item['execution_status']=='completed':return enrich_response(item.get('response') or task_response(item))
     if not _execution_lock.acquire(blocking=False):raise HTTPException(409,'本地 Agent 正在执行任务，请稍后恢复。')
     try:
         request=item['request']
@@ -333,8 +334,14 @@ def save_blocked(request, safety):
 
 def finalize_response(response, item):
     """Review before storing customer-visible replies; middleware also covers old caches."""
+    response = enrich_response(response)
     try:
-        return output_check(response)
+        clean = output_check(response)
+        if clean.get('status') == 'completed' and clean.get('results'):
+            from backend.recommendation_export import check_document_content
+            from agent.recommendation_content import document_content
+            check_document_content(item, project(document_content(clean, clean.get('query') or item['request']['query'])))
+        return clean
     except PermissionError:
         result = SafetyResult(intent='restricted', emotion='neutral', risk_flags=['internal_data'],
                               decision='deny', reason_code='restricted')

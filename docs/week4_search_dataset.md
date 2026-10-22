@@ -1,6 +1,42 @@
 # Week 4 Task 1：商品搜索 Evaluation Dataset
 
-## 当前交付状态
+## V2 增量扩展：120 条查询
+
+`data/evaluation/search_v2/` 为待确认草稿：继承已发布 V1 的 100 条查询、3,208 个标签、候选池及原始确认记录，新增 SQ101—SQ120 共 20 条自然中英文混合查询。冻结商品快照与检索模型、参数沿用 V1。原有七类数量保持不变，新增“中英文混合”20条；价格、属性、场景等另用 tags 表达。
+
+新增品类：辅食奶锅7条；奶瓶、奶粉、纸尿裤、奶瓶清洗剂各2条；拉拉裤、婴儿湿巾、奶瓶刷、儿童餐具、儿童水杯各1条。原计划分配合计19条，缺少1条补至辅食奶锅，合计20条。最终品类配额见 V2 manifest。SQ104、SQ111、SQ117 与原题共享意图组；其英文改写重新检索、重新建议标签，未继承原题人工确认。
+
+20条新增查询均完成真实本地四路检索，共617个候选，V2合计3,825个判断。新增等级为按已编写意图和冻结字段生成的AI建议，查询、标签及62个抽查项均待确认/复核；原有321个抽查状态及其“用户指示登记、未独立复核”的来源保持不变。V2分别保留原样本并对新增判断抽样10%，避免扩大数据后重新指定旧样本。
+
+查看入口：
+
+- [新增20题审核清单](../data/evaluation/search_v2/review_batch_6.md)：每个候选的卡片、建议等级、理由和证据；隐藏检索来源和排序。
+- [逐题相关商品列表](../data/evaluation/search_v2/recommendations.md)：已确认商品与待确认建议按状态显示，附名称、品牌、价格及理由。
+- [逐题完整JSONL](../data/evaluation/search_v2/records.jsonl)：`query_id`、`query`、`query_type`、`relevant_product_ids`、`relevance_score`、`notes`、商品详情及审核记录。`relevant_product_ids`和`relevance_score`仅收录已确认标签；新增建议放在`suggested_relevant_product_ids`，候选详情中保留建议等级。
+- [V2质量报告](../data/evaluation/search_v2/quality_report.json)：是否可发布、待确认查询、判断和抽查统计。
+
+新增数据的确认范围必须明确指向当前SQ101—SQ120及具体建议等级；旧批次确认不自动覆盖新增内容。审核时如需改等级，请提供query_id、product_id、等级和依据；完成新增查询/标签确认、抽查及争议复核后才能发布。不将AI复核或用户指示的状态登记写成独立人工审核。商品均为模拟数据，当前快照没有产品图片。
+
+增量命令（在项目根目录执行；extend仅首次创建空目录，当前V2已创建）：
+
+```powershell
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 extend --source data/evaluation/search_v1
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 pool
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 suggest
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 export-review
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 export-records
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 validate
+# 完成新增确认与复核后：
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 publish
+```
+
+继承完整性按原查询/标签记录、原候选文件哈希校验；`provenance/`保存V1发布清单、manifest和用户确认记录。汇总导出从底层记录派生，发布前自动重建并纳入发布哈希。V1发布文件不修改；版本配置兼容原有14题校准和100题完整构建流程。
+
+本次仅兼容评测工具中的数据版本、查询数量和报告路径，未执行120题正式效果评测。历史Task2报告仍属于V1的100条查询。
+
+2026-10-19验证：26项相关测试通过（13项原数据集测试、5项增量扩展测试、8项评测测试），包含仅在临时目录使用测试身份的V2完整发布、导出防篡改和待确认拦截。实际V1发布哈希校验通过，历史Task2离线复算全部汇总一致；实际V2继承记录及逐题导出一致，新增20题均有建议正例，仍为DRAFT_NOT_GOLDEN，未创建release.json。
+
+## V1 交付状态
 
 已冻结项目的20,000条模拟商品。首批14条校准查询及464个AI建议等级已获用户批量确认；已据此编写其余86条，现有**100条查询、3,208个已填写建议等级的Query—商品对**，类型和品类配额均通过校验。候选生成使用本地BM25、BGE Vector、Hybrid、Hybrid + Rerank及全库补充候选。五批审核卡片全部导出，等级分布为0分1,222个、1分0个、2分16个、3分1,970个。
 
@@ -63,8 +99,8 @@
 新版本初始化及真实候选生成：
 
 ```powershell
-.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 prepare
-.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_v2 pool
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_custom prepare
+.\.venv\Scripts\python.exe -m tools.search_dataset --base data/evaluation/search_custom pool
 ```
 
 `prepare --queries <文件>` 可导入人工修订的首批 14 条；初始化仍要求七类各两条。工具从本地现有模型和索引执行搜索，不自动下载模型、不调用外部 LLM。不可用时记录 `pool_failure.json` 并报错，已完成查询可以断点续跑，不使用模拟检索结果补位。

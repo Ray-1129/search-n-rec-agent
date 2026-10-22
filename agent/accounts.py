@@ -10,6 +10,7 @@ import secrets
 import sqlite3
 from time import time
 from uuid import uuid4
+from retrieval.performance import span
 
 from argon2 import PasswordHasher
 from argon2.exceptions import VerificationError, InvalidHashError
@@ -56,14 +57,15 @@ class AccountStore:
 
     @contextmanager
     def connect(self):
-        db = sqlite3.connect(self.path, timeout=30)
-        db.row_factory = sqlite3.Row
-        db.execute('PRAGMA foreign_keys=ON')
-        try:
-            with db:
-                yield db
-        finally:
-            db.close()
+        with span('sqlite.accounts_transaction'):
+            db = sqlite3.connect(self.path, timeout=30)
+            db.row_factory = sqlite3.Row
+            db.execute('PRAGMA foreign_keys=ON')
+            try:
+                with db:
+                    yield db
+            finally:
+                db.close()
 
     def register(self, username, password):
         user = dict(id=str(uuid4()), username=username)

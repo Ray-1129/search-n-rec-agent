@@ -7,13 +7,19 @@ from evaluation.search_dataset_seed import calibration_queries
 from evaluation.search_dataset_expansion import expanded_queries
 
 
-def main():
-    base = ds.DEFAULT_BASE
+def annotate(base=ds.DEFAULT_BASE):
     ds.mutable(base)
     ds.validate(base)
     manifest, products, queries = ds.load(base)
-    expected = calibration_queries() if len(queries) == 14 else expanded_queries(calibration_queries())
-    if ds.semantic_hash(queries) != ds.semantic_hash(expected):
+    inherited_ids = set(manifest.get("inheritance", {}).get("query_ids", []))
+    if manifest.get("specification") == "search_v2":
+        from evaluation.search_dataset_bilingual import bilingual_queries
+        expected = bilingual_queries()
+        authored = [q for q in queries if q["query_id"] not in inherited_ids]
+    else:
+        expected = calibration_queries() if len(queries) == 14 else expanded_queries(calibration_queries())
+        authored = queries
+    if ds.semantic_hash(authored) != ds.semantic_hash(expected):
         raise ValueError("This annotation policy only covers the authored search intents")
     by_product = {p["product_id"]: p for p in products}
     by_query = {q["query_id"]: q for q in queries}
@@ -31,6 +37,8 @@ def main():
              "attributes.handle_type": "刷柄类型", "attributes.set_pieces": "餐具套装件数"}
     show = lambda value: json.dumps(value, ensure_ascii=False)
     for r in rows:
+        if r["query_id"] in inherited_ids:
+            continue
         if ds.approved(r["review"]):
             continue
         if r["grade"] is not None and not r.get("ai_review"):
@@ -78,9 +86,9 @@ def main():
         r.update(grade=grade, reason=conclusion + "；".join(checks) + "。",
                  evidence=[{"field": key, "value": value} for key, value in evidence.items()],
                  ai_review={"status": "completed", "reviewer": "Codex AI", "reviewed_at": timestamp,
-                            "method": "calibration_intent_rules_v1", "human_confirmed": False})
+                            "method": "authored_intent_rules_v2" if inherited_ids else "calibration_intent_rules_v1", "human_confirmed": False})
     for q in queries:
-        if not ds.approved(q["review"]):
+        if q["query_id"] not in inherited_ids and not ds.approved(q["review"]):
             q["review"]["notes"] = "Codex已核对查询、硬条件与软偏好的对应关系；AI初审完成，尚未经真人逐题确认。"
     ds.write_rows(base / "queries.jsonl", queries)
     ds.write_rows(base / "qrels.jsonl", rows)
@@ -102,7 +110,12 @@ def main():
         lines.append(f"| {item['query_id']} | {item['query']} | {c.get(0, 0)} | {c.get(1, 0)} | {c.get(2, 0)} | {c.get(3, 0)} |")
     ds.atomic_write(base / "ai_review_summary.md", "\n".join(lines) + "\n")
     ds.export_review(base)
-    print(json.dumps({k: v for k, v in summary.items() if k != "per_query"}, ensure_ascii=False, indent=2))
+    ds.export_records(base)
+    return {k: v for k, v in summary.items() if k != "per_query"}
+
+
+def main():
+    print(json.dumps(annotate(), ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

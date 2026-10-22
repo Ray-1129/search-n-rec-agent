@@ -14,6 +14,7 @@ from backend.compare import router as compare_router
 from backend.auth import router as auth_router, AuthMiddleware
 from backend.task4 import router as task4_router
 from backend.metrics import router as metrics_router, MetricsMiddleware
+from backend.recommendation_export import router as export_router
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from contextlib import asynccontextmanager
@@ -62,6 +63,7 @@ app.include_router(search_router)
 app.include_router(compare_router)
 app.include_router(task4_router)
 app.include_router(metrics_router)
+app.include_router(export_router)
 
 
 @app.get("/", include_in_schema=False)

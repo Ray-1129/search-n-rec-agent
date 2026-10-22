@@ -7,6 +7,7 @@ import json
 import math
 import random
 import re
+import shutil
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -18,6 +19,25 @@ DEFAULT_BASE = Path(__file__).resolve().parents[1] / "data/evaluation/search_v1"
 CONFIG = {"routes": ["bm25", "vector", "hybrid", "hybrid_rerank"], "top_k": 10,
           "rerank_depth": 50, "supplement_limit": 5, "shuffle_seed": 4101,
           "scope": "pooled_judgments", "split": "development_regression"}
+
+
+def specification(profile="search_v1"):
+    if profile == "search_v1":
+        return TYPE_QUOTAS, CATEGORY_QUOTAS, 100
+    if profile == "search_v2":
+        from evaluation.search_dataset_bilingual import V2_TYPES, V2_CATEGORIES
+        return V2_TYPES, V2_CATEGORIES, 120
+    raise ValueError(f"Unknown dataset specification: {profile}")
+
+
+def sampled_keys(rows, manifest):
+    # Preserve the original sample; sample additions independently so expansion
+    # cannot silently reclassify old records as newly audited.
+    inherited = set(manifest.get("inheritance", {}).get("query_ids", []))
+    if not inherited:
+        return audit_keys(rows)
+    return (audit_keys([r for r in rows if r["query_id"] in inherited])
+            | audit_keys([r for r in rows if r["query_id"] not in inherited]))
 
 
 def now():
@@ -112,18 +132,19 @@ def constraint_issues(product, constraints):
     return conflicts, missing
 
 
-def check_queries(queries, products):
-    if len(queries) not in (14, 100):
-        raise ValueError("Expected 14 calibration queries or exactly 100 full queries")
+def check_queries(queries, products, profile="search_v1"):
+    type_quotas, category_quotas, target = specification(profile)
+    if len(queries) not in ((14, 100) if profile == "search_v1" else (target,)):
+        raise ValueError(f"Expected {'14 calibration queries or ' if profile == 'search_v1' else ''}{target} full queries")
     ids = [q["query_id"] for q in queries]
     texts = [re.sub(r"\s+", "", q["query"]).casefold() for q in queries]
     if len(set(ids)) != len(ids) or len(set(texts)) != len(texts) or not all(texts):
         raise ValueError("Duplicate or empty query ID/text")
     types = Counter(q["primary_type"] for q in queries)
     categories = Counter(q["category"] for q in queries)
-    if types != (TYPE_QUOTAS if len(queries) == 100 else {k: 2 for k in TYPE_QUOTAS}):
+    if types != (type_quotas if len(queries) == target else {k: 2 for k in TYPE_QUOTAS}):
         raise ValueError("Query type quotas mismatch")
-    if len(queries) == 100 and categories != CATEGORY_QUOTAS:
+    if len(queries) == target and categories != category_quotas:
         raise ValueError("Category quotas mismatch")
     known = {key for p in products for key in p if key != "attributes"}
     known |= {"attributes." + key for p in products for key in p["attributes"]}
@@ -134,7 +155,7 @@ def check_queries(queries, products):
             raise ValueError("Missing query intent/group/tags")
         if not isinstance(q.get("soft_preferences"), dict) or not isinstance(q.get("review"), dict):
             raise ValueError("Missing preferences/review")
-        if q["category"] not in CATEGORY_QUOTAS or q["hard_constraints"].get("category") != q["category"]:
+        if q["category"] not in category_quotas or q["hard_constraints"].get("category") != q["category"]:
             raise ValueError("Query category and constraints disagree")
         for key, value in q["hard_constraints"].items():
             name = key.removeprefix("not.")
@@ -150,7 +171,10 @@ def check_queries(queries, products):
 
 def load(base):
     manifest = read_json(base / "manifest.json")
-    if manifest["type_quotas"] != TYPE_QUOTAS or manifest["category_quotas"] != CATEGORY_QUOTAS:
+    profile = manifest.get("specification", "search_v1")
+    types, categories, target = specification(profile)
+    if (manifest["type_quotas"] != types or manifest["category_quotas"] != categories
+            or manifest["target_query_count"] != target):
         raise ValueError("Manifest quotas do not match dataset specification")
     if manifest["config"] != CONFIG:
         raise ValueError("Manifest candidate configuration mismatch")
@@ -166,10 +190,56 @@ def load(base):
     if fingerprint(products) != manifest["catalog_sha256"]:
         raise ValueError("Catalog semantic hash mismatch")
     queries = read_rows(base / "queries.jsonl")
-    check_queries(queries, products)
+    check_queries(queries, products, profile)
     if semantic_hash(queries) != manifest["queries_sha256"]:
         raise ValueError("Query content changed; create a new version instead of reusing old judgments")
     return manifest, products, queries
+
+
+def extend(base, source=DEFAULT_BASE):
+    """Create the V2 draft from an immutable V1, preserving reviewed records."""
+    from evaluation.search_dataset_bilingual import bilingual_queries
+    base, source = Path(base), Path(source)
+    mutable(base)
+    if base.exists() and any(base.iterdir()):
+        raise ValueError("Target directory must be empty")
+    if not (source / "release.json").is_file():
+        raise ValueError("Extension requires a published source")
+    validate(source, require_release=True)
+    old_manifest, products, old_queries = load(source)
+    if old_manifest.get("specification", "search_v1") != "search_v1" or len(old_queries) != 100:
+        raise ValueError("V2 extension requires the complete V1 source")
+    queries = old_queries + bilingual_queries()
+    check_queries(queries, products, "search_v2")
+    rows = read_rows(source / "qrels.jsonl")
+    types, categories, target = specification("search_v2")
+    base.mkdir(parents=True, exist_ok=True)
+    (base / "pools").mkdir()
+    for name in ["catalog.csv.gz", *["pools/" + qid + ".json" for qid in old_manifest["pool_files"]]]:
+        shutil.copyfile(source / name, base / name)
+    provenance = base / "provenance"
+    provenance.mkdir()
+    for name in ["release.json", "manifest.json", *[p.name for p in source.glob("human_confirmation*.json")]]:
+        shutil.copyfile(source / name, provenance / name)
+    inherited = {"version": old_manifest["version"], "query_ids": [q["query_id"] for q in old_queries],
+                 "release_sha256": digest((source / "release.json").read_bytes()),
+                 "queries_records_sha256": digest(encoded(old_queries)),
+                 "qrels_records_sha256": digest(encoded(rows)),
+                 "pool_files": old_manifest["pool_files"],
+                 "provenance_files": {p.name: digest(p.read_bytes()) for p in provenance.iterdir()}}
+    write_rows(base / "queries.jsonl", queries)
+    write_rows(base / "qrels.jsonl", rows)
+    write_json(base / "manifest.json", {
+        "version": base.name, "specification": "search_v2", "created_at": now(), "stage": "extended_draft",
+        "target_query_count": target, "catalog_product_count": len(products),
+        "catalog_file_sha256": old_manifest["catalog_file_sha256"], "catalog_sha256": old_manifest["catalog_sha256"],
+        "queries_sha256": semantic_hash(queries), "config": CONFIG, "models": old_manifest["models"],
+        "type_quotas": types, "category_quotas": categories, "pool_files": dict(old_manifest["pool_files"]),
+        "calibration_ids": old_manifest["calibration_ids"], "review_boundaries": [0, 14, 36, 58, 79, 100, 120],
+        "inheritance": inherited, "synthetic_only": True, "human_review_complete": False,
+        "independent_audit_performed": False,
+        "review_notes": "Original user confirmations and user-directed audit statuses inherited unchanged; additions pending."})
+    return validate(base)
 
 
 def prepare(base, catalog=PRODUCTS, queries_path=None):
@@ -331,7 +401,19 @@ def validate(base, require_release=False, allow_missing_labels=False):
         raise ValueError("Labels must match pool exactly, without missing/duplicate/extra pairs")
     positives = Counter()
     reviewed = 0
-    sampled = audit_keys(rows)
+    inherited = manifest.get("inheritance")
+    if inherited:
+        inherited_ids = set(inherited["query_ids"])
+        if (digest(encoded([q for q in queries if q["query_id"] in inherited_ids])) != inherited["queries_records_sha256"]
+                or digest(encoded([r for r in rows if r["query_id"] in inherited_ids])) != inherited["qrels_records_sha256"]
+                or any(manifest["pool_files"].get(qid) != value for qid, value in inherited["pool_files"].items())):
+            raise ValueError("Inherited V1 records must remain unchanged")
+        for name, expected_hash in inherited["provenance_files"].items():
+            if digest((base / "provenance" / name).read_bytes()) != expected_hash:
+                raise ValueError("Inherited provenance changed")
+        if digest((base / "provenance/release.json").read_bytes()) != inherited["release_sha256"]:
+            raise ValueError("Inherited release mismatch")
+    sampled = sampled_keys(rows, manifest)
     audit_pending = 0
     for r in rows:
         key = r["query_id"], r["product_id"]
@@ -358,9 +440,10 @@ def validate(base, require_release=False, allow_missing_labels=False):
             audit_pending += 1
     complete = (set(keys) == expected and len(manifest["pool_files"]) == len(queries) and reviewed == len(rows)
                 and all(approved(q["review"]) and positives[q["query_id"]] for q in queries))
-    ready = len(queries) == 100 and complete and audit_pending == 0
+    target = manifest["target_query_count"]
+    ready = len(queries) == target and complete and audit_pending == 0
     report = {"status": "READY_TO_PUBLISH" if ready else "DRAFT_NOT_GOLDEN",
-              "query_count": len(queries), "target_query_count": 100,
+              "query_count": len(queries), "target_query_count": target,
               "type_counts": dict(Counter(q["primary_type"] for q in queries)),
               "category_counts": dict(Counter(q["category"] for q in queries)),
               "pooled_query_count": len(manifest["pool_files"]), "judgment_count": len(rows),
@@ -370,6 +453,18 @@ def validate(base, require_release=False, allow_missing_labels=False):
               "expansion_ready": len(queries) == 14 and complete,
               "publish_ready": ready, "scope": "pooled_judgments_not_exhaustive_catalog_recall",
               "draft_integrity_valid": True}
+    if inherited:
+        additions = [r for r in rows if r["query_id"] not in inherited_ids]
+        report["extension"] = {
+            "source_version": inherited["version"], "inherited_query_count": len(inherited_ids),
+            "inherited_judgment_count": len(rows) - len(additions),
+            "added_query_count": len(queries) - len(inherited_ids), "added_judgment_count": len(additions),
+            "added_grade_counts": dict(sorted(Counter(r["grade"] for r in additions if r["grade"] is not None).items())),
+            "pending_judgments": sum(not approved(r["review"]) for r in additions),
+            "queries_without_suggested_positive": [q["query_id"] for q in queries if q["query_id"] not in inherited_ids
+                                                  and not any(r["query_id"] == q["query_id"] and r["grade"] is not None
+                                                              and r["grade"] >= 2 for r in additions)],
+            "independent_human_audit_claimed": False}
     if (base / "release.json").exists():
         release = read_json(base / "release.json")
         for name, hash_value in release["files"].items():
@@ -386,7 +481,7 @@ def validate(base, require_release=False, allow_missing_labels=False):
         }
         write_json(base / "manifest.json", manifest)
     if require_release and not ready:
-        raise ValueError("Publication blocked: 100 queries, complete human review, positive labels and audits required")
+        raise ValueError(f"Publication blocked: {target} queries, complete human review, positive labels and audits required")
     return report
 
 
@@ -397,12 +492,14 @@ def export_review(base):
     manifest, products, queries = load(base)
     by_product = {p["product_id"]: p for p in products}
     rows = read_rows(base / "qrels.jsonl")
-    sampled = audit_keys(rows)
-    boundaries = [0, 14, 36, 58, 79, 100]
-    for batch in range(5):
+    sampled = sampled_keys(rows, manifest)
+    boundaries = manifest.get("review_boundaries", [0, 14, 36, 58, 79, 100])
+    exported = 0
+    for batch in range(len(boundaries) - 1):
         subset = queries[boundaries[batch]:boundaries[batch + 1]]
         if not subset:
             continue
+        exported += 1
         lines = [f"# 搜索评测审核：第 {batch + 1} 批", "",
                  "等级来源及确认方式见各记录的 review / ai_review；用户批量确认不代表独立盲审。发布状态见 manifest.json。",
                  "等级：3=充分匹配；2=核心与硬条件满足、软偏好一般；1=部分相关/证据不足；0=无关或违反硬条件。",
@@ -428,13 +525,55 @@ def export_review(base):
                           f"抽查说明：{r['spot_check'].get('notes', '')}" if audit_label else "",
                           f"证据：`{json.dumps(r['evidence'], ensure_ascii=False)}`", ""]
         atomic_write(base / f"review_batch_{batch + 1}.md", "\n\n".join(lines) + "\n")
-    return {"exported_batches": 1 if len(queries) == 14 else 5}
+    return {"exported_batches": exported}
+
+
+def export_records(base):
+    """Derived per-query gold and suggestions; unconfirmed items never enter gold."""
+    base = Path(base)
+    mutable(base)
+    validate(base)
+    manifest, products, queries = load(base)
+    products = {p["product_id"]: p for p in products}
+    rows = read_rows(base / "qrels.jsonl")
+    records = []
+    for q in queries:
+        judgments = [r for r in rows if r["query_id"] == q["query_id"]]
+        confirmed = [r for r in judgments if approved(r["review"])]
+        candidates = []
+        for r in judgments:
+            p = products[r["product_id"]]
+            candidates.append({**{k: p[k] for k in ("product_id", "title", "brand", "price", "currency", "attributes")},
+                               **{k: r[k] for k in ("grade", "reason", "evidence", "review")}})
+        records.append({"query_id": q["query_id"], "query": q["query"], "query_type": q["primary_type"],
+                        "category": q["category"], "tags": q["tags"],
+                        "relevant_product_ids": [r["product_id"] for r in confirmed if r["grade"] >= 2],
+                        "suggested_relevant_product_ids": [r["product_id"] for r in judgments
+                                                           if r["grade"] is not None and r["grade"] >= 2 and not approved(r["review"])],
+                        "relevance_score": {r["product_id"]: r["grade"] for r in confirmed},
+                        "notes": {"intent": q["intent"], "hard_constraints": q["hard_constraints"],
+                                  "soft_preferences": q["soft_preferences"], "review": q["review"],
+                                  "scope": manifest["config"]["scope"]}, "products": candidates})
+    write_rows(base / "records.jsonl", records)
+    lines = ["# 每条查询的相关商品", "", "相关商品仅含已确认且等级≥2的记录；待确认建议单独列出。商品为模拟数据，无产品图片。", ""]
+    for record in records:
+        lines += [f"## {record['query_id']} · {record['query']}", "",
+                  f"查询审核状态：{record['notes']['review']['status']}", "",
+                  "|商品 ID|名称|品牌|价格 CNY|等级|确认状态|推荐/判定理由|", "|---|---|---|---:|---:|---|---|"]
+        for p in sorted(record["products"], key=lambda p: (-(p["grade"] if p["grade"] is not None else -1), p["product_id"])):
+            if p["grade"] is not None and p["grade"] >= 2:
+                clean = lambda v: str(v).replace("|", "\\|").replace("\n", " ")
+                lines.append("|" + "|".join(clean(v) for v in (p["product_id"], p["title"], p["brand"], p["price"], p["grade"], p["review"]["status"], p["reason"])) + "|")
+        lines.append("")
+    atomic_write(base / "recommendations.md", "\n".join(lines) + "\n")
+    return {"exported_records": len(records), "path": str(base / "records.jsonl")}
 
 
 def publish(base):
     base = Path(base)
     mutable(base)
     report = validate(base, require_release=True)
+    export_records(base)
     manifest = read_json(base / "manifest.json")
     manifest.update(stage="published", human_review_complete=True,
                     human_reviewed_judgments=report["human_reviewed_judgments"], published_at=now())
@@ -444,5 +583,7 @@ def publish(base):
     files = ["catalog.csv.gz", "queries.jsonl", "qrels.jsonl", "manifest.json", "quality_report.json"]
     files += ["pools/" + qid + ".json" for qid in manifest["pool_files"]]
     files += sorted(p.name for pattern in ("human_confirmation*.json", "ai_review_summary.*", "review_batch_*.md") for p in base.glob(pattern))
+    files += [p.name for p in (base / "records.jsonl", base / "recommendations.md") if p.exists()]
+    files += [str(p.relative_to(base)).replace("\\", "/") for p in sorted((base / "provenance").glob("*"))]
     write_json(base / "release.json", {"published_at": now(), "files": {name: digest((base / name).read_bytes()) for name in files}})
     return validate(base)

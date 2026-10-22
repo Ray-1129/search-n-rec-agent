@@ -1,6 +1,7 @@
 """ASGI boundary: authenticate data APIs, bound bodies, and project responses."""
 import json
 import hashlib
+import re
 from uuid import uuid4
 
 from fastapi import HTTPException
@@ -34,7 +35,9 @@ def output_check(value):
     def collect(v):
         if isinstance(v, dict):
             for key, item in v.items():
-                if key in {'answer', 'text', 'quote', 'content', 'title', 'description', 'appearance_description'} and isinstance(item, str):
+                if key == 'recommendation_reasons' and isinstance(item, list):
+                    texts.extend(reason for reason in item if isinstance(reason, str))
+                elif key in {'answer', 'text', 'quote', 'content', 'title', 'description', 'appearance_description'} and isinstance(item, str):
                     texts.append(item)
                 else:
                     collect(item)
@@ -86,6 +89,7 @@ class SafetyMiddleware:
             content_type = dict(scope.get('headers', [])).get(b'content-type', b'')
             json_write = scope['method'] in {'POST', 'PUT', 'PATCH'} and (
                 path in DATA_PATHS or path in {'/agent/search', '/agent/recommend', '/agent/chat', '/account/profile', '/account/memories'} or
+                bool(re.fullmatch(r'/agent/tasks/[0-9a-f]{32}/recommendations\.docx', path)) or
                 (path.startswith('/agent/image/') and path != '/agent/image/recognize'))
             if json_write and b'application/json' not in content_type:
                 return await JSONResponse({'detail': '请使用application/json。'}, 415)(scope, receive, send)
@@ -126,7 +130,11 @@ class SafetyMiddleware:
                     start = item
                 elif item['type'] == 'http.response.body':
                     size += len(item.get('body', b''))
-                    if size > MAX_RESPONSE:
+                    export = (scope['method'] == 'POST' and
+                              re.fullmatch(r'/agent/tasks/[0-9a-f]{32}/recommendations\.docx', path) and start and
+                              dict(start.get('headers', [])).get(b'content-type', b'').startswith(
+                                  b'application/vnd.openxmlformats-officedocument.wordprocessingml.document'))
+                    if size > (10 * 1024 * 1024 if export else MAX_RESPONSE):
                         raise SafetyUnavailable('返回内容超过安全检查上限。')
                     chunks.append(item.get('body', b''))
             await self.app(scope, receive, capture)

@@ -1,0 +1,15 @@
+{
+  "user_message": "确认",
+  "scope": "首批14条查询及464个AI建议等级的批量确认",
+  "basis": "用户在标注完成汇总后的直接回复",
+  "confirmed_at": "2026-10-15T11:45:35.567261+00:00",
+  "not_claimed": "不声称用户逐项独立标注或完成抽查",
+  "before_hashes": {
+    "queries.jsonl": "89fedf5710f51aec9d4f22140290bbf9e7423ef74f3bdc0104764a09ab83ed0e",
+    "qrels.jsonl": "593e9bc9cb94df0a8ab0b343643f5b512b5669e3702ae6d588af0103eda70fe4"
+  },
+  "after_hashes": {
+    "queries.jsonl": "1df834cdfdcf84672bd778388ba29daed5060f494da7444f14f0966da1fb2829",
+    "qrels.jsonl": "6f19e3de12ce30df8ae4a5f494713988fda702d35147da950386cdcb5a7083ac"
+  }
+}
