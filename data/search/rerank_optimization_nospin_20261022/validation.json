@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "formal_counts": {
+    "baseline": 300,
+    "optimized": 300
+  },
+  "frozen_release_sha256": "90aa92b54e102822e7e49676ddc7ccec06681695ba1f845e27ff5b3f75cb1e99",
+  "source_sha256": {
+    "ranking\\__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "ranking\\onnx_backend.py": "07de266603ad477ae927f1a70282dd028de45397e6211da9f41cbfe329e43d57",
+    "ranking\\personalization.py": "8e3a38467a4b39c0ef44bbc1aa33b4a00eec57921aeb124285f1cdb831f22979",
+    "ranking\\reranker.py": "626a3bcbeac3e3bbda568bbaddcbe543a072bac4bb70343fd5ee5193a57fbd8e",
+    "ranking\\service.py": "c82daf4c3e35be06a68d7ebe1bdb050b0bbb2b5c152601b5e46ec8ac5c2a6f59",
+    "retrieval\\__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "retrieval\\attribute_filter.py": "8da254e5c6f84416dd0a8ebcbe1e315cd38b2ac836c4b75fcf29d2f199a3cc1e",
+    "retrieval\\catalog.py": "e6ba32f2bbf9d653e9431e60f1b2ed4e65053144bebf81e9e458d1868135d826",
+    "retrieval\\config.py": "6d482490926881fe16de10da5b2b2b1f49025c9b44841e89e65e265fbfbad7c1",
+    "retrieval\\features.py": "c41862b8df6ad33f95defc0702440ed96c6323432fe47654af8a05b5ea1d311a",
+    "retrieval\\hybrid_search.py": "e1e361192aeea146d6804a6fef7170e89b96f3c4d581945a8fbec96193698995",
+    "retrieval\\keyword_search.py": "3cc0b7bcde90b460a04fa9639c12041fa52ac5eb669b50ad6dcb5f749903fcdb",
+    "retrieval\\llm.py": "27a3ad131ceed1e88f794576b0af6264ff8116ceccffe570913ed88bc55db194",
+    "retrieval\\multi_query.py": "574be797b4b656c3b42de41a71027ebdd53985579f872c653bd520962f0699ec",
+    "retrieval\\performance.py": "d28cf523ea7abbf626ece49a52251cd6509c9e99faec14c0acd34c2b51fbb0b7",
+    "retrieval\\search_cache.py": "9dbb3d4b38644b10c8956875dd1f94c5a088e9fffdd8f3f9d0697e9353c23aa4",
+    "retrieval\\service.py": "59ab60e2d968518e749bd836cdb5edbce4a11c203cbf8ed3ad7bb47b67740af9",
+    "retrieval\\strategy.py": "907d1093b64389bcfd538888d56df47aa4ace23b7d82d97faf2bf025c043f911",
+    "retrieval\\two_tower.py": "96e63ca7d960ff65bb175472e3cee2dea79f4143447076a5d281242491f3176b",
+    "retrieval\\vector_search.py": "3baf1c8f5d9a5d6d7cc9ab5dc9e71b5c0168d48f4a364ccfca5fa51ae357e1f9",
+    "tools\\rerank_experiment.py": "b7ae2e25b03b6bf61fecacc0d39b5ea6e059498697b3974453bab8a3972b3785",
+    "tools\\windows_process_qos.py": "29437a5401bcbaabe82c2f8efa2ff486d13a1c9ca2615e84da5eac59096271dd",
+    "tools\\inspect_cpu_sets.py": "e4fedf48ba5444d02dd7fe8ccf824d15ee0a20ce63b18f5b84e3be2bd41414f7",
+    "tools\\prepare_reranker_onnx.py": "997e4418dbc6c408627d486794c1a79a2eba57a7be9147742557b0cc089e0e85",
+    "tools\\optimize_reranker_onnx.py": "89e0bc4e9d3e12c0f04dbd35469306b4cc58f5c830fb81498b57e30e6c2998be",
+    "tools\\run_rerank_optimization.py": "53cec615dfb5ac5e647539ddb570435109131cd13d9c7515ff7053c6d93f7704"
+  },
+  "max_fp32_logit_abs_delta": 1.52587890625e-05,
+  "redis_paired_query_count": 80,
+  "redis_all_paired_metrics_equal": true,
+  "stage_means_ms": {
+    "baseline": {
+      "retrieval.bm25": 4.7132893334734645,
+      "retrieval.embedding": 6.023867333436404,
+      "retrieval.faiss": 3.395024000055855,
+      "retrieval.vector": 19.306796333245682,
+      "retrieval.rrf": 0.2826633333825157,
+      "retrieval.hybrid": 24.35683633325728,
+      "rerank.tokenize": 14.778236999833704,
+      "rerank.forward": 3870.6645846663982,
+      "rerank.score_texts": 3885.782362666687,
+      "rerank.products": 3886.3035840000643
+    },
+    "optimized": {
+      "retrieval.bm25": 5.297507000019929,
+      "retrieval.embedding": 6.90941499992429,
+      "retrieval.faiss": 3.704738333314405,
+      "retrieval.vector": 20.295110999977624,
+      "retrieval.rrf": 0.3117679999680452,
+      "retrieval.hybrid": 25.962172666562157,
+      "rerank.tokenize": 15.481770999698105,
+      "rerank.forward": 2614.288941000001,
+      "rerank.score_texts": 2630.320459000068,
+      "rerank.products": 2630.932213333399
+    }
+  },
+  "regression": {
+    "passed": 70,
+    "command": "PYTHONPATH=tests python -m unittest test_onnx_reranker test_rerank_performance test_search_evaluation test_search_cache test_rerank test_search test_accounts -q",
+    "note": "Prior observed successful related regression run; not a claim that the entire suite was re-verified"
+  }
+}

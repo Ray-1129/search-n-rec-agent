@@ -1,0 +1,196 @@
+[
+  {
+    "threads": 1,
+    "batch": 1,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t1_b1_bucket0",
+    "failure": "timeout; no sample admitted",
+    "status": "failed",
+    "mean_ms": null
+  },
+  {
+    "threads": 1,
+    "batch": 1,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t1_b1_bucket1",
+    "failure": "timeout; no sample admitted",
+    "status": "failed",
+    "mean_ms": null
+  },
+  {
+    "threads": 1,
+    "batch": 2,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t1_b2_bucket0",
+    "status": "failed",
+    "mean_ms": null
+  },
+  {
+    "threads": 1,
+    "batch": 2,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t1_b2_bucket1",
+    "status": "failed",
+    "mean_ms": null
+  },
+  {
+    "threads": 1,
+    "batch": 4,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t1_b4_bucket0",
+    "status": "failed",
+    "mean_ms": null
+  },
+  {
+    "threads": 1,
+    "batch": 4,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t1_b4_bucket1",
+    "status": "failed",
+    "mean_ms": null
+  },
+  {
+    "threads": 2,
+    "batch": 1,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t2_b1_bucket0",
+    "mean_ms": 6675.4508000003625,
+    "status": "completed"
+  },
+  {
+    "threads": 2,
+    "batch": 1,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t2_b1_bucket1",
+    "mean_ms": 6691.550050000842,
+    "status": "completed"
+  },
+  {
+    "threads": 2,
+    "batch": 2,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t2_b2_bucket0",
+    "mean_ms": 6389.878199998748,
+    "status": "completed"
+  },
+  {
+    "threads": 2,
+    "batch": 2,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t2_b2_bucket1",
+    "mean_ms": 6510.053699999844,
+    "status": "completed"
+  },
+  {
+    "threads": 2,
+    "batch": 4,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t2_b4_bucket0",
+    "mean_ms": 6807.024999999157,
+    "status": "completed"
+  },
+  {
+    "threads": 2,
+    "batch": 4,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t2_b4_bucket1",
+    "mean_ms": 6615.860150000117,
+    "status": "completed"
+  },
+  {
+    "threads": 4,
+    "batch": 1,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t4_b1_bucket0",
+    "mean_ms": 4240.910150000673,
+    "status": "completed"
+  },
+  {
+    "threads": 4,
+    "batch": 1,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t4_b1_bucket1",
+    "mean_ms": 4230.96865000025,
+    "status": "completed"
+  },
+  {
+    "threads": 4,
+    "batch": 2,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t4_b2_bucket0",
+    "mean_ms": 4005.984100000205,
+    "status": "completed"
+  },
+  {
+    "threads": 4,
+    "batch": 2,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t4_b2_bucket1",
+    "mean_ms": 3886.168600000019,
+    "status": "completed"
+  },
+  {
+    "threads": 4,
+    "batch": 4,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t4_b4_bucket0",
+    "mean_ms": 3778.0777999996644,
+    "status": "completed"
+  },
+  {
+    "threads": 4,
+    "batch": 4,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t4_b4_bucket1",
+    "mean_ms": 3758.012850000341,
+    "status": "completed"
+  },
+  {
+    "threads": 8,
+    "batch": 1,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t8_b1_bucket0",
+    "mean_ms": 3415.322350000679,
+    "status": "completed"
+  },
+  {
+    "threads": 8,
+    "batch": 1,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t8_b1_bucket1",
+    "mean_ms": 3446.911,
+    "status": "completed"
+  },
+  {
+    "threads": 8,
+    "batch": 2,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t8_b2_bucket0",
+    "mean_ms": 3435.4448499989303,
+    "status": "completed"
+  },
+  {
+    "threads": 8,
+    "batch": 2,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t8_b2_bucket1",
+    "mean_ms": 4422.20080000061,
+    "status": "completed"
+  },
+  {
+    "threads": 8,
+    "batch": 4,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t8_b4_bucket0",
+    "mean_ms": 4692.3147500001505,
+    "status": "completed"
+  },
+  {
+    "threads": 8,
+    "batch": 4,
+    "buckets": true,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t8_b4_bucket1",
+    "mean_ms": 4335.990300000049,
+    "status": "completed"
+  }
+]

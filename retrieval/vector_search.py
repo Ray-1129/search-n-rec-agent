@@ -7,6 +7,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
+from retrieval.performance import measured, span
 
 from retrieval.catalog import ROOT, fingerprint, load_products
 
@@ -68,6 +69,7 @@ class TextEncoder:
         return self.model.encode(documents, batch_size=batch_size,
                                  normalize_embeddings=True, show_progress_bar=True)
 
+    @measured('retrieval.embedding')
     def encode_query(self, query):
         return self.model.encode([QUERY_INSTRUCTION + query],
                                  normalize_embeddings=True, show_progress_bar=False)
@@ -138,6 +140,7 @@ class VectorSearch:
         self.metadata = metadata
         self.encoder = encoder if encoder is not None else TextEncoder()
 
+    @measured('retrieval.vector')
     def search(self, query, top_k=10):
         if not isinstance(query, str) or not query.strip() or len(query) > 2000:
             raise ValueError("query must contain 1–2000 characters, excluding blank-only input")
@@ -147,7 +150,8 @@ class VectorSearch:
         if vector.shape[1] != self.index.d:
             raise VectorUnavailable("Query embedding dimension does not match index. Rebuild the index.")
         # Full exact search makes ties at the top-k boundary deterministic.
-        scores, indices = self.index.search(vector, self.index.ntotal)
+        with span('retrieval.faiss'):
+            scores, indices = self.index.search(vector, self.index.ntotal)
         hits = sorted(zip(indices[0].tolist(), scores[0].tolist()),
                       key=lambda hit: (-hit[1], self.products[hit[0]]["product_id"]))
         return [dict(self.products[i], score=round(float(score), 6))

@@ -5,6 +5,7 @@ import hashlib
 import importlib.metadata
 import json
 import math
+import os
 import platform
 import sys
 import time
@@ -47,9 +48,12 @@ def summarize(records):
                 rows = [r for r in records if r['method'] == route and
                         (dimension == 'overall' or r[dimension] == group)]
                 if rows:
+                    import numpy as np
                     output.append(dict(dimension=dimension, group=group, method=route, n=len(rows),
                                        **{key: mean(r['metrics'][key] for r in rows) for key in METRICS},
-                                       mean_latency_ms=mean(r['latency_ms'] for r in rows)))
+                                       mean_latency_ms=mean(r['latency_ms'] for r in rows),
+                                       p50_latency_ms=float(np.percentile([r['latency_ms'] for r in rows],50)),
+                                       p95_latency_ms=float(np.percentile([r['latency_ms'] for r in rows],95))))
     return output
 
 
@@ -79,9 +83,10 @@ def compact(items, grades):
             for i, p in enumerate(items)]
 
 
-def report(output, records, summaries, products):
+def report(output, records, summaries, products, dataset=ds.DEFAULT_BASE):
+    query_count = len({r['query_id'] for r in records})
     lines = ['# Task 2：Search Evaluation', '',
-             '100条查询；20,000条模拟商品；四路真实本地检索。所有指标按查询宏平均。', '',
+             f'{query_count}条查询；{len(products):,}条模拟商品；四路真实本地检索。所有指标按查询宏平均。', '',
              'Recall@10与MRR@10以grade≥2为相关；NDCG@10采用2^grade−1增益及log2(rank+1)折扣。',
              'Recall分母和NDCG理想排序来自每题全部已标注候选，不代表全库穷尽相关性。', '',
              '标签为AI建议后用户确认；抽查状态按用户指示登记，未执行独立逐项复核。',
@@ -102,7 +107,7 @@ def report(output, records, summaries, products):
         pairs.append((b['metrics']['ndcg_at_10'] - a['metrics']['ndcg_at_10'], qid, a, b))
     wins = sum(d > 1e-12 for d, *_ in pairs)
     losses = sum(d < -1e-12 for d, *_ in pairs)
-    lines += ['## 重排配对分析', '', f'NDCG@10提升{wins}题、持平{100-wins-losses}题、退步{losses}题。', '']
+    lines += ['## 重排配对分析', '', f'NDCG@10提升{wins}题、持平{query_count-wins-losses}题、退步{losses}题。', '']
     for title, selected in [('提升案例', sorted((p for p in pairs if p[0] > 1e-12), key=lambda p: (-p[0], p[1]))[:5]),
                             ('退步案例', sorted((p for p in pairs if p[0] < -1e-12), key=lambda p: (p[0], p[1]))[:5])]:
         lines += ['### ' + title, '']
@@ -118,7 +123,7 @@ def report(output, records, summaries, products):
         lines.append('')
     lines += ['## 复现', '', '原始记录：records.jsonl；逐题指标：per_query.csv；汇总：summary.json / summary.csv。',
               '运行配置、数据和源码哈希：run.json；历史排序差异：pool_comparison.json。',
-              '离线复算：`python -m evaluation.search_evaluation --dataset data/evaluation/search_v1 --rescore <运行目录>`。', '']
+              f'离线复算：`python -m evaluation.search_evaluation --dataset "{Path(dataset).as_posix()}" --rescore <运行目录>`。', '']
     (output / 'report.md').write_text('\n'.join(lines), encoding='utf-8')
 
 
@@ -151,7 +156,8 @@ def run(dataset, output, rescore=False):
         if score_records(records, queries, grades, products):
             raise ValueError('Unjudged results in saved records')
         actual = summarize(records)
-        if actual != ds.read_json(output / 'summary.json'):
+        saved_summary = ds.read_json(output / 'summary.json')
+        if len(actual) != len(saved_summary) or any(any(a.get(k) != v for k,v in b.items()) for a,b in zip(actual,saved_summary)):
             raise ValueError('Offline summary differs')
         print('Offline rescore matches all saved summary values.', flush=True)
         return
@@ -161,6 +167,8 @@ def run(dataset, output, rescore=False):
                     release_sha256=ds.digest((dataset / 'release.json').read_bytes()),
                     catalog_sha256=manifest['catalog_sha256'], models=manifest['models'],
                     config=manifest['config'], python=sys.version, platform=platform.platform(),
+                    rerank_backend=os.environ.get('RERANK_BACKEND','torch'),
+                    result_caches_disabled=os.environ.get('RERANK_CACHE_ENABLED')=='false' and os.environ.get('SEARCH_CACHE_ENABLED')=='false',
                     code_sha256={str(p.relative_to(ROOT)): ds.digest(p.read_bytes()) for p in sources},
                     packages={name: importlib.metadata.version(name) for name in
                               ('numpy', 'torch', 'transformers', 'sentence-transformers', 'faiss-cpu')})
@@ -226,7 +234,7 @@ def run(dataset, output, rescore=False):
         csv_write(output / 'summary.csv', summaries)
         csv_write(output / 'per_query.csv', [dict(query_id=r['query_id'], method=r['method'],
                   primary_type=r['primary_type'], category=r['category'], **r['metrics'], latency_ms=r['latency_ms']) for r in records])
-        report(output, records, summaries, products)
+        report(output, records, summaries, products, dataset)
         ds.validate(dataset, require_release=True)
         metadata.update(status='completed', completed_records=len(records), historical_differences=len(differences))
     except Exception as exc:
@@ -242,7 +250,19 @@ def main():
     parser.add_argument('--dataset', type=Path, default=ds.DEFAULT_BASE)
     parser.add_argument('--output', type=Path)
     parser.add_argument('--rescore', type=Path)
+    parser.add_argument('--backend', choices=['torch','onnx_fp32','onnx_int8'])
+    parser.add_argument('--threads', type=int)
+    parser.add_argument('--disable-cache', action='store_true')
     args = parser.parse_args()
+    if args.backend:
+        os.environ['RERANK_BACKEND']=args.backend
+        from ranking.reranker import get_reranker
+        get_reranker.cache_clear()
+    if args.threads:
+        if not 1 <= args.threads <= 64: parser.error('threads must be 1..64')
+        os.environ['RERANK_THREADS']=str(args.threads)
+    if args.disable_cache:
+        os.environ.update(SEARCH_CACHE_ENABLED='false',RERANK_CACHE_ENABLED='false')
     if bool(args.output) == bool(args.rescore):
         parser.error('Specify exactly one of --output or --rescore')
     run(args.dataset, args.rescore or args.output, bool(args.rescore))

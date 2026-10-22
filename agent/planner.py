@@ -53,6 +53,9 @@ Use skip=true only for load_profile when has_user_id=false, otherwise all skip=f
 Use method=null except for search, whose method is bm25, hybrid or vector. Prefer hybrid for natural language shopping.
 Purposes must briefly describe the task, not private reasoning. Do not add arguments or additional steps.'''
 
+from retrieval.performance import measured
+
+@measured('agent.plan')
 def generate_plan(query, user_id=None, mode='rules', client=None):
     if not isinstance(query,str) or not query.strip() or len(query)>2000:
         raise ValueError('Invalid query')

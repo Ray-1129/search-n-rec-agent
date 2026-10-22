@@ -10,6 +10,7 @@ from fastapi.responses import FileResponse
 from pathlib import Path
 from pydantic import Field, field_validator, PrivateAttr
 from time import monotonic
+from retrieval.performance import timed_lock
 from agent.conversation import Conversation, ConversationStore, merge_reply, MAX_ROUNDS
 from agent.clarification import clarification
 from agent.model_registry import model_client,model_info,available_models,require_model
@@ -89,7 +90,7 @@ def execute_search(request: AgentSearchRequest, http: Request):
             return task_response(previous)
         except KeyError:pass
     # Local CPU models are shared; serialize execution to bound memory/CPU load.
-    with _execution_lock:
+    with timed_lock(_execution_lock):
         if request.request_id:
             try:
                 previous=_tasks.get(request.request_id)

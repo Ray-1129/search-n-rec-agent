@@ -1,5 +1,6 @@
 """Standalone BM25 retrieval, independent of the rule intent parser and BGE."""
 from functools import lru_cache
+from retrieval.performance import measured
 
 from retrieval.catalog import fingerprint, load_products
 from retrieval.strategy import Strategy
@@ -19,6 +20,7 @@ class KeywordSearch:
         self.catalog_sha256 = fingerprint(self.products)
         self.index = Strategy(self.products)
 
+    @measured('retrieval.bm25')
     def search(self, query, top_k=10):
         query = validate_search(query, top_k)
         scores = self.index.score_text(query)

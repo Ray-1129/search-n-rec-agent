@@ -1,0 +1,1082 @@
+{
+  "status": "completed",
+  "scope": "warmed serial component benchmark; not HTTP or full Agent",
+  "query_ids": [
+    "SQ001",
+    "SQ002",
+    "SQ003",
+    "SQ004",
+    "SQ005",
+    "SQ006",
+    "SQ007",
+    "SQ008",
+    "SQ009",
+    "SQ010",
+    "SQ011",
+    "SQ012",
+    "SQ013",
+    "SQ014"
+  ],
+  "query_types": {
+    "精确": 2,
+    "模糊": 2,
+    "长": 2,
+    "属性": 2,
+    "价格": 2,
+    "场景": 2,
+    "长尾": 2
+  },
+  "repeats": 2,
+  "threads": 4,
+  "interop_threads": 24,
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "started_at": "2026-10-22T01:48:35.684692+00:00",
+  "finished_at": "2026-10-22T01:56:12.795906+00:00",
+  "code_sha256": {
+    "tools\\benchmark_hybrid_rank.py": "29f01a36b44b9f769357c8fb3c89e2ebe54bdddae7587876132d1039636432c8",
+    "ranking\\reranker.py": "81f3e2d1a2522f975574435a63475b206d2ddb1e995e61e96ed37ff15918f75a",
+    "ranking\\service.py": "c82daf4c3e35be06a68d7ebe1bdb050b0bbb2b5c152601b5e46ec8ac5c2a6f59",
+    "retrieval\\search_cache.py": "9dbb3d4b38644b10c8956875dd1f94c5a088e9fffdd8f3f9d0697e9353c23aa4",
+    "retrieval\\performance.py": "d28cf523ea7abbf626ece49a52251cd6509c9e99faec14c0acd34c2b51fbb0b7",
+    "retrieval\\hybrid_search.py": "e1e361192aeea146d6804a6fef7170e89b96f3c4d581945a8fbec96193698995",
+    "retrieval\\keyword_search.py": "3cc0b7bcde90b460a04fa9639c12041fa52ac5eb669b50ad6dcb5f749903fcdb",
+    "retrieval\\vector_search.py": "3baf1c8f5d9a5d6d7cc9ab5dc9e71b5c0168d48f4a364ccfca5fa51ae357e1f9"
+  },
+  "packages": {
+    "torch": "2.14.0",
+    "transformers": "4.57.6",
+    "numpy": "2.2.6",
+    "redis": "5.3.1"
+  },
+  "started_note": "See per-sample ordered records; scenarios executed serially in listed order",
+  "release_sha256": "90aa92b54e102822e7e49676ddc7ccec06681695ba1f845e27ff5b3f75cb1e99",
+  "models": {
+    "embedding_model": "BAAI/bge-small-zh-v1.5",
+    "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "reranker_model": "BAAI/bge-reranker-base",
+    "reranker_revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "rrf_constant": 60,
+    "hybrid10_depth_per_route": 50,
+    "hybrid50_depth_per_route": 150
+  },
+  "cold_load_ms": 4522.486700000627,
+  "ttl_seconds": 600,
+  "redis_version": "7.4.11",
+  "payload_bytes": {
+    "full_candidates50": 44325,
+    "ids_scores50": 2544
+  },
+  "summaries": [
+    {
+      "scenario": "baseline",
+      "n": 28,
+      "p50_ms": 3859.3678999995973,
+      "p95_ms": 4335.444720000032,
+      "recall_hits": 0,
+      "recall_misses": 0,
+      "rank_hits": 0,
+      "rank_misses": 0,
+      "cache_hit_rate": null,
+      "exact_result_count": 28,
+      "equal_ids_count": 28,
+      "judged_n": 28,
+      "metrics": {
+        "recall_at_10": 0.26622448714233704,
+        "mrr_at_10": 0.6928571428571428,
+        "ndcg_at_10": 0.6136069391156711
+      },
+      "stage_mean_ms": {
+        "ranking.compare": 3870.326867857102,
+        "rerank.forward": 3829.0588321425016,
+        "rerank.products": 3845.684153571353,
+        "rerank.score_texts": 3845.15371071432,
+        "rerank.tokenize": 15.746032142390375,
+        "retrieval.bm25": 6.216771428561125,
+        "retrieval.embedding": 5.989132142823499,
+        "retrieval.faiss": 3.4083857142377383,
+        "retrieval.hybrid": 24.587467857145384,
+        "retrieval.rrf": 0.2626250000698097,
+        "retrieval.vector": 18.05909285725907
+      }
+    },
+    {
+      "scenario": "recall_cache_hot",
+      "n": 28,
+      "p50_ms": 3921.4355000003707,
+      "p95_ms": 4503.3019649999915,
+      "recall_hits": 28,
+      "recall_misses": 0,
+      "rank_hits": 0,
+      "rank_misses": 0,
+      "cache_hit_rate": 1.0,
+      "exact_result_count": 28,
+      "equal_ids_count": 28,
+      "judged_n": 28,
+      "metrics": {
+        "recall_at_10": 0.26622448714233704,
+        "mrr_at_10": 0.6928571428571428,
+        "ndcg_at_10": 0.6136069391156711
+      },
+      "stage_mean_ms": {
+        "ranking.compare": 3981.431782142831,
+        "redis.hybrid.get": 0.3999749999690851,
+        "rerank.forward": 3961.702514285532,
+        "rerank.products": 3978.883964285712,
+        "rerank.score_texts": 3978.3613178571095,
+        "rerank.tokenize": 16.305228571549637
+      }
+    },
+    {
+      "scenario": "rank_cache_miss",
+      "n": 14,
+      "p50_ms": 3932.9396000002816,
+      "p95_ms": 4310.518875000025,
+      "recall_hits": 14,
+      "recall_misses": 0,
+      "rank_hits": 0,
+      "rank_misses": 14,
+      "cache_hit_rate": 0.5,
+      "exact_result_count": 14,
+      "equal_ids_count": 14,
+      "judged_n": 14,
+      "metrics": {
+        "recall_at_10": 0.26622448714233704,
+        "mrr_at_10": 0.6928571428571428,
+        "ndcg_at_10": 0.6136069391156711
+      },
+      "stage_mean_ms": {
+        "ranking.compare": 3962.1713499999973,
+        "redis.hybrid.get": 0.393571428438528,
+        "redis.rerank.get": 0.44967857138544787,
+        "redis.rerank.set": 0.4219500000155157,
+        "rerank.forward": 3940.6018642859117,
+        "rerank.products": 3959.6249928570483,
+        "rerank.score_texts": 3957.3725857141785,
+        "rerank.tokenize": 16.41552142882574
+      }
+    },
+    {
+      "scenario": "rank_cache_hot",
+      "n": 28,
+      "p50_ms": 3.151849999994738,
+      "p95_ms": 3.4259150001162197,
+      "recall_hits": 28,
+      "recall_misses": 0,
+      "rank_hits": 28,
+      "rank_misses": 0,
+      "cache_hit_rate": 1.0,
+      "exact_result_count": 28,
+      "equal_ids_count": 28,
+      "judged_n": 28,
+      "metrics": {
+        "recall_at_10": 0.26622448714233704,
+        "mrr_at_10": 0.6928571428571428,
+        "ndcg_at_10": 0.6136069391156711
+      },
+      "stage_mean_ms": {
+        "ranking.compare": 3.166317857059247,
+        "redis.hybrid.get": 0.2453285715416444,
+        "redis.rerank.get": 0.22405357149831875,
+        "rerank.products": 1.0689571429338685
+      }
+    },
+    {
+      "scenario": "batch8_buckets",
+      "n": 28,
+      "p50_ms": 3911.348000000089,
+      "p95_ms": 4387.962579999976,
+      "recall_hits": 0,
+      "recall_misses": 0,
+      "rank_hits": 0,
+      "rank_misses": 0,
+      "cache_hit_rate": null,
+      "exact_result_count": 4,
+      "equal_ids_count": 28,
+      "judged_n": 28,
+      "metrics": {
+        "recall_at_10": 0.26622448714233704,
+        "mrr_at_10": 0.6928571428571428,
+        "ndcg_at_10": 0.6136069391156711
+      },
+      "stage_mean_ms": {
+        "ranking.compare": 3945.0412357144355,
+        "rerank.forward": 3907.7771357144034,
+        "rerank.products": 3922.0303285714767,
+        "rerank.score_texts": 3921.4876392857473,
+        "rerank.tokenize": 13.48059642815055,
+        "retrieval.bm25": 3.478589285642946,
+        "retrieval.embedding": 6.342603571348653,
+        "retrieval.faiss": 3.400860714269324,
+        "retrieval.hybrid": 22.954942857040805,
+        "retrieval.rrf": 0.27507142859966344,
+        "retrieval.vector": 19.149217857115477
+      }
+    },
+    {
+      "scenario": "depth25",
+      "n": 28,
+      "p50_ms": 1985.1016500001606,
+      "p95_ms": 2244.0184850000605,
+      "recall_hits": 0,
+      "recall_misses": 0,
+      "rank_hits": 0,
+      "rank_misses": 0,
+      "cache_hit_rate": null,
+      "exact_result_count": 0,
+      "equal_ids_count": 0,
+      "judged_n": 0,
+      "metrics": {},
+      "stage_mean_ms": {
+        "ranking.compare": 2012.0653750000201,
+        "rerank.forward": 1980.8119928573303,
+        "rerank.products": 1989.3483035714976,
+        "rerank.score_texts": 1988.941632142834,
+        "rerank.tokenize": 7.927428571162766,
+        "retrieval.bm25": 3.3829035715241065,
+        "retrieval.embedding": 6.2350857143493545,
+        "retrieval.faiss": 3.43999285717343,
+        "retrieval.hybrid": 22.672414285645054,
+        "retrieval.rrf": 0.2987392857189012,
+        "retrieval.vector": 18.937717857202838
+      }
+    }
+  ],
+  "counters": [
+    {
+      "scenario": "baseline",
+      "recall_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "recall_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "recall_cache_hot",
+      "recall_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "recall_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 28,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "rank_cache_miss",
+      "recall_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 28,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "recall_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 42,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          }
+        }
+      }
+    },
+    {
+      "scenario": "rank_cache_hot",
+      "recall_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 42,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "recall_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 70,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          }
+        }
+      },
+      "rank_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 28,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          }
+        }
+      }
+    },
+    {
+      "scenario": "batch8_buckets",
+      "recall_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 70,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "recall_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 70,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 28,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          }
+        }
+      },
+      "rank_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 28,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          }
+        }
+      }
+    },
+    {
+      "scenario": "depth25",
+      "recall_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 70,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "recall_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 70,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          }
+        }
+      },
+      "rank_before": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 28,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          }
+        }
+      },
+      "rank_after": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 28,
+            "miss": 14,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 14
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+[
+  {
+    "query_id": "SQ001",
+    "product_id": "SIM0017745"
+  },
+  {
+    "query_id": "SQ001",
+    "product_id": "SIM0017832"
+  },
+  {
+    "query_id": "SQ002",
+    "product_id": "SIM0001814"
+  },
+  {
+    "query_id": "SQ002",
+    "product_id": "SIM0002159"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0017912"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0018644"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0017755"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0017864"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0018366"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0017921"
+  },
+  {
+    "query_id": "SQ004",
+    "product_id": "SIM0007145"
+  },
+  {
+    "query_id": "SQ004",
+    "product_id": "SIM0008155"
+  },
+  {
+    "query_id": "SQ004",
+    "product_id": "SIM0006693"
+  },
+  {
+    "query_id": "SQ005",
+    "product_id": "SIM0018199"
+  },
+  {
+    "query_id": "SQ005",
+    "product_id": "SIM0017766"
+  },
+  {
+    "query_id": "SQ005",
+    "product_id": "SIM0017873"
+  },
+  {
+    "query_id": "SQ006",
+    "product_id": "SIM0004529"
+  },
+  {
+    "query_id": "SQ006",
+    "product_id": "SIM0006351"
+  },
+  {
+    "query_id": "SQ006",
+    "product_id": "SIM0004882"
+  },
+  {
+    "query_id": "SQ006",
+    "product_id": "SIM0004501"
+  },
+  {
+    "query_id": "SQ007",
+    "product_id": "SIM0017726"
+  },
+  {
+    "query_id": "SQ007",
+    "product_id": "SIM0017640"
+  },
+  {
+    "query_id": "SQ007",
+    "product_id": "SIM0018134"
+  },
+  {
+    "query_id": "SQ007",
+    "product_id": "SIM0017883"
+  },
+  {
+    "query_id": "SQ008",
+    "product_id": "SIM0015168"
+  },
+  {
+    "query_id": "SQ008",
+    "product_id": "SIM0015343"
+  },
+  {
+    "query_id": "SQ008",
+    "product_id": "SIM0015232"
+  },
+  {
+    "query_id": "SQ009",
+    "product_id": "SIM0009377"
+  },
+  {
+    "query_id": "SQ009",
+    "product_id": "SIM0008893"
+  },
+  {
+    "query_id": "SQ009",
+    "product_id": "SIM0009275"
+  },
+  {
+    "query_id": "SQ009",
+    "product_id": "SIM0009577"
+  },
+  {
+    "query_id": "SQ010",
+    "product_id": "SIM0013400"
+  },
+  {
+    "query_id": "SQ010",
+    "product_id": "SIM0012054"
+  },
+  {
+    "query_id": "SQ010",
+    "product_id": "SIM0012200"
+  },
+  {
+    "query_id": "SQ010",
+    "product_id": "SIM0011841"
+  },
+  {
+    "query_id": "SQ011",
+    "product_id": "SIM0013858"
+  },
+  {
+    "query_id": "SQ011",
+    "product_id": "SIM0013826"
+  },
+  {
+    "query_id": "SQ011",
+    "product_id": "SIM0013879"
+  },
+  {
+    "query_id": "SQ011",
+    "product_id": "SIM0014060"
+  },
+  {
+    "query_id": "SQ012",
+    "product_id": "SIM0016359"
+  },
+  {
+    "query_id": "SQ013",
+    "product_id": "SIM0017774"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019683"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019238"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019190"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019900"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019341"
+  },
+  {
+    "query_id": "SQ001",
+    "product_id": "SIM0017745"
+  },
+  {
+    "query_id": "SQ001",
+    "product_id": "SIM0017832"
+  },
+  {
+    "query_id": "SQ002",
+    "product_id": "SIM0001814"
+  },
+  {
+    "query_id": "SQ002",
+    "product_id": "SIM0002159"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0017912"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0018644"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0017755"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0017864"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0018366"
+  },
+  {
+    "query_id": "SQ003",
+    "product_id": "SIM0017921"
+  },
+  {
+    "query_id": "SQ004",
+    "product_id": "SIM0007145"
+  },
+  {
+    "query_id": "SQ004",
+    "product_id": "SIM0008155"
+  },
+  {
+    "query_id": "SQ004",
+    "product_id": "SIM0006693"
+  },
+  {
+    "query_id": "SQ005",
+    "product_id": "SIM0018199"
+  },
+  {
+    "query_id": "SQ005",
+    "product_id": "SIM0017766"
+  },
+  {
+    "query_id": "SQ005",
+    "product_id": "SIM0017873"
+  },
+  {
+    "query_id": "SQ006",
+    "product_id": "SIM0004529"
+  },
+  {
+    "query_id": "SQ006",
+    "product_id": "SIM0006351"
+  },
+  {
+    "query_id": "SQ006",
+    "product_id": "SIM0004882"
+  },
+  {
+    "query_id": "SQ006",
+    "product_id": "SIM0004501"
+  },
+  {
+    "query_id": "SQ007",
+    "product_id": "SIM0017726"
+  },
+  {
+    "query_id": "SQ007",
+    "product_id": "SIM0017640"
+  },
+  {
+    "query_id": "SQ007",
+    "product_id": "SIM0018134"
+  },
+  {
+    "query_id": "SQ007",
+    "product_id": "SIM0017883"
+  },
+  {
+    "query_id": "SQ008",
+    "product_id": "SIM0015168"
+  },
+  {
+    "query_id": "SQ008",
+    "product_id": "SIM0015343"
+  },
+  {
+    "query_id": "SQ008",
+    "product_id": "SIM0015232"
+  },
+  {
+    "query_id": "SQ009",
+    "product_id": "SIM0009377"
+  },
+  {
+    "query_id": "SQ009",
+    "product_id": "SIM0008893"
+  },
+  {
+    "query_id": "SQ009",
+    "product_id": "SIM0009275"
+  },
+  {
+    "query_id": "SQ009",
+    "product_id": "SIM0009577"
+  },
+  {
+    "query_id": "SQ010",
+    "product_id": "SIM0013400"
+  },
+  {
+    "query_id": "SQ010",
+    "product_id": "SIM0012054"
+  },
+  {
+    "query_id": "SQ010",
+    "product_id": "SIM0012200"
+  },
+  {
+    "query_id": "SQ010",
+    "product_id": "SIM0011841"
+  },
+  {
+    "query_id": "SQ011",
+    "product_id": "SIM0013858"
+  },
+  {
+    "query_id": "SQ011",
+    "product_id": "SIM0013826"
+  },
+  {
+    "query_id": "SQ011",
+    "product_id": "SIM0013879"
+  },
+  {
+    "query_id": "SQ011",
+    "product_id": "SIM0014060"
+  },
+  {
+    "query_id": "SQ012",
+    "product_id": "SIM0016359"
+  },
+  {
+    "query_id": "SQ013",
+    "product_id": "SIM0017774"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019683"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019238"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019190"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019900"
+  },
+  {
+    "query_id": "SQ014",
+    "product_id": "SIM0019341"
+  }
+]

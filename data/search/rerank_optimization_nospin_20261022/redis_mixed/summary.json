@@ -1,0 +1,233 @@
+{
+  "status": "completed",
+  "config": {
+    "backend": "onnx_fp32",
+    "threads": 8,
+    "batch": 4,
+    "buckets": false,
+    "onnx_dir": "models/reranker/onnx_optimized",
+    "affinity": "0,2,4,6,8,10,12,14",
+    "high_qos": true,
+    "spinning": false
+  },
+  "scenarios": [
+    {
+      "n": 20,
+      "mean_ms": 2521.1731549999968,
+      "p50_ms": 2577.8158999983134,
+      "p95_ms": 2960.1920949997293,
+      "min_ms": 2069.108600000618,
+      "max_ms": 3098.4075000014855,
+      "judged_n": 20,
+      "metrics": {
+        "recall_at_10": 0.2922969440572483,
+        "mrr_at_10": 0.7516666666666667,
+        "ndcg_at_10": 0.7079089507674201
+      },
+      "max_rss_bytes": 2113110016,
+      "equal_top10": 19,
+      "repeat_percentage": 0,
+      "hits": 0,
+      "misses": 20,
+      "actual_hit_rate": 0.0,
+      "cache": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 0,
+            "miss": 21,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 21
+          }
+        }
+      }
+    },
+    {
+      "n": 20,
+      "mean_ms": 1395.3495149999071,
+      "p50_ms": 1269.7353000003204,
+      "p95_ms": 3131.4325500023187,
+      "min_ms": 7.0854999976290856,
+      "max_ms": 3352.500400000281,
+      "judged_n": 20,
+      "metrics": {
+        "recall_at_10": 0.2972464967419329,
+        "mrr_at_10": 0.81,
+        "ndcg_at_10": 0.757620393586719
+      },
+      "max_rss_bytes": 2114449408,
+      "equal_top10": 20,
+      "repeat_percentage": 50,
+      "hits": 10,
+      "misses": 10,
+      "actual_hit_rate": 0.5,
+      "cache": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 10,
+            "miss": 11,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 11
+          }
+        }
+      }
+    },
+    {
+      "n": 20,
+      "mean_ms": 261.19344999988243,
+      "p50_ms": 7.543599998825812,
+      "p95_ms": 2480.353990000549,
+      "min_ms": 5.341799998859642,
+      "max_ms": 2623.33260000014,
+      "judged_n": 20,
+      "metrics": {
+        "recall_at_10": 0.35429495073891626,
+        "mrr_at_10": 1.0,
+        "ndcg_at_10": 0.9919748142556806
+      },
+      "max_rss_bytes": 2114777088,
+      "equal_top10": 20,
+      "repeat_percentage": 90,
+      "hits": 18,
+      "misses": 2,
+      "actual_hit_rate": 0.9,
+      "cache": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 18,
+            "miss": 3,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 3
+          }
+        }
+      }
+    },
+    {
+      "n": 20,
+      "mean_ms": 6.87357999941014,
+      "p50_ms": 6.508149999717716,
+      "p95_ms": 8.723155001098348,
+      "min_ms": 5.1848000002792105,
+      "max_ms": 8.81160000062664,
+      "judged_n": 20,
+      "metrics": {
+        "recall_at_10": 0.35714285714285715,
+        "mrr_at_10": 1.0,
+        "ndcg_at_10": 1.0
+      },
+      "max_rss_bytes": 2115346432,
+      "equal_top10": 20,
+      "repeat_percentage": 100,
+      "hits": 20,
+      "misses": 0,
+      "actual_hit_rate": 1.0,
+      "cache": {
+        "scope": "process",
+        "enabled": true,
+        "methods": {
+          "bm25": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "vector": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "hybrid": {
+            "hit": 0,
+            "miss": 0,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 0
+          },
+          "rerank": {
+            "hit": 20,
+            "miss": 1,
+            "skipped": 0,
+            "errors": 0,
+            "writes": 1
+          }
+        }
+      }
+    }
+  ],
+  "release_sha256": "90aa92b54e102822e7e49676ddc7ccec06681695ba1f845e27ff5b3f75cb1e99",
+  "note": "Constructed repeat ratios; not a production traffic hit-rate estimate"
+}

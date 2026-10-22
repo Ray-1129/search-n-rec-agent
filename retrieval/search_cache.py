@@ -10,7 +10,7 @@ from threading import Lock
 from time import monotonic
 
 RETRIEVAL_VERSION = 1
-METHODS = ('bm25', 'vector', 'hybrid')
+METHODS = ('bm25', 'vector', 'hybrid', 'rerank')
 
 
 def cache_key(method, query, top_k, version, prefix='search-cache:v1'):
@@ -22,6 +22,11 @@ def cache_key(method, query, top_k, version, prefix='search-cache:v1'):
 def valid_results(value, top_k, method):
     if not isinstance(value, list) or len(value) > top_k:
         return False
+    if method == 'rerank':
+        return (all(isinstance(p, dict) and set(p) == {'product_id', 'score'} and
+                    isinstance(p['product_id'], str) and p['product_id'] and
+                    type(p['score']) in (int, float) and math.isfinite(p['score']) for p in value)
+                and len({p['product_id'] for p in value}) == len(value))
     ids = set()
     for row in value:
         if not isinstance(row, dict):
@@ -91,7 +96,9 @@ class SearchCache:
         key = cache_key(method, query, top_k, version, self.prefix)
         try:
             client = self.connection()
-            raw = client.get(key)
+            from retrieval.performance import span
+            with span('redis.' + method + '.get'):
+                raw = client.get(key)
         except Exception:
             # Only cache operations are caught; retrieval exceptions propagate.
             self.failed(method)
@@ -111,7 +118,8 @@ class SearchCache:
             if not valid_results(result, top_k, method):
                 raise ValueError('Invalid result for cache')
             payload = json.dumps(result, ensure_ascii=False, allow_nan=False)
-            client.set(key, payload, ex=self.ttl if result else self.empty_ttl)
+            with span('redis.' + method + '.set'):
+                client.set(key, payload, ex=self.ttl if result else self.empty_ttl)
             self.count(method, 'writes')
         except Exception:
             self.failed(method)

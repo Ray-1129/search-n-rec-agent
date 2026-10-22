@@ -1,0 +1,32 @@
+[
+  {
+    "query_id": "SQ001",
+    "repeat": 0,
+    "before": {
+      "recall_at_10": 0.35714285714285715,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0
+    },
+    "after": {
+      "recall_at_10": 0.35714285714285715,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0
+    },
+    "same_top10": true
+  },
+  {
+    "query_id": "SQ013",
+    "repeat": 0,
+    "before": {
+      "recall_at_10": 0.29411764705882354,
+      "mrr_at_10": 0.5,
+      "ndcg_at_10": 0.4380892758850172
+    },
+    "after": {
+      "recall_at_10": 0.29411764705882354,
+      "mrr_at_10": 0.5,
+      "ndcg_at_10": 0.4380892758850172
+    },
+    "same_top10": true
+  }
+]

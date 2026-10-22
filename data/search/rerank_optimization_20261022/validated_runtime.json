@@ -1,0 +1,13 @@
+{
+  "config": {
+    "backend": "onnx_fp32",
+    "threads": 8,
+    "batch": 4,
+    "buckets": false,
+    "onnx_dir": "models/reranker/onnx_optimized",
+    "affinity": "0,2,4,6,8,10,12,14",
+    "high_qos": true
+  },
+  "acceptance": "data\\search\\rerank_optimization_20261022\\outcome.json",
+  "source_release_sha256": "90aa92b54e102822e7e49676ddc7ccec06681695ba1f845e27ff5b3f75cb1e99"
+}

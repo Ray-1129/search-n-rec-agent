@@ -1,0 +1,221 @@
+{
+  "status": "passed",
+  "runtime_config": {
+    "backend": "onnx_fp32",
+    "threads": 8,
+    "batch": 4,
+    "buckets": false,
+    "onnx_dir": "models/reranker/onnx_optimized",
+    "affinity": "0,2,4,6,8,10,12,14",
+    "high_qos": true,
+    "spinning": false
+  },
+  "timings": {
+    "baseline": {
+      "event": "search_performance",
+      "trace_id": "d8e153e2a50942c8b9346eba1f0ceb3a",
+      "operation": "baseline",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "rerank.tokenize": {
+          "ms": 12.064100013958523,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.forward": {
+          "ms": 2194.4021999952383,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.score_texts": {
+          "ms": 2206.977099998767,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 2208.224899997731,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 2208.2329000004393
+    },
+    "miss": {
+      "event": "search_performance",
+      "trace_id": "740576dffc8e41d3bb1b910ccaff5544",
+      "operation": "miss",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "redis.rerank.get": {
+          "ms": 0.753100001020357,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.tokenize": {
+          "ms": 11.026700001821155,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.forward": {
+          "ms": 2175.144499993621,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.score_texts": {
+          "ms": 2186.668999998801,
+          "calls": 1,
+          "errors": 0
+        },
+        "redis.rerank.set": {
+          "ms": 0.5106999997224193,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 2192.3505000013392,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 2192.3563000018476
+    },
+    "hit": {
+      "event": "search_performance",
+      "trace_id": "c9327b3bac764823a99b6344a5f11bdf",
+      "operation": "hit",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "redis.rerank.get": {
+          "ms": 0.5461999971885234,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 4.0047999973467086,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 4.010199998447206
+    },
+    "expired": {
+      "event": "search_performance",
+      "trace_id": "c10e131607bb4adba5a8cefc2cc820e8",
+      "operation": "expired",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "redis.rerank.get": {
+          "ms": 0.6416999967768788,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.tokenize": {
+          "ms": 10.409900001832284,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.forward": {
+          "ms": 2106.1782000033418,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.score_texts": {
+          "ms": 2117.0645999991393,
+          "calls": 1,
+          "errors": 0
+        },
+        "redis.rerank.set": {
+          "ms": 0.7249999980558641,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 2122.343800001545,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 2122.3530999996
+    },
+    "unavailable": {
+      "event": "search_performance",
+      "trace_id": "0257fbc2b3bc4aa9a0bf3ab10de83776",
+      "operation": "unavailable",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "redis.rerank.get": {
+          "ms": 201.9774000000325,
+          "calls": 1,
+          "errors": 1
+        },
+        "rerank.tokenize": {
+          "ms": 11.10139999218518,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.forward": {
+          "ms": 2160.2133000014874,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.score_texts": {
+          "ms": 2171.8457999995735,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 2377.849000000424,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 2377.8569999994943
+    }
+  },
+  "counters": {
+    "scope": "process",
+    "enabled": true,
+    "methods": {
+      "bm25": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 0,
+        "errors": 0,
+        "writes": 0
+      },
+      "vector": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 0,
+        "errors": 0,
+        "writes": 0
+      },
+      "hybrid": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 0,
+        "errors": 0,
+        "writes": 0
+      },
+      "rerank": {
+        "hit": 1,
+        "miss": 2,
+        "skipped": 0,
+        "errors": 1,
+        "writes": 2
+      }
+    }
+  },
+  "checks": {
+    "exact_results": true,
+    "actual_ttl_expiry": true,
+    "personalized_matches_baseline": true,
+    "compact_payload": true,
+    "unavailable_fallback": true
+  },
+  "source_sha256": {
+    "ranking\\reranker.py": "626a3bcbeac3e3bbda568bbaddcbe543a072bac4bb70343fd5ee5193a57fbd8e",
+    "retrieval\\search_cache.py": "9dbb3d4b38644b10c8956875dd1f94c5a088e9fffdd8f3f9d0697e9353c23aa4",
+    "retrieval\\performance.py": "d28cf523ea7abbf626ece49a52251cd6509c9e99faec14c0acd34c2b51fbb0b7"
+  }
+}

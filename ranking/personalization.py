@@ -1,6 +1,7 @@
 """Explainable demo scoring, not calibrated click or relevance probabilities."""
 import math
 import re
+from retrieval.performance import measured
 
 WEIGHTS = {'relevance':0.50, 'preference':0.20, 'ctr':0.15, 'cvr':0.15}
 
@@ -83,6 +84,7 @@ def rate(value):
     except (TypeError,ValueError):pass
     return 0.,True
 
+@measured('ranking.personalize')
 def personalize(products,profile,top_k,weights=None):
     weights=dict(WEIGHTS if weights is None else weights)
     if set(weights)!=set(WEIGHTS) or any(not math.isfinite(v) or v<0 for v in weights.values()) or not math.isclose(sum(weights.values()),1.):

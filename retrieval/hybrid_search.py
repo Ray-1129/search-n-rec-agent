@@ -1,5 +1,6 @@
 """BM25 + BGE text search; separate from profile-based /recall hybrid."""
 from functools import lru_cache
+from retrieval.performance import measured
 
 from retrieval.catalog import fingerprint
 from retrieval.keyword_search import get_keyword_engine, validate_search
@@ -10,6 +11,7 @@ RRF_CONSTANT = 60
 def candidate_depth(top_k):
     return min(1000, max(50, 3 * top_k))
 
+@measured('retrieval.rrf')
 def fuse_rankings(rankings, top_k):
     """RRF uses ranks rather than mixing BM25 and cosine score scales."""
     combined = {}
@@ -45,6 +47,7 @@ class HybridSearch:
         if fingerprint(self.keyword.products) != fingerprint(self.vector.products):
             raise VectorUnavailable("BM25/vector catalogs differ. Rebuild embeddings and restart the service.")
 
+    @measured('retrieval.hybrid')
     def search(self, query, top_k=10):
         query = validate_search(query, top_k)
         depth = candidate_depth(top_k)

@@ -1,9 +1,11 @@
 """Same-pool Hybrid vs Hybrid+Rerank comparison."""
 from time import perf_counter
+from retrieval.performance import measured
 from retrieval.hybrid_search import hybrid_search
 from retrieval.multi_query import filtered_search
 from ranking.reranker import rerank_products, MODEL_ID, REVISION
 
+@measured('ranking.compare')
 def compare_rerank(query, top_k=10, filtered=False, mode='llm', scorer=None, recall=None):
     from retrieval.keyword_search import validate_search
     validate_search(query,top_k)

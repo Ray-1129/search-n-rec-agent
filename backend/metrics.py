@@ -27,6 +27,7 @@ class MetricsResponse(BaseModel):
     errors: int
     routes: list[RouteMetrics]
     search_cache: dict
+    rerank_cache: dict = {}
 
 
 class Metrics:
@@ -69,7 +70,9 @@ router = APIRouter(tags=['Task 4 Backend'])
 def get_metrics(http: Request):
     current_user(http)
     from retrieval.search_cache import get_search_cache
-    return {**metrics.snapshot(), 'search_cache': get_search_cache().snapshot()}
+    from ranking.reranker import get_rerank_cache
+    return {**metrics.snapshot(), 'search_cache': get_search_cache().snapshot(),
+            'rerank_cache': get_rerank_cache().snapshot()}
 
 
 class MetricsMiddleware:
@@ -91,8 +94,14 @@ class MetricsMiddleware:
                 if size <= 4_000_000:
                     chunks.append(item.get('body', b''))
             await send(item)
+        from retrieval.performance import trace_request
         try:
-            await self.app(scope, receive, capture)
+            with trace_request('http') as trace:
+                try:
+                    await self.app(scope, receive, capture)
+                finally:
+                    trace['status'] = status
+                    trace['route'] = getattr(scope.get('route'), 'path', '<unmatched>')
         finally:
             route = getattr(scope.get('route'), 'path', None)
             if route is None:

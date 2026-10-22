@@ -6,6 +6,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from retrieval.performance import measured
 
 from retrieval.config import ConfigError, DEEPSEEK_MODEL, DEEPSEEK_URL, load_config
 
@@ -93,6 +94,7 @@ class LLMRecall:
                 "key_present": bool(self.api_key), "message": message,
                 "thinking_disabled": self.is_deepseek, "batch_size": BATCH_SIZE}
 
+    @measured('external.llm')
     def _post(self, payload):
         self.check_configuration()
         headers = {"Content-Type": "application/json"}

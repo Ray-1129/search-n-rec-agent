@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-22",
+  "related_regressions": {
+    "tests_run": 127,
+    "status": "passed",
+    "coverage": ["rerank cache and performance tracing", "existing search cache", "user memory", "backend metrics and APIs", "checkpoint", "planning", "conditional routing", "accounts", "safety", "BM25 and RRF", "rerank component", "vector document and index compatibility"],
+    "full_project_suite_run": false
+  },
+  "real_redis_acceptance": "../rerank_cache_acceptance_20261022.json",
+  "completed_benchmark_records": 154,
+  "final_source_hashes_match_snapshot_and_workspace": true,
+  "frozen_dataset_validation": "PUBLISHED",
+  "production_service_restarted": false
+}

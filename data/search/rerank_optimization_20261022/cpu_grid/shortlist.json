@@ -1,0 +1,18 @@
+[
+  {
+    "threads": 8,
+    "batch": 1,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t8_b1_bucket0",
+    "mean_ms": 3415.322350000679,
+    "status": "completed"
+  },
+  {
+    "threads": 8,
+    "batch": 2,
+    "buckets": false,
+    "directory": "data\\search\\rerank_optimization_20261022\\cpu_grid\\t8_b2_bucket0",
+    "mean_ms": 3435.4448499989303,
+    "status": "completed"
+  }
+]

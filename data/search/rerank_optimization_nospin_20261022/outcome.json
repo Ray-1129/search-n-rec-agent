@@ -1,0 +1,154 @@
+{
+  "status": "completed",
+  "chosen": {
+    "backend": "onnx_fp32",
+    "threads": 8,
+    "batch": 4,
+    "buckets": false,
+    "onnx_dir": "models/reranker/onnx_optimized",
+    "affinity": "0,2,4,6,8,10,12,14",
+    "high_qos": true,
+    "spinning": false
+  },
+  "accepted": true,
+  "summaries": {
+    "baseline": {
+      "n": 300,
+      "mean_ms": 3910.6925693333687,
+      "p50_ms": 3892.4615500000073,
+      "p95_ms": 4371.773695000775,
+      "min_ms": 3183.134200000495,
+      "max_ms": 4981.665499999508,
+      "judged_n": 300,
+      "metrics": {
+        "recall_at_10": 0.3561926386989252,
+        "mrr_at_10": 0.7693333333333333,
+        "ndcg_at_10": 0.7291801235914808
+      },
+      "max_rss_bytes": 1301504000,
+      "equal_top10": 300,
+      "quality_pass": true
+    },
+    "optimized": {
+      "n": 300,
+      "mean_ms": 2656.930279666691,
+      "p50_ms": 2645.735000000059,
+      "p95_ms": 2996.298784999817,
+      "min_ms": 2036.813800001255,
+      "max_ms": 3186.1137000014423,
+      "judged_n": 300,
+      "metrics": {
+        "recall_at_10": 0.3561926386989252,
+        "mrr_at_10": 0.7693333333333333,
+        "ndcg_at_10": 0.7291801235914808
+      },
+      "max_rss_bytes": 2078724096,
+      "equal_top10": 297,
+      "quality_pass": true
+    }
+  },
+  "phase_target_met": true,
+  "final_target_met": false,
+  "schedule": [
+    {
+      "round": 1,
+      "kind": "baseline",
+      "config": {
+        "backend": "torch",
+        "threads": 4,
+        "batch": 4,
+        "buckets": false,
+        "affinity": "0,2,4,6,8,10,12,14",
+        "high_qos": true,
+        "spinning": false
+      },
+      "directory": "data\\search\\rerank_optimization_nospin_20261022\\formal_no_spin_1_baseline",
+      "quality_pass": true,
+      "reason": "all_three_metrics_nondecreasing"
+    },
+    {
+      "round": 1,
+      "kind": "optimized",
+      "config": {
+        "backend": "onnx_fp32",
+        "threads": 8,
+        "batch": 4,
+        "buckets": false,
+        "onnx_dir": "models/reranker/onnx_optimized",
+        "affinity": "0,2,4,6,8,10,12,14",
+        "high_qos": true,
+        "spinning": false
+      },
+      "directory": "data\\search\\rerank_optimization_nospin_20261022\\formal_no_spin_1_optimized",
+      "quality_pass": true,
+      "reason": "all_three_metrics_nondecreasing"
+    },
+    {
+      "round": 2,
+      "kind": "optimized",
+      "config": {
+        "backend": "onnx_fp32",
+        "threads": 8,
+        "batch": 4,
+        "buckets": false,
+        "onnx_dir": "models/reranker/onnx_optimized",
+        "affinity": "0,2,4,6,8,10,12,14",
+        "high_qos": true,
+        "spinning": false
+      },
+      "directory": "data\\search\\rerank_optimization_nospin_20261022\\formal_no_spin_2_optimized",
+      "quality_pass": true,
+      "reason": "all_three_metrics_nondecreasing"
+    },
+    {
+      "round": 2,
+      "kind": "baseline",
+      "config": {
+        "backend": "torch",
+        "threads": 4,
+        "batch": 4,
+        "buckets": false,
+        "affinity": "0,2,4,6,8,10,12,14",
+        "high_qos": true,
+        "spinning": false
+      },
+      "directory": "data\\search\\rerank_optimization_nospin_20261022\\formal_no_spin_2_baseline",
+      "quality_pass": true,
+      "reason": "all_three_metrics_nondecreasing"
+    },
+    {
+      "round": 3,
+      "kind": "baseline",
+      "config": {
+        "backend": "torch",
+        "threads": 4,
+        "batch": 4,
+        "buckets": false,
+        "affinity": "0,2,4,6,8,10,12,14",
+        "high_qos": true,
+        "spinning": false
+      },
+      "directory": "data\\search\\rerank_optimization_nospin_20261022\\formal_no_spin_3_baseline",
+      "quality_pass": true,
+      "reason": "all_three_metrics_nondecreasing"
+    },
+    {
+      "round": 3,
+      "kind": "optimized",
+      "config": {
+        "backend": "onnx_fp32",
+        "threads": 8,
+        "batch": 4,
+        "buckets": false,
+        "onnx_dir": "models/reranker/onnx_optimized",
+        "affinity": "0,2,4,6,8,10,12,14",
+        "high_qos": true,
+        "spinning": false
+      },
+      "directory": "data\\search\\rerank_optimization_nospin_20261022\\formal_no_spin_3_optimized",
+      "quality_pass": true,
+      "reason": "all_three_metrics_nondecreasing"
+    }
+  ],
+  "reference": "data\\search\\rerank_optimization_nospin_20261022\\capture"
+}

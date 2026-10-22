@@ -1,0 +1,95 @@
+[
+  {
+    "round": 1,
+    "kind": "baseline",
+    "config": {
+      "backend": "torch",
+      "threads": 4,
+      "batch": 4,
+      "buckets": false,
+      "affinity": "0,2,4,6,8,10,12,14",
+      "high_qos": true
+    },
+    "directory": "data\\search\\rerank_optimization_20261022\\formal_high_qos_1_baseline",
+    "quality_pass": true,
+    "reason": "all_three_metrics_nondecreasing"
+  },
+  {
+    "round": 1,
+    "kind": "optimized",
+    "config": {
+      "backend": "onnx_fp32",
+      "threads": 8,
+      "batch": 4,
+      "buckets": false,
+      "onnx_dir": "models/reranker/onnx_optimized",
+      "affinity": "0,2,4,6,8,10,12,14",
+      "high_qos": true
+    },
+    "directory": "data\\search\\rerank_optimization_20261022\\formal_high_qos_1_optimized",
+    "quality_pass": true,
+    "reason": "all_three_metrics_nondecreasing"
+  },
+  {
+    "round": 2,
+    "kind": "optimized",
+    "config": {
+      "backend": "onnx_fp32",
+      "threads": 8,
+      "batch": 4,
+      "buckets": false,
+      "onnx_dir": "models/reranker/onnx_optimized",
+      "affinity": "0,2,4,6,8,10,12,14",
+      "high_qos": true
+    },
+    "directory": "data\\search\\rerank_optimization_20261022\\formal_high_qos_2_optimized",
+    "quality_pass": true,
+    "reason": "all_three_metrics_nondecreasing"
+  },
+  {
+    "round": 2,
+    "kind": "baseline",
+    "config": {
+      "backend": "torch",
+      "threads": 4,
+      "batch": 4,
+      "buckets": false,
+      "affinity": "0,2,4,6,8,10,12,14",
+      "high_qos": true
+    },
+    "directory": "data\\search\\rerank_optimization_20261022\\formal_high_qos_2_baseline",
+    "quality_pass": true,
+    "reason": "all_three_metrics_nondecreasing"
+  },
+  {
+    "round": 3,
+    "kind": "baseline",
+    "config": {
+      "backend": "torch",
+      "threads": 4,
+      "batch": 4,
+      "buckets": false,
+      "affinity": "0,2,4,6,8,10,12,14",
+      "high_qos": true
+    },
+    "directory": "data\\search\\rerank_optimization_20261022\\formal_high_qos_3_baseline",
+    "quality_pass": true,
+    "reason": "all_three_metrics_nondecreasing"
+  },
+  {
+    "round": 3,
+    "kind": "optimized",
+    "config": {
+      "backend": "onnx_fp32",
+      "threads": 8,
+      "batch": 4,
+      "buckets": false,
+      "onnx_dir": "models/reranker/onnx_optimized",
+      "affinity": "0,2,4,6,8,10,12,14",
+      "high_qos": true
+    },
+    "directory": "data\\search\\rerank_optimization_20261022\\formal_high_qos_3_optimized",
+    "quality_pass": true,
+    "reason": "all_three_metrics_nondecreasing"
+  }
+]

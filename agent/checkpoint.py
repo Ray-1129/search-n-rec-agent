@@ -13,6 +13,7 @@ from copy import deepcopy
 from contextlib import contextmanager
 from pathlib import Path
 from time import time
+from retrieval.performance import measured
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = 1
@@ -73,6 +74,7 @@ class TaskStore:
         try:
             with db:yield db
         finally:db.close()
+    @measured('sqlite.task_get')
     def get(self, task_id):
         with self.connect() as db:
             row = db.execute('SELECT payload FROM tasks WHERE id=?', (task_id,)).fetchone()
@@ -81,6 +83,7 @@ class TaskStore:
         if item['execution_status'] == 'running' and not alive(item.get('owner')):
             item['execution_status'] = 'interrupted'
         return item
+    @measured('sqlite.task_create')
     def create(self, request, fingerprint, task_id=None):
         task_id = task_id or uuid.uuid4().hex
         if len(task_id) != 32 or any(c not in '0123456789abcdef' for c in task_id):
@@ -96,6 +99,7 @@ class TaskStore:
                 return previous, False
             db.execute('INSERT INTO tasks VALUES (?,?,?)', (task_id, json.dumps(item, ensure_ascii=False), time()))
         return item, True
+    @measured('sqlite.task_save')
     def save(self, item):
         with self.connect() as db:
             db.execute('UPDATE tasks SET payload=?,updated=? WHERE id=?',

@@ -1,0 +1,182 @@
+{
+  "status": "completed",
+  "started_at": "2026-10-22T02:49:12.682632+00:00",
+  "backend": "onnx_int8",
+  "threads": 4,
+  "batch": 4,
+  "buckets": false,
+  "repeats": 2,
+  "scope": "calibration",
+  "caches_enabled": false,
+  "measurement": "rerank_only",
+  "query_ids": [
+    "SQ001",
+    "SQ002",
+    "SQ003",
+    "SQ004",
+    "SQ005",
+    "SQ006",
+    "SQ007",
+    "SQ008",
+    "SQ009",
+    "SQ010",
+    "SQ011",
+    "SQ012",
+    "SQ013",
+    "SQ014"
+  ],
+  "reference": "data\\search\\rerank_optimization_20261022\\capture",
+  "release_sha256": "90aa92b54e102822e7e49676ddc7ccec06681695ba1f845e27ff5b3f75cb1e99",
+  "code_sha256": {
+    "ranking\\__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "ranking\\onnx_backend.py": "202986ddea668f2d14b2df0225b1b2ac366c1ce1aea62b5c6840145fc54add97",
+    "ranking\\personalization.py": "8e3a38467a4b39c0ef44bbc1aa33b4a00eec57921aeb124285f1cdb831f22979",
+    "ranking\\reranker.py": "1a22efcbc7d42b78c47648cd219f5c01bdabbe73c295184c25cd6c4d1c947306",
+    "ranking\\service.py": "c82daf4c3e35be06a68d7ebe1bdb050b0bbb2b5c152601b5e46ec8ac5c2a6f59",
+    "retrieval\\__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "retrieval\\attribute_filter.py": "8da254e5c6f84416dd0a8ebcbe1e315cd38b2ac836c4b75fcf29d2f199a3cc1e",
+    "retrieval\\catalog.py": "e6ba32f2bbf9d653e9431e60f1b2ed4e65053144bebf81e9e458d1868135d826",
+    "retrieval\\config.py": "6d482490926881fe16de10da5b2b2b1f49025c9b44841e89e65e265fbfbad7c1",
+    "retrieval\\features.py": "c41862b8df6ad33f95defc0702440ed96c6323432fe47654af8a05b5ea1d311a",
+    "retrieval\\hybrid_search.py": "e1e361192aeea146d6804a6fef7170e89b96f3c4d581945a8fbec96193698995",
+    "retrieval\\keyword_search.py": "3cc0b7bcde90b460a04fa9639c12041fa52ac5eb669b50ad6dcb5f749903fcdb",
+    "retrieval\\llm.py": "27a3ad131ceed1e88f794576b0af6264ff8116ceccffe570913ed88bc55db194",
+    "retrieval\\multi_query.py": "574be797b4b656c3b42de41a71027ebdd53985579f872c653bd520962f0699ec",
+    "retrieval\\performance.py": "d28cf523ea7abbf626ece49a52251cd6509c9e99faec14c0acd34c2b51fbb0b7",
+    "retrieval\\search_cache.py": "9dbb3d4b38644b10c8956875dd1f94c5a088e9fffdd8f3f9d0697e9353c23aa4",
+    "retrieval\\service.py": "59ab60e2d968518e749bd836cdb5edbce4a11c203cbf8ed3ad7bb47b67740af9",
+    "retrieval\\strategy.py": "907d1093b64389bcfd538888d56df47aa4ace23b7d82d97faf2bf025c043f911",
+    "retrieval\\two_tower.py": "96e63ca7d960ff65bb175472e3cee2dea79f4143447076a5d281242491f3176b",
+    "retrieval\\vector_search.py": "3baf1c8f5d9a5d6d7cc9ab5dc9e71b5c0168d48f4a364ccfca5fa51ae357e1f9",
+    "tools\\rerank_experiment.py": "4f223d76e00538ce825143e5bb15815f73462237d9e5dffc4bb53f149cef73d5"
+  },
+  "models": {
+    "embedding_model": "BAAI/bge-small-zh-v1.5",
+    "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "reranker_model": "BAAI/bge-reranker-base",
+    "reranker_revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "rrf_constant": 60,
+    "hybrid10_depth_per_route": 50,
+    "hybrid50_depth_per_route": 150
+  },
+  "config": {
+    "routes": [
+      "bm25",
+      "vector",
+      "hybrid",
+      "hybrid_rerank"
+    ],
+    "top_k": 10,
+    "rerank_depth": 50,
+    "supplement_limit": 5,
+    "shuffle_seed": 4101,
+    "scope": "pooled_judgments",
+    "split": "development_regression"
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "hardware": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_interop_threads": 24,
+  "ort_interop_threads": 1,
+  "packages": {
+    "torch": "2.14.0",
+    "transformers": "4.57.6",
+    "onnxruntime": "1.31.0",
+    "numpy": "2.2.6",
+    "psutil": "7.2.2"
+  },
+  "source_weights_sha256": "ced967c45fd1902eb92716c9ceeca7c95a936770ea9db611f5a841b926e33fbd",
+  "runtime_identity": {
+    "algorithm": 2,
+    "backend": "onnx_int8",
+    "precision": "int8",
+    "artifact": {
+      "manifest_sha256": "1aff5ab059855bbb2e9e0adfc0ffc2bfa8a5b23b91161703c790be4d15ce4bee",
+      "files": [
+        [
+          "model.int8.onnx",
+          856429507,
+          1792635272700204000
+        ]
+      ]
+    },
+    "threads": "4",
+    "model": "BAAI/bge-reranker-base",
+    "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "files": [
+      [
+        "config.json",
+        799,
+        1790829546025110600
+      ],
+      [
+        "model.safetensors",
+        1112206140,
+        1790829778688045700
+      ],
+      [
+        "sentencepiece.bpe.model",
+        5069051,
+        1790829551960907600
+      ],
+      [
+        "special_tokens_map.json",
+        279,
+        1790829546042814300
+      ],
+      [
+        "tokenizer.json",
+        17098107,
+        1790829557088277300
+      ],
+      [
+        "tokenizer_config.json",
+        443,
+        1790829546040808500
+      ]
+    ],
+    "candidates": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "batch_size": "4",
+    "buckets": "false"
+  },
+  "backend_manifest_sha256": "1aff5ab059855bbb2e9e0adfc0ffc2bfa8a5b23b91161703c790be4d15ce4bee",
+  "cold_load_ms": 5874.206399999821,
+  "warmup_candidates": 2,
+  "records": 28,
+  "unjudged_results": 94,
+  "finished_at": "2026-10-22T02:50:05.131148+00:00",
+  "max_rss_bytes": 2353012736
+}

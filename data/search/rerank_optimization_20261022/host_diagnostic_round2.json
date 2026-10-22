@@ -1,0 +1,46 @@
+{
+  "cpu_freq": {
+    "current": 1466.0,
+    "min": 0.0,
+    "max": 2200.0
+  },
+  "battery": {
+    "percent": 99,
+    "secsleft": -2,
+    "power_plugged": true
+  },
+  "top": [
+    {
+      "name": "System Idle Process",
+      "cpu_seconds_last_interval": 33.5
+    },
+    {
+      "name": "python.exe",
+      "cpu_seconds_last_interval": 11.75
+    },
+    {
+      "name": "term.exe",
+      "cpu_seconds_last_interval": 0.8125
+    },
+    {
+      "name": "services.exe",
+      "cpu_seconds_last_interval": 0.625
+    },
+    {
+      "name": "python.exe",
+      "cpu_seconds_last_interval": 0.5
+    },
+    {
+      "name": "System",
+      "cpu_seconds_last_interval": 0.296875
+    },
+    {
+      "name": "CCleaner_service.exe",
+      "cpu_seconds_last_interval": 0.28125
+    },
+    {
+      "name": "svchost.exe",
+      "cpu_seconds_last_interval": 0.09375
+    }
+  ]
+}

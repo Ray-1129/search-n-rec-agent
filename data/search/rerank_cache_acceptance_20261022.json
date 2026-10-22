@@ -1,0 +1,211 @@
+{
+  "status": "passed",
+  "timings": {
+    "baseline": {
+      "event": "search_performance",
+      "trace_id": "03d8425243834d3e96f00a2f22d52ecf",
+      "operation": "baseline",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "rerank.tokenize": {
+          "ms": 14.747899998837966,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.forward": {
+          "ms": 3402.3246999995536,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.score_texts": {
+          "ms": 3417.4016000006304,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 3418.470200000229,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 3418.476400000145
+    },
+    "miss": {
+      "event": "search_performance",
+      "trace_id": "2052053c9bdd4b40aadd778013830989",
+      "operation": "miss",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "redis.rerank.get": {
+          "ms": 0.2930999999080086,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.tokenize": {
+          "ms": 14.185299997734546,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.forward": {
+          "ms": 3347.0081999994363,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.score_texts": {
+          "ms": 3361.5177000001495,
+          "calls": 1,
+          "errors": 0
+        },
+        "redis.rerank.set": {
+          "ms": 0.34500000037951395,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 3364.1351999995095,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 3364.1403999999966
+    },
+    "hit": {
+      "event": "search_performance",
+      "trace_id": "04343b079dcd4f7aa173ab6636b4fb43",
+      "operation": "hit",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "redis.rerank.get": {
+          "ms": 0.21290000040607993,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 1.6848000004756614,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 1.6889999997147243
+    },
+    "expired": {
+      "event": "search_performance",
+      "trace_id": "d5e4749468e2453f961247d9d181340b",
+      "operation": "expired",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "redis.rerank.get": {
+          "ms": 0.30080000033194665,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.tokenize": {
+          "ms": 13.891700001295249,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.forward": {
+          "ms": 3378.1585999995514,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.score_texts": {
+          "ms": 3392.394499999682,
+          "calls": 1,
+          "errors": 0
+        },
+        "redis.rerank.set": {
+          "ms": 0.3374999996594852,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 3395.2039999994668,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 3395.213199999489
+    },
+    "unavailable": {
+      "event": "search_performance",
+      "trace_id": "891cfe59081140c49287adb760aef331",
+      "operation": "unavailable",
+      "timings": "inclusive; nested stages must not be added together",
+      "stages": {
+        "redis.rerank.get": {
+          "ms": 201.7371000001731,
+          "calls": 1,
+          "errors": 1
+        },
+        "rerank.tokenize": {
+          "ms": 15.56080000136717,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.forward": {
+          "ms": 3332.391599998118,
+          "calls": 13,
+          "errors": 0
+        },
+        "rerank.score_texts": {
+          "ms": 3348.3050999993793,
+          "calls": 1,
+          "errors": 0
+        },
+        "rerank.products": {
+          "ms": 3551.985699999932,
+          "calls": 1,
+          "errors": 0
+        }
+      },
+      "total_ms": 3551.991499999531
+    }
+  },
+  "counters": {
+    "scope": "process",
+    "enabled": true,
+    "methods": {
+      "bm25": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 0,
+        "errors": 0,
+        "writes": 0
+      },
+      "vector": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 0,
+        "errors": 0,
+        "writes": 0
+      },
+      "hybrid": {
+        "hit": 0,
+        "miss": 0,
+        "skipped": 0,
+        "errors": 0,
+        "writes": 0
+      },
+      "rerank": {
+        "hit": 1,
+        "miss": 2,
+        "skipped": 0,
+        "errors": 1,
+        "writes": 2
+      }
+    }
+  },
+  "checks": {
+    "exact_results": true,
+    "actual_ttl_expiry": true,
+    "personalized_matches_baseline": true,
+    "compact_payload": true,
+    "unavailable_fallback": true
+  },
+  "source_sha256": {
+    "ranking\\reranker.py": "81f3e2d1a2522f975574435a63475b206d2ddb1e995e61e96ed37ff15918f75a",
+    "retrieval\\search_cache.py": "9dbb3d4b38644b10c8956875dd1f94c5a088e9fffdd8f3f9d0697e9353c23aa4",
+    "retrieval\\performance.py": "d28cf523ea7abbf626ece49a52251cd6509c9e99faec14c0acd34c2b51fbb0b7"
+  }
+}

@@ -4,11 +4,27 @@ import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
-from evaluation.search_evaluation import metrics, score_records, run, ROUTES
+from evaluation.search_evaluation import metrics, score_records, run, report, summarize, ROUTES
 from evaluation import search_dataset as ds
 
 
 class SearchEvaluationTests(unittest.TestCase):
+    def test_report_uses_dataset_count_and_path(self):
+        records = [dict(query_id=f"SQ{i:03}", query="TEST FIXTURE", primary_type="中英文混合",
+                        category="fixture", method=route, latency_ms=1,
+                        metrics=dict(recall_at_10=1, mrr_at_10=1, ndcg_at_10=1),
+                        results=[dict(product_id="fixture", grade=3)])
+                   for i in range(1, 121) for route in ROUTES]
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            dataset = output / "search_v2"
+            report(output, records, summarize(records), {"fixture": {"title": "fixture"}}, dataset)
+            text = (output / "report.md").read_text(encoding="utf-8")
+            self.assertIn("120条查询", text)
+            self.assertIn("持平120题", text)
+            self.assertIn(dataset.as_posix(), text)
+            self.assertNotIn("search_v1", text)
+
     def test_hand_calculated_and_grade_one(self):
         grades = {'a': 3, 'b': 2, 'c': 1, 'd': 0}
         self.assertEqual(metrics(['a', 'b', 'c', 'd'], grades)['ndcg_at_10'], 1)
